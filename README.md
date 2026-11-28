@@ -4288,6 +4288,7 @@
 </code>
 
 - [I3IT/CVE-2026-18322](https://github.com/I3IT/CVE-2026-18322)
+- [im0xfay/CVE-2026-18322](https://github.com/im0xfay/CVE-2026-18322)
 
 ### CVE-2026-18351 (2026-09-10)
 
@@ -8782,6 +8783,7 @@
 - [abiyeenzo/CVE-2026-31431](https://github.com/abiyeenzo/CVE-2026-31431)
 - [Stlwtrs/CopyFix](https://github.com/Stlwtrs/CopyFix)
 - [ssm-shell/copy-fail-ctypes](https://github.com/ssm-shell/copy-fail-ctypes)
+- [momokii/shirudo-poc](https://github.com/momokii/shirudo-poc)
 
 ### CVE-2026-31525 (2026-04-22)
 
@@ -13579,6 +13581,7 @@
 - [NONAME-ELV/CVE-2026-48907](https://github.com/NONAME-ELV/CVE-2026-48907)
 - [CoNistical/CVE-2026-48907](https://github.com/CoNistical/CVE-2026-48907)
 - [BastianHxr/CVE-2026-48907](https://github.com/BastianHxr/CVE-2026-48907)
+- [aramosf/poc-cve-2026-48907](https://github.com/aramosf/poc-cve-2026-48907)
 
 ### CVE-2026-48908 (2026-06-20)
 
@@ -14430,6 +14433,7 @@
 </code>
 
 - [sgkdev/bad_garbage](https://github.com/sgkdev/bad_garbage)
+- [Subtle-profound/ExtractKit-53361](https://github.com/Subtle-profound/ExtractKit-53361)
 - [Aoki-Shinshi/CVE-2026-53361](https://github.com/Aoki-Shinshi/CVE-2026-53361)
 
 ### CVE-2026-53362 (2026-07-04)
@@ -21290,6 +21294,8 @@
 - [minhmc2007/CVE-2026-98260-My-A55](https://github.com/minhmc2007/CVE-2026-98260-My-A55)
 - [k-o-n-t-o-r/sm-s936b-cve-2026-98260](https://github.com/k-o-n-t-o-r/sm-s936b-cve-2026-98260)
 - [CrystalXYN/cve-2026-98260](https://github.com/CrystalXYN/cve-2026-98260)
+- [laobinggunzhao-lab/TimerRoot-Next](https://github.com/laobinggunzhao-lab/TimerRoot-Next)
+- [Huang22333/ghostroot](https://github.com/Huang22333/ghostroot)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -21414,6 +21420,7 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\ntracing/histograms: Verify event_call identity when updating synth_event refcount\n\nIn event_hist_trigger_parse() and hist_unreg_all(), the histogram\nregistration and unregistration paths look up find_synth_event() using\ntrace_event_name(file-&gt;event_call) and adjust se-&gt;ref if a match is\nfound.\n\nBecause find_synth_event() only compares the event basename, registering\nor removing a histogram on a non-synthetic trace event whose basename\nmatches a synthetic event erroneously modifies the synthetic event's\nreference count.  If a histogram is registered on the non-synthetic\nevent before the synthetic event is created and removed afterwards,\nse-&gt;ref is decremented without a matching increment, allowing the\nsynthetic event to be freed while an active histogram action still holds\na pointer to it.\n\nIntroduce find_synth_event_call() to verify that &amp;se-&gt;call matches\nfile-&gt;event_call before adjusting se-&gt;ref.
 </code>
 
+- [gsymasd/CVE-2026-99233](https://github.com/gsymasd/CVE-2026-99233)
 - [Aoki-Shinshi/CVE-2026-99233](https://github.com/Aoki-Shinshi/CVE-2026-99233)
 
 ### CVE-2026-99273 (2026-11-07)
@@ -21467,6 +21474,8 @@
 - [seguridadentrerios/CVE-2026-99362](https://github.com/seguridadentrerios/CVE-2026-99362)
 - [ansonhsu-ai/proxmox-nfs2root-cve-2026-99362-ste](https://github.com/ansonhsu-ai/proxmox-nfs2root-cve-2026-99362-ste)
 - [Anhydrite/nfs2root](https://github.com/Anhydrite/nfs2root)
+- [al00000000al/nfs2root_demo](https://github.com/al00000000al/nfs2root_demo)
+- [Quaerendir/cve-2026-99362-audit](https://github.com/Quaerendir/cve-2026-99362-audit)
 
 ### CVE-2026-99489 (2026-11-19)
 
@@ -21474,13 +21483,6 @@
 </code>
 
 - [Aoki-Shinshi/CVE-2026-99489](https://github.com/Aoki-Shinshi/CVE-2026-99489)
-
-### CVE-2026-99490 (2026-11-19)
-
-<code>In the Linux kernel, the following vulnerability has been resolved:\n\nHID: wacom: Fix Use-After-Free in wacom_bamboo_pad\n\nwacom_bamboo_pad_pen_event() accesses wacom-&gt;shared-&gt;pen locklessly\nrelative to wacom_remove_shared_data() which nullifies it.  This\ncan lead to a Use-After-Free if the sibling device is removed while\nevents are being processed.\n\nResolve this by introducing RCU protection for pen and touch\npointers:\n\n - Annotate 'pen' and 'touch' in wacom_shared struct with __rcu.\n - Wrap lockless readers in wacom_bamboo_pad_pen_event() with\n   rcu_read_lock() and rcu_dereference().\n - Update writers in wacom_sys.c using rcu_assign_pointer().\n - Use rcu_dereference_protected for comparisons under\n   wacom_udev_list_lock.\n - Also use rcu_access_pointer in wacom_sibling_pending() and\n   wacom_mode_change_work() to avoid warnings (while lockless access in\n   the latter remains a pre-existing issue).
-</code>
-
-- [Aoki-Shinshi/CVE-2026-99490](https://github.com/Aoki-Shinshi/CVE-2026-99490)
 
 ### CVE-2026-99491 (2026-11-19)
 
@@ -21494,6 +21496,7 @@
 - [ChaYeWuu/XRING-CVE-2026-99491](https://github.com/ChaYeWuu/XRING-CVE-2026-99491)
 - [Subtle-profound/ExtractKit-99491](https://github.com/Subtle-profound/ExtractKit-99491)
 - [ChaYeWuu/prague-CVE-2026-99491](https://github.com/ChaYeWuu/prague-CVE-2026-99491)
+- [aapplle/uhidroot](https://github.com/aapplle/uhidroot)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -21773,7 +21776,7 @@
 
 ### CVE-2026-101870 (2026-11-23)
 
-<code>EUSurvey through 1.6, prior to commit de1145c, contains an authorization bypass vulnerability in the public POST /editcontribution/{code} endpoint that allows unauthenticated attackers to overwrite another respondent's submitted answers. The handler in ContributionController selects the survey and answer set from body parameters by numeric contribution ID and never checks that the private edit code in the URL matches that contribution, so an attacker who knows a contribution ID can replace its saved answers without the respondent's edit link.
+<code>EUSurvey through 1.6, prior to commit e7066cc, contains an authorization bypass vulnerability in the public POST /editcontribution/{code} endpoint that allows unauthenticated attackers to overwrite another respondent's submitted answers. The handler in ContributionController selects the survey and answer set from body parameters by numeric contribution ID and never checks that the private edit code in the URL matches that contribution, so an attacker who knows a contribution ID can replace its saved answers without the respondent's edit link.
 </code>
 
 - [cveForge/CVE-2026-101870](https://github.com/cveForge/CVE-2026-101870)
@@ -23375,7 +23378,6 @@
 - [latadeloco/agent-php2shell](https://github.com/latadeloco/agent-php2shell)
 - [leonlai-tw/php-eol-cve-2026-109618-109619](https://github.com/leonlai-tw/php-eol-cve-2026-109618-109619)
 - [mekhalleh/php2shell-advisory](https://github.com/mekhalleh/php2shell-advisory)
-- [mspiq/php2shell-scanner](https://github.com/mspiq/php2shell-scanner)
 - [h3r2ym/Check-PHP-Docker-CVE-2026-109618---109619](https://github.com/h3r2ym/Check-PHP-Docker-CVE-2026-109618---109619)
 - [securin-public/php2shell-checker](https://github.com/securin-public/php2shell-checker)
 - [ronoski/php2shell-detect](https://github.com/ronoski/php2shell-detect)
@@ -23859,6 +23861,7 @@
 - [toasted-time-traveller/PHP2Shell_Analysis_Paper](https://github.com/toasted-time-traveller/PHP2Shell_Analysis_Paper)
 - [carlbeckel/php2shell-check](https://github.com/carlbeckel/php2shell-check)
 - [odin1024/jianwei-pinpoint](https://github.com/odin1024/jianwei-pinpoint)
+- [zufaralam02/php2shell-cve-lab](https://github.com/zufaralam02/php2shell-cve-lab)
 
 ### CVE-2026-109619 (2026-10-21)
 
@@ -23949,7 +23952,6 @@
 - [TahuCryptsi/poc-gitlab-onigmo-cve-2026-110264](https://github.com/TahuCryptsi/poc-gitlab-onigmo-cve-2026-110264)
 - [al4n4n/CVE-2026-110264](https://github.com/al4n4n/CVE-2026-110264)
 - [xaviware/go-gitlab-cve-2026-110264-scanner](https://github.com/xaviware/go-gitlab-cve-2026-110264-scanner)
-- [bastet-ai/gitlab-firing-range](https://github.com/bastet-ai/gitlab-firing-range)
 - [TheGlitchFixer/gitlab-patch-check](https://github.com/TheGlitchFixer/gitlab-patch-check)
 - [farimazhar/GitLab2Safe-Defensive-Checker](https://github.com/farimazhar/GitLab2Safe-Defensive-Checker)
 - [FranklinF25/regex2shell](https://github.com/FranklinF25/regex2shell)
@@ -24154,7 +24156,6 @@
 - [Secragon/node2shell-radar](https://github.com/Secragon/node2shell-radar)
 - [pt-act/node2shell-cve-2026-111497](https://github.com/pt-act/node2shell-cve-2026-111497)
 - [s1ko/poc-cve-2026-111497](https://github.com/s1ko/poc-cve-2026-111497)
-- [bastet-ai/brotli-firing-range](https://github.com/bastet-ai/brotli-firing-range)
 - [tc4dy/CVE-2026-111497-Toolkit](https://github.com/tc4dy/CVE-2026-111497-Toolkit)
 - [mnk-works/cve-2026-111497-rce-checker](https://github.com/mnk-works/cve-2026-111497-rce-checker)
 - [syrex1013/CVE-2026-111497-node2shell](https://github.com/syrex1013/CVE-2026-111497-node2shell)
@@ -24221,6 +24222,7 @@
 - [OrnisLab/2shell-advisories](https://github.com/OrnisLab/2shell-advisories)
 - [eduxcode/node2shell-lab](https://github.com/eduxcode/node2shell-lab)
 - [jianghang8421/fix-cve-2026-111497](https://github.com/jianghang8421/fix-cve-2026-111497)
+- [Tenrion618/brscan](https://github.com/Tenrion618/brscan)
 
 ### CVE-2026-111559 (2026-11-16)
 
@@ -26058,7 +26060,6 @@
 - [Doseuser/CVE-2026-123158](https://github.com/Doseuser/CVE-2026-123158)
 - [MMitsuha/CVE-2026-123158](https://github.com/MMitsuha/CVE-2026-123158)
 - [kaiqui/cve-2026-123158-lab](https://github.com/kaiqui/cve-2026-123158-lab)
-- [zanarelkov/CVE-2026-123158_SSHole_PoC](https://github.com/zanarelkov/CVE-2026-123158_SSHole_PoC)
 - [garvthakkar17/sshole-alpine-cve-2026-123158](https://github.com/garvthakkar17/sshole-alpine-cve-2026-123158)
 - [Dylans7j/CVE-2026-123158-OpenSSH-Auth-Bypass](https://github.com/Dylans7j/CVE-2026-123158-OpenSSH-Auth-Bypass)
 - [Avi99999/sshhole-scanner](https://github.com/Avi99999/sshhole-scanner)
@@ -26416,6 +26417,7 @@
 </code>
 
 - [joshuavanderpoll/CVE-2026-125812](https://github.com/joshuavanderpoll/CVE-2026-125812)
+- [dinosn/cve-2026-125812-poc](https://github.com/dinosn/cve-2026-125812-poc)
 
 ### CVE-2026-125855 (2026-11-13)
 
@@ -27040,6 +27042,9 @@
 ### CVE-2026-129244
 - [Crypto-Cat/geoserver-unauth-rce-poc](https://github.com/Crypto-Cat/geoserver-unauth-rce-poc)
 
+### CVE-2026-129245
+- [foxcornlab/geoserver-scanner](https://github.com/foxcornlab/geoserver-scanner)
+
 ### CVE-2026-129254 (2026-11-14)
 
 <code>A flaw has been found in Opixido OCMS up to b7c15660aba83d96677c1a9abaa69c082a24f21c. This impacts an unknown function of the file admin/TUI/index.php of the component Admin TUI. This manipulation of the argument img causes cross site scripting. The attack can be initiated remotely. The exploit has been published and may be used. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The vendor was contacted early about this disclosure but did not respond in any way.
@@ -27224,6 +27229,7 @@
 - [evenomn/CVE-2026-129496](https://github.com/evenomn/CVE-2026-129496)
 - [cveForge/CVE-2026-129496](https://github.com/cveForge/CVE-2026-129496)
 - [googlesky/CVE-2026-129496](https://github.com/googlesky/CVE-2026-129496)
+- [trustrgb/cve-2026-129496-poc](https://github.com/trustrgb/cve-2026-129496-poc)
 
 ### CVE-2026-129514 (2026-11-24)
 
@@ -27259,6 +27265,13 @@
 </code>
 
 - [cveForge/CVE-2026-129837](https://github.com/cveForge/CVE-2026-129837)
+
+### CVE-2026-129863 (2026-11-16)
+
+<code>GitBucket through 4.48.0 contains an incorrect authorization vulnerability that allows authenticated users to edit and merge other users' pull requests because the PATCH pulls and PUT pulls merge REST API endpoints only check read access. Attackers can close, reopen, retitle, retarget, or merge pull requests into the base branch without write permission on public repositories or as private-repository guest collaborators.
+</code>
+
+- [n4n45h1/CVE-2026-129863](https://github.com/n4n45h1/CVE-2026-129863)
 
 ### CVE-2026-129975 (2026-11-23)
 
@@ -27714,6 +27727,13 @@
 
 - [cveForge/CVE-2026-133235](https://github.com/cveForge/CVE-2026-133235)
 
+### CVE-2026-133250 (2026-11-21)
+
+<code>@fastify/middie is the middleware engine for the Fastify web framework. In versions up to and including 9.3.7, middie matches path-scoped middleware against its own reading of the request path, which can differ from the path Fastify's router uses to dispatch the request. When the two disagree, the router can route a request to a handler covered by a middleware mount while middie skips that middleware, so an unauthenticated client reaches a handler that an authentication, authorization, or rate-limiting middleware was meant to protect, with no special configuration required. The mismatch is triggered by empty parameter or wildcard values, request targets that do not begin with a slash, and literal percent characters in a mount path. The issue is fixed in @fastify/middie 9.3.8, and users should upgrade to 9.3.8 or later.
+</code>
+
+- [googlesky/CVE-2026-133250](https://github.com/googlesky/CVE-2026-133250)
+
 ### CVE-2026-133274 (2026-11-19)
 
 <code>THC-Hydra through 9.7 contains a stack buffer overflow vulnerability in analyze_server_response() of hydra-http-form.c that allows malicious HTTP servers to corrupt memory via crafted Set-Cookie headers. Attackers can send a Set-Cookie header with an extra leading space followed by a repeated cookie name, causing a negative strncpy length that overflows tmpcookie and crashes Hydra.
@@ -27749,6 +27769,7 @@
 </code>
 
 - [googlesky/CVE-2026-133336](https://github.com/googlesky/CVE-2026-133336)
+- [Rayaauy/CVE-2026-133336](https://github.com/Rayaauy/CVE-2026-133336)
 
 ### CVE-2026-133337 (2026-11-26)
 
@@ -29385,6 +29406,27 @@
 </code>
 
 - [googlesky/CVE-2026-137390](https://github.com/googlesky/CVE-2026-137390)
+
+### CVE-2026-137907 (2026-11-27)
+
+<code>FFmpeg 3.0 before 8.1.3 contains a heap buffer overflow vulnerability in libavfilter/vf_boxblur.c because query_formats() accepts pixel formats deeper than 16 bits while the blur temporary buffers hold only 2 bytes per pixel. Attackers can supply crafted 32-bit float media, such as PFM or OpenEXR images, that when processed by the boxblur filter overflow the temporary buffers, crashing applications or possibly executing code.
+</code>
+
+- [googlesky/CVE-2026-137907](https://github.com/googlesky/CVE-2026-137907)
+
+### CVE-2026-137974 (2026-11-27)
+
+<code>A flaw was found in tuned. This vulnerability allows local privilege escalation because the spindown-disk profile script does not properly validate filesystem mount sources before executing remount operations with root privileges. A local user capable of creating user-space filesystems can craft a malicious mount entry to execute arbitrary commands as root.
+</code>
+
+- [D7EAD/CVE-2026-137974](https://github.com/D7EAD/CVE-2026-137974)
+
+### CVE-2026-138154 (2026-11-28)
+
+<code>POSTAL 2 before build 26810491 contains a sandbox escape vulnerability that allows malicious Steam Workshop mods to execute code by calling ConsoleCommand with a start file URI. Attackers can ship a batch file in a mod at the predictable workshop install path and launch it via ShellExecuteW, executing commands as the player on Windows.
+</code>
+
+- [drbloop2000/Postal2-RCE](https://github.com/drbloop2000/Postal2-RCE)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -32758,6 +32800,7 @@
 
 - [typeconfused/CVE-2025-14174-analysis](https://github.com/typeconfused/CVE-2025-14174-analysis)
 - [George0Papasotiriou/CVE-2025-14174-Chrome-Zero-Day](https://github.com/George0Papasotiriou/CVE-2025-14174-Chrome-Zero-Day)
+- [bromhobit/WebKitShield-RootHide](https://github.com/bromhobit/WebKitShield-RootHide)
 
 ### CVE-2025-14175 (2025-12-29)
 
@@ -38775,6 +38818,7 @@
 </code>
 
 - [HexborneStudio/atlas-tj-actions-poc](https://github.com/HexborneStudio/atlas-tj-actions-poc)
+- [Sayre-Tnunu/actions-hardening-showcase](https://github.com/Sayre-Tnunu/actions-hardening-showcase)
 
 ### CVE-2025-54424 (2025-08-01)
 
@@ -43664,6 +43708,13 @@
 </code>
 
 - [Redfox-Security/Digisol-DG-GR1321-s-Password-Policy-Bypass-CVE-2024-2257](https://github.com/Redfox-Security/Digisol-DG-GR1321-s-Password-Policy-Bypass-CVE-2024-2257)
+
+### CVE-2024-2319 (2024-03-08)
+
+<code>Cross-Site Scripting (XSS) vulnerability in the Django MarkdownX project, affecting version 4.0.2. An attacker could store a specially crafted JavaScript payload in the upload functionality due to lack of proper sanitisation of JavaScript elements.
+</code>
+
+- [Yasinnozbek/django-markdownx-cve-2024-2319-poc](https://github.com/Yasinnozbek/django-markdownx-cve-2024-2319-poc)
 
 ### CVE-2024-2387 (2024-03-20)
 
@@ -56096,13 +56147,6 @@
 </code>
 
 - [Curtail-Inc/hello-ReGrade-security](https://github.com/Curtail-Inc/hello-ReGrade-security)
-
-### CVE-2023-6000 (2024-01-01)
-
-<code>The Popup Builder WordPress plugin before 4.2.3 does not prevent simple visitors from updating existing popups, and injecting raw JavaScript in them, which could lead to Stored XSS attacks.
-</code>
-
-- [RonF98/CVE-2023-6000-POC](https://github.com/RonF98/CVE-2023-6000-POC)
 
 ### CVE-2023-6019 (2023-11-16)
 
@@ -78048,6 +78092,7 @@
 - [tin-z/solidity_CVE-2021-42574-POC](https://github.com/tin-z/solidity_CVE-2021-42574-POC)
 - [Moshe-ship/bidi-guard](https://github.com/Moshe-ship/bidi-guard)
 - [rakib-nyc/nullorigin](https://github.com/rakib-nyc/nullorigin)
+- [Kishan-shah12/Personal-Data-Leak-Detector](https://github.com/Kishan-shah12/Personal-Data-Leak-Detector)
 - [gitstq/GlyphGuard](https://github.com/gitstq/GlyphGuard)
 - [mehul82099/trojan-source-check](https://github.com/mehul82099/trojan-source-check)
 
@@ -79113,6 +79158,7 @@
 - [johnyProDev/CVE-2021-44228-Analysis-Detection-Modelling](https://github.com/johnyProDev/CVE-2021-44228-Analysis-Detection-Modelling)
 - [googlesky/CVE-2021-44228](https://github.com/googlesky/CVE-2021-44228)
 - [johnyProDev/CVE-2021-44228-Essay](https://github.com/johnyProDev/CVE-2021-44228-Essay)
+- [johnyProDev/CVE-2021-44228-Study](https://github.com/johnyProDev/CVE-2021-44228-Study)
 
 ### CVE-2021-44255 (2022-01-31)
 
@@ -84464,6 +84510,7 @@
 - [KienHoSD/wp-file-manager-exploit-CVE-2020-25213-with-Zerologon](https://github.com/KienHoSD/wp-file-manager-exploit-CVE-2020-25213-with-Zerologon)
 - [Maalfer/CVE-2020-25213-exploit](https://github.com/Maalfer/CVE-2020-25213-exploit)
 - [rigby721/CEV-2020-25213_wp-file-manger_exploit](https://github.com/rigby721/CEV-2020-25213_wp-file-manger_exploit)
+- [yaikgz18/wp-file-manager-cve-2020-25213](https://github.com/yaikgz18/wp-file-manager-cve-2020-25213)
 
 ### CVE-2020-25223 (2020-09-25)
 
@@ -89065,6 +89112,7 @@
 - [Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE](https://github.com/Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE)
 - [VortexCry-Organization/VortexCry-Ransomware-Release](https://github.com/VortexCry-Organization/VortexCry-Ransomware-Release)
 - [CrowTheArchfiend/RTCore64-probe](https://github.com/CrowTheArchfiend/RTCore64-probe)
+- [00xAuto/RTCore64.sys-CVE-2019-16098-Writeup](https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup)
 
 ### CVE-2019-16113 (2019-09-08)
 
@@ -101083,7 +101131,6 @@
 - [Dahalsamir/CVE-2011-2523-exploit](https://github.com/Dahalsamir/CVE-2011-2523-exploit)
 - [RinAliyeva/metasploitable2-vsftpd-exploitation](https://github.com/RinAliyeva/metasploitable2-vsftpd-exploitation)
 - [emilebarnard242/pentest-metasploitable2](https://github.com/emilebarnard242/pentest-metasploitable2)
-- [Mithileshan/soc-investigation-lab](https://github.com/Mithileshan/soc-investigation-lab)
 - [IvoAlbacete/Kali-Metasploitable](https://github.com/IvoAlbacete/Kali-Metasploitable)
 - [Amirmuhammadmarvi/network-security-lab](https://github.com/Amirmuhammadmarvi/network-security-lab)
 - [Prafullya-Shandilya/metasploitable-pentest-report](https://github.com/Prafullya-Shandilya/metasploitable-pentest-report)
