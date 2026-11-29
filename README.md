@@ -11984,6 +11984,13 @@
 - [SameerAlSahab/twentysixify](https://github.com/SameerAlSahab/twentysixify)
 - [fakehec/plex2shell-to-root](https://github.com/fakehec/plex2shell-to-root)
 
+### CVE-2026-43366 (2026-05-08)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nio_uring/kbuf: check if target buffer list is still legacy on recycle\n\nThere's a gap between when the buffer was grabbed and when it\npotentially gets recycled, where if the list is empty, someone could've\nupgraded it to a ring provided type. This can happen if the request\nis forced via io-wq. The legacy recycling is missing checking if the\nbuffer_list still exists, and if it's of the correct type. Add those\nchecks.
+</code>
+
+- [hiighbob/yoc-probe](https://github.com/hiighbob/yoc-probe)
+
 ### CVE-2026-43494 (2026-05-21)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nnet/rds: reset op_nents when zerocopy page pin fails\n\nWhen iov_iter_get_pages2() fails in rds_message_zcopy_from_user(),\nthe pinned pages are released with put_page(), and\nrm-&gt;data.op_mmp_znotifier is cleared.  But we fail to properly\nclear rm-&gt;data.op_nents.\n\nLater when rds_message_purge() is called from rds_sendmsg() the\ncleanup loop iterates over the incorrectly non zero number of\nop_nents and frees them again.\n\nFix this by properly resetting op_nents when it should be in\nrds_message_zcopy_from_user().
@@ -12559,13 +12566,6 @@
 </code>
 
 - [hakaioffsec/CVE-2026-44706](https://github.com/hakaioffsec/CVE-2026-44706)
-
-### CVE-2026-44714 (2026-05-15)
-
-<code>The bitcoinj library is a Java implementation of the Bitcoin protocol. Prior to 0.17.1, ScriptExecution.correctlySpends() contains two fast-path verification bugs for standard P2PKH and native P2WPKH spends in core/src/main/java/org/bitcoinj/script/ScriptExecution.java. In both branches, bitcoinj verifies an attacker-controlled signature/public-key pair but fails to verify that the public key is the one committed to by the output being spent. As a result, any attacker keypair can satisfy bitcoinj's local verification for arbitrary P2PKH and P2WPKH outputs. This vulnerability is fixed in 0.17.1.
-</code>
-
-- [dntaskmehow/BABEF](https://github.com/dntaskmehow/BABEF)
 
 ### CVE-2026-44788 (2026-05-26)
 
@@ -21295,7 +21295,6 @@
 - [k-o-n-t-o-r/sm-s936b-cve-2026-98260](https://github.com/k-o-n-t-o-r/sm-s936b-cve-2026-98260)
 - [CrystalXYN/cve-2026-98260](https://github.com/CrystalXYN/cve-2026-98260)
 - [laobinggunzhao-lab/TimerRoot-Next](https://github.com/laobinggunzhao-lab/TimerRoot-Next)
-- [Huang22333/ghostroot](https://github.com/Huang22333/ghostroot)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -23952,6 +23951,7 @@
 - [TahuCryptsi/poc-gitlab-onigmo-cve-2026-110264](https://github.com/TahuCryptsi/poc-gitlab-onigmo-cve-2026-110264)
 - [al4n4n/CVE-2026-110264](https://github.com/al4n4n/CVE-2026-110264)
 - [xaviware/go-gitlab-cve-2026-110264-scanner](https://github.com/xaviware/go-gitlab-cve-2026-110264-scanner)
+- [bastet-ai/gitlab-firing-range](https://github.com/bastet-ai/gitlab-firing-range)
 - [TheGlitchFixer/gitlab-patch-check](https://github.com/TheGlitchFixer/gitlab-patch-check)
 - [farimazhar/GitLab2Safe-Defensive-Checker](https://github.com/farimazhar/GitLab2Safe-Defensive-Checker)
 - [FranklinF25/regex2shell](https://github.com/FranklinF25/regex2shell)
@@ -24156,6 +24156,7 @@
 - [Secragon/node2shell-radar](https://github.com/Secragon/node2shell-radar)
 - [pt-act/node2shell-cve-2026-111497](https://github.com/pt-act/node2shell-cve-2026-111497)
 - [s1ko/poc-cve-2026-111497](https://github.com/s1ko/poc-cve-2026-111497)
+- [bastet-ai/brotli-firing-range](https://github.com/bastet-ai/brotli-firing-range)
 - [tc4dy/CVE-2026-111497-Toolkit](https://github.com/tc4dy/CVE-2026-111497-Toolkit)
 - [mnk-works/cve-2026-111497-rce-checker](https://github.com/mnk-works/cve-2026-111497-rce-checker)
 - [syrex1013/CVE-2026-111497-node2shell](https://github.com/syrex1013/CVE-2026-111497-node2shell)
@@ -44152,6 +44153,7 @@
 - [Wh1t3Fox/CVE-2024-3661](https://github.com/Wh1t3Fox/CVE-2024-3661)
 - [Roundthe-clock/CVE-2024-3661VPN](https://github.com/Roundthe-clock/CVE-2024-3661VPN)
 - [YardenFadida/CVE-2024-3661_Demo](https://github.com/YardenFadida/CVE-2024-3661_Demo)
+- [stevenhainley/frameeagle](https://github.com/stevenhainley/frameeagle)
 
 ### CVE-2024-3673 (2024-08-30)
 
@@ -57696,7 +57698,6 @@
 - [helleflo1312/Orchestrated-Powershell-for-CVE-2023-24932](https://github.com/helleflo1312/Orchestrated-Powershell-for-CVE-2023-24932)
 - [ajf8729/BlackLotus](https://github.com/ajf8729/BlackLotus)
 - [v1ckxy/Orchestrated-Powershell-for-CVE-2023-24932-en](https://github.com/v1ckxy/Orchestrated-Powershell-for-CVE-2023-24932-en)
-- [ETS-MSE/secure-boot-cert-servicing](https://github.com/ETS-MSE/secure-boot-cert-servicing)
 
 ### CVE-2023-24955 (2023-05-09)
 
@@ -71041,6 +71042,7 @@
 - [Hkaeeeer/CVE-2022-42889](https://github.com/Hkaeeeer/CVE-2022-42889)
 - [gustanini/CVE-2022-42889-Text4Shell-POC](https://github.com/gustanini/CVE-2022-42889-Text4Shell-POC)
 - [adikelty/commons-text-cve-2022-42889](https://github.com/adikelty/commons-text-cve-2022-42889)
+- [Zhaoyi-Fan/text4shell-request-poc](https://github.com/Zhaoyi-Fan/text4shell-request-poc)
 
 ### CVE-2022-42896 (2022-11-23)
 
@@ -95745,6 +95747,7 @@
 - [danielakin417/CVE-2017-11882-analysis](https://github.com/danielakin417/CVE-2017-11882-analysis)
 - [wunmi-commits/phishing-analysis-thm](https://github.com/wunmi-commits/phishing-analysis-thm)
 - [googlesky/CVE-2017-11882](https://github.com/googlesky/CVE-2017-11882)
+- [ugartificalg8djpg/SOC114-Phishing-Malware-Containment](https://github.com/ugartificalg8djpg/SOC114-Phishing-Malware-Containment)
 
 ### CVE-2017-12149 (2017-10-04)
 
@@ -100841,6 +100844,7 @@
 - [boriitoo/CVE-2012-2982](https://github.com/boriitoo/CVE-2012-2982)
 - [JRrooot/CVE-2012-2982-Webmin-RCE](https://github.com/JRrooot/CVE-2012-2982-Webmin-RCE)
 - [marinovharisan/Webmin-1.580---file-show.cgi-Manual-Remote-Command-Execution-Non-Metasploit-](https://github.com/marinovharisan/Webmin-1.580---file-show.cgi-Manual-Remote-Command-Execution-Non-Metasploit-)
+- [YunesMa/CVE-2012-2982-PoC](https://github.com/YunesMa/CVE-2012-2982-PoC)
 
 ### CVE-2012-3137 (2012-09-21)
 
