@@ -12212,6 +12212,7 @@
 - [xiaobright/ghostlock-hlk-al00](https://github.com/xiaobright/ghostlock-hlk-al00)
 - [color88/CVE-2022-22706-CVE-2026-43499-y70t](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t)
 - [Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19](https://github.com/Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19)
+- [djakh564/LIO-AL00-Proot](https://github.com/djakh564/LIO-AL00-Proot)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -21496,6 +21497,7 @@
 - [Subtle-profound/ExtractKit-99491](https://github.com/Subtle-profound/ExtractKit-99491)
 - [ChaYeWuu/prague-CVE-2026-99491](https://github.com/ChaYeWuu/prague-CVE-2026-99491)
 - [aapplle/uhidroot](https://github.com/aapplle/uhidroot)
+- [jing032-ai/pd2505-oneroot](https://github.com/jing032-ai/pd2505-oneroot)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -23899,6 +23901,7 @@
 - [MarceloAstudillo13/Tryhackme-PHP2Shell](https://github.com/MarceloAstudillo13/Tryhackme-PHP2Shell)
 - [Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI](https://github.com/Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI)
 - [luckythandel/archivist-vm](https://github.com/luckythandel/archivist-vm)
+- [NewbieMt/php2shell-header-amplification-poc](https://github.com/NewbieMt/php2shell-header-amplification-poc)
 
 ### CVE-2026-109715 (2026-10-13)
 
@@ -26419,6 +26422,7 @@
 
 - [joshuavanderpoll/CVE-2026-125812](https://github.com/joshuavanderpoll/CVE-2026-125812)
 - [dinosn/cve-2026-125812-poc](https://github.com/dinosn/cve-2026-125812-poc)
+- [foxcornlab/wp-rocket-scanner](https://github.com/foxcornlab/wp-rocket-scanner)
 
 ### CVE-2026-125855 (2026-11-13)
 
@@ -37279,7 +37283,7 @@
 - [shadowgit30/CVE-2025-47812](https://github.com/shadowgit30/CVE-2025-47812)
 - [estebanzarate/CVE-2025-47812-Wing-FTP-Server-7.4.3-Unauthenticated-RCE-PoC](https://github.com/estebanzarate/CVE-2025-47812-Wing-FTP-Server-7.4.3-Unauthenticated-RCE-PoC)
 - [popyue/CVE-2025-47812](https://github.com/popyue/CVE-2025-47812)
-- [0xjuarez/CVE-2025-47812](https://github.com/0xjuarez/CVE-2025-47812)
+- [0xrevers3r/CVE-2025-47812](https://github.com/0xrevers3r/CVE-2025-47812)
 - [Majdae/CVE-2025-47812-Research](https://github.com/Majdae/CVE-2025-47812-Research)
 - [H3XploR/Exploit_CVE-2025-47812](https://github.com/H3XploR/Exploit_CVE-2025-47812)
 - [0xS4N4TG/CVE-2025-47812](https://github.com/0xS4N4TG/CVE-2025-47812)
@@ -43281,6 +43285,7 @@
 - [kuzeyardabulut/CVE-2024-0582](https://github.com/kuzeyardabulut/CVE-2024-0582)
 - [pwnmonk/io_uring-n-day](https://github.com/pwnmonk/io_uring-n-day)
 - [nanabingies/CVE-2024-0582](https://github.com/nanabingies/CVE-2024-0582)
+- [river-kris/CVE-2024-0582](https://github.com/river-kris/CVE-2024-0582)
 
 ### CVE-2024-0588 (2024-04-09)
 
@@ -100977,6 +100982,7 @@
 
 - [lochiiconnectivity/vulnupnp](https://github.com/lochiiconnectivity/vulnupnp)
 - [hmrumman777-beep/NetAudit-IoT](https://github.com/hmrumman777-beep/NetAudit-IoT)
+- [T4EY4NN/upnp-cve-2012-lab](https://github.com/T4EY4NN/upnp-cve-2012-lab)
 
 ### CVE-2012-5960 (2013-01-31)
 
