@@ -2265,6 +2265,7 @@
 </code>
 
 - [fevar54/CVE-2026-7473---Arista-EOS-Tunnel-Decapsulation-Bypass](https://github.com/fevar54/CVE-2026-7473---Arista-EOS-Tunnel-Decapsulation-Bypass)
+- [joomo-enterprises/arista-eos](https://github.com/joomo-enterprises/arista-eos)
 
 ### CVE-2026-7482 (2026-05-04)
 
@@ -2659,6 +2660,7 @@
 
 - [songzzzz/CVE-2026-8933](https://github.com/songzzzz/CVE-2026-8933)
 - [yifengchen-cc/CVE-2026-8933](https://github.com/yifengchen-cc/CVE-2026-8933)
+- [d4ytox/CVE-2026-8933](https://github.com/d4ytox/CVE-2026-8933)
 
 ### CVE-2026-9067 (2026-06-10)
 
@@ -3334,6 +3336,13 @@
 - [federiconbaez/cortex9-keycloak-jwt-grant-alg-confusion-model](https://github.com/federiconbaez/cortex9-keycloak-jwt-grant-alg-confusion-model)
 - [sickwell/CVE-2026-11800](https://github.com/sickwell/CVE-2026-11800)
 - [fixedbyreboot/CVE-2026-11800-POC](https://github.com/fixedbyreboot/CVE-2026-11800-POC)
+
+### CVE-2026-11824 (2026-06-09)
+
+<code>SQLite before 3.53.2 contains a heap-based buffer overflow vulnerability in the FTS5 full-text search extension that allows attackers to cause a crash or execute arbitrary code by supplying a crafted database with malicious continuation page metadata specifying a szLeaf value smaller than 4. Attackers can trigger an integer underflow in fts5ChunkIterate() causing an inflated remaining byte count during FTS5 MATCH query processing, leading to a heap buffer overflow of attacker-controlled data in applications compiled with SQLITE_ENABLE_FTS5.
+</code>
+
+- [googlesky/CVE-2026-11824](https://github.com/googlesky/CVE-2026-11824)
 
 ### CVE-2026-11834 (2026-06-22)
 
@@ -8756,6 +8765,7 @@
 - [yangh-beep/CVE-2026-31431-C](https://github.com/yangh-beep/CVE-2026-31431-C)
 - [JimmyPughtron/CVE-2026-31431-Copy-Fail---Minified-LPE-PoC](https://github.com/JimmyPughtron/CVE-2026-31431-Copy-Fail---Minified-LPE-PoC)
 - [4n4s4zi/copyfail-alpine](https://github.com/4n4s4zi/copyfail-alpine)
+- [1m1ssher/copy-fail-python](https://github.com/1m1ssher/copy-fail-python)
 - [ridhinva/linux-kernel-algif-aead-checker](https://github.com/ridhinva/linux-kernel-algif-aead-checker)
 - [Iamliuxiaozhen/copy_fail](https://github.com/Iamliuxiaozhen/copy_fail)
 - [songzzzz/CVE-2026-31431](https://github.com/songzzzz/CVE-2026-31431)
@@ -11983,6 +11993,7 @@
 - [q181555/pd2232-dirtyfrag](https://github.com/q181555/pd2232-dirtyfrag)
 - [SameerAlSahab/twentysixify](https://github.com/SameerAlSahab/twentysixify)
 - [fakehec/plex2shell-to-root](https://github.com/fakehec/plex2shell-to-root)
+- [nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -12213,6 +12224,8 @@
 - [color88/CVE-2022-22706-CVE-2026-43499-y70t](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t)
 - [Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19](https://github.com/Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19)
 - [djakh564/LIO-AL00-Proot](https://github.com/djakh564/LIO-AL00-Proot)
+- [Ywbjxk/iQOO-Neo3-temp-root](https://github.com/Ywbjxk/iQOO-Neo3-temp-root)
+- [barmxds6ch/ghostlock-pd2156](https://github.com/barmxds6ch/ghostlock-pd2156)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -19973,6 +19986,7 @@
 - [watchtowrlabs/citrix-netscaler-cve-2026-88771-iocs](https://github.com/watchtowrlabs/citrix-netscaler-cve-2026-88771-iocs)
 - [grupooruss/netscaler-defensive-checker](https://github.com/grupooruss/netscaler-defensive-checker)
 - [CompleteTech-Security/netscaler-pitscaler-cve-2026-88771-check](https://github.com/CompleteTech-Security/netscaler-pitscaler-cve-2026-88771-check)
+- [joomo-enterprises/netscaler](https://github.com/joomo-enterprises/netscaler)
 
 ### CVE-2026-88772 (2026-09-27)
 
@@ -20734,6 +20748,9 @@
 </code>
 
 - [ozcanpng/CVE-2026-94434](https://github.com/ozcanpng/CVE-2026-94434)
+
+### CVE-2026-94476
+- [toanln-cov/CVE-2026-94476](https://github.com/toanln-cov/CVE-2026-94476)
 
 ### CVE-2026-94503 (2026-10-09)
 
@@ -23727,7 +23744,6 @@
 - [RooQs/php74-alpine](https://github.com/RooQs/php74-alpine)
 - [Abdullah-Mehtab/php2shell-lab](https://github.com/Abdullah-Mehtab/php2shell-lab)
 - [Frankie7techy/php2shell-lab](https://github.com/Frankie7techy/php2shell-lab)
-- [fixnhanh-linux/update-php-cve](https://github.com/fixnhanh-linux/update-php-cve)
 - [yunuscobas/php-inventory-scanner](https://github.com/yunuscobas/php-inventory-scanner)
 - [ggsec-de/php2shell-analysis](https://github.com/ggsec-de/php2shell-analysis)
 - [ggsec-de/php2shell-lab](https://github.com/ggsec-de/php2shell-lab)
@@ -24085,6 +24101,13 @@
 </code>
 
 - [ExDev994/CVE-2026-111058-CVE-2026-111057-mercury-rce](https://github.com/ExDev994/CVE-2026-111058-CVE-2026-111057-mercury-rce)
+
+### CVE-2026-111183 (2026-10-21)
+
+<code>GStreamer rtpL16depay Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of GStreamer. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation.\n\nThe specific flaw exists within the processing of RTP payload elements. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process. Was ZDI-CAN-31143.
+</code>
+
+- [googlesky/CVE-2026-111183](https://github.com/googlesky/CVE-2026-111183)
 
 ### CVE-2026-111190 (2026-11-11)
 
@@ -77812,6 +77835,7 @@
 - [itsDav804/CVE-2021-41773](https://github.com/itsDav804/CVE-2021-41773)
 - [xlondra/CVE-2021-41773](https://github.com/xlondra/CVE-2021-41773)
 - [TheoCerveraLede/auditoria-ciberseguridad-ypf](https://github.com/TheoCerveraLede/auditoria-ciberseguridad-ypf)
+- [YunesMa/CVE-2021-41773](https://github.com/YunesMa/CVE-2021-41773)
 
 ### CVE-2021-41784 (2022-08-29)
 
@@ -102176,6 +102200,13 @@
 - [kernel-cyber/CVE-2006-3392](https://github.com/kernel-cyber/CVE-2006-3392)
 - [g1vi/CVE-2006-3392](https://github.com/g1vi/CVE-2006-3392)
 - [brosck/CVE-2006-3392](https://github.com/brosck/CVE-2006-3392)
+
+### CVE-2006-3464 (2006-08-03)
+
+<code>TIFF library (libtiff) before 3.8.2 allows context-dependent attackers to pass numeric range checks and possibly execute code, and trigger assert errors, via large offset values in a TIFF directory that lead to an integer overflow and other unspecified vectors involving &quot;unchecked arithmetic operations&quot;.
+</code>
+
+- [vitural2904/libtiff-cve-2006-3464](https://github.com/vitural2904/libtiff-cve-2006-3464)
 
 ### CVE-2006-3592 (2006-07-14)
 
