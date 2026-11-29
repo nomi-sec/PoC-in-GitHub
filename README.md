@@ -12395,6 +12395,13 @@
 
 - [Boreas37/CVE-2026-43914-PoC](https://github.com/Boreas37/CVE-2026-43914-PoC)
 
+### CVE-2026-43964 (2026-05-04)
+
+<code>Postfix before 3.8.16, 3.9 before 3.9.10, and 3.10 before 3.10.9 sometimes allows a buffer over-read and process crash via an enhanced status code that lacks text after the third number.
+</code>
+
+- [joomo-enterprises/postfix](https://github.com/joomo-enterprises/postfix)
+
 ### CVE-2026-44011 (2026-05-12)
 
 <code>Craft CMS is a content management system (CMS). From 4.0.0 to before 4.17.12 and 5.9.18, Craft CMS which contains an input-handling flaw in a Yii object creation path that let any authenticated user inject malicious configuration and execute arbitrary commands on the server. The request-controlled condition field layouts data is converted into a live FieldLayout object without a Component::cleanseConfig() boundary. Because Craft configures models before parent::__construct(), attacker-controlled special config keys can take effect during object creation, and FieldLayout initialization then triggers a same-request event. This vulnerability is fixed in 4.17.12 and 5.9.18.
@@ -12500,6 +12507,13 @@
 </code>
 
 - [ZemarKhos/CVE-2026-44403-WingFTP-v8.1.2-POC-Exploit](https://github.com/ZemarKhos/CVE-2026-44403-WingFTP-v8.1.2-POC-Exploit)
+
+### CVE-2026-44431 (2026-05-13)
+
+<code>urllib3 is an HTTP client library for Python. From 1.23 to before 2.7.0, cross-origin redirects followed from the low-level API via ProxyManager.connection_from_url().urlopen(..., assert_same_host=False) still forward these sensitive headers. This vulnerability is fixed in 2.7.0.
+</code>
+
+- [SSH-PuR66/afterimage](https://github.com/SSH-PuR66/afterimage)
 
 ### CVE-2026-44438
 - [llaytynher/CVE-2026-44438](https://github.com/llaytynher/CVE-2026-44438)
@@ -21313,6 +21327,7 @@
 - [k-o-n-t-o-r/sm-s936b-cve-2026-98260](https://github.com/k-o-n-t-o-r/sm-s936b-cve-2026-98260)
 - [CrystalXYN/cve-2026-98260](https://github.com/CrystalXYN/cve-2026-98260)
 - [laobinggunzhao-lab/TimerRoot-Next](https://github.com/laobinggunzhao-lab/TimerRoot-Next)
+- [lovelisy/CVE-2026-98260-GhostKey](https://github.com/lovelisy/CVE-2026-98260-GhostKey)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -24659,6 +24674,7 @@
 - [Nxploited/CVE-2026-114509](https://github.com/Nxploited/CVE-2026-114509)
 - [Nguemoue/project2026_20261030_tokengate](https://github.com/Nguemoue/project2026_20261030_tokengate)
 - [nextmend/laravel-type-juggling-auth-bypass](https://github.com/nextmend/laravel-type-juggling-auth-bypass)
+- [douglasmun/CVE-2026-114509-LaravelGuard-lab](https://github.com/douglasmun/CVE-2026-114509-LaravelGuard-lab)
 
 ### CVE-2026-114516 (2026-11-19)
 
@@ -26231,6 +26247,7 @@
 - [PARTSI14/armory-castle-vcenter-detections](https://github.com/PARTSI14/armory-castle-vcenter-detections)
 - [dinosn/CVE-2026-123890](https://github.com/dinosn/CVE-2026-123890)
 - [cveForge/CVE-2026-123890](https://github.com/cveForge/CVE-2026-123890)
+- [mehmet-emir-eroglu/CVE-2026-123890](https://github.com/mehmet-emir-eroglu/CVE-2026-123890)
 
 ### CVE-2026-123903 (2026-11-26)
 
@@ -27783,6 +27800,7 @@
 
 - [cveForge/CVE-2026-133323](https://github.com/cveForge/CVE-2026-133323)
 - [foxcornlab/mitel-micollab-scanner](https://github.com/foxcornlab/mitel-micollab-scanner)
+- [mehmet-emir-eroglu/CVE-2026-133323](https://github.com/mehmet-emir-eroglu/CVE-2026-133323)
 
 ### CVE-2026-133325 (2026-11-19)
 
@@ -29455,6 +29473,13 @@
 </code>
 
 - [drbloop2000/Postal2-RCE](https://github.com/drbloop2000/Postal2-RCE)
+
+### CVE-2026-138294 (2026-11-28)
+
+<code>GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows unauthenticated remote attackers to read files outside the rdirs root by sending unnormalized request paths. Attackers can send GET or HEAD requests containing ../ or %2e%2e%2f sequences to read configuration files, TLS private keys, or credentials readable by the gpac process.
+</code>
+
+- [rxsklife/CVE-2026-138294](https://github.com/rxsklife/CVE-2026-138294)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -33595,6 +33620,7 @@
 
 - [open-flaw/CVE-2025-23061](https://github.com/open-flaw/CVE-2025-23061)
 - [amikanev/CVE-2025-23061-LAB](https://github.com/amikanev/CVE-2025-23061-LAB)
+- [avgustavo/cve-2025-23061-usp](https://github.com/avgustavo/cve-2025-23061-usp)
 
 ### CVE-2025-23134 (2025-04-16)
 
@@ -56608,6 +56634,7 @@
 - [charlesjson/CVE-2023-20198](https://github.com/charlesjson/CVE-2023-20198)
 - [abrahamsurf/CVE-2023-20198-Scanner](https://github.com/abrahamsurf/CVE-2023-20198-Scanner)
 - [waynec1eated-bot/CVE-2023-20198-Cisco-IOS-XE](https://github.com/waynec1eated-bot/CVE-2023-20198-Cisco-IOS-XE)
+- [sweetpotatohack/cisco-iosxe-cve-2023-20198-poc](https://github.com/sweetpotatohack/cisco-iosxe-cve-2023-20198-poc)
 
 ### CVE-2023-20209 (2023-08-16)
 
@@ -77836,6 +77863,7 @@
 - [xlondra/CVE-2021-41773](https://github.com/xlondra/CVE-2021-41773)
 - [TheoCerveraLede/auditoria-ciberseguridad-ypf](https://github.com/TheoCerveraLede/auditoria-ciberseguridad-ypf)
 - [YunesMa/CVE-2021-41773](https://github.com/YunesMa/CVE-2021-41773)
+- [Axe1592-code/CVE-2021-41773](https://github.com/Axe1592-code/CVE-2021-41773)
 
 ### CVE-2021-41784 (2022-08-29)
 
