@@ -5970,6 +5970,13 @@
 - [imeiplus/CVE-2026-23111-PoC](https://github.com/imeiplus/CVE-2026-23111-PoC)
 - [kinokopio/CVE-2026-23111](https://github.com/kinokopio/CVE-2026-23111)
 
+### CVE-2026-23369 (2026-03-25)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\ni2c: i801: Revert &quot;i2c: i801: replace acpi_lock with I2C bus lock&quot;\n\nThis reverts commit f707d6b9e7c18f669adfdb443906d46cfbaaa0c1.\n\nUnder rare circumstances, multiple udev threads can collect i801 device\ninfo on boot and walk i801_acpi_io_handler somewhat concurrently. The\nfirst will note the area is reserved by acpi to prevent further touches.\nThis ultimately causes the area to be deregistered. The second will\nenter i801_acpi_io_handler after the area is unregistered but before a\ncheck can be made that the area is unregistered. i2c_lock_bus relies on\nthe now unregistered area containing lock_ops to lock the bus. The end\nresult is a kernel panic on boot with the following backtrace;\n\n[   14.971872] ioatdma 0000:09:00.2: enabling device (0100 -&gt; 0102)\n[   14.971873] BUG: kernel NULL pointer dereference, address: 0000000000000000\n[   14.971880] #PF: supervisor read access in kernel mode\n[   14.971884] #PF: error_code(0x0000) - not-present page\n[   14.971887] PGD 0 P4D 0\n[   14.971894] Oops: 0000 [#1] PREEMPT SMP PTI\n[   14.971900] CPU: 5 PID: 956 Comm: systemd-udevd Not tainted 5.14.0-611.5.1.el9_7.x86_64 #1\n[   14.971905] Hardware name: XXXXXXXXXXXXXXXXXXXXXXX BIOS 1.20.10.SV91 01/30/2023\n[   14.971908] RIP: 0010:i801_acpi_io_handler+0x2d/0xb0 [i2c_i801]\n[   14.971929] Code: 00 00 49 8b 40 20 41 57 41 56 4d 8b b8 30 04 00 00 49 89 ce 41 55 41 89 d5 41 54 49 89 f4 be 02 00 00 00 55 4c 89 c5 53 89 fb &lt;48&gt; 8b 00 4c 89 c7 e8 18 61 54 e9 80 bd 80 04 00 00 00 75 09 4c 3b\n[   14.971933] RSP: 0018:ffffbaa841483838 EFLAGS: 00010282\n[   14.971938] RAX: 0000000000000000 RBX: 0000000000000000 RCX: ffff9685e01ba568\n[   14.971941] RDX: 0000000000000008 RSI: 0000000000000002 RDI: 0000000000000000\n[   14.971944] RBP: ffff9685ca22f028 R08: ffff9685ca22f028 R09: ffff9685ca22f028\n[   14.971948] R10: 000000000000000b R11: 0000000000000580 R12: 0000000000000580\n[   14.971951] R13: 0000000000000008 R14: ffff9685e01ba568 R15: ffff9685c222f000\n[   14.971954] FS:  00007f8287c0ab40(0000) GS:ffff96a47f940000(0000) knlGS:0000000000000000\n[   14.971959] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033\n[   14.971963] CR2: 0000000000000000 CR3: 0000000168090001 CR4: 00000000003706f0\n[   14.971966] DR0: 0000000000000000 DR1: 0000000000000000 DR2: 0000000000000000\n[   14.971968] DR3: 0000000000000000 DR6: 00000000fffe0ff0 DR7: 0000000000000400\n[   14.971972] Call Trace:\n[   14.971977]  &lt;TASK&gt;\n[   14.971981]  ? show_trace_log_lvl+0x1c4/0x2df\n[   14.971994]  ? show_trace_log_lvl+0x1c4/0x2df\n[   14.972003]  ? acpi_ev_address_space_dispatch+0x16e/0x3c0\n[   14.972014]  ? __die_body.cold+0x8/0xd\n[   14.972021]  ? page_fault_oops+0x132/0x170\n[   14.972028]  ? exc_page_fault+0x61/0x150\n[   14.972036]  ? asm_exc_page_fault+0x22/0x30\n[   14.972045]  ? i801_acpi_io_handler+0x2d/0xb0 [i2c_i801]\n[   14.972061]  acpi_ev_address_space_dispatch+0x16e/0x3c0\n[   14.972069]  ? __pfx_i801_acpi_io_handler+0x10/0x10 [i2c_i801]\n[   14.972085]  acpi_ex_access_region+0x5b/0xd0\n[   14.972093]  acpi_ex_field_datum_io+0x73/0x2e0\n[   14.972100]  acpi_ex_read_data_from_field+0x8e/0x230\n[   14.972106]  acpi_ex_resolve_node_to_value+0x23d/0x310\n[   14.972114]  acpi_ds_evaluate_name_path+0xad/0x110\n[   14.972121]  acpi_ds_exec_end_op+0x321/0x510\n[   14.972127]  acpi_ps_parse_loop+0xf7/0x680\n[   14.972136]  acpi_ps_parse_aml+0x17a/0x3d0\n[   14.972143]  acpi_ps_execute_method+0x137/0x270\n[   14.972150]  acpi_ns_evaluate+0x1f4/0x2e0\n[   14.972158]  acpi_evaluate_object+0x134/0x2f0\n[   14.972164]  acpi_evaluate_integer+0x50/0xe0\n[   14.972173]  ? vsnprintf+0x24b/0x570\n[   14.972181]  acpi_ac_get_state.part.0+0x23/0x70\n[   14.972189]  get_ac_property+0x4e/0x60\n[   14.972195]  power_supply_show_property+0x90/0x1f0\n[   14.972205]  add_prop_uevent+0x29/0x90\n[   14.972213]  power_supply_uevent+0x109/0x1d0\n[   14.972222]  dev_uevent+0x10e/0x2f0\n[   14.972228]  uevent_show+0x8e/0x100\n[   14.972236]  dev_attr_show+0x19\n---truncated---
+</code>
+
+- [shiner-chen/rhel9_8_i801_issue](https://github.com/shiner-chen/rhel9_8_i801_issue)
+
 ### CVE-2026-23398 (2026-03-26)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nicmp: fix NULL pointer dereference in icmp_tag_validation()\n\nicmp_tag_validation() unconditionally dereferences the result of\nrcu_dereference(inet_protos[proto]) without checking for NULL.\nThe inet_protos[] array is sparse -- only about 15 of 256 protocol\nnumbers have registered handlers. When ip_no_pmtu_disc is set to 3\n(hardened PMTU mode) and the kernel receives an ICMP Fragmentation\nNeeded error with a quoted inner IP header containing an unregistered\nprotocol number, the NULL dereference causes a kernel panic in\nsoftirq context.\n\n Oops: general protection fault, probably for non-canonical address 0xdffffc0000000002: 0000 [#1] SMP KASAN NOPTI\n KASAN: null-ptr-deref in range [0x0000000000000010-0x0000000000000017]\n RIP: 0010:icmp_unreach (net/ipv4/icmp.c:1085 net/ipv4/icmp.c:1143)\n Call Trace:\n  &lt;IRQ&gt;\n  icmp_rcv (net/ipv4/icmp.c:1527)\n  ip_protocol_deliver_rcu (net/ipv4/ip_input.c:207)\n  ip_local_deliver_finish (net/ipv4/ip_input.c:242)\n  ip_local_deliver (net/ipv4/ip_input.c:262)\n  ip_rcv (net/ipv4/ip_input.c:573)\n  __netif_receive_skb_one_core (net/core/dev.c:6164)\n  process_backlog (net/core/dev.c:6628)\n  handle_softirqs (kernel/softirq.c:561)\n  &lt;/IRQ&gt;\n\nAdd a NULL check before accessing icmp_strict_tag_validation. If the\nprotocol has no registered handler, return false since it cannot\nperform strict tag validation.
@@ -6225,6 +6232,13 @@
 
 - [dwisiswant0/next-16.2.4-pocs](https://github.com/dwisiswant0/next-16.2.4-pocs)
 - [emresandikci/nextjs-cve-2026-23870-checker](https://github.com/emresandikci/nextjs-cve-2026-23870-checker)
+
+### CVE-2026-23876 (2026-01-20)
+
+<code>ImageMagick is free and open-source software used for editing and manipulating digital images. Prior to versions 7.1.2-13 and 6.9.13-38, a heap buffer overflow vulnerability in the XBM image decoder (ReadXBMImage) allows an attacker to write controlled data past the allocated heap buffer when processing a maliciously crafted image file. Any operation that reads or identifies an image can trigger the overflow, making it exploitable via common image upload and processing pipelines. Versions 7.1.2-13 and 6.9.13-38 fix the issue.
+</code>
+
+- [googlesky/CVE-2026-23876](https://github.com/googlesky/CVE-2026-23876)
 
 ### CVE-2026-23885 (2026-01-19)
 
@@ -9998,6 +10012,7 @@
 - [OffensiveBias20/CVE-2026-34990-POC](https://github.com/OffensiveBias20/CVE-2026-34990-POC)
 - [ungabunga-ctf/CVE-2026-34990](https://github.com/ungabunga-ctf/CVE-2026-34990)
 - [deboravazx/cups-2.4.16-lpe](https://github.com/deboravazx/cups-2.4.16-lpe)
+- [wayne47188/CVE-2026-34990-Check](https://github.com/wayne47188/CVE-2026-34990-Check)
 
 ### CVE-2026-35029 (2026-04-06)
 
@@ -13633,6 +13648,7 @@
 - [imXur/CVE-2026-48908-Joomla-SP-Page-Builder-RCE](https://github.com/imXur/CVE-2026-48908-Joomla-SP-Page-Builder-RCE)
 - [yora1928/CVE-2026-48908-by-yora](https://github.com/yora1928/CVE-2026-48908-by-yora)
 - [winrarzipsexploit/CVE-2026-48908](https://github.com/winrarzipsexploit/CVE-2026-48908)
+- [xksd/CVE-2026-48908](https://github.com/xksd/CVE-2026-48908)
 
 ### CVE-2026-48909 (2026-06-20)
 
@@ -14470,6 +14486,7 @@
 - [sgkdev/bad_garbage](https://github.com/sgkdev/bad_garbage)
 - [Subtle-profound/ExtractKit-53361](https://github.com/Subtle-profound/ExtractKit-53361)
 - [Aoki-Shinshi/CVE-2026-53361](https://github.com/Aoki-Shinshi/CVE-2026-53361)
+- [woshigenm/CVE-2026-53361](https://github.com/woshigenm/CVE-2026-53361)
 
 ### CVE-2026-53362 (2026-07-04)
 
@@ -18796,6 +18813,13 @@
 
 - [snyi001/CVE-2026-79551-Tenda](https://github.com/snyi001/CVE-2026-79551-Tenda)
 
+### CVE-2026-79591 (2026-09-10)
+
+<code>A heap-buffer-overflow and use-after-free vulnerability exists in the xls_getCSS() function of libxls 1.6.3 due to insufficient validation of a file-controlled font index.
+</code>
+
+- [googlesky/CVE-2026-79591](https://github.com/googlesky/CVE-2026-79591)
+
 ### CVE-2026-79617 (2026-09-09)
 
 <code>Incorrect Permission Assignment for Critical Resource vulnerability in TÜBİTAK BİLGEM Software Technologies Research Institute Pardus LightDM Greeter allows Exploiting Incorrectly Configured Access Control Security Levels.\n\nThis issue affects Pardus LightDM Greeter: before 0.4.15.
@@ -21082,6 +21106,13 @@
 
 - [cveForge/CVE-2026-96991](https://github.com/cveForge/CVE-2026-96991)
 
+### CVE-2026-97152 (2026-09-24)
+
+<code>Nanomsg versions 0.5-beta through 1.x before 1.2.3 has a remotely exploitable buffer overflow in the WebSocket transport, due to an unchecked copy of the Sec-WebSocket-Version header, through snprintf.
+</code>
+
+- [googlesky/CVE-2026-97152](https://github.com/googlesky/CVE-2026-97152)
+
 ### CVE-2026-97160 (2026-09-26)
 
 <code>Joomla Extension - lomart.fr - Authenticated, privileged PHP command injection in UP plugin extension 5.0.0-5.2.0, 6.0.0-6.0.29
@@ -21337,6 +21368,7 @@
 - [CrystalXYN/cve-2026-98260](https://github.com/CrystalXYN/cve-2026-98260)
 - [laobinggunzhao-lab/TimerRoot-Next](https://github.com/laobinggunzhao-lab/TimerRoot-Next)
 - [lovelisy/CVE-2026-98260-GhostKey](https://github.com/lovelisy/CVE-2026-98260-GhostKey)
+- [cv-superding/vivo-pad5-temp-root](https://github.com/cv-superding/vivo-pad5-temp-root)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -21516,6 +21548,7 @@
 - [ansonhsu-ai/proxmox-nfs2root-cve-2026-99362-ste](https://github.com/ansonhsu-ai/proxmox-nfs2root-cve-2026-99362-ste)
 - [Anhydrite/nfs2root](https://github.com/Anhydrite/nfs2root)
 - [al00000000al/nfs2root_demo](https://github.com/al00000000al/nfs2root_demo)
+- [dinosn/CVE-2026-99362](https://github.com/dinosn/CVE-2026-99362)
 - [Quaerendir/cve-2026-99362-audit](https://github.com/Quaerendir/cve-2026-99362-audit)
 
 ### CVE-2026-99477 (2026-11-19)
@@ -22751,6 +22784,13 @@
 
 - [CompleteTech-Security/node-cve-2026-106074-check](https://github.com/CompleteTech-Security/node-cve-2026-106074-check)
 
+### CVE-2026-106125 (2026-11-27)
+
+<code>The Sneeit Framework plugin for WordPress is vulnerable to Remote Code Execution in versions up to, and including, 8.7 via the 'callback' parameter of the sneeit_compact_menu_mega_content AJAX action. The handler sneeit_compact_menu_mega_content_callback() is registered on the wp_ajax_nopriv_ hook and passes the attacker-supplied 'callback' value directly into call_user_func() after only a function_exists() check, with the single argument also attacker-controlled via a JSON-decoded 'args' parameter. There is no authentication, no capability check, no nonce, and no allow-list of callable functions. This makes it possible for unauthenticated attackers to execute arbitrary existing PHP/WordPress functions with controlled arguments.
+</code>
+
+- [Xeyalm/-CVE-2026-106125-](https://github.com/Xeyalm/-CVE-2026-106125-)
+
 ### CVE-2026-106152 (2026-11-11)
 
 <code>In Progress® Telerik® Report Server prior to version 12.3.26.1110, an external control of a system configuration setting vulnerability allows an unauthenticated remote attacker to influence the server address used by Report Server when generating links and notifications. With user interaction, this can lead to disclosure of sensitive information and account takeover.
@@ -23970,6 +24010,13 @@
 </code>
 
 - [Scyrix-LLC/CVE-2026-109722](https://github.com/Scyrix-LLC/CVE-2026-109722)
+
+### CVE-2026-109908 (2026-11-18)
+
+<code>A heap buffer overflow in reading encoding files in X.Org libfontenc before 1.11.0 could be used by local attackers able to inject enc files to the X server could crash or escalate privileges.
+</code>
+
+- [googlesky/CVE-2026-109908](https://github.com/googlesky/CVE-2026-109908)
 
 ### CVE-2026-110025 (2026-10-13)
 
@@ -26122,6 +26169,7 @@
 - [aciddust/CVE-2026-123158-LAB](https://github.com/aciddust/CVE-2026-123158-LAB)
 - [Iperez95-ot/sshole-lab](https://github.com/Iperez95-ot/sshole-lab)
 - [Certbn/CVE-2026-123158-OpenSSH-sshd-SSHhole-sshole-](https://github.com/Certbn/CVE-2026-123158-OpenSSH-sshd-SSHhole-sshole-)
+- [hosun-hwang/CVE-2026-123158_PoC](https://github.com/hosun-hwang/CVE-2026-123158_PoC)
 - [pablocerdeira1/CVE-2026-123158](https://github.com/pablocerdeira1/CVE-2026-123158)
 - [douglasmun/CVE-2026-123158_sshole_lab](https://github.com/douglasmun/CVE-2026-123158_sshole_lab)
 - [Doseuser/CVE-2026-123158](https://github.com/Doseuser/CVE-2026-123158)
@@ -26146,6 +26194,7 @@
 - [K3ysTr0K3R/CVE-2026-123158](https://github.com/K3ysTr0K3R/CVE-2026-123158)
 - [asvorg/CVE-2026-123158-SSHole-poc](https://github.com/asvorg/CVE-2026-123158-SSHole-poc)
 - [iotsec-in/sshole-cve-2026-123158](https://github.com/iotsec-in/sshole-cve-2026-123158)
+- [ch3m1cl/CVE-2026-123158](https://github.com/ch3m1cl/CVE-2026-123158)
 
 ### CVE-2026-123210 (2026-11-24)
 
@@ -27494,6 +27543,7 @@
 <code>Deserialization of untrusted data in double-submit cookie vs. form field validation in Idunno.AntiCsrf versions through 0.9.1 Beta on ASP.NET allows remote unauthenticated attackers to execute code via object injection
 </code>
 
+- [eh-amish/CVE-2026-131914-Advanced-Vulnerability-Scanner-Exploit-Framework](https://github.com/eh-amish/CVE-2026-131914-Advanced-Vulnerability-Scanner-Exploit-Framework)
 - [dinosn/cve-2026-131914-poc](https://github.com/dinosn/cve-2026-131914-poc)
 - [l0lsec/CVE-2026-131914](https://github.com/l0lsec/CVE-2026-131914)
 - [abraxas/cve-2026-131914-idunno-anticsrf-deserialization](https://github.com/abraxas/cve-2026-131914-idunno-anticsrf-deserialization)
@@ -27506,7 +27556,11 @@
 
 - [googlesky/CVE-2026-131916](https://github.com/googlesky/CVE-2026-131916)
 
-### CVE-2026-131924
+### CVE-2026-131924 (2026-11-30)
+
+<code>LiteSpeed Web Server (LSWS) before 6.3.7 build 10 allows a shared-hosting tenant to execute code under a specific unintended account, which might have important privileges. Specifically, it mishandles PHP script handler selection after a per-directory configuration file (.htaccess) is removed or renamed, letting a low-privileged tenant execute code as the server-level script handler account instead of their own.
+</code>
+
 - [kristupasp/CVE-2026-131924](https://github.com/kristupasp/CVE-2026-131924)
 
 ### CVE-2026-132079 (2026-11-18)
@@ -29498,12 +29552,47 @@
 
 - [drbloop2000/Postal2-RCE](https://github.com/drbloop2000/Postal2-RCE)
 
+### CVE-2026-138163 (2026-11-28)
+
+<code>Gammu before 1.45.2 contains a heap-based buffer overflow in ReadWAPSettingsEntry() that allows attackers to corrupt heap memory via crafted backup files with excess WAP or MMS settings entries. Attackers can supply a backup with more than four TitleNN keys in a [WAPSettings] or [MMSSettings] section, loaded via convertbackup, restore, or GSM_ReadBackupFile, causing crashes or potential code execution.
+</code>
+
+- [googlesky/CVE-2026-138163](https://github.com/googlesky/CVE-2026-138163)
+
+### CVE-2026-138223 (2026-11-29)
+
+<code>A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a template engine. The attack can be initiated remotely. Upgrading to version 1.7.13 will fix this issue. The identifier of the patch is 713f71f5336663493e8c4dc07e7f3e96a291775b. The affected component should be upgraded.
+</code>
+
+- [googlesky/CVE-2026-138223](https://github.com/googlesky/CVE-2026-138223)
+
+### CVE-2026-138286 (2026-11-29)
+
+<code>A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possible to launch the attack remotely. Upgrading to version 0.2.0 is sufficient to fix this issue. The patch is identified as c3191faadf0922f0a446196a0f4aec6877431a6f. It is advisable to upgrade the affected component.
+</code>
+
+- [googlesky/CVE-2026-138286](https://github.com/googlesky/CVE-2026-138286)
+
 ### CVE-2026-138294 (2026-11-28)
 
 <code>GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows unauthenticated remote attackers to read files outside the rdirs root by sending unnormalized request paths. Attackers can send GET or HEAD requests containing ../ or %2e%2e%2f sequences to read configuration files, TLS private keys, or credentials readable by the gpac process.
 </code>
 
 - [rxsklife/CVE-2026-138294](https://github.com/rxsklife/CVE-2026-138294)
+
+### CVE-2026-138444 (2026-11-29)
+
+<code>CHGNet through 0.4.2 contains an insecure deserialization vulnerability that allows attackers to execute code because CHGNet.from_file() calls torch.load() with weights_only=False. Attackers can supply a crafted .pth.tar model file containing a pickle __reduce__ gadget to execute code with the privileges of the user loading it.
+</code>
+
+- [googlesky/CVE-2026-138444](https://github.com/googlesky/CVE-2026-138444)
+
+### CVE-2026-138445 (2026-11-29)
+
+<code>Umami through 3.5.0 contains an sql injection vulnerability that allows share token holders or authenticated users to inject SQL by supplying a crafted prefix field in Reports API object filters. Attackers can send crafted filters to /api/reports/ endpoints, which getFilterQuery concatenates unquoted into Postgres WHERE clauses, to read or modify data beyond the requested website.
+</code>
+
+- [googlesky/CVE-2026-138445](https://github.com/googlesky/CVE-2026-138445)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -33318,7 +33407,7 @@
 <code>Out-of-bounds write in libimagecodec.quram.so prior to SMR Apr-2025 Release 1 allows remote attackers to execute arbitrary code.
 </code>
 
-- [patricnilackshan/CVE-2025-21042-Analysis](https://github.com/patricnilackshan/CVE-2025-21042-Analysis)
+- [patricnilackshan/Samsung-CVE-2025-21042-Analysis](https://github.com/patricnilackshan/Samsung-CVE-2025-21042-Analysis)
 
 ### CVE-2025-21065 (2025-10-10)
 
@@ -34065,6 +34154,7 @@
 - [toyplan/cve-2025-24813](https://github.com/toyplan/cve-2025-24813)
 - [Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813](https://github.com/Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813)
 - [alinaclark672377250/CVE-2025-24813](https://github.com/alinaclark672377250/CVE-2025-24813)
+- [johnyProDev/CVE-2025-24813-PoC](https://github.com/johnyProDev/CVE-2025-24813-PoC)
 
 ### CVE-2025-24893 (2025-02-20)
 
@@ -36245,6 +36335,9 @@
 </code>
 
 - [byteReaper77/CVE-2025-36041](https://github.com/byteReaper77/CVE-2025-36041)
+
+### CVE-2025-36129
+- [securifera/CVE-2025-36129_CVE-2023-27869](https://github.com/securifera/CVE-2025-36129_CVE-2023-27869)
 
 ### CVE-2025-36604 (2025-08-04)
 
@@ -58379,6 +58472,13 @@
 </code>
 
 - [cowsecurity/CVE-2023-27842](https://github.com/cowsecurity/CVE-2023-27842)
+
+### CVE-2023-27869 (2023-07-08)
+
+<code>IBM Db2 JDBC Driver for Db2 for Linux, UNIX and Windows 10.5, 11.1, and 11.5 could allow a remote authenticated attacker to execute arbitrary code on the system, caused by an unchecked logger injection. By sending a specially crafted request using the named traceFile property, an attacker could exploit this vulnerability to execute arbitrary code on the system.  IBM X-Force ID:  249517.
+</code>
+
+- [securifera/CVE-2025-36129_CVE-2023-27869](https://github.com/securifera/CVE-2025-36129_CVE-2023-27869)
 
 ### CVE-2023-27997 (2023-06-13)
 
