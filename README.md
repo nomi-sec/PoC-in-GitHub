@@ -12068,7 +12068,6 @@
 - [justsoman/CVE-2026-43499-jinghu](https://github.com/justsoman/CVE-2026-43499-jinghu)
 - [justsoman/CyberMeowfia-ace3](https://github.com/justsoman/CyberMeowfia-ace3)
 - [fancyzll/CVE-2026-43499_OPPO-MT6835](https://github.com/fancyzll/CVE-2026-43499_OPPO-MT6835)
-- [MiaPatsune/cve-2026-43499](https://github.com/MiaPatsune/cve-2026-43499)
 - [sorrow404Null/CVE-2026-43499-RMX5200](https://github.com/sorrow404Null/CVE-2026-43499-RMX5200)
 - [BuSung-dev/Root-My-Galaxy](https://github.com/BuSung-dev/Root-My-Galaxy)
 - [PeronGH/ghostlock-selinux-disabler](https://github.com/PeronGH/ghostlock-selinux-disabler)
@@ -12155,6 +12154,7 @@
 - [dorlow/hazel-cve-2026-43499](https://github.com/dorlow/hazel-cve-2026-43499)
 - [imeiplus/galaxy-a37-root](https://github.com/imeiplus/galaxy-a37-root)
 - [cyberbalsa/GhostLock-NVIDIA-Shield-9.2.4](https://github.com/cyberbalsa/GhostLock-NVIDIA-Shield-9.2.4)
+- [iamcuteclaw/cve-2026-43499](https://github.com/iamcuteclaw/cve-2026-43499)
 - [zenyxx-xd/RootMyVivo-Exploit](https://github.com/zenyxx-xd/RootMyVivo-Exploit)
 - [cxlfhx/ghostlock-pfem10](https://github.com/cxlfhx/ghostlock-pfem10)
 - [hui191/cve-2026-43499-aak-an00](https://github.com/hui191/cve-2026-43499-aak-an00)
@@ -12248,6 +12248,7 @@
 - [djakh564/LIO-AL00-Proot](https://github.com/djakh564/LIO-AL00-Proot)
 - [Ywbjxk/iQOO-Neo3-temp-root](https://github.com/Ywbjxk/iQOO-Neo3-temp-root)
 - [barmxds6ch/ghostlock-pd2156](https://github.com/barmxds6ch/ghostlock-pd2156)
+- [zephyr-xiao/z9x-ghostlock](https://github.com/zephyr-xiao/z9x-ghostlock)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -15542,6 +15543,7 @@
 - [januththedev/SMS-Of-Death-CVE-2026-58882-Fix](https://github.com/januththedev/SMS-Of-Death-CVE-2026-58882-Fix)
 - [Lucifer7794/sms-of-death-recovery](https://github.com/Lucifer7794/sms-of-death-recovery)
 - [warsecurity/-CVE-2026-58882](https://github.com/warsecurity/-CVE-2026-58882)
+- [zian10001/cve-2026-58882-poc-apk](https://github.com/zian10001/cve-2026-58882-poc-apk)
 
 ### CVE-2026-59191 (2026-11-11)
 
@@ -21369,6 +21371,7 @@
 - [laobinggunzhao-lab/TimerRoot-Next](https://github.com/laobinggunzhao-lab/TimerRoot-Next)
 - [lovelisy/CVE-2026-98260-GhostKey](https://github.com/lovelisy/CVE-2026-98260-GhostKey)
 - [cv-superding/vivo-pad5-temp-root](https://github.com/cv-superding/vivo-pad5-temp-root)
+- [askyh-aa/ROL-W60-temp-root](https://github.com/askyh-aa/ROL-W60-temp-root)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -21579,6 +21582,7 @@
 - [ChaYeWuu/prague-CVE-2026-99491](https://github.com/ChaYeWuu/prague-CVE-2026-99491)
 - [aapplle/uhidroot](https://github.com/aapplle/uhidroot)
 - [jing032-ai/pd2505-oneroot](https://github.com/jing032-ai/pd2505-oneroot)
+- [wsztdd-ui/StepX-Neo-CVE-2026-99491](https://github.com/wsztdd-ui/StepX-Neo-CVE-2026-99491)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -24475,13 +24479,6 @@
 
 - [googlesky/CVE-2026-112393](https://github.com/googlesky/CVE-2026-112393)
 
-### CVE-2026-112398 (2026-10-19)
-
-<code>Pillow is a Python imaging library. Prior to 13.0.0, Pillow's FlashPix JPEG-tile decoder can write decoded scanlines beyond the allocated tile buffer. FlashPix (FPX) JPEG decoding selects raw mode LA with two bytes per pixel, while an unrecognized JPEG mode can be decoded as JCS_UNKNOWN with four components, causing ImagingJpegDecode to write four-component scanlines into the two-byte tile buffer. An attacker can supply a crafted OLE2 FlashPix file to an application with the optional olefile dependency installed that opens or thumbnails untrusted input. This can corrupt heap memory and may allow arbitrary code execution. This issue is fixed in version 13.0.0.
-</code>
-
-- [mcpmark-eval-liuhezi/security-advisory-research](https://github.com/mcpmark-eval-liuhezi/security-advisory-research)
-
 ### CVE-2026-112403 (2026-10-19)
 
 <code>Pillow is a Python imaging library. Prior to 13.0.0, Pillow's JPEG decoder can write a full-width scanline into a buffer sized for a requested draft scale. ImagingJpegDecode does not verify libjpeg's actual output width and component count after scaling is requested, and an 8-bit lossless SOF3 JPEG decoded by a build linked to libjpeg-turbo 3.x can ignore the requested downscaling geometry. An attacker can supply such a JPEG to an application that uses draft() or thumbnail() to request downscaling. This can corrupt heap memory, crash the process, or potentially allow code execution. Older libjpeg-turbo 2.x and IJG builds reject the SOF3 input. This issue is fixed in version 13.0.0.
@@ -25741,6 +25738,20 @@
 </code>
 
 - [cveForge/CVE-2026-120382](https://github.com/cveForge/CVE-2026-120382)
+
+### CVE-2026-120431 (2026-11-02)
+
+<code>Netpbm before 10.86.51, 11.x before 11.02.29, and 11.03 before 11.15.07 contains a heap-based buffer overflow in sgitopnm's readChannels() function when processing RLE-compressed SGI images. Attackers can supply crafted SGI files with oversized offset table lengths to write controlled data past the heap buffer, causing crashes or potential code execution.
+</code>
+
+- [googlesky/CVE-2026-120431](https://github.com/googlesky/CVE-2026-120431)
+
+### CVE-2026-120438 (2026-11-02)
+
+<code>QuickJS-NG before 0.16.0 contains an integer overflow in js_proxy_get_own_property_names() in quickjs.c that causes a heap buffer overflow on 32-bit hosts. Attackers running JavaScript can return a large array-like object from a Proxy ownKeys trap to wrap the allocation size, causing crashes or potential code execution.
+</code>
+
+- [googlesky/CVE-2026-120438](https://github.com/googlesky/CVE-2026-120438)
 
 ### CVE-2026-120490 (2026-11-12)
 
@@ -29579,6 +29590,13 @@
 </code>
 
 - [rxsklife/CVE-2026-138294](https://github.com/rxsklife/CVE-2026-138294)
+
+### CVE-2026-138378 (2026-11-29)
+
+<code>react-native-pure-jwt before 3.1.1 on Android contains a signature verification bypass vulnerability that allows unauthenticated attackers to forge tokens because RNPureJwtModule decode() calls JJWT parse() without algorithm pinning. Attackers can craft a token with header alg none and an empty signature to have arbitrary claims accepted as verified, forging identities or roles.
+</code>
+
+- [muba76ma/CVE-2026-138378-react-native-pure-jwt](https://github.com/muba76ma/CVE-2026-138378-react-native-pure-jwt)
 
 ### CVE-2026-138444 (2026-11-29)
 
@@ -33497,7 +33515,6 @@
 - [Qingizi7/cve-2025-21479_iqooneo8](https://github.com/Qingizi7/cve-2025-21479_iqooneo8)
 - [xjoker/lenovo_y700_tb320fc_on_CVE-2025-21479](https://github.com/xjoker/lenovo_y700_tb320fc_on_CVE-2025-21479)
 - [RamenFast/zenfone9-root](https://github.com/RamenFast/zenfone9-root)
-- [diyiqiuye/CVE-2025-21479-FX5P](https://github.com/diyiqiuye/CVE-2025-21479-FX5P)
 - [longg66/cve-2025-21479_iqooneo7speed](https://github.com/longg66/cve-2025-21479_iqooneo7speed)
 - [linux-tools/VIVO-IQOO-Neo9-Root-Tools](https://github.com/linux-tools/VIVO-IQOO-Neo9-Root-Tools)
 - [Shiho-Patch/linux-tools-vivo_iqoo_neo_9_root_research_on_CVE-2025-21479](https://github.com/Shiho-Patch/linux-tools-vivo_iqoo_neo_9_root_research_on_CVE-2025-21479)
@@ -35303,7 +35320,6 @@
 - [vulnace/CVE-2025-29927](https://github.com/vulnace/CVE-2025-29927)
 - [sungue1/CVE-2025-29927](https://github.com/sungue1/CVE-2025-29927)
 - [gadaugherty/larkspur-billing](https://github.com/gadaugherty/larkspur-billing)
-- [mcpmark-eval-liuhezi/cve-2025-29927-audit](https://github.com/mcpmark-eval-liuhezi/cve-2025-29927-audit)
 - [axisops/CVE-2025-29927](https://github.com/axisops/CVE-2025-29927)
 - [sodiptabadiabanurea/ntu-se6013-nextjs-auth-bypass](https://github.com/sodiptabadiabanurea/ntu-se6013-nextjs-auth-bypass)
 - [Ghost-Bx1/cve-2025-29927-nextjs-middleware-bypass](https://github.com/Ghost-Bx1/cve-2025-29927-nextjs-middleware-bypass)
@@ -37466,7 +37482,7 @@
 <code>Invision Community 5.0.0 before 5.0.7 allows remote code execution via crafted template strings to themeeditor.php. The issue lies within the themeeditor controller (file: /applications/core/modules/front/system/themeeditor.php), where a protected method named customCss can be invoked by unauthenticated users. This method passes the value of the content parameter to the Theme::makeProcessFunction() method; hence it is evaluated by the template engine. Accordingly, this can be exploited by unauthenticated attackers to inject and execute arbitrary PHP code by providing crafted template strings.
 </code>
 
-- [Web3-Serializer/CVE-2025-47916](https://github.com/Web3-Serializer/CVE-2025-47916)
+- [mrserializer/CVE-2025-47916](https://github.com/mrserializer/CVE-2025-47916)
 
 ### CVE-2025-47917 (2025-07-20)
 
@@ -44096,8 +44112,6 @@
 - [Michel-DV/xz-utils-backdoor-case-study](https://github.com/Michel-DV/xz-utils-backdoor-case-study)
 - [Subzero710/CVE-2024-3094-demo](https://github.com/Subzero710/CVE-2024-3094-demo)
 - [axisops/CVE-2024-3094](https://github.com/axisops/CVE-2024-3094)
-- [mcpmark-eval-liuhezi/security-digest-modern-classics](https://github.com/mcpmark-eval-liuhezi/security-digest-modern-classics)
-- [mcpmark-eval-liuhezi/log4j-xz-lessons](https://github.com/mcpmark-eval-liuhezi/log4j-xz-lessons)
 - [Skytheguy7/xz-utils-case-study](https://github.com/Skytheguy7/xz-utils-case-study)
 
 ### CVE-2024-3095 (2024-06-06)
@@ -45078,7 +45092,6 @@
 - [devarshishimpi/CVE-2024-6387-Check](https://github.com/devarshishimpi/CVE-2024-6387-Check)
 - [hssmo/cve-2024-6387_AImade](https://github.com/hssmo/cve-2024-6387_AImade)
 - [ACHUX21/checker-CVE-2024-6387](https://github.com/ACHUX21/checker-CVE-2024-6387)
-- [AiGptCode/ssh_exploiter_CVE-2024-6387](https://github.com/AiGptCode/ssh_exploiter_CVE-2024-6387)
 - [xristos8574/regreSSHion-nmap-scanner](https://github.com/xristos8574/regreSSHion-nmap-scanner)
 - [particle99/CVE-2024-6387-POC](https://github.com/particle99/CVE-2024-6387-POC)
 - [xonoxitron/regreSSHion](https://github.com/xonoxitron/regreSSHion)
@@ -51165,7 +51178,7 @@
 </code>
 
 - [Marven11/CVE-2024-39205-Pyload-RCE](https://github.com/Marven11/CVE-2024-39205-Pyload-RCE)
-- [btar1gan/exploit_CVE-2024-39205](https://github.com/btar1gan/exploit_CVE-2024-39205)
+- [tar1gan/exploit_CVE-2024-39205](https://github.com/tar1gan/exploit_CVE-2024-39205)
 
 ### CVE-2024-39210 (2024-07-05)
 
@@ -54819,7 +54832,7 @@
 <code>SugarCRM before 13.0.4 and 14.x before 14.0.1 allows SSRF in the API module because a limited type of code injection can occur.
 </code>
 
-- [Web3-Serializer/CVE-2024-58258](https://github.com/Web3-Serializer/CVE-2024-58258)
+- [mrserializer/CVE-2024-58258](https://github.com/mrserializer/CVE-2024-58258)
 
 ### CVE-2024-58290 (2025-12-11)
 
@@ -54947,7 +54960,7 @@
 - [Small-ears/CVE-2023-0297](https://github.com/Small-ears/CVE-2023-0297)
 - [hazeyez/CVE-2023-0297](https://github.com/hazeyez/CVE-2023-0297)
 - [overgrowncarrot1/CVE-2023-0297](https://github.com/overgrowncarrot1/CVE-2023-0297)
-- [btar1gan/exploit_CVE-2023-0297](https://github.com/btar1gan/exploit_CVE-2023-0297)
+- [tar1gan/exploit_CVE-2023-0297](https://github.com/tar1gan/exploit_CVE-2023-0297)
 - [S4MY9/CVE-2023-0297](https://github.com/S4MY9/CVE-2023-0297)
 - [ferralon-demo/pyload-js2py-rce](https://github.com/ferralon-demo/pyload-js2py-rce)
 
@@ -58296,7 +58309,7 @@
 - [MasterCode112/CVE-2023-27163](https://github.com/MasterCode112/CVE-2023-27163)
 - [madhavmehndiratta/CVE-2023-27163](https://github.com/madhavmehndiratta/CVE-2023-27163)
 - [Rishabh-Kumar-Cyber-Sec/CVE-2023-27163-ssrf-to-port-scanning](https://github.com/Rishabh-Kumar-Cyber-Sec/CVE-2023-27163-ssrf-to-port-scanning)
-- [btar1gan/exploit_CVE-2023-27163](https://github.com/btar1gan/exploit_CVE-2023-27163)
+- [tar1gan/exploit_CVE-2023-27163](https://github.com/tar1gan/exploit_CVE-2023-27163)
 - [G4sp4rCS/htb-sau-automated](https://github.com/G4sp4rCS/htb-sau-automated)
 - [lukehebe/CVE-2023-27163-POC](https://github.com/lukehebe/CVE-2023-27163-POC)
 - [J0ey17/Exploit_CVE-2023-27163](https://github.com/J0ey17/Exploit_CVE-2023-27163)
@@ -59985,7 +59998,7 @@
 </code>
 
 - [rodolfomarianocy/Unauthenticated-RCE-FUXA-CVE-2023-33831](https://github.com/rodolfomarianocy/Unauthenticated-RCE-FUXA-CVE-2023-33831)
-- [btar1gan/exploit_CVE-2023-33831](https://github.com/btar1gan/exploit_CVE-2023-33831)
+- [tar1gan/exploit_CVE-2023-33831](https://github.com/tar1gan/exploit_CVE-2023-33831)
 
 ### CVE-2023-33869 (2023-06-20)
 
@@ -67079,7 +67092,7 @@
 - [kavishkagihan/CVE-2022-24112-POC](https://github.com/kavishkagihan/CVE-2022-24112-POC)
 - [twseptian/cve-2022-24112](https://github.com/twseptian/cve-2022-24112)
 - [Acczdy/CVE-2022-24112_POC](https://github.com/Acczdy/CVE-2022-24112_POC)
-- [btar1gan/exploit_CVE-2022-24112](https://github.com/btar1gan/exploit_CVE-2022-24112)
+- [tar1gan/exploit_CVE-2022-24112](https://github.com/tar1gan/exploit_CVE-2022-24112)
 - [fatkz/CVE-2022-24112](https://github.com/fatkz/CVE-2022-24112)
 
 ### CVE-2022-24122 (2022-01-29)
@@ -69958,7 +69971,7 @@
 - [Johnermac/CVE-2022-35914](https://github.com/Johnermac/CVE-2022-35914)
 - [senderend/CVE-2022-35914](https://github.com/senderend/CVE-2022-35914)
 - [noxlumens/CVE-2022-35914_poc](https://github.com/noxlumens/CVE-2022-35914_poc)
-- [btar1gan/exploit_CVE-2022-35914](https://github.com/btar1gan/exploit_CVE-2022-35914)
+- [tar1gan/exploit_CVE-2022-35914](https://github.com/tar1gan/exploit_CVE-2022-35914)
 - [cyb3rk0ala/CVE-2022-35914-RCE](https://github.com/cyb3rk0ala/CVE-2022-35914-RCE)
 
 ### CVE-2022-35919 (2022-08-01)
@@ -95136,6 +95149,7 @@
 - [CyberCTF/vulhub-samba-cve-2017-7494](https://github.com/CyberCTF/vulhub-samba-cve-2017-7494)
 - [JA-Cyber365/home-network-security-assessment](https://github.com/JA-Cyber365/home-network-security-assessment)
 - [HarshithM834/CYSE425-Lab1-Samba-Security-Assessment](https://github.com/HarshithM834/CYSE425-Lab1-Samba-Security-Assessment)
+- [TarunYenni/Sambacry-exploit-CVE-2017-7494-go](https://github.com/TarunYenni/Sambacry-exploit-CVE-2017-7494-go)
 
 ### CVE-2017-7504 (2017-05-19)
 
