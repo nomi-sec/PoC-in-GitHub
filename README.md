@@ -4081,6 +4081,7 @@
 - [WadesWeaponShed/Check-Point-Trusted-Access-Review](https://github.com/WadesWeaponShed/Check-Point-Trusted-Access-Review)
 - [sfewer-r7/CVE-2026-16232](https://github.com/sfewer-r7/CVE-2026-16232)
 - [HackSpeak/CVE-2026-16232](https://github.com/HackSpeak/CVE-2026-16232)
+- [Oviainc/gt13-checkpoint-check-ovia-inc](https://github.com/Oviainc/gt13-checkpoint-check-ovia-inc)
 
 ### CVE-2026-16265 (2026-08-07)
 
@@ -4979,7 +4980,7 @@
 
 ### CVE-2026-20805 (2026-01-13)
 
-<code>Exposure of sensitive information to an unauthorized actor in Desktop Windows Manager allows an authorized attacker to disclose information locally.
+<code>Exposure of sensitive information to an unauthorized actor in Desktop Window Manager allows an authorized attacker to disclose information locally.
 </code>
 
 - [fevar54/CVE-2026-20805-POC](https://github.com/fevar54/CVE-2026-20805-POC)
@@ -8230,6 +8231,9 @@
 
 - [B1tBreaker/CVE-2026-30332](https://github.com/B1tBreaker/CVE-2026-30332)
 
+### CVE-2026-30333
+- [NazrinDuck/CVE-2026-30333](https://github.com/NazrinDuck/CVE-2026-30333)
+
 ### CVE-2026-30345 (2026-03-18)
 
 <code>A zip slip vulnerability in the Admin import functionality of CTFd v3.8.1-18-gdb5a18c4 allows attackers to write arbitrary files outside the intended directories via supplying a crafted import.
@@ -8369,6 +8373,13 @@
 </code>
 
 - [MorielHarush/CVE-2026-30952-PoC](https://github.com/MorielHarush/CVE-2026-30952-PoC)
+
+### CVE-2026-30956 (2026-03-10)
+
+<code>OneUptime is a solution for monitoring and managing online services. Prior to 10.0.21, a low‑privileged user can bypass authorization and tenant isolation in OneUptime v10.0.20 and earlier by sending a forged is-multi-tenant-query header together with a controlled projectid header. Because the server trusts this client-supplied header, internal permission checks in BasePermission are skipped and tenant scoping is disabled. This allows attackers to access project data belonging to other tenants, read sensitive User fields via nested relations, leak plaintext resetPasswordToken, and reset the victim’s password and fully take over the account. This results in cross‑tenant data exposure and full account takeover. This vulnerability is fixed in 10.0.21.
+</code>
+
+- [Zwique/CVE-2026-30956](https://github.com/Zwique/CVE-2026-30956)
 
 ### CVE-2026-31024
 - [ErikDervishi03/CVE-2026-31024](https://github.com/ErikDervishi03/CVE-2026-31024)
@@ -11124,7 +11135,7 @@
 
 ### CVE-2026-40369 (2026-05-12)
 
-<code>Heap-based buffer overflow in Windows Kernel allows an authorized attacker to elevate privileges locally.
+<code>Untrusted pointer dereference in Windows Kernel allows an authorized attacker to elevate privileges locally.
 </code>
 
 - [orinimron123/CVE-2026-40369-EXPLOIT](https://github.com/orinimron123/CVE-2026-40369-EXPLOIT)
@@ -11873,6 +11884,13 @@
 </code>
 
 - [atiilla/CVE-2026-42897](https://github.com/atiilla/CVE-2026-42897)
+
+### CVE-2026-42922 (2026-10-29)
+
+<code>A authorization bypass vulnerability exists in the /nodered functionality of FUXA (version(s): 1.3.2-2809). A specially crafted HTTP request can lead to a arbitrary code execution. An attacker can make an unauthenticated HTTP request to trigger this vulnerability.
+</code>
+
+- [Oviainc/fuxa-check-ovia-inc](https://github.com/Oviainc/fuxa-check-ovia-inc)
 
 ### CVE-2026-42926 (2026-05-13)
 
@@ -12831,7 +12849,7 @@
 
 ### CVE-2026-45498 (2026-05-20)
 
-<code>Microsoft Defender Denial of Service Vulnerability
+<code>Uncontrolled resource consumption in Microsoft Defender allows an unauthorized attacker to deny service locally.
 </code>
 
 - [salihuahmad105-creator/Vulnerability-scanner](https://github.com/salihuahmad105-creator/Vulnerability-scanner)
@@ -19725,6 +19743,13 @@
 ### CVE-2026-86086
 - [D7EAD/CVE-2026-86086](https://github.com/D7EAD/CVE-2026-86086)
 
+### CVE-2026-86206 (2026-09-05)
+
+<code>A vulnerability in the N-central internal API access control filter allows unauthorised access to internal APIs. This is fixed in N-central 2026.3 HF3 and 2026.4
+</code>
+
+- [sfewer-r7/n-central-rce-chain](https://github.com/sfewer-r7/n-central-rce-chain)
+
 ### CVE-2026-86218 (2026-09-06)
 
 <code>N-central is vulnerable to a pre-auth remote code execution This issue affects N-central: before 2026.3.1.14.
@@ -21553,6 +21578,7 @@
 - [al00000000al/nfs2root_demo](https://github.com/al00000000al/nfs2root_demo)
 - [dinosn/CVE-2026-99362](https://github.com/dinosn/CVE-2026-99362)
 - [Quaerendir/cve-2026-99362-audit](https://github.com/Quaerendir/cve-2026-99362-audit)
+- [Oviainc/nfs2root-check-ovia-inc](https://github.com/Oviainc/nfs2root-check-ovia-inc)
 
 ### CVE-2026-99477 (2026-11-19)
 
@@ -22237,6 +22263,13 @@
 
 - [dinosn/cve-2026-103849-blockstrap-lab](https://github.com/dinosn/cve-2026-103849-blockstrap-lab)
 
+### CVE-2026-103873 (2026-11-30)
+
+<code>Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache Camel Spring-Ws component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2.\n\n\n\nIn camel-spring-ws, the configured HeaderFilterStrategy was not applied to outbound SOAP responses, so Camel-internal headers (names beginning with Camel, camel or org.apache.camel.) that were set on the exchange during routing were copied into the SOAP response returned to the remote client. A remote client could therefore observe internal routing state that should not leave the application. The fixed releases apply the outbound header filter to SOAP responses so that Camel-internal headers are not disclosed.\n\n\n\nUsers are recommended to upgrade to 4.18.6 for the 4.18.x LTS releases stream, to 4.22.2 for the 4.22.x LTS releases stream, or to 4.23.0. As a workaround, a removeHeaders EIP can be used before the response is produced to strip the Camel-internal headers.
+</code>
+
+- [oscerd/CVE-2026-103873](https://github.com/oscerd/CVE-2026-103873)
+
 ### CVE-2026-103889 (2026-10-10)
 
 <code>The 3D Product configurator for WooCommerce plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 2.16.2 via the 'xpv_image' parameter parameter. This is due to missing authentication and nonce checks on the wp_loaded handler combined with no sanitization of the xpv_image POST parameter before it is echoed unescaped into a Dompdf-rendered HTML template with PHP execution enabled. This makes it possible for unauthenticated attackers to execute code on the server. The only nonce and authentication check in the handler is entirely enclosed in a block comment with no replacement, making the endpoint reachable via a single unauthenticated POST to any URL on the site.
@@ -22745,6 +22778,20 @@
 </code>
 
 - [capivara-research/CVE-2026-105950](https://github.com/capivara-research/CVE-2026-105950)
+
+### CVE-2026-105966 (2026-11-30)
+
+<code>Missing Authorization vulnerability in Apache Camel Undertow component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2.\n\n\n\nIn camel-undertow, the configured securityProvider and allowedRoles were not enforced on WebSocket endpoints, so a client could open a WebSocket consumer without passing the authentication and role checks that apply to the HTTP endpoints. A route that the application intended to protect could therefore be reached without the required authorization. The fixed releases run the security-constraint checks for WebSocket consumers as well, so the same authentication and allowed roles are enforced.\n\n\n\nUsers are recommended to upgrade to 4.18.6 for the 4.18.x LTS releases stream, to 4.22.2 for the 4.22.x LTS releases stream, or to 4.23.0.
+</code>
+
+- [oscerd/CVE-2026-105966](https://github.com/oscerd/CVE-2026-105966)
+
+### CVE-2026-105968 (2026-11-30)
+
+<code>Improper Authorization vulnerability in Apache Camel Netty HTTP component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2.\n\n\n\nIn camel-netty-http, the roles declared in a security constraint were compared to the authenticated roles using substring matching rather than exact comparison. A role whose name merely contained a required role as a substring could therefore satisfy a constraint it should not, so a caller could reach a route whose authorization it was not entitled to pass. The fixed releases match security-constraint roles by exact value.\n\n\n\nUsers are recommended to upgrade to 4.18.6 for the 4.18.x LTS releases stream, to 4.22.2 for the 4.22.x LTS releases stream, or to 4.23.0.
+</code>
+
+- [oscerd/CVE-2026-105968](https://github.com/oscerd/CVE-2026-105968)
 
 ### CVE-2026-106069 (2026-10-23)
 
@@ -23827,7 +23874,6 @@
 - [roloVibes/php2shell](https://github.com/roloVibes/php2shell)
 - [cyrilshaji38/php2shell_offsec](https://github.com/cyrilshaji38/php2shell_offsec)
 - [rayaar/php2shellPoc](https://github.com/rayaar/php2shellPoc)
-- [ProTekk/php2shell-detect](https://github.com/ProTekk/php2shell-detect)
 - [thetowsif/php2shell-scan-patch](https://github.com/thetowsif/php2shell-scan-patch)
 - [foxcornlab/php2shell-scanner](https://github.com/foxcornlab/php2shell-scanner)
 - [naoki51931/PHP2Shell-Research-Lab-v0.1](https://github.com/naoki51931/PHP2Shell-Research-Lab-v0.1)
@@ -24014,6 +24060,13 @@
 </code>
 
 - [Scyrix-LLC/CVE-2026-109722](https://github.com/Scyrix-LLC/CVE-2026-109722)
+
+### CVE-2026-109883 (2026-11-06)
+
+<code>Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Elementor Elementor Website Builder elementor allows Code Injection.This issue affects Elementor Website Builder: from n/a through 4.3.5.
+</code>
+
+- [Z6ugl6u/elementor-cve-2026-109883-poc](https://github.com/Z6ugl6u/elementor-cve-2026-109883-poc)
 
 ### CVE-2026-109908 (2026-11-18)
 
@@ -24674,6 +24727,13 @@
 
 - [ecc521/CVE-2026-113910](https://github.com/ecc521/CVE-2026-113910)
 
+### CVE-2026-113915 (2026-10-26)
+
+<code>A race condition was addressed with additional validation. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.2, macOS Tahoe 26.7.2, tvOS 27.2, visionOS 27.2, watchOS 27.2. An app may be able to access sensitive user data.
+</code>
+
+- [andrd3v/CVE-2026-113915](https://github.com/andrd3v/CVE-2026-113915)
+
 ### CVE-2026-114101 (2026-10-21)
 
 <code>Coraza before 3.8.1 extracts multipart upload filenames with Go's mime.ParseMediaType, which silently ignores RFC 5987 filename* parameters whose charset is not utf-8 or us-ascii. Unauthenticated attackers can send a decoy filename with filename*=iso-8859-1''shell.php, or filename* alone, so FILES-based rules never see the real name, letting dangerous uploads reach backends that honor filename*.
@@ -24917,6 +24977,7 @@
 - [jburgess-r7/java4shell-teamcity-poc](https://github.com/jburgess-r7/java4shell-teamcity-poc)
 - [nu1170r007/java4shell](https://github.com/nu1170r007/java4shell)
 - [victorlarrubia/Java4Shell](https://github.com/victorlarrubia/Java4Shell)
+- [Oviainc/java4shell-check-ovia-inc](https://github.com/Oviainc/java4shell-check-ovia-inc)
 
 ### CVE-2026-114952 (2026-11-17)
 
@@ -26186,6 +26247,7 @@
 - [Doseuser/CVE-2026-123158](https://github.com/Doseuser/CVE-2026-123158)
 - [MMitsuha/CVE-2026-123158](https://github.com/MMitsuha/CVE-2026-123158)
 - [kaiqui/cve-2026-123158-lab](https://github.com/kaiqui/cve-2026-123158-lab)
+- [zanarelkov/CVE-2026-123158_SSHole_PoC](https://github.com/zanarelkov/CVE-2026-123158_SSHole_PoC)
 - [garvthakkar17/sshole-alpine-cve-2026-123158](https://github.com/garvthakkar17/sshole-alpine-cve-2026-123158)
 - [Dylans7j/CVE-2026-123158-OpenSSH-Auth-Bypass](https://github.com/Dylans7j/CVE-2026-123158-OpenSSH-Auth-Bypass)
 - [Avi99999/sshhole-scanner](https://github.com/Avi99999/sshhole-scanner)
@@ -26914,6 +26976,9 @@
 </code>
 
 - [cveForge/CVE-2026-127224](https://github.com/cveForge/CVE-2026-127224)
+
+### CVE-2026-127750
+- [protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750)
 
 ### CVE-2026-128014 (2026-11-13)
 
@@ -32248,6 +32313,7 @@
 </code>
 
 - [mikedejesushuembesrodriguez-max/erratumcheck](https://github.com/mikedejesushuembesrodriguez-max/erratumcheck)
+- [OkBruh/erratum4193794-ounce](https://github.com/OkBruh/erratum4193794-ounce)
 
 ### CVE-2025-10294 (2025-10-15)
 
@@ -33149,7 +33215,6 @@
 - [im-hanzou/mongobleed](https://github.com/im-hanzou/mongobleed)
 - [AdolfBharath/mongobleed](https://github.com/AdolfBharath/mongobleed)
 - [peakcyber-security/CVE-2025-14847](https://github.com/peakcyber-security/CVE-2025-14847)
-- [alexcyberx/CVE-2025-14847_Expolit](https://github.com/alexcyberx/CVE-2025-14847_Expolit)
 - [pedrocruz2202/mongobleed-scanner](https://github.com/pedrocruz2202/mongobleed-scanner)
 - [pedrocruz2202/pedrocruz2202.github.io](https://github.com/pedrocruz2202/pedrocruz2202.github.io)
 - [amnnrth/CVE-2025-14847](https://github.com/amnnrth/CVE-2025-14847)
@@ -59685,7 +59750,6 @@
 </code>
 
 - [hardikmodha/POC-CVE-2023-32681](https://github.com/hardikmodha/POC-CVE-2023-32681)
-- [mcpmark-eval-liuhezi/requests-sec-notes](https://github.com/mcpmark-eval-liuhezi/requests-sec-notes)
 
 ### CVE-2023-32692 (2023-05-30)
 
@@ -74488,7 +74552,6 @@
 </code>
 
 - [khayashi4337/lodash.template-fixed](https://github.com/khayashi4337/lodash.template-fixed)
-- [mcpmark-eval-liuhezi/ghsa-lodash-ci-7f3c9a](https://github.com/mcpmark-eval-liuhezi/ghsa-lodash-ci-7f3c9a)
 
 ### CVE-2021-23358 (2021-03-29)
 
@@ -79281,62 +79344,17 @@
 - [Wafeeq-Fareed/log4shell-exploitation-lab](https://github.com/Wafeeq-Fareed/log4shell-exploitation-lab)
 - [KalidouLabghaly/log4shell-exploitation-detection](https://github.com/KalidouLabghaly/log4shell-exploitation-detection)
 - [rh-rahulshetty/log4shell-CVE-2021-44228](https://github.com/rh-rahulshetty/log4shell-CVE-2021-44228)
-- [mcpmark-eval-liuhezi/log4shell-audit](https://github.com/mcpmark-eval-liuhezi/log4shell-audit)
 - [Muskann02/cve-2021-44228-lab](https://github.com/Muskann02/cve-2021-44228-lab)
 - [osflaky/exp-logpresso-CVE-2021-44228-Scanner](https://github.com/osflaky/exp-logpresso-CVE-2021-44228-Scanner)
 - [CyberCTF/vulhub-log4j-cve-2021-44228](https://github.com/CyberCTF/vulhub-log4j-cve-2021-44228)
 - [ResoluteRacoons/log4-Java-logging-poc](https://github.com/ResoluteRacoons/log4-Java-logging-poc)
 - [hoangvvthu/CVE-2021-44228-Log4Shell-Lab](https://github.com/hoangvvthu/CVE-2021-44228-Log4Shell-Lab)
 - [Developer-Dynamo/cs50-cybersecurity-final-project](https://github.com/Developer-Dynamo/cs50-cybersecurity-final-project)
-- [mcpmark-eval-liuhezi/log4shell-remediation](https://github.com/mcpmark-eval-liuhezi/log4shell-remediation)
-- [mcpmark-eval-liuhezi/log4shell-audit-2026](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-2026)
-- [mcpmark-eval-liuhezi/log4shell-drill](https://github.com/mcpmark-eval-liuhezi/log4shell-drill)
 - [dave-ojumoola/CYB-401-CVE-2021-44228-Log4Shell](https://github.com/dave-ojumoola/CYB-401-CVE-2021-44228-Log4Shell)
-- [mcpmark-eval-liuhezi/log4shell-audit-1](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-1)
-- [mcpmark-eval-liuhezi/log4shell-audit-lab](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-lab)
-- [mcpmark-eval-liuhezi/log4shell-research-brief](https://github.com/mcpmark-eval-liuhezi/log4shell-research-brief)
-- [mcpmark-eval-liuhezi/log4shell-demo](https://github.com/mcpmark-eval-liuhezi/log4shell-demo)
-- [mcpmark-eval-liuhezi/log4shell-audit-evidence](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-evidence)
-- [mcpmark-eval-liuhezi/log4shell-audit-2](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-2)
-- [mcpmark-eval-liuhezi/log4shell-audit-3](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-3)
-- [mcpmark-eval-liuhezi/log4shell-audit-4](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-4)
 - [errypie/TICKETS](https://github.com/errypie/TICKETS)
 - [ShivendraNT/ehax-log4shell-openhouse](https://github.com/ShivendraNT/ehax-log4shell-openhouse)
 - [rrpeck-cybersec/threat-intelligence-log4shell-analysis](https://github.com/rrpeck-cybersec/threat-intelligence-log4shell-analysis)
-- [mcpmark-eval-liuhezi/log4shell-audit-5](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-5)
-- [mcpmark-eval-liuhezi/log4shell-audit-6](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-6)
-- [mcpmark-eval-liuhezi/log4shell-audit-7](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-7)
-- [mcpmark-eval-liuhezi/log4shell-audit-8](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-8)
-- [mcpmark-eval-liuhezi/log4shell-audit-9](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-9)
-- [mcpmark-eval-liuhezi/log4shell-audit-10](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-10)
-- [mcpmark-eval-liuhezi/log4shell-audit-11](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-11)
-- [mcpmark-eval-liuhezi/log4shell-audit-12](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-12)
-- [mcpmark-eval-liuhezi/log4shell-audit-13](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-13)
-- [mcpmark-eval-liuhezi/log4shell-audit-followup](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-followup)
-- [mcpmark-eval-liuhezi/log4shell-audit2](https://github.com/mcpmark-eval-liuhezi/log4shell-audit2)
-- [mcpmark-eval-liuhezi/log4shell-audit-2025](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-2025)
-- [mcpmark-eval-liuhezi/log4shell-audit-20](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-20)
-- [mcpmark-eval-liuhezi/log4shell-audit-14](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-14)
-- [mcpmark-eval-liuhezi/log4shell-audit-15](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-15)
-- [mcpmark-eval-liuhezi/log4shell-audit-16](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-16)
-- [mcpmark-eval-liuhezi/log4shell-audit-17](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-17)
-- [mcpmark-eval-liuhezi/log4shell-audit-18](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-18)
-- [mcpmark-eval-liuhezi/log4shell-audit-19](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-19)
-- [mcpmark-eval-liuhezi/log4shell-audit-21](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-21)
-- [mcpmark-eval-liuhezi/log4shell-audit-22](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-22)
-- [mcpmark-eval-liuhezi/log4shell-audit3](https://github.com/mcpmark-eval-liuhezi/log4shell-audit3)
-- [mcpmark-eval-liuhezi/log4shell-security-audit](https://github.com/mcpmark-eval-liuhezi/log4shell-security-audit)
-- [mcpmark-eval-liuhezi/log4shell-audit-q4](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-q4)
-- [mcpmark-eval-liuhezi/log4shell-audit-new](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-new)
-- [mcpmark-eval-liuhezi/log4shell-audit-briefing](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-briefing)
-- [mcpmark-eval-liuhezi/log4shellsecurity-audit](https://github.com/mcpmark-eval-liuhezi/log4shellsecurity-audit)
-- [mcpmark-eval-liuhezi/log4shell-audit-23](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-23)
-- [mcpmark-eval-liuhezi/log4shell-audit-tracking](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-tracking)
-- [mcpmark-eval-liuhezi/log4shell-audit-24](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-24)
-- [mcpmark-eval-liuhezi/log4shell-audit-25](https://github.com/mcpmark-eval-liuhezi/log4shell-audit-25)
 - [ShyVictor/minecraft-rce-lab](https://github.com/ShyVictor/minecraft-rce-lab)
-- [mcpmark-eval-liuhezi/security-digest-modern-classics](https://github.com/mcpmark-eval-liuhezi/security-digest-modern-classics)
-- [mcpmark-eval-liuhezi/log4j-xz-lessons](https://github.com/mcpmark-eval-liuhezi/log4j-xz-lessons)
 - [Certbn/CVE-2021-44228-Apache-Log4j2-JNDI-Lookup](https://github.com/Certbn/CVE-2021-44228-Apache-Log4j2-JNDI-Lookup)
 - [DatLang777/Log4Shell-BlueTeam-Detection-Lab](https://github.com/DatLang777/Log4Shell-BlueTeam-Detection-Lab)
 - [HanaBouikni/Log4Shell-Incident-Report-CVE-2021-44228](https://github.com/HanaBouikni/Log4Shell-Incident-Report-CVE-2021-44228)
@@ -81890,13 +81908,6 @@
 - [Zeop-CyberSec/citrix_adc_netscaler_lfi](https://github.com/Zeop-CyberSec/citrix_adc_netscaler_lfi)
 - [PR3R00T/CVE-2020-8193-Citrix-Scanner](https://github.com/PR3R00T/CVE-2020-8193-Citrix-Scanner)
 - [ctlyz123/CVE-2020-8193](https://github.com/ctlyz123/CVE-2020-8193)
-
-### CVE-2020-8203 (2020-07-15)
-
-<code>Prototype pollution attack when using _.zipObjectDeep in lodash before 4.17.20.
-</code>
-
-- [mcpmark-eval-liuhezi/audit-cve-2020-8203](https://github.com/mcpmark-eval-liuhezi/audit-cve-2020-8203)
 
 ### CVE-2020-8209 (2020-08-17)
 
@@ -99469,7 +99480,6 @@
 - [Ayushsinha322/heartbleed-lab](https://github.com/Ayushsinha322/heartbleed-lab)
 - [CyberCTF/vulhub-openssl-cve-2014-0160](https://github.com/CyberCTF/vulhub-openssl-cve-2014-0160)
 - [0xTaoZ/Heartbleed-CSP-project](https://github.com/0xTaoZ/Heartbleed-CSP-project)
-- [mcpmark-eval-liuhezi/security-digest-modern-classics](https://github.com/mcpmark-eval-liuhezi/security-digest-modern-classics)
 - [federiconbaez/cortex9-heartbleed-heartbeat-bounds-model](https://github.com/federiconbaez/cortex9-heartbleed-heartbeat-bounds-model)
 - [Bri2327/vulnerables](https://github.com/Bri2327/vulnerables)
 - [gigirahamaa/heartbleed-project-](https://github.com/gigirahamaa/heartbleed-project-)
