@@ -3630,13 +3630,6 @@
 
 - [murrez/CVE-2026-13249](https://github.com/murrez/CVE-2026-13249)
 
-### CVE-2026-13345 (2026-07-30)
-
-<code>The Essential Addons for Elementor  WordPress plugin before 6.6.10 does not perform authorization, status, or visibility checks when resolving WooCommerce products in its product-comparison feature, allowing unauthenticated users to disclose the title, price, and SKU of draft, pending, and private products that are otherwise withheld from public view.
-</code>
-
-- [piratemoo/CVE-2026-13345-nday-gdmoo](https://github.com/piratemoo/CVE-2026-13345-nday-gdmoo)
-
 ### CVE-2026-13355 (2026-09-22)
 
 <code>The Meta Box AIO plugin for WordPress is vulnerable to Privilege Escalation to Administrator in versions up to, and including, 3.11.0. This is due to a chained flaw: the populate_via_query_string() function in the mb-frontend-submission component unconditionally overrides the form's target object_id from the GET parameter 'rwmb_frontend_field_object_id' without any authorization check, and Form::process() lacks the user_can_edit() check present in render(), allowing unauthenticated attackers to overwrite the post_content of any page with an arbitrary shortcode via wp_update_post(); the mb-user-profile component then directly trusts the 'role' and 'auto_login' shortcode attributes in the injected [mb_user_profile_register] shortcode with no role validation. This makes it possible for unauthenticated attackers to elevate their privileges to Administrator. The standalone plugins Meta Box Frontend Submission (in versions up to 4.5.6) and Meta Box User Profile (versions up to 3.11.0) are also affected.
@@ -12275,6 +12268,7 @@
 - [Ywbjxk/iQOO-Neo3-temp-root](https://github.com/Ywbjxk/iQOO-Neo3-temp-root)
 - [barmxds6ch/ghostlock-pd2156](https://github.com/barmxds6ch/ghostlock-pd2156)
 - [zephyr-xiao/z9x-ghostlock](https://github.com/zephyr-xiao/z9x-ghostlock)
+- [www741327947-lang/Some-Redmi-4-series-models-temp-root](https://github.com/www741327947-lang/Some-Redmi-4-series-models-temp-root)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -17401,6 +17395,13 @@
 
 - [D7EAD/CVE-2026-70054](https://github.com/D7EAD/CVE-2026-70054)
 
+### CVE-2026-70094 (2026-11-10)
+
+<code>Untrusted search path in Visual Studio Code allows an unauthorized attacker to execute code over a network.
+</code>
+
+- [googlesky/CVE-2026-70094](https://github.com/googlesky/CVE-2026-70094)
+
 ### CVE-2026-70193 (2026-11-23)
 
 <code>Improper limitation of a pathname to a restricted directory ('path traversal') in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.
@@ -21415,6 +21416,7 @@
 - [kirito787-neet/k90-temp-root](https://github.com/kirito787-neet/k90-temp-root)
 - [RMDycz/IQOO11S-PD2304-CVE-2026-98260](https://github.com/RMDycz/IQOO11S-PD2304-CVE-2026-98260)
 - [whz52skw/LkyRT](https://github.com/whz52skw/LkyRT)
+- [GSvegetable/TimerRoot-vivo](https://github.com/GSvegetable/TimerRoot-vivo)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -22917,6 +22919,13 @@
 </code>
 
 - [tanuj8124/CVE-2026-106781](https://github.com/tanuj8124/CVE-2026-106781)
+
+### CVE-2026-106803 (2026-11-02)
+
+<code>A stack-based buffer overflow exists in Kamailio v6.1.3 and v6.1.4 in the ims_registrar_pcscf module. When processing a crafted application/reginfo+xml NOTIFY message, process_contact() copies an attacker-controlled port value from the alias parameter into a fixed 5-byte stack buffer without validating its length. An unauthenticated remote attacker can trigger stack corruption and terminate the P-CSCF process, resulting in denial of service.
+</code>
+
+- [googlesky/CVE-2026-106803](https://github.com/googlesky/CVE-2026-106803)
 
 ### CVE-2026-106991 (2026-11-03)
 
@@ -24787,6 +24796,13 @@
 
 - [Ghost-Bx1/DotNet-Tarball-CVE-2026-114148](https://github.com/Ghost-Bx1/DotNet-Tarball-CVE-2026-114148)
 
+### CVE-2026-114171 (2026-11-10)
+
+<code>User interface (ui) misrepresentation of critical information in Visual Studio Code allows an unauthorized attacker to bypass a security feature over a network.
+</code>
+
+- [googlesky/CVE-2026-114171](https://github.com/googlesky/CVE-2026-114171)
+
 ### CVE-2026-114202 (2026-11-18)
 
 <code>Use of Hard-coded Cryptographic Key in ASUS Control Center Express allows a remote user to gain administrative privileges via a forged authentication token.\nRefer to the '\nSecurity Update for ASUS Control Center Express Agent  ' section on the ASUS Security Advisory for more information.
@@ -25003,6 +25019,7 @@
 - [nu1170r007/java4shell](https://github.com/nu1170r007/java4shell)
 - [victorlarrubia/Java4Shell](https://github.com/victorlarrubia/Java4Shell)
 - [Oviainc/java4shell-check-ovia-inc](https://github.com/Oviainc/java4shell-check-ovia-inc)
+- [grgnes/PoC-CVE-2026-114938](https://github.com/grgnes/PoC-CVE-2026-114938)
 
 ### CVE-2026-114952 (2026-11-17)
 
@@ -25165,6 +25182,20 @@
 
 - [fixedbyreboot/CVE-2026-115934-POC](https://github.com/fixedbyreboot/CVE-2026-115934-POC)
 
+### CVE-2026-115935 (2026-10-23)
+
+<code>The app/process-api-response-headers action accepts fake Craft API response headers from any authenticated control panel user.\n\n\n\nA non-admin user with only accessCp can place newline characters in X-Craft-Plugin-Licenses. Craft passes this value to its .env writer without removing the newlines.\n\n\n\nThis lets the user insert a new attacker-known CRAFT_SECURITY_KEY into .env. After Craft loads that key, the user can forge a signed login redirect containing a Twig system() callback.\n\n\n\nThis is different from the previous report. That report reads the existing key through a Twig sandbox bypass. This report replaces the key through fake API headers and CRLF injection. Fixing either source does not fix the other.
+</code>
+
+- [googlesky/CVE-2026-115935](https://github.com/googlesky/CVE-2026-115935)
+
+### CVE-2026-115938 (2026-10-23)
+
+<code>Craft CMS allows any authenticated control panel user to submit an element-search condition whose element selector is evaluated as a sandboxed Twig object template. Craft’s allowed column filter delegates property lookup to Yii ArrayHelper, outside Twig’s SecurityPolicy. Repeated single-segment lookups therefore bypass the sandbox’s empty property/method allowlists.\n\n\n\nThe vulnerable condition value is ultimately cast to an integer. That does not protect the secret: the template can return author ID 1 when a guessed key character is correct and an impossible ID otherwise. The JSON endpoint returns entries for the first case and an empty array for the second, forming a stable remote character oracle.\n\n\n\nAfter recovering GeneralConfig::securityKey, the same user can compute Craft’s generic HMAC wire format offline. Signed parameters such as redirect are then accepted and passed to unsandboxed View::renderObjectTemplate(), where Twig’s string-callable form can invoke native PHP callables. The regression proof uses the harmless substr() callback and observes abcdef becoming cdef; it does not execute an OS command.
+</code>
+
+- [googlesky/CVE-2026-115938](https://github.com/googlesky/CVE-2026-115938)
+
 ### CVE-2026-115965 (2026-10-29)
 
 <code>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in BuddyPress BuddyPress buddypress allows Blind SQL Injection.This issue affects BuddyPress: from n/a through 14.5.2.
@@ -25234,6 +25265,13 @@
 </code>
 
 - [asvorg/CVE-2026-116191-poc](https://github.com/asvorg/CVE-2026-116191-poc)
+
+### CVE-2026-116196 (2026-10-25)
+
+<code>Rclone before v1.75.2 contains a credential exposure vulnerability in the b2 backend that leaks the live account Authorization token and SSE-C keys on HTTP redirects from --b2-download-url hosts. Attackers can observe a same-host HTTPS-to-HTTP downgrade redirect to capture the cleartext B2 token, or receive cross-host redirects disclosing SSE-C customer encryption keys.
+</code>
+
+- [googlesky/CVE-2026-116196](https://github.com/googlesky/CVE-2026-116196)
 
 ### CVE-2026-116214 (2026-10-26)
 
@@ -25763,6 +25801,20 @@
 - [googlesky/CVE-2026-119977](https://github.com/googlesky/CVE-2026-119977)
 - [raoufmaklouf/CVE-2026-119977-PoC-](https://github.com/raoufmaklouf/CVE-2026-119977-PoC-)
 
+### CVE-2026-119983 (2026-11-10)
+
+<code>Server-side request forgery (ssrf) in Visual Studio Code allows an unauthorized attacker to bypass a security feature over a network.
+</code>
+
+- [googlesky/CVE-2026-119983](https://github.com/googlesky/CVE-2026-119983)
+
+### CVE-2026-119985 (2026-11-10)
+
+<code>Incorrect authorization in Visual Studio Code allows an unauthorized attacker to execute code over a network.
+</code>
+
+- [googlesky/CVE-2026-119985](https://github.com/googlesky/CVE-2026-119985)
+
 ### CVE-2026-119987 (2026-11-10)
 
 <code>Untrusted search path in Microsoft Windows App Store allows an authorized attacker to elevate privileges locally.
@@ -25790,6 +25842,7 @@
 </code>
 
 - [Panelv4/CVE-Research-Dhairya-Sharma](https://github.com/Panelv4/CVE-Research-Dhairya-Sharma)
+- [googlesky/CVE-2026-120213](https://github.com/googlesky/CVE-2026-120213)
 
 ### CVE-2026-120218 (2026-11-01)
 
@@ -25813,6 +25866,13 @@
 
 - [7xd10/CVE-2026-120318](https://github.com/7xd10/CVE-2026-120318)
 
+### CVE-2026-120338 (2026-11-01)
+
+<code>Prefab UI's Generative UI sandbox runs caller-supplied Python inside Pyodide, Python compiled to WebAssembly, in a Deno subprocess. The feature is documented as isolation for untrusted code, including LLM-written UI. From prefab-ui 0.14.0 through 0.20.2 the launcher starts Deno with unrestricted --allow-read, --allow-write, and --allow-net, and the runner leaves the Deno API on the JavaScript global object. Pyodide's js module proxies that global, so the Python can call Deno.readTextFileSync and Deno.writeTextFileSync. A caller who can supply the code can read and write files as the server OS user, and can persist code execution by writing a .pth file into the server virtualenv's site-packages. The usual remote path is FastMCP's GenerativeUI provider, which registers the MCP tool generate_prefab_ui and forwards that tool's code argument into this sandbox. On a FastMCP server with no authentication configured, any client who can reach the server can call the tool. With authentication, any client allowed to call tools can. Generative UI is opt-in, and the host must have Deno installed. Confirmed on prefab-ui 0.20.2. Fixed in 0.21.0: after the runtime and Prefab sources load, the runner revokes Deno read, write, and network permission before it accepts code, the process is started with --no-prompt so a permission request cannot grant them again, and bootstrap network access is limited to cdn.jsdelivr.net. The fix is commit 030f074 (pull request 538).
+</code>
+
+- [googlesky/CVE-2026-120338](https://github.com/googlesky/CVE-2026-120338)
+
 ### CVE-2026-120343 (2026-11-02)
 
 <code>A flaw has been found in mathurvishal CloudClassroom-PHP-Project. The impacted element is an unknown function of the file manageassessment2.php. This manipulation of the argument ExamName/Q1/Q2/Q3/Q4/Q5 causes cross site scripting. The attack is possible to be carried out remotely. The exploit has been published and may be used. This product adopts a rolling release strategy to maintain continuous delivery. Therefore, version details for affected or updated releases cannot be specified. The vendor was contacted early about this disclosure but did not respond in any way.
@@ -25834,12 +25894,33 @@
 
 - [googlesky/CVE-2026-120431](https://github.com/googlesky/CVE-2026-120431)
 
+### CVE-2026-120432 (2026-11-02)
+
+<code>Netpbm before 10.86.51, 11.02.30, and 11.15.08 contains an integer overflow vulnerability in winicontopam that allows attackers to corrupt heap memory via oversized ICO/CUR dimensions. Attackers can supply a crafted icon file with width or height above 32767, wrapping int16_t loop counters into negative row buffer indices to cause crashes or potential code execution.
+</code>
+
+- [googlesky/CVE-2026-120432](https://github.com/googlesky/CVE-2026-120432)
+
 ### CVE-2026-120435 (2026-11-02)
 
 <code>Netpbm before 10.86.51, 11.x before 11.02.30, and 11.03 before 11.15.08 contains a heap buffer overflow in xpmtoppm caused by an unvalidated characters-per-pixel value in the XPM header. Attackers can supply a crafted XPM file with characters-per-pixel greater than 3 to overrun fixed 3-byte colorName hash entries, causing crashes or potentially code execution.
 </code>
 
 - [googlesky/CVE-2026-120435](https://github.com/googlesky/CVE-2026-120435)
+
+### CVE-2026-120436 (2026-11-02)
+
+<code>Netpbm before 10.86.51, 11.x before 11.02.30, and 11.03 before 11.15.08 contains an integer overflow in jbigtopnm that causes heap buffer overflow when computing output buffer size. Attackers can supply a crafted multi-plane JBIG file with large header dimensions so jbg_dec_merge_planes() overflows the undersized buffer, causing crashes or potentially code execution.
+</code>
+
+- [googlesky/CVE-2026-120436](https://github.com/googlesky/CVE-2026-120436)
+
+### CVE-2026-120437 (2026-11-02)
+
+<code>Netpbm before 10.86.51, 11.x before 11.02.30, and 11.03 before 11.15.08 contains an out-of-bounds read vulnerability in the tgatoppm converter's get_pixel() function that uses unchecked pixel values as color map indexes. Attackers can supply a crafted color-mapped Targa file whose pixel values exceed the declared color map bounds to crash the converter or leak adjacent memory into the output image.
+</code>
+
+- [googlesky/CVE-2026-120437](https://github.com/googlesky/CVE-2026-120437)
 
 ### CVE-2026-120438 (2026-11-02)
 
@@ -25891,12 +25972,40 @@
 
 - [cveForge/CVE-2026-120681](https://github.com/cveForge/CVE-2026-120681)
 
+### CVE-2026-120705 (2026-11-30)
+
+<code>GeoServer is an open source server that allows users to share and edit geospatial data. Prior to &quot;org.geoserver:gs-wfs-core&quot; versions 2.27.7, 2.28.6, and 3.0.2 and prior to &quot;org.geotools:gt-metadata&quot; versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller's ID parameter into an XML template without escaping, then parsed the result without GeoServer's entity resolver. An unauthenticated caller could inject XML, including an xi:include, into the query. This issue has been patched in &quot;org.geoserver:gs-wfs-core&quot; versions 2.27.7, 2.28.6, and 3.0.2 and &quot;org.geotools:gt-metadata&quot; versions 33.7, 34.6, and 35.2.
+</code>
+
+- [googlesky/CVE-2026-120705](https://github.com/googlesky/CVE-2026-120705)
+
 ### CVE-2026-120777 (2026-11-23)
 
 <code>Incorrect authorization in Azure Managed Service Identity allows an authorized attacker to elevate privileges over a network.
 </code>
 
 - [cveForge/CVE-2026-120777](https://github.com/cveForge/CVE-2026-120777)
+
+### CVE-2026-120779 (2026-11-10)
+
+<code>Improper control of generation of code ('code injection') in Visual Studio Code allows an unauthorized attacker to execute code over a network.
+</code>
+
+- [googlesky/CVE-2026-120779](https://github.com/googlesky/CVE-2026-120779)
+
+### CVE-2026-120780 (2026-11-10)
+
+<code>Improper access control in Visual Studio Code allows an unauthorized attacker to execute code over a network.
+</code>
+
+- [googlesky/CVE-2026-120780](https://github.com/googlesky/CVE-2026-120780)
+
+### CVE-2026-120782 (2026-11-10)
+
+<code>Improper control of generation of code ('code injection') in Visual Studio Code allows an unauthorized attacker to bypass a security feature locally.
+</code>
+
+- [googlesky/CVE-2026-120782](https://github.com/googlesky/CVE-2026-120782)
 
 ### CVE-2026-120787 (2026-11-23)
 
@@ -28056,6 +28165,13 @@
 - [googlesky/CVE-2026-133430](https://github.com/googlesky/CVE-2026-133430)
 - [cveForge/CVE-2026-133430](https://github.com/cveForge/CVE-2026-133430)
 
+### CVE-2026-133445 (2026-11-25)
+
+<code>In gdm3 before 51.2, an improper privilege management vulnerability allows an unprivileged local attacker with an active GDM graphical session to execute arbitrary code as root by supplying a malicious environment variable during session reauthentication.
+</code>
+
+- [piratemoo/CVE-2026-133445-nday-gdmoo](https://github.com/piratemoo/CVE-2026-133445-nday-gdmoo)
+
 ### CVE-2026-133455 (2026-11-23)
 
 <code>AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.9.0, nested tools invoked by OrchestratorBlock bypass the main execution queue and are charged only after succeeding, but post-run billing still refunds a failed tool's catalogue price as a presumed pre-flight charge. Any authenticated customer can trigger failed nested calls to add uncharged credits to their balance and fund later executions using the operator's credentials. This issue is fixed in version 0.9.0.
@@ -29664,6 +29780,13 @@
 
 - [D7EAD/CVE-2026-137974](https://github.com/D7EAD/CVE-2026-137974)
 
+### CVE-2026-138092 (2026-11-28)
+
+<code>A security flaw has been discovered in ggml-org llama.cpp up to 0.8.0. This vulnerability affects the function ggml_roll of the file ggml/src/ggml.c of the component Ggml Tensor Library Roll Operation. The manipulation results in integer overflow. The attack needs to be approached locally. Upgrading to version 0.9.0 is able to resolve this issue. The patch is identified as 0978a6e9022fb9bd6874b86154ee304e81929b9f. It is suggested to upgrade the affected component.
+</code>
+
+- [googlesky/CVE-2026-138092](https://github.com/googlesky/CVE-2026-138092)
+
 ### CVE-2026-138154 (2026-11-28)
 
 <code>POSTAL 2 before build 26810491 contains a sandbox escape vulnerability that allows malicious Steam Workshop mods to execute code by calling ConsoleCommand with a start file URI. Attackers can ship a batch file in a mod at the predictable workshop install path and launch it via ShellExecuteW, executing commands as the player on Windows.
@@ -29719,6 +29842,20 @@
 </code>
 
 - [googlesky/CVE-2026-138445](https://github.com/googlesky/CVE-2026-138445)
+
+### CVE-2026-139877 (2026-11-30)
+
+<code>mysql2 before 3.25.0 contains an sql injection vulnerability in Connection.format() and Connection.escape() because quotes are always backslash-escaped regardless of session SQL mode. When NO_BACKSLASH_ESCAPES is enabled, attackers can pass crafted values through ? placeholders in connection.query() to close string literals and append SQL, disclosing or modifying data.
+</code>
+
+- [Xeyalm/CVE-2026-139877](https://github.com/Xeyalm/CVE-2026-139877)
+
+### CVE-2026-140123 (2026-11-30)
+
+<code>changedetection.io before 0.71.1 contains a missing authentication vulnerability in the static_content handler that allows unauthenticated attackers to access watch data when the password is set via SALTED_PASS. Attackers who know a watch UUID can request /static/screenshot, /static/favicon and /static/visual_selector_data to download screenshots, favicons and scraped DOM element data of monitored pages.
+</code>
+
+- [begzaad/CVE-2026-140123-poc](https://github.com/begzaad/CVE-2026-140123-poc)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -40766,7 +40903,7 @@
 - [maradonam18/-CVE-2025-59528-PoC](https://github.com/maradonam18/-CVE-2025-59528-PoC)
 - [arensballiu/Flowise-RCE-CVE-2025-59528](https://github.com/arensballiu/Flowise-RCE-CVE-2025-59528)
 - [mananispiwpiw/CVE-2025-59528-PoC](https://github.com/mananispiwpiw/CVE-2025-59528-PoC)
-- [NymiiTechTips/CVE-2025-59528](https://github.com/NymiiTechTips/CVE-2025-59528)
+- [thatCharlotte/CVE-2025-59528](https://github.com/thatCharlotte/CVE-2025-59528)
 - [corey-farley/CVE-2025-59528-Flowise-RCE](https://github.com/corey-farley/CVE-2025-59528-Flowise-RCE)
 - [Moon-Harvest/CVE-2025-59528](https://github.com/Moon-Harvest/CVE-2025-59528)
 - [Loaxert/CVE-2025-59528-PoC](https://github.com/Loaxert/CVE-2025-59528-PoC)
