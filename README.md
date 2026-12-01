@@ -3630,6 +3630,13 @@
 
 - [murrez/CVE-2026-13249](https://github.com/murrez/CVE-2026-13249)
 
+### CVE-2026-13345 (2026-07-30)
+
+<code>The Essential Addons for Elementor  WordPress plugin before 6.6.10 does not perform authorization, status, or visibility checks when resolving WooCommerce products in its product-comparison feature, allowing unauthenticated users to disclose the title, price, and SKU of draft, pending, and private products that are otherwise withheld from public view.
+</code>
+
+- [piratemoo/CVE-2026-13345-nday-gdmoo](https://github.com/piratemoo/CVE-2026-13345-nday-gdmoo)
+
 ### CVE-2026-13355 (2026-09-22)
 
 <code>The Meta Box AIO plugin for WordPress is vulnerable to Privilege Escalation to Administrator in versions up to, and including, 3.11.0. This is due to a chained flaw: the populate_via_query_string() function in the mb-frontend-submission component unconditionally overrides the form's target object_id from the GET parameter 'rwmb_frontend_field_object_id' without any authorization check, and Form::process() lacks the user_can_edit() check present in render(), allowing unauthenticated attackers to overwrite the post_content of any page with an arbitrary shortcode via wp_update_post(); the mb-user-profile component then directly trusts the 'role' and 'auto_login' shortcode attributes in the injected [mb_user_profile_register] shortcode with no role validation. This makes it possible for unauthenticated attackers to elevate their privileges to Administrator. The standalone plugins Meta Box Frontend Submission (in versions up to 4.5.6) and Meta Box User Profile (versions up to 3.11.0) are also affected.
@@ -6283,6 +6290,7 @@
 
 - [RichJJ98/analise-vulnerabilidades-zabbix-notebooklm](https://github.com/RichJJ98/analise-vulnerabilidades-zabbix-notebooklm)
 - [qucklecrabik/CVE-2026-23921](https://github.com/qucklecrabik/CVE-2026-23921)
+- [RichJJ98/CVE-2026-23921-Zabbix-Analysis](https://github.com/RichJJ98/CVE-2026-23921-Zabbix-Analysis)
 
 ### CVE-2026-23947 (2026-01-20)
 
@@ -12813,7 +12821,6 @@
 - [fabriziosalmi/tanstack-compromise-checker](https://github.com/fabriziosalmi/tanstack-compromise-checker)
 - [digi4care/shai-scan](https://github.com/digi4care/shai-scan)
 - [nkopylov/tanscript-exploit-check](https://github.com/nkopylov/tanscript-exploit-check)
-- [prashanthnataraj/mini-shai-hulud-detector](https://github.com/prashanthnataraj/mini-shai-hulud-detector)
 - [renewablehacking/CVE-2026-45321-Tanstack](https://github.com/renewablehacking/CVE-2026-45321-Tanstack)
 - [7starL/CVE-2026-45321-Tanstack](https://github.com/7starL/CVE-2026-45321-Tanstack)
 - [ghapvharmo/gha-lab-b113cc39e8](https://github.com/ghapvharmo/gha-lab-b113cc39e8)
@@ -15878,6 +15885,7 @@
 </code>
 
 - [aramosf/CVE-2026-61500](https://github.com/aramosf/CVE-2026-61500)
+- [foxcornlab/hfs-scanner](https://github.com/foxcornlab/hfs-scanner)
 
 ### CVE-2026-61511 (2026-07-27)
 
@@ -21405,6 +21413,8 @@
 - [cv-superding/vivo-pad5-temp-root](https://github.com/cv-superding/vivo-pad5-temp-root)
 - [askyh-aa/ROL-W60-temp-root](https://github.com/askyh-aa/ROL-W60-temp-root)
 - [kirito787-neet/k90-temp-root](https://github.com/kirito787-neet/k90-temp-root)
+- [RMDycz/IQOO11S-PD2304-CVE-2026-98260](https://github.com/RMDycz/IQOO11S-PD2304-CVE-2026-98260)
+- [whz52skw/LkyRT](https://github.com/whz52skw/LkyRT)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -21523,6 +21533,13 @@
 </code>
 
 - [Aoki-Shinshi/CVE-2026-99163](https://github.com/Aoki-Shinshi/CVE-2026-99163)
+
+### CVE-2026-99223 (2026-11-02)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nkeys: make keyring indexes independent of kernel addresses\n\nKEYCTL_READ returns the serial numbers in a keyring in associative-array\ntraversal order.  The first word of the index is a public, deterministic\nhash of the type pointer, domain pointer and description.  An unprivileged\nuser can therefore insert keys with known descriptions, predict their\norder for each possible KASLR slide, and recover the kernel image address.\nOn an x86-64 build with 16 MiB alignment, 45 user keys suffice to\ndistinguish the candidate slides.\n\nRemove the addresses from the whole index, not just its first hash word.\nAssign each key type and domain a nonzero 64-bit ID and hash those IDs and\nthe description with a once-initialized SipHash key.  Use the full IDs in\nthe later index chunks as well.  Truncating or hashing the IDs there would\nlose the guarantee that distinct type/domain/description tuples have a\ndiffering index bit.\n\nAllocate IDs lazily since private key types need not be registered.  Cache\nthem in the index key so tree walks and copies of an existing index do not\nneed to dereference a type descriptor that may have been unregistered.\nKeep the 32-bit chunk layout and diff_objects() bit offsets consistent,\nand retain the separate root slot for keyrings used by recursive search.\nThe key comparison, permissions and userspace data format are unchanged;\nonly the address-dependent in-memory ordering is replaced.
+</code>
+
+- [0xdeadcat/CVE-2026-99223](https://github.com/0xdeadcat/CVE-2026-99223)
 
 ### CVE-2026-99233 (2026-11-02)
 
@@ -25361,6 +25378,7 @@
 </code>
 
 - [foxcornlab/mlflow-scorer-scanner](https://github.com/foxcornlab/mlflow-scorer-scanner)
+- [googlesky/CVE-2026-116692](https://github.com/googlesky/CVE-2026-116692)
 
 ### CVE-2026-116779 (2026-11-05)
 
@@ -25829,6 +25847,13 @@
 </code>
 
 - [googlesky/CVE-2026-120438](https://github.com/googlesky/CVE-2026-120438)
+
+### CVE-2026-120439 (2026-11-02)
+
+<code>QuickJS-NG before 0.16.0 contains an integer overflow in js_typed_array_sort() in quickjs.c that allows attackers to cause a heap buffer overflow on 32-bit hosts. Attackers who can run JavaScript can call TypedArray.prototype.sort with a comparator on a typed array near 2^30 elements, wrapping the allocation size and writing indices past the buffer to crash or potentially execute code.
+</code>
+
+- [googlesky/CVE-2026-120439](https://github.com/googlesky/CVE-2026-120439)
 
 ### CVE-2026-120490 (2026-11-12)
 
@@ -28608,6 +28633,7 @@
 <code>The dell-xps-touchpad-haptics package before 1.0.0-4 for Omarchy allows local users to change ownership of a root-owned file by making their own .config/omarchy/dell-haptic.conf file a symlink to that target file.
 </code>
 
+- [piratemoo/Arbitrary-File-Ownership-Change-via-Symlink-LPE](https://github.com/piratemoo/Arbitrary-File-Ownership-Change-via-Symlink-LPE)
 - [googlesky/CVE-2026-134935](https://github.com/googlesky/CVE-2026-134935)
 
 ### CVE-2026-135055 (2026-11-23)
@@ -71372,6 +71398,13 @@
 </code>
 
 - [mudassiruddin/CVE-2022-43144-Stored-XSS](https://github.com/mudassiruddin/CVE-2022-43144-Stored-XSS)
+
+### CVE-2022-43239 (2022-11-02)
+
+<code>Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulnerability via mc_chroma&lt;unsigned short&gt; in motion.cc. This vulnerability allows attackers to cause a Denial of Service (DoS) via a crafted video file.
+</code>
+
+- [alevario47/ChainFuzz-Artifact](https://github.com/alevario47/ChainFuzz-Artifact)
 
 ### CVE-2022-43271 (2022-12-22)
 
