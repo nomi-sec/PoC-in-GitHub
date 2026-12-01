@@ -15561,7 +15561,6 @@
 - [januththedev/SMS-Of-Death-CVE-2026-58882-Fix](https://github.com/januththedev/SMS-Of-Death-CVE-2026-58882-Fix)
 - [Lucifer7794/sms-of-death-recovery](https://github.com/Lucifer7794/sms-of-death-recovery)
 - [warsecurity/-CVE-2026-58882](https://github.com/warsecurity/-CVE-2026-58882)
-- [zian10001/cve-2026-58882-poc-apk](https://github.com/zian10001/cve-2026-58882-poc-apk)
 
 ### CVE-2026-59191 (2026-11-11)
 
@@ -15773,6 +15772,13 @@
 </code>
 
 - [googlesky/CVE-2026-59988](https://github.com/googlesky/CVE-2026-59988)
+
+### CVE-2026-60002 (2026-07-08)
+
+<code>ssh in OpenSSH before 10.4 can have a use-after-free when a server changes its host key during a key re-exchange. (This outcome occurs only on the client side.)
+</code>
+
+- [PedroAugOliveira/CVE-2026-60002](https://github.com/PedroAugOliveira/CVE-2026-60002)
 
 ### CVE-2026-60004 (2026-08-26)
 
@@ -18902,6 +18908,7 @@
 </code>
 
 - [y3g1/CraftCMS-CVE-2026-79987](https://github.com/y3g1/CraftCMS-CVE-2026-79987)
+- [Crypto-Cat/craftcms-2026-pocs](https://github.com/Crypto-Cat/craftcms-2026-pocs)
 
 ### CVE-2026-80097 (2026-09-08)
 
@@ -21397,6 +21404,7 @@
 - [lovelisy/CVE-2026-98260-GhostKey](https://github.com/lovelisy/CVE-2026-98260-GhostKey)
 - [cv-superding/vivo-pad5-temp-root](https://github.com/cv-superding/vivo-pad5-temp-root)
 - [askyh-aa/ROL-W60-temp-root](https://github.com/askyh-aa/ROL-W60-temp-root)
+- [kirito787-neet/k90-temp-root](https://github.com/kirito787-neet/k90-temp-root)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -25735,6 +25743,7 @@
 - [BlackHatExploitation/CVE-2026-119977](https://github.com/BlackHatExploitation/CVE-2026-119977)
 - [cveForge/CVE-2026-119977](https://github.com/cveForge/CVE-2026-119977)
 - [googlesky/CVE-2026-119977](https://github.com/googlesky/CVE-2026-119977)
+- [raoufmaklouf/CVE-2026-119977-PoC-](https://github.com/raoufmaklouf/CVE-2026-119977-PoC-)
 
 ### CVE-2026-119987 (2026-11-10)
 
@@ -25806,6 +25815,13 @@
 </code>
 
 - [googlesky/CVE-2026-120431](https://github.com/googlesky/CVE-2026-120431)
+
+### CVE-2026-120435 (2026-11-02)
+
+<code>Netpbm before 10.86.51, 11.x before 11.02.30, and 11.03 before 11.15.08 contains a heap buffer overflow in xpmtoppm caused by an unvalidated characters-per-pixel value in the XPM header. Attackers can supply a crafted XPM file with characters-per-pixel greater than 3 to overrun fixed 3-byte colorName hash entries, causing crashes or potentially code execution.
+</code>
+
+- [googlesky/CVE-2026-120435](https://github.com/googlesky/CVE-2026-120435)
 
 ### CVE-2026-120438 (2026-11-02)
 
@@ -26268,6 +26284,7 @@
 - [asvorg/CVE-2026-123158-SSHole-poc](https://github.com/asvorg/CVE-2026-123158-SSHole-poc)
 - [iotsec-in/sshole-cve-2026-123158](https://github.com/iotsec-in/sshole-cve-2026-123158)
 - [ch3m1cl/CVE-2026-123158](https://github.com/ch3m1cl/CVE-2026-123158)
+- [alpha-bet-404/SSHole-CVE-2026-123158-Exploit](https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit)
 
 ### CVE-2026-123210 (2026-11-24)
 
@@ -36464,7 +36481,6 @@
 
 - [SeanHeelan/o3_finds_cve-2025-37899](https://github.com/SeanHeelan/o3_finds_cve-2025-37899)
 - [vett3x/SMB-LINUX-CVE-2025-37899](https://github.com/vett3x/SMB-LINUX-CVE-2025-37899)
-- [ccss17/o3_finds_cve-2025-37899](https://github.com/ccss17/o3_finds_cve-2025-37899)
 
 ### CVE-2025-37947 (2025-05-20)
 
@@ -78064,6 +78080,7 @@
 - [TheoCerveraLede/auditoria-ciberseguridad-ypf](https://github.com/TheoCerveraLede/auditoria-ciberseguridad-ypf)
 - [YunesMa/CVE-2021-41773](https://github.com/YunesMa/CVE-2021-41773)
 - [Axe1592-code/CVE-2021-41773](https://github.com/Axe1592-code/CVE-2021-41773)
+- [timerlut/-11](https://github.com/timerlut/-11)
 
 ### CVE-2021-41784 (2022-08-29)
 
@@ -89319,7 +89336,6 @@
 - [Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE](https://github.com/Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE)
 - [VortexCry-Organization/VortexCry-Ransomware-Release](https://github.com/VortexCry-Organization/VortexCry-Ransomware-Release)
 - [CrowTheArchfiend/RTCore64-probe](https://github.com/CrowTheArchfiend/RTCore64-probe)
-- [00xAuto/RTCore64.sys-CVE-2019-16098-Writeup](https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup)
 
 ### CVE-2019-16113 (2019-09-08)
 
@@ -100777,6 +100793,7 @@
 </code>
 
 - [fin3ss3g0d/CosmicRakp](https://github.com/fin3ss3g0d/CosmicRakp)
+- [FraiOnTheNet/Writeup-Baremetal-Dockerlabs](https://github.com/FraiOnTheNet/Writeup-Baremetal-Dockerlabs)
 
 ### CVE-2013-5065 (2013-11-27)
 
