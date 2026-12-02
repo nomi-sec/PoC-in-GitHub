@@ -2777,13 +2777,6 @@
 
 - [paparojonathan/CVE-2026-9335-keras-hdf5-externallink](https://github.com/paparojonathan/CVE-2026-9335-keras-hdf5-externallink)
 
-### CVE-2026-9490 (2026-05-25)
-
-<code>A security vulnerability has been identified in Acer Care Center where the ACCSvc service creates a Named Pipe with a weak Security Descriptor. This vulnerability allows an authenticated local user to connect and send a specially crafted message (message type 0x03) to the pipe, causing the service to crash with exit code 1067 (ERROR_PROCESS_ABORTED). To mitigate this potential local service disruption, Acer requires users to update the software to the latest version.
-</code>
-
-- [ugvxb/CVE-2026-9490](https://github.com/ugvxb/CVE-2026-9490)
-
 ### CVE-2026-9506 (2026-06-08)
 
 <code>This vulnerability exists in Bagisto due to improper validation of user-supplied input in the ImageCacheController component. An unauthenticated remote attacker could exploit this vulnerability by sending crafted path traversal sequences through the filename parameter to access arbitrary files outside the intended directory on the targeted system.\n\n\n\nSuccessful exploitation of this vulnerability could allow an attacker to read arbitrary sensitive files on the targeted system.
@@ -2841,13 +2834,6 @@
 </code>
 
 - [izxci/CVE-2026-9691](https://github.com/izxci/CVE-2026-9691)
-
-### CVE-2026-9789 (2026-05-28)
-
-<code>A Local Privilege Escalation (LPE) vulnerability affects Acer NitroSense software versions prior to 3.01.3052. The vulnerability stems from the the PSAdminAgent service, which creates a Named Pipe with a weak Access Control List (ACL). This allows any authenticated local user to connect and send commands. Because the service does not check the caller's privileges before running file deletion commands, a low-privileged local user can exploit this to delete arbitrary files with system authority.
-</code>
-
-- [ugvxb/CVE-2026-9789](https://github.com/ugvxb/CVE-2026-9789)
 
 ### CVE-2026-9794 (2026-05-28)
 
@@ -5327,6 +5313,13 @@
 - [gotr00t0day/CVE-2026-21589](https://github.com/gotr00t0day/CVE-2026-21589)
 - [webserverdude/f5_CVE-2026-21589_mitigation](https://github.com/webserverdude/f5_CVE-2026-21589_mitigation)
 - [CompleteTech-Security/atlassian-cve-2026-21589-check](https://github.com/CompleteTech-Security/atlassian-cve-2026-21589-check)
+
+### CVE-2026-21606 (2026-11-17)
+
+<code>This High severity Path Traversal (Arbitrary Read/Write) vulnerability known as CVE-2026-21606 was introduced in versions 10.3.26 and 11.3.12.\r\n\r\nThis Path Traversal (Arbitrary Read/Write) vulnerability, with a CVSS Score of 8.7 and a CVSS Vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N allows an unauthenticated attacker to disclose protected resources outside declared resource directories, which has high impact to confidentiality, no impact to integrity, no impact to availability, and requires no user interaction.\r\n\r\nAtlassian recommends that Jira Software Data Center customers upgrade to the latest version. If you are unable to do so, upgrade your instance to one of the specified supported fixed versions:\r\n\r\nJira Software Data Center 11.3: Upgrade to a release greater than or equal to 11.3.13\r\nJira Software Data Center 10.3: Upgrade to a release greater than or equal to 10.3.27\r\n\r\nSee the release notes (https://confluence.atlassian.com/jirasoftware/jira-software-data-center-release-notes.html). You can download the latest version of Jira Software Data Center from the Jira Data Center Download Archives (https://www.atlassian.com/software/jira/download-archives).
+</code>
+
+- [dinosn/CVE-2026-21606](https://github.com/dinosn/CVE-2026-21606)
 
 ### CVE-2026-21627 (2026-02-20)
 
@@ -11786,6 +11779,7 @@
 - [Leeyoonjoo/CVE-2026-42533](https://github.com/Leeyoonjoo/CVE-2026-42533)
 - [FranklinF25/cve-2026-42533](https://github.com/FranklinF25/cve-2026-42533)
 - [ivanesk315/CVE-2026-42533](https://github.com/ivanesk315/CVE-2026-42533)
+- [Captain-AI-Hub/CVE-2026-42533](https://github.com/Captain-AI-Hub/CVE-2026-42533)
 
 ### CVE-2026-42536 (2026-06-08)
 
@@ -11962,6 +11956,7 @@
 - [porcumarcooo/THM-CVE-2026-42945-Nginx-Rift-Exploit](https://github.com/porcumarcooo/THM-CVE-2026-42945-Nginx-Rift-Exploit)
 - [rune42/ElasticRift](https://github.com/rune42/ElasticRift)
 - [x0xr00t/sl0ppy-riftscan-CVE-2026-42945](https://github.com/x0xr00t/sl0ppy-riftscan-CVE-2026-42945)
+- [Captain-AI-Hub/CVE-2026-42945](https://github.com/Captain-AI-Hub/CVE-2026-42945)
 - [ChaskarVinit/nginx-rift-cve-2026-42945-lab](https://github.com/ChaskarVinit/nginx-rift-cve-2026-42945-lab)
 - [basesixtythree/B63-POC-CVE-2026-42945](https://github.com/basesixtythree/B63-POC-CVE-2026-42945)
 - [cveForge/CVE-2026-42945](https://github.com/cveForge/CVE-2026-42945)
@@ -21447,6 +21442,7 @@
 - [RMDycz/IQOO11S-PD2304-CVE-2026-98260](https://github.com/RMDycz/IQOO11S-PD2304-CVE-2026-98260)
 - [whz52skw/LkyRT](https://github.com/whz52skw/LkyRT)
 - [GSvegetable/TimerRoot-vivo](https://github.com/GSvegetable/TimerRoot-vivo)
+- [Krittzer/rmg-payloads-e1s-dzf2](https://github.com/Krittzer/rmg-payloads-e1s-dzf2)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -21636,6 +21632,7 @@
 - [dinosn/CVE-2026-99362](https://github.com/dinosn/CVE-2026-99362)
 - [Quaerendir/cve-2026-99362-audit](https://github.com/Quaerendir/cve-2026-99362-audit)
 - [Oviainc/nfs2root-check-ovia-inc](https://github.com/Oviainc/nfs2root-check-ovia-inc)
+- [CaptainAI-Labs/CVE-2026-99362](https://github.com/CaptainAI-Labs/CVE-2026-99362)
 
 ### CVE-2026-99477 (2026-11-19)
 
@@ -26701,6 +26698,13 @@
 
 - [im0xfay/CVE-2026-124990](https://github.com/im0xfay/CVE-2026-124990)
 
+### CVE-2026-124997 (2026-12-01)
+
+<code>The WP Remote Users Sync plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in versions up to, and including, 2.3.0. The `handle_notification()` function in the Password sync action resolves the target user exclusively by login string via `get_user_by('login', $data['username'])` and performs no cross-site identity attestation — such as email, numeric ID, or UUID mapping — and no role parity check before passing the peer-supplied password to `wp_set_password()`, meaning a signed low-privilege password-reset event is blindly applied to any higher-privileged local account that shares the same login name. This makes it possible for authenticated attackers with Subscriber-level access on the source site to overwrite the password hash of an Administrator account on the target peer site that shares the attacker's `user_login`, then authenticate as that Administrator to gain full administrative control of the target site. Exploitation requires both sites to be intentionally configured as trusted peers with the Password sync direction enabled, public Subscriber registration open on the source site, and an Administrator account on the target site sharing the exact `user_login` of the attacker's Subscriber account on the source site. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.
+</code>
+
+- [im0xfay/CVE-2026-124997](https://github.com/im0xfay/CVE-2026-124997)
+
 ### CVE-2026-125180 (2026-11-09)
 
 <code>FFmpeg 8.1 through 9.0.2 contains a memory exhaustion vulnerability in the libavcodec/exif.c parser that allows attackers to amplify allocations by pointing many IFD entries at overlapping payloads. Attackers can embed a small crafted EXIF block in TIFF, JPEG, PNG or WebP images to trigger quadratic memory allocation, causing denial of service in decoding applications.
@@ -26781,6 +26785,13 @@
 </code>
 
 - [yozturk0/CVE-2026-125440](https://github.com/yozturk0/CVE-2026-125440)
+
+### CVE-2026-125615 (2026-12-01)
+
+<code>Movable Type contains an OS command injection vulnerability. Arbitrary OS commands may be executed by sending a specially crafted request to mt-wizard.cgi.
+</code>
+
+- [foxcornlab/movabletype-scanner](https://github.com/foxcornlab/movabletype-scanner)
 
 ### CVE-2026-125683 (2026-11-23)
 
@@ -28352,6 +28363,13 @@
 
 - [cveForge/CVE-2026-133993](https://github.com/cveForge/CVE-2026-133993)
 
+### CVE-2026-134019 (2026-11-24)
+
+<code>PyTables is a Python package to manage extremely large amounts of data. In 3.11.1 and earlier, tables/attributeset.py treats a NumPy bytes scalar ending in a period as a pickled Python object and calls pickle.loads() when the attribute is accessed through AttributeSet.__getattr__ or AttributeSet.__getitem__. Opening an attacker-controlled HDF5 file and reading an affected metadata attribute can execute attacker-controlled code in the consumer’s process. No fixed version is available as of this review.
+</code>
+
+- [googlesky/CVE-2026-134019](https://github.com/googlesky/CVE-2026-134019)
+
 ### CVE-2026-134021 (2026-11-23)
 
 <code>TastyIgniter is an open-source online ordering, table reservation, and restaurant management system. Prior to 4.3.1, the Mollie payment notification handler in src/Payments/Mollie.php, processNotifyUrl(), uses a payment ID supplied with the notification to retrieve a paid transaction but does not verify that the transaction's order reference matches the order identified by the notification URL or that the transaction amount matches the order total. An ordinary customer can use a paid Mollie transaction from one order to cause a different, higher-value order to be marked paid without paying its full price. The endpoint is intentionally unauthenticated so Mollie's servers can reach it, and the request's order hash alone does not bind the fetched payment to that order. This issue is fixed in version 4.3.1.
@@ -29921,6 +29939,13 @@
 </code>
 
 - [begzaad/CVE-2026-140123-poc](https://github.com/begzaad/CVE-2026-140123-poc)
+
+### CVE-2026-140250 (2026-12-01)
+
+<code>node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, tar.x incorrectly validates symbolic link targets when an archive contains chained symbolic links. An attacker who can supply a crafted archive can cause extraction to create a symbolic link that resolves outside the extraction directory. If the application subsequently follows the link, it may disclose or modify files outside that directory with the application's privileges. This issue is fixed in version 8.0.0.
+</code>
+
+- [googlesky/CVE-2026-140250](https://github.com/googlesky/CVE-2026-140250)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -36708,6 +36733,7 @@
 
 - [SeanHeelan/o3_finds_cve-2025-37899](https://github.com/SeanHeelan/o3_finds_cve-2025-37899)
 - [vett3x/SMB-LINUX-CVE-2025-37899](https://github.com/vett3x/SMB-LINUX-CVE-2025-37899)
+- [ccss17/o3_finds_cve-2025-37899](https://github.com/ccss17/o3_finds_cve-2025-37899)
 
 ### CVE-2025-37947 (2025-05-20)
 
@@ -44786,7 +44812,7 @@
 <code>A remote code execution (RCE) vulnerability exists in the '/install_extension' endpoint of the parisneo/lollms-webui application, specifically within the `@router.post(&quot;/install_extension&quot;)` route handler. The vulnerability arises due to improper handling of the `name` parameter in the `ExtensionBuilder().build_extension()` method, which allows for local file inclusion (LFI) leading to arbitrary code execution. An attacker can exploit this vulnerability by crafting a malicious `name` parameter that causes the server to load and execute a `__init__.py` file from an arbitrary location, such as the upload directory for discussions. This vulnerability affects the latest version of parisneo/lollms-webui and can lead to remote code execution without requiring user interaction, especially when the application is exposed to an external endpoint or operated in headless mode.
 </code>
 
-- [bolkv/CVE-2024-4320](https://github.com/bolkv/CVE-2024-4320)
+- [hjpark02/CVE-2024-4320](https://github.com/hjpark02/CVE-2024-4320)
 
 ### CVE-2024-4322 (2024-05-16)
 
@@ -71599,13 +71625,6 @@
 </code>
 
 - [mudassiruddin/CVE-2022-43144-Stored-XSS](https://github.com/mudassiruddin/CVE-2022-43144-Stored-XSS)
-
-### CVE-2022-43239 (2022-11-02)
-
-<code>Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulnerability via mc_chroma&lt;unsigned short&gt; in motion.cc. This vulnerability allows attackers to cause a Denial of Service (DoS) via a crafted video file.
-</code>
-
-- [alevario47/ChainFuzz-Artifact](https://github.com/alevario47/ChainFuzz-Artifact)
 
 ### CVE-2022-43271 (2022-12-22)
 
