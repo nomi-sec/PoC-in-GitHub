@@ -9286,6 +9286,7 @@
 - [MaximilianoMeyer/CVE-2026-33017](https://github.com/MaximilianoMeyer/CVE-2026-33017)
 - [Oieua/CVE-2026-33017](https://github.com/Oieua/CVE-2026-33017)
 - [Industri4l-H3ll-Xpl0it3rs/CVE-2026-33017-Langflow-RCE](https://github.com/Industri4l-H3ll-Xpl0it3rs/CVE-2026-33017-Langflow-RCE)
+- [K3ysTr0K3R/CVE-2026-33017](https://github.com/K3ysTr0K3R/CVE-2026-33017)
 
 ### CVE-2026-33032 (2026-03-30)
 
@@ -13072,6 +13073,7 @@
 - [rjt-gupta/page-cache-corruption-lpes](https://github.com/rjt-gupta/page-cache-corruption-lpes)
 - [cherrycherrymay/PoC-CVE-2026-46331](https://github.com/cherrycherrymay/PoC-CVE-2026-46331)
 - [nawalacheker1/CVE-2026-46331](https://github.com/nawalacheker1/CVE-2026-46331)
+- [zepilintraleet/pedit-cow](https://github.com/zepilintraleet/pedit-cow)
 
 ### CVE-2026-46333 (2026-05-15)
 
@@ -16887,6 +16889,13 @@
 
 - [cveForge/CVE-2026-65817](https://github.com/cveForge/CVE-2026-65817)
 
+### CVE-2026-65840 (2026-11-11)
+
+<code>Fider is a feedback portal for feature requests and suggestions. Prior to version 0.36.0, in multi-tenant mode (HOST_MODE=multi), an attacker can use an email verification key issued by Tenant A to authenticate as the same email address on Tenant B. This completely bypasses tenant isolation and allows unauthorized account takeover across tenants. Single-host deployments (HOST_MODE=single, the default) are NOT affected. This issue has been patched in version 0.36.0.
+</code>
+
+- [googlesky/CVE-2026-65840](https://github.com/googlesky/CVE-2026-65840)
+
 ### CVE-2026-65883 (2026-07-29)
 
 <code>Joomla Extension - aimy-extensions.com - RCE via PHP object injection in Aimy Captcha-Less Form Guard 18.0 - 20.0 - A forged clfgd field allows PHP objection injection and thereby remote code execution.
@@ -16928,6 +16937,13 @@
 - [HackSpeak/CVE-2026-66066](https://github.com/HackSpeak/CVE-2026-66066)
 - [shinthink/CVE-2026-66066](https://github.com/shinthink/CVE-2026-66066)
 - [ivanesk315/CVE-2026-66066](https://github.com/ivanesk315/CVE-2026-66066)
+
+### CVE-2026-66373 (2026-07-25)
+
+<code>Redis before 8.8.0, in the unusual case where an authenticated attacker can execute RESTORE, allows remote code execution via a RESTORE payload where the same NACK (pending entry) is referenced by more than one consumer, because deleting both consumers via XGROUP DELCONSUMER leads to a double free. NOTE: this issue exists because of an incomplete fix for CVE-2026-25243.
+</code>
+
+- [Ssss4562/redis-strike](https://github.com/Ssss4562/redis-strike)
 
 ### CVE-2026-66374 (2026-07-25)
 
@@ -21887,6 +21903,7 @@
 - [Rachamchen/CVE-2026-99491-iQOO12-10.5-port](https://github.com/Rachamchen/CVE-2026-99491-iQOO12-10.5-port)
 - [miaocuijiaoo/CVE-2026-99491-Root](https://github.com/miaocuijiaoo/CVE-2026-99491-Root)
 - [gsmchen/CVE-2026-99491-SAMSUNG-S25-POC](https://github.com/gsmchen/CVE-2026-99491-SAMSUNG-S25-POC)
+- [MaheshSharan/T3Ultra-CVE-2026-99491](https://github.com/MaheshSharan/T3Ultra-CVE-2026-99491)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -23357,6 +23374,13 @@
 
 - [cveForge/CVE-2026-107904](https://github.com/cveForge/CVE-2026-107904)
 
+### CVE-2026-107934 (2026-11-30)
+
+<code>A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project. The krbPrincipalMatch matching rule used to enforce Kerberos principal name uniqueness does not perform RFC 4517 insignificant-space normalization, allowing a user who controls a service principal (such as an enrolled host) to create a principal whose krbCanonicalName, krbPrincipalName, or ipaKrbPrincipalAlias differs from a protected name (e.g. admin@REALM) only by leading, trailing, or duplicated whitespace. Uniqueness enforcement treats this as a different name and permits the write, while the KDC, the native LDAP attribute comparison, and the SASL-to-DN identity map all treat the whitespace as insignificant and resolve the padded name to the real privileged principal. This allows an attacker to obtain a Kerberos ticket for the impersonated identity, leading to full administrative access over the realm.
+</code>
+
+- [piratemoo/CVE-2026-107934-nday-mooipa](https://github.com/piratemoo/CVE-2026-107934-nday-mooipa)
+
 ### CVE-2026-108097 (2026-10-30)
 
 <code>Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection') vulnerability in Drupal Drupal core allows Reflection Injection. This issue affects Drupal core versions: from 8.9.0 to 10.6.19, from 11.0.0 to 11.3.19, from 11.4.0 to 11.4.10, from 12.0.0-alpha1 to 12.0.0-beta2.
@@ -24049,7 +24073,6 @@
 - [RuxaXa/php2shell-sapi-differential](https://github.com/RuxaXa/php2shell-sapi-differential)
 - [SanketKokate712/php2shell-fix](https://github.com/SanketKokate712/php2shell-fix)
 - [abenezer101/php2shell](https://github.com/abenezer101/php2shell)
-- [devborlot/php2shell-fix](https://github.com/devborlot/php2shell-fix)
 - [KtebhTeam/php2shell](https://github.com/KtebhTeam/php2shell)
 - [ionsec/php2shell-detector](https://github.com/ionsec/php2shell-detector)
 - [segfaultx01/php2shell-pocJavali](https://github.com/segfaultx01/php2shell-pocJavali)
@@ -25828,6 +25851,13 @@
 </code>
 
 - [cveForge/CVE-2026-118049](https://github.com/cveForge/CVE-2026-118049)
+
+### CVE-2026-118148 (2026-11-10)
+
+<code>Incorrect authorization in Active Directory Domain Services allows an authorized attacker to elevate privileges over a network.
+</code>
+
+- [Dannners/CVE-2026-118148_POC](https://github.com/Dannners/CVE-2026-118148_POC)
 
 ### CVE-2026-118238 (2026-10-30)
 
@@ -28532,6 +28562,13 @@
 
 - [googlesky/CVE-2026-133341](https://github.com/googlesky/CVE-2026-133341)
 
+### CVE-2026-133347 (2026-12-01)
+
+<code>Joomla! Core - [20261201] - Core - PHP object injection through file cache guard handling in Joomla 1.5.0-5.4.11, 6.0.0-6.2.1 - The file cache storage removed every occurrence of its protection header from cached data instead of only the leading one, leading to PHP object injection vectors.
+</code>
+
+- [joshuavanderpoll/CVE-2026-133347](https://github.com/joshuavanderpoll/CVE-2026-133347)
+
 ### CVE-2026-133430 (2026-11-19)
 
 <code>A flaw was found in Keycloak. This vulnerability allows an authenticated remote attacker to cause a denial of service by terminating active sessions of arbitrary users. When processing Security Assertion Markup Language (SAML) documents that lack a root signature, Keycloak accepts the request as long as any assertion within the document is signed, without verifying its context or placement. An attacker holding a validly signed assertion can embed it into an unsigned logout request for another user, causing Keycloak to accept the forged request and terminate the victim's session.
@@ -29551,6 +29588,13 @@
 
 - [googlesky/CVE-2026-135392](https://github.com/googlesky/CVE-2026-135392)
 
+### CVE-2026-135414 (2026-11-24)
+
+<code>Server-side request forgery in Amazon OpenSearch Service service software before R20260720 might allow an authenticated user with permission to manage snapshots to make the service send requests to network destinations of their choosing via the snapshot repository endpoint setting. This issue is addressed in service software R20260720. Customers should update their domains to R20260720 or later.
+</code>
+
+- [HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF](https://github.com/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF)
+
 ### CVE-2026-135436 (2026-11-23)
 
 <code>KindleEar 3.0.0 through 3.5.3 contains a remote code execution vulnerability that allows authenticated non-admin users to run Python code by uploading malicious recipes. Attackers can submit crafted recipe source to the /recipe/upload action, which calibre compile_recipe executes via exec() without sandboxing, gaining root code execution in the Docker container and access to password hashes.
@@ -30238,6 +30282,7 @@
 </code>
 
 - [Christbowel/CVE-2026-137330-POC](https://github.com/Christbowel/CVE-2026-137330-POC)
+- [zepilintraleet/CVE-2026-137330](https://github.com/zepilintraleet/CVE-2026-137330)
 
 ### CVE-2026-137389 (2026-11-26)
 
@@ -30929,6 +30974,7 @@
 - [MuhammadWaseem29/CVE-2025-1661](https://github.com/MuhammadWaseem29/CVE-2025-1661)
 - [shahwarshah/CVE-2025-1661](https://github.com/shahwarshah/CVE-2025-1661)
 - [alinaclark672377250/CVE-2025-1661](https://github.com/alinaclark672377250/CVE-2025-1661)
+- [Jonathan1010/CVE-2025-1661](https://github.com/Jonathan1010/CVE-2025-1661)
 
 ### CVE-2025-1716 (2025-02-26)
 
@@ -31020,6 +31066,13 @@
 - [Nxploited/CVE-2025-2005](https://github.com/Nxploited/CVE-2025-2005)
 - [h4ckxel/CVE-2025-2005](https://github.com/h4ckxel/CVE-2025-2005)
 - [mrmtwoj/CVE-2025-2005](https://github.com/mrmtwoj/CVE-2025-2005)
+
+### CVE-2025-2010 (2025-04-19)
+
+<code>The JobWP – Job Board, Job Listing, Career Page and Recruitment Plugin plugin for WordPress is vulnerable to SQL Injection via the 'jobwp_upload_resume' parameter in all versions up to, and including, 2.3.9 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.  This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.
+</code>
+
+- [Jonathan1010/CVE-2025-2010](https://github.com/Jonathan1010/CVE-2025-2010)
 
 ### CVE-2025-2011 (2025-05-06)
 
@@ -34295,6 +34348,13 @@
 
 - [gduma-phData/patch-CVE-2025-20115](https://github.com/gduma-phData/patch-CVE-2025-20115)
 
+### CVE-2025-20188 (2025-05-07)
+
+<code>A vulnerability in the Out-of-Band Access Point (AP) Image Download, the Clean Air Spectral Recording, and the client debug bundles features of Cisco IOS XE Software for Wireless LAN Controllers (WLCs) could allow an unauthenticated, remote attacker to upload arbitrary files to an affected system.\r\n\r This vulnerability is due to the presence of a hard-coded JSON Web Token (JWT) on an affected system.  An attacker could exploit this vulnerability by sending crafted HTTPS requests to the AP file upload interface. A successful exploit could allow the attacker to upload files, perform path traversal, and execute arbitrary commands with root privileges.
+</code>
+
+- [Jonathan1010/CVE-2025-20188](https://github.com/Jonathan1010/CVE-2025-20188)
+
 ### CVE-2025-20260 (2025-06-18)
 
 <code>A vulnerability in the PDF scanning processes of ClamAV could allow an unauthenticated, remote attacker to cause a buffer overflow condition, cause a denial of service (DoS) condition, or execute arbitrary code on an affected device.\r\n\r\nThis vulnerability exists because memory buffers are allocated incorrectly when PDF files are processed. An attacker could exploit this vulnerability by submitting a crafted PDF file to be scanned by ClamAV on an affected device. A successful exploit could allow the attacker to trigger a buffer overflow, likely resulting in the termination of the ClamAV scanning process and a DoS condition on the affected software. Although unproven, there is also a possibility that an attacker could leverage the buffer overflow to execute arbitrary code with the privileges of the ClamAV process.
@@ -34320,6 +34380,7 @@
 - [abrewer251/CVE-2025-20281-2-Cisco-ISE-RCE](https://github.com/abrewer251/CVE-2025-20281-2-Cisco-ISE-RCE)
 - [grupooruss/CVE-2025-20281-Cisco](https://github.com/grupooruss/CVE-2025-20281-Cisco)
 - [ill-deed/Cisco-CVE-2025-20281-illdeed](https://github.com/ill-deed/Cisco-CVE-2025-20281-illdeed)
+- [Jonathan1010/CVE-2025-20281](https://github.com/Jonathan1010/CVE-2025-20281)
 
 ### CVE-2025-20282 (2025-06-25)
 
@@ -34327,6 +34388,7 @@
 </code>
 
 - [skadevare/CiscoISE-CVE-2025-20282-POC](https://github.com/skadevare/CiscoISE-CVE-2025-20282-POC)
+- [Jonathan1010/CVE-2025-20282](https://github.com/Jonathan1010/CVE-2025-20282)
 
 ### CVE-2025-20333 (2025-09-25)
 
@@ -34598,6 +34660,7 @@
 - [TRone-ux/CVE-2025-22457](https://github.com/TRone-ux/CVE-2025-22457)
 - [benmevic/cve-2025-22457](https://github.com/benmevic/cve-2025-22457)
 - [donofly/CVE-2025-22457-vulnserver-lab](https://github.com/donofly/CVE-2025-22457-vulnserver-lab)
+- [Jonathan1010/CVE-2025-22457](https://github.com/Jonathan1010/CVE-2025-22457)
 
 ### CVE-2025-22510 (2025-01-09)
 
@@ -34641,6 +34704,7 @@
 
 - [RandomRobbieBF/CVE-2025-22777](https://github.com/RandomRobbieBF/CVE-2025-22777)
 - [gduma-phData/patch-CVE-2025-22777](https://github.com/gduma-phData/patch-CVE-2025-22777)
+- [Jonathan1010/CVE-2025-22777](https://github.com/Jonathan1010/CVE-2025-22777)
 
 ### CVE-2025-22783 (2025-03-27)
 
@@ -34756,6 +34820,7 @@
 </code>
 
 - [IIxoskeletonII/DataPrivacy-CVE-2025-23211](https://github.com/IIxoskeletonII/DataPrivacy-CVE-2025-23211)
+- [Jonathan1010/CVE-2025-23211](https://github.com/Jonathan1010/CVE-2025-23211)
 
 ### CVE-2025-23247 (2025-05-27)
 
@@ -34862,6 +34927,7 @@
 - [rxerium/CVE-2025-24016](https://github.com/rxerium/CVE-2025-24016)
 - [guinea-offensive-security/Wazuh-RCE](https://github.com/guinea-offensive-security/Wazuh-RCE)
 - [alinaclark672377250/CVE-2025-24016](https://github.com/alinaclark672377250/CVE-2025-24016)
+- [Jonathan1010/CVE-2025-24016](https://github.com/Jonathan1010/CVE-2025-24016)
 
 ### CVE-2025-24035 (2025-03-11)
 
@@ -38956,6 +39022,7 @@
 - [Cilectiy/CVE-2025-49844](https://github.com/Cilectiy/CVE-2025-49844)
 - [open-flaw/CVE-2025-49844](https://github.com/open-flaw/CVE-2025-49844)
 - [cc3305/CVE-2025-49844](https://github.com/cc3305/CVE-2025-49844)
+- [Ssss4562/redis-strike](https://github.com/Ssss4562/redis-strike)
 
 ### CVE-2025-49901 (2025-10-22)
 
@@ -41128,7 +41195,7 @@
 <code>Paracrawl KeOPs v2 is vulnerable to Cross Site Scripting (XSS) in error.php.
 </code>
 
-- [Shaunak-Chatterjee/CVE-2025-56762](https://github.com/Shaunak-Chatterjee/CVE-2025-56762)
+- [sha25x/CVE-2025-56762](https://github.com/sha25x/CVE-2025-56762)
 
 ### CVE-2025-56764 (2025-09-29)
 
@@ -60766,6 +60833,7 @@
 - [264312431/picohaxx](https://github.com/264312431/picohaxx)
 - [miyoubi/Fracture](https://github.com/miyoubi/Fracture)
 - [TaTrap/Pixel4XL_GPU_TempRoot](https://github.com/TaTrap/Pixel4XL_GPU_TempRoot)
+- [fenny-org/cve-2023-33107-pixel5-redfin](https://github.com/fenny-org/cve-2023-33107-pixel5-redfin)
 
 ### CVE-2023-33177 (2023-05-30)
 
@@ -65659,6 +65727,7 @@
 - [netw0rk7/CVE-2022-0543-Home-Lab](https://github.com/netw0rk7/CVE-2022-0543-Home-Lab)
 - [K3ysTr0K3R/CVE-2022-0543](https://github.com/K3ysTr0K3R/CVE-2022-0543)
 - [CyberCTF/vulhub-redis-cve-2022-0543](https://github.com/CyberCTF/vulhub-redis-cve-2022-0543)
+- [Ssss4562/redis-strike](https://github.com/Ssss4562/redis-strike)
 
 ### CVE-2022-0591 (2022-03-21)
 
@@ -102459,6 +102528,7 @@
 
 - [1872892142/jboss-autopwn-1](https://github.com/1872892142/jboss-autopwn-1)
 - [gitcollect/jboss-autopwn](https://github.com/gitcollect/jboss-autopwn)
+- [Jonathan1010/CVE-2010-0738](https://github.com/Jonathan1010/CVE-2010-0738)
 
 ### CVE-2010-0832 (2010-07-12)
 
@@ -102655,6 +102725,13 @@
 </code>
 
 - [K3ysTr0K3R/CVE-2010-4231-EXPLOIT](https://github.com/K3ysTr0K3R/CVE-2010-4231-EXPLOIT)
+
+### CVE-2010-4239 (2019-10-28)
+
+<code>Tiki Wiki CMS Groupware 5.2 has Local File Inclusion
+</code>
+
+- [Jonathan1010/CVE-2010-4239](https://github.com/Jonathan1010/CVE-2010-4239)
 
 ### CVE-2010-4476 (2011-02-17)
 
@@ -103043,6 +103120,13 @@
 - [KernelErr/VLC-CVE-2008-4654-Exploit](https://github.com/KernelErr/VLC-CVE-2008-4654-Exploit)
 - [rnnsz/CVE-2008-4654](https://github.com/rnnsz/CVE-2008-4654)
 - [Hexastrike/CVE-2008-4654](https://github.com/Hexastrike/CVE-2008-4654)
+
+### CVE-2008-4668 (2008-10-22)
+
+<code>Directory traversal vulnerability in the Image Browser (com_imagebrowser) 0.1.5 component for Joomla! allows remote attackers to include and execute arbitrary local files via a .. (dot dot) in the folder parameter to index.php.
+</code>
+
+- [Jonathan1010/CVE-2008-4668](https://github.com/Jonathan1010/CVE-2008-4668)
 
 ### CVE-2008-4687 (2008-10-22)
 
