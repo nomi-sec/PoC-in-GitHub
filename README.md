@@ -3819,6 +3819,13 @@
 
 - [cveForge/CVE-2026-14492](https://github.com/cveForge/CVE-2026-14492)
 
+### CVE-2026-14534 (2026-07-04)
+
+<code>Trail of Bits fickling versions up to and including 0.1.10 do not include the Python standard library modules _posixsubprocess, site, and atexit in the UNSAFE_IMPORTS denylist (fickle.py). Because these modules are absent from the denylist, fickling's check_safety() function returns LIKELY_SAFE with zero findings for pickle payloads that invoke dangerous functions including _posixsubprocess.fork_exec (C-level process spawner capable of executing arbitrary binaries), site.execsitecustomize (executes arbitrary site customization code), and atexit._run_exitfuncs (triggers all registered exit handler callbacks). The fickling.load() API chains check_safety() into pickle.loads() as an explicit security gate; a LIKELY_SAFE verdict causes the payload to be deserialized and executed. This shares the same root cause as CVE-2026-22607 (cProfile), CVE-2025-67748 (pty), and CVE-2025-67747 (marshal/types). OvertlyBadEvals does not flag these modules because they are standard library imports. UnsafeImports does not flag them because they are not in the denylist. The UnusedVariables heuristic is defeated by the SETITEMS opcode pattern.
+</code>
+
+- [googlesky/CVE-2026-14534](https://github.com/googlesky/CVE-2026-14534)
+
 ### CVE-2026-14535 (2026-07-04)
 
 <code>In Trail of Bits fickling versions up to and including 0.1.11, the UnsafeImportsML analysis pass unconditionally calls AnalysisContext.shorten_code(node) on every import node it inspects, regardless of whether the import is flagged as unsafe. This call registers the shortened code representation in the shared AnalysisContext.reported_shortened_code set. When the MLAllowlist analysis pass subsequently runs, it calls the same shorten_code() method, receives already_reported=True for every import, and executes a continue statement that skips its allowlist check entirely. This renders MLAllowlist dead code for all imports — it never evaluates whether an import is in the ML allowlist or not. The MLAllowlist pass was designed to catch imports of modules outside the known-safe ML ecosystem (torch, numpy, transformers, etc.) that slip past the UnsafeImports denylist. With MLAllowlist inoperative, any standard library module not in the UNSAFE_IMPORTS denylist can be invoked via pickle deserialization while fickling's check_safety() returns LIKELY_SAFE. The fickling.load() API chains check_safety() into pickle.loads() as an explicit security gate, meaning a LIKELY_SAFE verdict causes the payload to be deserialized and executed. The root cause is shared mutable state between independently-correct analysis passes — UnsafeImportsML works as designed in isolation, MLAllowlist works as designed in isolation, but the shared reported_shortened_code set causes UnsafeImportsML to poison MLAllowlist's deduplication logic.
@@ -4949,6 +4956,7 @@
 
 - [0xjohnnydev/CVE-2026-20637-AppleSEPKeyStore-UAF](https://github.com/0xjohnnydev/CVE-2026-20637-AppleSEPKeyStore-UAF)
 - [enfilade-labs/CVE-2026-20637-AppleSEPKeyStore-UAF](https://github.com/enfilade-labs/CVE-2026-20637-AppleSEPKeyStore-UAF)
+- [carlosmenezes0209-rgb/CVE-2026-20637](https://github.com/carlosmenezes0209-rgb/CVE-2026-20637)
 
 ### CVE-2026-20643 (2026-03-17)
 
@@ -11669,6 +11677,13 @@
 
 - [br0xpl/sparx_hack](https://github.com/br0xpl/sparx_hack)
 
+### CVE-2026-42140 (2026-05-04)
+
+<code>PlantUML Macro is a macro for rendering UML diagrams from simple textual schemes. Prior to version 2.4.1, the PlantUML Macro is vulnerable to Server-Side Request Forgery (SSRF). The macro allows users to specify an alternative PlantUML server via the server parameter. However, the application does not validate the supplied URL. An attacker can supply an internal IP address or a malicious external URL. The XWiki server will attempt to connect to this URL to &quot;render&quot; the diagram. This issue has been patched in version 2.4.1.
+</code>
+
+- [lukasz-rybak/xwiki-cve](https://github.com/lukasz-rybak/xwiki-cve)
+
 ### CVE-2026-42141 (2026-05-12)
 
 <code>Xibo is an open source digital signage platform with a web content management system and Windows display player software. Prior to 4.4.1, an authenticated Server-Side Request Forgery (SSRF) vulnerability in the Xibo CMS allows users with Library upload permissions to make arbitrary HTTP requests from the CMS server to internal or external network resources. This can be exploited to scan internal infrastructure, access local cloud metadata endpoints (e.g., AWS IMDS), interact with internal services that lack authentication, or exfiltrate data. This vulnerability is fixed in 4.4.1.
@@ -12228,6 +12243,7 @@
 - [CKwasd/zenfone9-ghostlock](https://github.com/CKwasd/zenfone9-ghostlock)
 - [mo2g/redmi-note-12t-pro-kernel](https://github.com/mo2g/redmi-note-12t-pro-kernel)
 - [shubhampathak65/CVE-2026-43499](https://github.com/shubhampathak65/CVE-2026-43499)
+- [MaheshSharan/CVE-2026-43499-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-43499-T3_Ultra)
 - [YUE546/IQOO-neo7-ghostlock-43499](https://github.com/YUE546/IQOO-neo7-ghostlock-43499)
 - [THORBHAIxTRUSTED/RootMyVivo-Exploit](https://github.com/THORBHAIxTRUSTED/RootMyVivo-Exploit)
 - [yexiaoqq/rmg-s9110-research](https://github.com/yexiaoqq/rmg-s9110-research)
@@ -19760,6 +19776,13 @@
 
 - [oscerd/CVE-2026-85257](https://github.com/oscerd/CVE-2026-85257)
 
+### CVE-2026-85259 (2026-12-01)
+
+<code>A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior to 2026-05-12 on GitHub Actions allows an unauthenticated remote attacker to execute arbitrary commands or read sensitive files using crafted GitHub issue inputs.
+</code>
+
+- [xiangmaster/cve-2026-85259-repro](https://github.com/xiangmaster/cve-2026-85259-repro)
+
 ### CVE-2026-85260 (2026-10-19)
 
 <code>Insertion of Sensitive Information into Log File vulnerability in Apache Camel MLLP component.\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.5, from 4.19.0 before 4.22.1.\n\nThe camel-mllp component carries a logPhi option that governs whether HL7 payload content may be written to the log. It defaulted to true, so a deployment that did nothing logged protected health information out of the box. Two further paths wrote payload content to the log regardless of the setting, so even an operator who had turned logPhi off was still exposed on those paths. MLLP is used to carry HL7 clinical messages, so the content concerned is patient data, and it reached ordinary application logs where it is subject to whatever retention, aggregation and access the deployment applies to logs generally rather than to clinical records.\n\nUpgrade to Apache Camel 4.23.0, which fixes the issue. Users on the 4.18.x LTS releases stream should upgrade to 4.18.5. Users on the 4.22.x LTS releases stream should upgrade to 4.22.1. logPhi now defaults to false and is honoured on the paths that previously ignored it. This is a changed default: a deployment that relied on payload logging must now set logPhi=true explicitly. Because the upgrade guide for a change like this lives on the main branch only, operators upgrading within the 4.18.x or 4.22.x lines should treat this advisory as the notice of that change. For deployments that cannot upgrade immediately, set logPhi=false and be aware that two paths will continue to log payload content until the fix is applied; restrict access to the logs accordingly.
@@ -21542,6 +21565,7 @@
 - [Pauloxc6/usb2shell-check](https://github.com/Pauloxc6/usb2shell-check)
 - [tc4dy/CVE-2026-98232-PoC-Exploit](https://github.com/tc4dy/CVE-2026-98232-PoC-Exploit)
 - [3tternp/usb2shell-cve-2026-98232-check](https://github.com/3tternp/usb2shell-cve-2026-98232-check)
+- [SanWRoot/USB2Shell-POC](https://github.com/SanWRoot/USB2Shell-POC)
 
 ### CVE-2026-98256 (2026-10-06)
 
@@ -24263,6 +24287,7 @@
 - [carlbeckel/php2shell-check](https://github.com/carlbeckel/php2shell-check)
 - [odin1024/jianwei-pinpoint](https://github.com/odin1024/jianwei-pinpoint)
 - [zufaralam02/php2shell-cve-lab](https://github.com/zufaralam02/php2shell-cve-lab)
+- [php2shell-cve/php2shell-cve-2026-109618-cve-2026-109619](https://github.com/php2shell-cve/php2shell-cve-2026-109618-cve-2026-109619)
 
 ### CVE-2026-109619 (2026-10-21)
 
@@ -24302,6 +24327,13 @@
 - [Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI](https://github.com/Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI)
 - [luckythandel/archivist-vm](https://github.com/luckythandel/archivist-vm)
 - [NewbieMt/php2shell-header-amplification-poc](https://github.com/NewbieMt/php2shell-header-amplification-poc)
+
+### CVE-2026-109652 (2026-10-12)
+
+<code>Frappe ERPNext before 15.119.1 and 16.x before 16.32.0 contains a server-side template injection vulnerability because user-controlled message fields are not validated before template rendering, allowing expressions to run in an unrestricted context. Authenticated attackers holding a common operational role can inject template expressions to read and write arbitrary database data, delete documents, send outbound requests from the server, and send mail from the site.
+</code>
+
+- [lukasz-rybak/erpnext-cve](https://github.com/lukasz-rybak/erpnext-cve)
 
 ### CVE-2026-109715 (2026-10-13)
 
@@ -25652,6 +25684,13 @@
 
 - [federiconbaez/cortex9-seroval-node-id-type-confusion-model](https://github.com/federiconbaez/cortex9-seroval-node-id-type-confusion-model)
 
+### CVE-2026-116591 (2026-10-26)
+
+<code>compress provides various compression algorithms. Prior to 1.20.2, the zstd DecodeAll and streaming decoder paths can panic when a crafted two-block frame reaches huff0.ReadTable with an FSE normalized count of 32768 that readNCount stores in int16 as -32768. The wrapped count allows buildDtable to retain stale fse.Scratch decode-table state from the prior block, and nextFast then derives an out-of-range state and indexes beyond the table instead of returning a decode error. Both blocks are required to preserve and then reuse the stale state, allowing untrusted zstd input to crash an application. This issue is fixed in version 1.20.2.
+</code>
+
+- [0417jinze-glitch/xianzhi_CVE-2026-116591](https://github.com/0417jinze-glitch/xianzhi_CVE-2026-116591)
+
 ### CVE-2026-116606 (2026-11-02)
 
 <code>An authentication bypass in Barracuda Email Security Gateway versions earlier than 9.4.0.030 allows an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration.
@@ -26937,6 +26976,9 @@
 - [linoMlv/CVE-2026-124827-PoC-and-Lab](https://github.com/linoMlv/CVE-2026-124827-PoC-and-Lab)
 - [achrafzaryouh/CVE-2026-124827](https://github.com/achrafzaryouh/CVE-2026-124827)
 - [kaizensecurity/CVE-2026-124827](https://github.com/kaizensecurity/CVE-2026-124827)
+- [Christbowel/CVE-2026-124827-POC](https://github.com/Christbowel/CVE-2026-124827-POC)
+- [Luscious8/Django4shell](https://github.com/Luscious8/Django4shell)
+- [flexEST/django4shell-checker](https://github.com/flexEST/django4shell-checker)
 
 ### CVE-2026-124851 (2026-11-23)
 
@@ -27046,6 +27088,7 @@
 <code>Movable Type contains an OS command injection vulnerability. Arbitrary OS commands may be executed by sending a specially crafted request to mt-wizard.cgi.
 </code>
 
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [foxcornlab/movabletype-scanner](https://github.com/foxcornlab/movabletype-scanner)
 
 ### CVE-2026-125683 (2026-11-23)
@@ -27078,6 +27121,7 @@
 - [dinosn/cve-2026-125812-poc](https://github.com/dinosn/cve-2026-125812-poc)
 - [foxcornlab/wp-rocket-scanner](https://github.com/foxcornlab/wp-rocket-scanner)
 - [kurumisanz/CVE-2026-125812](https://github.com/kurumisanz/CVE-2026-125812)
+- [3tternp/wp-rocket-cve-2026-125812-check](https://github.com/3tternp/wp-rocket-cve-2026-125812-check)
 
 ### CVE-2026-125855 (2026-11-13)
 
@@ -27431,6 +27475,13 @@
 </code>
 
 - [fumioryoto/CVE-2026-127016](https://github.com/fumioryoto/CVE-2026-127016)
+
+### CVE-2026-127148 (2026-11-30)
+
+<code>The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product.
+</code>
+
+- [dinosn/cve-2026-127148-poc](https://github.com/dinosn/cve-2026-127148-poc)
 
 ### CVE-2026-127222 (2026-11-18)
 
@@ -29486,6 +29537,13 @@
 
 - [googlesky/CVE-2026-135389](https://github.com/googlesky/CVE-2026-135389)
 
+### CVE-2026-135390 (2026-11-24)
+
+<code>Pion DTLS is a Go implementation of Datagram Transport Layer Security. From 2.1.0 until 3.1.14, a listener performing DTLS 1.2 resumption accepted a session created by an outbound client connection without checking which role created it. A malicious server previously contacted by the application can retain the outbound session secret, select the client-side cached session through its session key, and present it to the application's reachable listener when both connections share a SessionStore. The attacker must first complete an outbound connection. WebRTC users are not affected. The listener can accept application data without running its normal PSK callback or client-certificate authentication checks, allowing a peer trusted only for an outbound connection to gain unauthorized listener access. The issue is fixed in version 3.1.14.
+</code>
+
+- [googlesky/CVE-2026-135390](https://github.com/googlesky/CVE-2026-135390)
+
 ### CVE-2026-135392 (2026-11-24)
 
 <code>Pion DTLS is a Go implementation of Datagram Transport Layer Security. From 2.1.4 until 3.1.13, the handshake cache copied and retained submitted messages without deduplicating entries, limiting the entry count, limiting total payload bytes, or stopping new insertions after handshake completion. A remote peer able to deliver suitable DTLS traffic can grow the cache through incoming handshake messages and repeated caching of outgoing retransmissions for the lifetime of the connection. The fragment reassembly buffer's separate size limit does not prevent this issue because completed messages are retained in the append-only handshake cache. Unbounded cache growth can exhaust application memory and cause a denial of service. The issue is fixed in version 3.1.13.
@@ -30174,6 +30232,13 @@
 
 - [googlesky/CVE-2026-137327](https://github.com/googlesky/CVE-2026-137327)
 
+### CVE-2026-137330 (2026-12-02)
+
+<code>vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.
+</code>
+
+- [Christbowel/CVE-2026-137330-POC](https://github.com/Christbowel/CVE-2026-137330-POC)
+
 ### CVE-2026-137389 (2026-11-26)
 
 <code>MailGates/MailAudit developed by Openfind has a Command Injection vulnerability.Authenticated remote attackers can inject commands and execute them on the server.
@@ -30478,7 +30543,11 @@
 
 - [googlesky/CVE-2026-142612](https://github.com/googlesky/CVE-2026-142612)
 
-### CVE-2026-142711
+### CVE-2026-142711 (2026-12-03)
+
+<code>A vulnerability was determined in YouPin898 UURent 3.2.39.232. This impacts an unknown function in the library usafe.sys of the component Minifilter Driver. This manipulation causes improper authentication. The attack is restricted to local execution. The exploit has been publicly disclosed and may be utilized.
+</code>
+
 - [Element2023H/USafe-CVE-2026-142711](https://github.com/Element2023H/USafe-CVE-2026-142711)
 
 ### CVE-2026-350234
@@ -30941,6 +31010,7 @@
 - [zsxen/CVE-2025-1974](https://github.com/zsxen/CVE-2025-1974)
 - [zsxen/cve-2025-1974-lab](https://github.com/zsxen/cve-2025-1974-lab)
 - [Ghost-Bx1/cve-2025-1974-ingress-nginx-rce](https://github.com/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce)
+- [Jonathan1010/CVE-2025-1974](https://github.com/Jonathan1010/CVE-2025-1974)
 
 ### CVE-2025-2005 (2025-04-02)
 
@@ -31010,6 +31080,7 @@
 - [r0otk3r/CVE-2025-2294](https://github.com/r0otk3r/CVE-2025-2294)
 - [iteride/CVE-2025-2294](https://github.com/iteride/CVE-2025-2294)
 - [fumioryoto/CVE-2025-2294-Kubio-2.5.1-LFi-Checker](https://github.com/fumioryoto/CVE-2025-2294-Kubio-2.5.1-LFi-Checker)
+- [Jonathan1010/CVE-2025-2294](https://github.com/Jonathan1010/CVE-2025-2294)
 
 ### CVE-2025-2301 (2025-07-21)
 
@@ -33802,12 +33873,26 @@
 
 - [d0n601/CVE-2025-13597](https://github.com/d0n601/CVE-2025-13597)
 
+### CVE-2025-13605 (2026-05-04)
+
+<code>3onedata modbus gateway device model GW1101-1D(RS-485)-TB-P (hardware version V2.2.0) allows authenticated users to execute arbitrary shell commands in the context of the root user by providing payload in the &quot;IP address&quot; field of the diagnosis test tools.\nThis issue has been resolved in firmware version 3.0.59B2024080600R4353
+</code>
+
+- [lukasz-rybak/3onedata-cve](https://github.com/lukasz-rybak/3onedata-cve)
+
 ### CVE-2025-13673 (2026-02-28)
 
 <code>The Tutor LMS – eLearning and online course solution plugin for WordPress is vulnerable to SQL Injection via the 'coupon_code' parameter in all versions up to, and including, 3.9.6 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.  This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. NOTE: This vulnerability was partially mitigated in versions 3.9.4 and 3.9.6.
 </code>
 
 - [dinosn/CVE-2025-13673](https://github.com/dinosn/CVE-2025-13673)
+
+### CVE-2025-13773 (2025-12-24)
+
+<code>The Print Invoice &amp; Delivery Notes for WooCommerce plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 5.8.0 via the 'WooCommerce_Delivery_Notes::update' function. This is due to missing capability check in the 'WooCommerce_Delivery_Notes::update' function, PHP enabled in Dompdf, and missing escape in the 'template.php' file. This makes it possible for unauthenticated attackers to execute code on the server.
+</code>
+
+- [Jonathan1010/CVE-2025-13773](https://github.com/Jonathan1010/CVE-2025-13773)
 
 ### CVE-2025-13780 (2025-12-11)
 
@@ -34082,13 +34167,6 @@
 
 - [KTN1990/CVE-2025-14998](https://github.com/KTN1990/CVE-2025-14998)
 
-### CVE-2025-15001 (2026-01-06)
-
-<code>The FS Registration Password plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 1.0.1. This is due to the plugin not properly validating a user's identity prior to updating their password. This makes it possible for unauthenticated attackers to change arbitrary user's passwords, including administrators, and leverage that to gain access to their account.
-</code>
-
-- [r00thex/CVE-2025-15001-Exploit](https://github.com/r00thex/CVE-2025-15001-Exploit)
-
 ### CVE-2025-15030 (2026-02-02)
 
 <code>The User Profile Builder  WordPress plugin before 3.15.2 does not have a proper password reset process, allowing a few unauthenticated requests to reset the password of any user by knowing their username, such as administrator ones, and therefore gain access to their account
@@ -34149,6 +34227,13 @@
 </code>
 
 - [Asim-QAZi/RCE-Simplephpblog-biggiedroid](https://github.com/Asim-QAZi/RCE-Simplephpblog-biggiedroid)
+
+### CVE-2025-15503 (2026-01-10)
+
+<code>A security flaw has been discovered in Sangfor Operation and Maintenance Management System up to 3.0.8. The impacted element is an unknown function of the file /fort/trust/version/common/common.jsp. Performing a manipulation of the argument File results in unrestricted upload. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
+- [Jonathan1010/CVE-2025-15503](https://github.com/Jonathan1010/CVE-2025-15503)
 
 ### CVE-2025-15521 (2026-01-21)
 
@@ -34445,6 +34530,13 @@
 
 - [ZzN1NJ4/CVE-2025-22131-PoC](https://github.com/ZzN1NJ4/CVE-2025-22131-PoC)
 - [s0ck37/CVE-2025-22131-POC](https://github.com/s0ck37/CVE-2025-22131-POC)
+
+### CVE-2025-22214 (2025-01-02)
+
+<code>Landray EIS 2001 through 2006 allows Message/fi_message_receiver.aspx?replyid= SQL injection.
+</code>
+
+- [Jonathan1010/CVE-2025-22214](https://github.com/Jonathan1010/CVE-2025-22214)
 
 ### CVE-2025-22223 (2025-03-24)
 
@@ -37357,6 +37449,13 @@
 </code>
 
 - [toshithh/CVE-2025-38561](https://github.com/toshithh/CVE-2025-38561)
+
+### CVE-2025-38616 (2025-08-22)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\ntls: handle data disappearing from under the TLS ULP\n\nTLS expects that it owns the receive queue of the TCP socket.\nThis cannot be guaranteed in case the reader of the TCP socket\nentered before the TLS ULP was installed, or uses some non-standard\nread API (eg. zerocopy ones). Replace the WARN_ON() and a buggy\nearly exit (which leaves anchor pointing to a freed skb) with real\nerror handling. Wipe the parsing state and tell the reader to retry.\n\nWe already reload the anchor every time we (re)acquire the socket lock,\nso the only condition we need to avoid is an out of bounds read\n(not having enough bytes in the socket for previously parsed record len).\n\nIf some data was read from under TLS but there's enough in the queue\nwe'll reload and decrypt what is most likely not a valid TLS record.\nLeading to some undefined behavior from TLS perspective (corrupting\na stream? missing an alert? missing an attack?) but no kernel crash\nshould take place.
+</code>
+
+- [nanabingies/cve-2025-38616](https://github.com/nanabingies/cve-2025-38616)
 
 ### CVE-2025-38618 (2025-08-22)
 
@@ -66072,6 +66171,7 @@
 - [anupamojha-eng/sentinel-transitive-cve-demo](https://github.com/anupamojha-eng/sentinel-transitive-cve-demo)
 - [seal-sec-demo-2/yaml-payload-2](https://github.com/seal-sec-demo-2/yaml-payload-2)
 - [aykhan019/cve-2022-1471-jira-lab](https://github.com/aykhan019/cve-2022-1471-jira-lab)
+- [odysseas404/ITC4247-Final-Project-Security-analysis-of-the-Pippo-Java-web-framework](https://github.com/odysseas404/ITC4247-Final-Project-Security-analysis-of-the-Pippo-Java-web-framework)
 
 ### CVE-2022-1565 (2022-07-18)
 
@@ -90175,6 +90275,7 @@
 - [Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE](https://github.com/Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE)
 - [VortexCry-Organization/VortexCry-Ransomware-Release](https://github.com/VortexCry-Organization/VortexCry-Ransomware-Release)
 - [CrowTheArchfiend/RTCore64-probe](https://github.com/CrowTheArchfiend/RTCore64-probe)
+- [00xAuto/RTCore64.sys-CVE-2019-16098-Writeup](https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup)
 
 ### CVE-2019-16113 (2019-09-08)
 
