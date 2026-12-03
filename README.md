@@ -1252,7 +1252,7 @@
 - [netw0rk7/CVE-2026-3888-PoC](https://github.com/netw0rk7/CVE-2026-3888-PoC)
 - [TheCyberGeek/CVE-2026-3888-snap-confine-systemd-tmpfiles-LPE](https://github.com/TheCyberGeek/CVE-2026-3888-snap-confine-systemd-tmpfiles-LPE)
 - [noambouillet/CVE-2026-3888](https://github.com/noambouillet/CVE-2026-3888)
-- [hewhomusntbenamed/CVE-2026-3888-fixed](https://github.com/hewhomusntbenamed/CVE-2026-3888-fixed)
+- [bangaalderson/CVE-2026-3888-fixed](https://github.com/bangaalderson/CVE-2026-3888-fixed)
 - [AlanNewberry/CVE-2026-3888-snap-confine-privilege-escalation](https://github.com/AlanNewberry/CVE-2026-3888-snap-confine-privilege-escalation)
 - [alinpfan/CVE-2026-3888-PoC](https://github.com/alinpfan/CVE-2026-3888-PoC)
 
@@ -2932,6 +2932,13 @@
 
 - [dinosn/CVE-2026-10053-lab](https://github.com/dinosn/CVE-2026-10053-lab)
 
+### CVE-2026-10054 (2026-07-03)
+
+<code>In affected versions of Eclipse Theia (1.8.1 and later), the browser backend exposes privileged terminal RPC over WebSocket (/services/shell-terminal, /services/terminals/:id) without service-level authentication.\n\n\n\n\nWebSocket origin validation in @theia/core is fail-open: connections are accepted when the Origin header is missing or when no THEIA_HOSTS allowlist is configured (the default). The Socket.IO integration additionally replaces the real Origin header with a client-supplied fix-origin header that an attacker can control or omit.\n\n\n\n\nAs a result, a foreign-origin web page visited by a user with a running Theia instance can open the /services WebSocket namespace, invoke terminal creation, attach to the resulting terminal data channel, execute arbitrary OS commands, and read their output. This affects both local developer setups (drive-by attack) and hosted or tunneled deployments without strong external authentication.\n\n\n\n\nA fix is in development that enforces same-origin validation by default, removes trust in the fix-origin header, gates HTTP and WebSocket access on a SameSite=Strict; HttpOnly connection-token cookie, and sanitizes shell terminal creation options.
+</code>
+
+- [googlesky/CVE-2026-10054](https://github.com/googlesky/CVE-2026-10054)
+
 ### CVE-2026-10104 (2026-07-02)
 
 <code>The Product Video Gallery for Woocommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via custom_thumbnail Parameter in all versions up to, and including, 1.5.1.8 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with shop manager-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.
@@ -3804,6 +3811,13 @@
 </code>
 
 - [cveForge/CVE-2026-14492](https://github.com/cveForge/CVE-2026-14492)
+
+### CVE-2026-14535 (2026-07-04)
+
+<code>In Trail of Bits fickling versions up to and including 0.1.11, the UnsafeImportsML analysis pass unconditionally calls AnalysisContext.shorten_code(node) on every import node it inspects, regardless of whether the import is flagged as unsafe. This call registers the shortened code representation in the shared AnalysisContext.reported_shortened_code set. When the MLAllowlist analysis pass subsequently runs, it calls the same shorten_code() method, receives already_reported=True for every import, and executes a continue statement that skips its allowlist check entirely. This renders MLAllowlist dead code for all imports — it never evaluates whether an import is in the ML allowlist or not. The MLAllowlist pass was designed to catch imports of modules outside the known-safe ML ecosystem (torch, numpy, transformers, etc.) that slip past the UnsafeImports denylist. With MLAllowlist inoperative, any standard library module not in the UNSAFE_IMPORTS denylist can be invoked via pickle deserialization while fickling's check_safety() returns LIKELY_SAFE. The fickling.load() API chains check_safety() into pickle.loads() as an explicit security gate, meaning a LIKELY_SAFE verdict causes the payload to be deserialized and executed. The root cause is shared mutable state between independently-correct analysis passes — UnsafeImportsML works as designed in isolation, MLAllowlist works as designed in isolation, but the shared reported_shortened_code set causes UnsafeImportsML to poison MLAllowlist's deduplication logic.
+</code>
+
+- [googlesky/CVE-2026-14535](https://github.com/googlesky/CVE-2026-14535)
 
 ### CVE-2026-14628 (2026-07-04)
 
@@ -12279,6 +12293,7 @@
 - [www741327947-lang/Some-Redmi-4-series-models-temp-root](https://github.com/www741327947-lang/Some-Redmi-4-series-models-temp-root)
 - [zfgysyuef/CVE-2026-43499-ALN](https://github.com/zfgysyuef/CVE-2026-43499-ALN)
 - [lsteiner13/ghostlock-70pus7906](https://github.com/lsteiner13/ghostlock-70pus7906)
+- [173808933/cve-2026-43499-419-poc](https://github.com/173808933/cve-2026-43499-419-poc)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -12729,6 +12744,13 @@
 
 - [bozellqp/zk-xml-probe](https://github.com/bozellqp/zk-xml-probe)
 
+### CVE-2026-45083 (2026-05-27)
+
+<code>The Goobi viewer is a web application that allows digitised material to be displayed in a web browser. From 4.8.0 to before 26.04.1, the Goobi viewer REST endpoint POST /api/v1/index/stream accepted an arbitrary Solr streaming expression from unauthenticated network clients and forwarded it to the backend Solr server without restriction. An attacker could read the complete Solr index and, in default Solr deployments, also modify or delete indexed records. This vulnerability is fixed in 26.04.1.
+</code>
+
+- [googlesky/CVE-2026-45083](https://github.com/googlesky/CVE-2026-45083)
+
 ### CVE-2026-45091 (2026-05-12)
 
 <code>sealed-env is a cross-stack, zero-trust secret management library for Node.js and Java/Spring Boot. In sealed-env enterprise mode, versions 0.1.0-alpha.1 through 0.1.0-alpha.3 embedded the operator's literal TOTP secret in the JWS payload of every minted unseal token. JWS payload is base64-encoded JSON, NOT encrypted. Any party who could observe a minted token (CI build logs, container env dumps, kubectl describe pod, Sentry/Rollbar stack traces, log aggregators) could decode the payload and extract the TOTP secret in plaintext. This vulnerability is fixed in 0.1.0-alpha.4.
@@ -13046,6 +13068,13 @@
 </code>
 
 - [SimoesCTT/CTT-Enhanced-CVE-2026-46339-Exploit-Engine](https://github.com/SimoesCTT/CTT-Enhanced-CVE-2026-46339-Exploit-Engine)
+
+### CVE-2026-46364 (2026-05-15)
+
+<code>phpMyFAQ before 4.1.2 contains an unauthenticated SQL injection vulnerability in BuiltinCaptcha::garbageCollector() and BuiltinCaptcha::saveCaptcha() methods that interpolate unsanitized User-Agent headers into DELETE and INSERT queries. Unauthenticated attackers can exploit the public GET /api/captcha endpoint by crafting malicious User-Agent headers to perform time-based blind SQL injection, extracting sensitive data including user credentials, admin tokens, and SMTP credentials from the database.
+</code>
+
+- [googlesky/CVE-2026-46364](https://github.com/googlesky/CVE-2026-46364)
 
 ### CVE-2026-46368 (2026-05-26)
 
@@ -14562,6 +14591,13 @@
 - [tar-xz/CVE-2026-53519-PoC](https://github.com/tar-xz/CVE-2026-53519-PoC)
 - [ivanesk315/CVE-2026-53519](https://github.com/ivanesk315/CVE-2026-53519)
 
+### CVE-2026-53552 (2026-08-31)
+
+<code>Goploy is an open-source automation deployment system. In versions 1.17.5 and prior, Project.AddFile, Project.EditFile, Project.RemoveFile, and Project.Edit in cmd/server/api/project/handler.go accept a project or project-file row id from the JSON body and act on it without checking that the project belongs to the caller's namespace. The corresponding model.ProjectFile.GetData and model.Project.GetData queries filter only by row id. A user holding the manager role (or any role that includes the FileSync / EditProject permission) in their own namespace can read, write, or delete files in any project across the install, and can rewrite any project's git remote URL by submitting the foreign id in the body. The git-URL primitive escalates to RCE on the next deploy because Edit runs git remote set-url on the project's working tree. At time of publication, there are no known publicly available patches.
+</code>
+
+- [googlesky/CVE-2026-53552](https://github.com/googlesky/CVE-2026-53552)
+
 ### CVE-2026-53571 (2026-06-22)
 
 <code>Vite is a frontend tooling framework for JavaScript. Prior to 8.0.16, 7.3.5, and 6.4.3, the contents of files that are specified by server.fs.deny can be returned to the browser on Windows. Vite’s dev server denies direct access to sensitive files through server.fs.deny, including entries such as .env, .env.*, and *.{crt,pem}. However, on Windows, the deny logic does not correctly normalize NTFS ADS path forms before access checks are applied. Because of this, requests such as /.env::$DATA?raw are treated as allowed paths, while Windows resolves them to the original file's default data stream. Similar to that, Windows allows accessing a file using a different name with the 8.3 short name compatibility feature. Vite did not reject accessing files via them. This vulnerability is fixed in 8.0.16, 7.3.5, and 6.4.3.
@@ -15959,6 +15995,13 @@
 
 - [krevetkqqq/CVE-2026-61515](https://github.com/krevetkqqq/CVE-2026-61515)
 
+### CVE-2026-61534 (2026-09-14)
+
+<code>Yayson is a library for serializing and reading JSON API data in JavaScript. Prior to 4.3.0, Store and LegacyStore use attacker-controlled JSON:API type, id, and relationship names as keys in plain-object lookup tables in src/yayson/store.ts and src/yayson/legacy-store.ts. A document whose type is __proto__ causes model-cache writes to modify Object.prototype, with the attacker controlling the polluted property name through id and its value through attributes. The malicious type can also be supplied by an included resource, and LegacyStore is reachable when a configured types mapping resolves to __proto__. Unsafe relationship names including __proto__, constructor, and prototype provide additional document-derived member paths. The resulting process-wide prototype pollution can cause denial of service and logic corruption; authorization bypass or code execution depends on suitable gadgets in the consuming application. This issue is fixed in version 4.3.0.
+</code>
+
+- [googlesky/CVE-2026-61534](https://github.com/googlesky/CVE-2026-61534)
+
 ### CVE-2026-61578 (2026-11-18)
 
 <code>Chamilo LMS is an open-source learning management system. Prior to 1.11.40 on the 1.11 release line and in 2.0.0, plugin/cleandeletedfiles/src/ajax.php and public/plugin/CleanDeletedFiles/src/ajax.php pass the request path parameter and list parameter directly to unlink without canonicalization, filename validation, or confinement to the plugin's scanned directories. An authenticated administrator can delete arbitrary files writable by the web server; a cross-site request forgery against an administrator session can reach the same operation. Deleting application source, uploaded content, cache, or configuration files can cause data loss and denial of service. This issue is fixed in version 1.11.40 on the 1.11 release line. No fixed 2.0 release is established as of this review.
@@ -16262,6 +16305,20 @@
 </code>
 
 - [googlesky/CVE-2026-63184](https://github.com/googlesky/CVE-2026-63184)
+
+### CVE-2026-63192 (2026-11-11)
+
+<code>OpenMRS module bahmnicore contains Core OpenMRS modules for Bahmni (including ERP &amp; ELIS Atom Feed Clients). In version 0.93, an attacker with authenticated access could potentially exfiltrate sensitive data from the database. This issue has been patched in version 0.93.1.
+</code>
+
+- [googlesky/CVE-2026-63192](https://github.com/googlesky/CVE-2026-63192)
+
+### CVE-2026-63194 (2026-11-11)
+
+<code>OpenMRS module bahmnicore contains Core OpenMRS modules for Bahmni (including ERP &amp; ELIS Atom Feed Clients). In version 0.93, there is insufficient validation of input paths during the admin CSV import process, allowing for potential arbitrary file write. This issue has been patched in version 0.93.1.
+</code>
+
+- [googlesky/CVE-2026-63194](https://github.com/googlesky/CVE-2026-63194)
 
 ### CVE-2026-63219 (2026-09-03)
 
@@ -17151,6 +17208,13 @@
 - [jithinkrishnanrs/CVE-2026-67401-cPanel-EmailTrack-SQLi](https://github.com/jithinkrishnanrs/CVE-2026-67401-cPanel-EmailTrack-SQLi)
 - [imbas007/CVE-2026-67401](https://github.com/imbas007/CVE-2026-67401)
 
+### CVE-2026-67429 (2026-07-29)
+
+<code>Flyto2 Core is an execution kernel for automation and AI-agent workflows. Prior to 2.26.6, image.download and related file-writing modules use caller-controlled output_dir instead of validate_path_with_env_config and its FLYTO_SANDBOX_DIR confinement, allowing attacker-controlled response bytes to be written to arbitrary filesystem paths the process can access. This issue is fixed in version 2.26.6.
+</code>
+
+- [googlesky/CVE-2026-67429](https://github.com/googlesky/CVE-2026-67429)
+
 ### CVE-2026-67595 (2026-07-29)
 
 <code>VaahCMS versions 2.0.0 through 2.3.4 contain a malicious obfuscated JavaScript payload embedded in the Blade template responsible for rendering security OTP emails, allowing remote attackers to execute unauthorized code in any browser that renders the affected email template with JavaScript enabled. The payload establishes a WebSocket connection to a hardcoded command-and-control endpoint, installs a password-field keylogger using MutationObserver to capture dynamically added inputs, scrapes WhatsApp Web DOM content, and accepts remote commands to redirect or overwrite the rendered page.
@@ -17789,6 +17853,13 @@
 - [Riftweld/metabase-cve-2026-72898](https://github.com/Riftweld/metabase-cve-2026-72898)
 - [gagaltotal/CVE-2026-72898-metabase](https://github.com/gagaltotal/CVE-2026-72898-metabase)
 - [Jenderal92/metapwn-mass](https://github.com/Jenderal92/metapwn-mass)
+
+### CVE-2026-72920 (2026-08-11)
+
+<code>SeaweedFS is a distributed storage system. Prior to 4.24, the filer registers the SeaweedIdentityAccessManagement gRPC service without mandatory authentication when jwt.filer_signing.key is unset, allowing any client that can reach the filer gRPC port to invoke CreateUser, CreateAccessKey, PutPolicy, and related IAM RPCs to mint credentials and gain S3 administrative control. This issue is fixed in versions 4.24.
+</code>
+
+- [googlesky/CVE-2026-72920](https://github.com/googlesky/CVE-2026-72920)
 
 ### CVE-2026-73034 (2026-08-11)
 
@@ -18794,6 +18865,13 @@
 
 - [oscerd/CVE-2026-78329](https://github.com/oscerd/CVE-2026-78329)
 
+### CVE-2026-78676 (2026-08-25)
+
+<code>GitPython before 3.1.59 fails to safely re-serialize multi-line git-config values during write operations, corrupting dormant quoted values into injected directives like core.hooksPath. Attackers can craft config files with embedded newlines that become live git directives after any unrelated GitPython config write, enabling arbitrary code execution via hook invocation.
+</code>
+
+- [googlesky/CVE-2026-78676](https://github.com/googlesky/CVE-2026-78676)
+
 ### CVE-2026-78745 (2026-09-04)
 
 <code>An issue in HiDPT/ Weyon HiDPTAndroid Hi3751V350 Hi3751V352E_DMO allows a remote attacker to execute arbitrary code via the Android Debug Bridge (ADB) daemon (adbd)
@@ -19734,6 +19812,13 @@
 </code>
 
 - [googlesky/CVE-2026-85393](https://github.com/googlesky/CVE-2026-85393)
+
+### CVE-2026-85400 (2026-09-08)
+
+<code>Backend administrators without system maintainer privileges were able to schedule any of the configuration:read, configuration:set, and configuration:show commands. This allowed them to modify arbitrary system configuration, which is normally limited to system maintainers. As a consequence, this allowed them, for example, to gain system maintainer privileges or cause a denial of service. Exploiting this vulnerability requires an administrator-level backend user account. This issue affects TYPO3 CMS versions 14.2.0-14.3.6.
+</code>
+
+- [googlesky/CVE-2026-85400](https://github.com/googlesky/CVE-2026-85400)
 
 ### CVE-2026-85520 (2026-09-29)
 
@@ -24312,6 +24397,13 @@
 
 - [federiconbaez/cortex9-git-diff-shell-hash-object-injection-model](https://github.com/federiconbaez/cortex9-git-diff-shell-hash-object-injection-model)
 
+### CVE-2026-110644 (2026-10-14)
+
+<code>nodejs-whisper through 0.3.1 contains an OS command injection vulnerability in convertToWavType() that allows attackers to execute commands by supplying crafted audio file paths. Attackers can provide file names containing $() command substitution or closing quotes, which are interpolated into an ffmpeg command run via shelljs exec(), executing OS commands with Node.js process privileges.
+</code>
+
+- [googlesky/CVE-2026-110644](https://github.com/googlesky/CVE-2026-110644)
+
 ### CVE-2026-110697 (2026-11-11)
 
 <code>A flaw was found in Quay where the robot account listing function constructs a SQL LIKE pattern from user-controlled namespace names without escaping wildcard metacharacters. An attacker who creates a namespace containing an underscore character can match and retrieve robot accounts and their decrypted authentication tokens from other tenants' namespaces, leading to cross-tenant credential theft and unauthorized image operations.
@@ -24948,6 +25040,13 @@
 </code>
 
 - [googlesky/CVE-2026-114469](https://github.com/googlesky/CVE-2026-114469)
+
+### CVE-2026-114494 (2026-11-20)
+
+<code>codebase-memory-mcp provides local code intelligence for developers and AI agents through a persistent graph and MCP tools. Prior to 0.9.0, the Cypher parser accepted an unbounded number of projection items in RETURN and WITH clauses while projection executors indexed fixed 32-element stack arrays using the parsed count. A query_graph query with more than 32 projection items could therefore write beyond those arrays, and a related result-column path could read uninitialized stack slots even when no node matched. Any caller of query_graph, including an agent whose query is influenced by untrusted content, could cause a reliable server crash and potentially compromise process confidentiality and integrity. This issue is fixed in version 0.9.0.
+</code>
+
+- [googlesky/CVE-2026-114494](https://github.com/googlesky/CVE-2026-114494)
 
 ### CVE-2026-114495 (2026-11-20)
 
@@ -26809,6 +26908,7 @@
 
 - [joshuavanderpoll/CVE-2026-124827](https://github.com/joshuavanderpoll/CVE-2026-124827)
 - [linoMlv/CVE-2026-124827-PoC-and-Lab](https://github.com/linoMlv/CVE-2026-124827-PoC-and-Lab)
+- [achrafzaryouh/CVE-2026-124827](https://github.com/achrafzaryouh/CVE-2026-124827)
 
 ### CVE-2026-124851 (2026-11-23)
 
@@ -27401,6 +27501,12 @@
 
 ### CVE-2026-128442
 - [langz337/CVE-2026-128442](https://github.com/langz337/CVE-2026-128442)
+
+### CVE-2026-128456
+- [admin-ping/CVE-2026-128456](https://github.com/admin-ping/CVE-2026-128456)
+
+### CVE-2026-128457
+- [admin-ping/CVE-2026-128457](https://github.com/admin-ping/CVE-2026-128457)
 
 ### CVE-2026-128616
 - [langz337/CVE-2026-128616](https://github.com/langz337/CVE-2026-128616)
@@ -29337,6 +29443,13 @@
 
 - [googlesky/CVE-2026-135388](https://github.com/googlesky/CVE-2026-135388)
 
+### CVE-2026-135392 (2026-11-24)
+
+<code>Pion DTLS is a Go implementation of Datagram Transport Layer Security. From 2.1.4 until 3.1.13, the handshake cache copied and retained submitted messages without deduplicating entries, limiting the entry count, limiting total payload bytes, or stopping new insertions after handshake completion. A remote peer able to deliver suitable DTLS traffic can grow the cache through incoming handshake messages and repeated caching of outgoing retransmissions for the lifetime of the connection. The fragment reassembly buffer's separate size limit does not prevent this issue because completed messages are retained in the append-only handshake cache. Unbounded cache growth can exhaust application memory and cause a denial of service. The issue is fixed in version 3.1.13.
+</code>
+
+- [googlesky/CVE-2026-135392](https://github.com/googlesky/CVE-2026-135392)
+
 ### CVE-2026-135436 (2026-11-23)
 
 <code>KindleEar 3.0.0 through 3.5.3 contains a remote code execution vulnerability that allows authenticated non-admin users to run Python code by uploading malicious recipes. Attackers can submit crafted recipe source to the /recipe/upload action, which calibre compile_recipe executes via exec() without sandboxing, gaining root code execution in the Docker container and access to password hashes.
@@ -29801,6 +29914,13 @@
 
 - [googlesky/CVE-2026-136139](https://github.com/googlesky/CVE-2026-136139)
 
+### CVE-2026-136351 (2026-12-02)
+
+<code>Joomla Extension - joomshaper.com - Unauthenticated disclosure of guest order details in payment success task in Easy Store extension 1.0.0-3.1.1 - The payment success task returned the access token of any guest order for a request-supplied order ID, allowing unauthenticated users to read the guest customer's name, address, email address, phone number and order contents.
+</code>
+
+- [rxsklife/CVE-2026-136351](https://github.com/rxsklife/CVE-2026-136351)
+
 ### CVE-2026-136404 (2026-11-24)
 
 <code>ntop n2n supernode 3.0 through 3.1.1 contains a stack-based buffer overflow vulnerability that allows remote unauthenticated attackers to leak memory and execute code by sending an untrusted 16-bit auth token_size in REGISTER_SUPER_NAK datagrams. Attackers can register an edge in a chosen community, then send an oversized token_size to leak stack canaries and pointers, overwrite the return address, or crash the supernode.
@@ -29948,12 +30068,26 @@
 
 - [googlesky/CVE-2026-137190](https://github.com/googlesky/CVE-2026-137190)
 
+### CVE-2026-137191 (2026-11-30)
+
+<code>Vite+ is a unified toolchain and entry point for web development. From 0.2.9 until 1.5.1, the global vp setup path downloads the pinned pnpm package manager through download_package_manager and executes it without comparing the bytes to a trusted digest. A cloned repository's .npmrc can select an attacker-controlled registry, allowing substituted pnpm bytes to run before dependency installation or build-script approval during a new installation, upgrade, or ephemeral CI setup when the manager is not already cached. The resulting code executes as the developer or build account and can read credentials and files available to that account, modify writable resources, or disrupt installs and builds. Verification of the Vite+ release archive does not cover this separate managed package-manager download. This issue is fixed in version 1.5.1.
+</code>
+
+- [googlesky/CVE-2026-137191](https://github.com/googlesky/CVE-2026-137191)
+
 ### CVE-2026-137199 (2026-11-30)
 
 <code>cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. Prior to 6.0.7 and 7.1.0, Windows applications that pass untrusted arguments to commands routed through cmd.exe can be vulnerable because cross-spawn did not account for the second cmd.exe parse performed when a batch file outside node_modules/.bin forwards its arguments. A crafted argument could break out of its quotes and execute arbitrary commands through npm.cmd, globally installed package shims, or user batch files. Trailing dots or spaces could bypass batch-file detection. A percent-delimited variable in an argument could be expanded when an environment variable with the same name followed by a caret existed, and an exclamation-delimited variable could be expanded when delayed expansion was enabled in the registry. Other platforms and the intentionally unescaped options.shell mode are not affected. This issue is fixed in versions 6.0.7 and 7.1.0.
 </code>
 
 - [googlesky/CVE-2026-137199](https://github.com/googlesky/CVE-2026-137199)
+
+### CVE-2026-137200 (2026-11-30)
+
+<code>Socket.IO enables bidirectional and low-latency communication for every platform. Prior to Engine.IO 6.6.12, a remote unauthenticated client can send an upgrade request to a non-Engine.IO path and disconnect before the destruction timeout fires. The socket can emit an ECONNRESET error before Engine.IO installs its error listener, producing an uncaught exception that crashes the Node.js process. This issue is fixed in Engine.IO version 6.6.12.
+</code>
+
+- [googlesky/CVE-2026-137200](https://github.com/googlesky/CVE-2026-137200)
 
 ### CVE-2026-137305 (2026-11-26)
 
@@ -30095,6 +30229,9 @@
 
 - [Xeyalm/CVE-2026-139877](https://github.com/Xeyalm/CVE-2026-139877)
 
+### CVE-2026-139995
+- [googlesky/CVE-2026-139995](https://github.com/googlesky/CVE-2026-139995)
+
 ### CVE-2026-139996 (2026-11-30)
 
 <code>React Router is a router for React. From 7.0.0 until 7.18.5 and 8.5.1, React Router Framework mode contains a prototype pollution vulnerability in data deserialization. Processing attacker-controlled serialized data through the affected decoder may interfere with application behavior, potentially compromising application integrity or availability. This issue is fixed in versions 7.18.5 and 8.5.1.
@@ -30109,6 +30246,20 @@
 
 - [googlesky/CVE-2026-140001](https://github.com/googlesky/CVE-2026-140001)
 
+### CVE-2026-140002 (2026-11-30)
+
+<code>websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.1, receiving a WebSocket close frame moves the driver into a state where the parser no longer consumes input, but a half-open TCP client can continue sending bytes that the driver buffers in memory. An unauthenticated remote client can send one close frame, keep its side of the connection open, and stream data indefinitely until the server exhausts memory and crashes. This issue is fixed in version 0.8.1.
+</code>
+
+- [googlesky/CVE-2026-140002](https://github.com/googlesky/CVE-2026-140002)
+
+### CVE-2026-140003 (2026-11-30)
+
+<code>websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.0, the draft76 handshake parser derives integers from Sec-WebSocket-Key1 and Sec-WebSocket-Key2 by extracting digits and dividing by the number of spaces, then writes the results as unsigned 32-bit values. An unauthenticated remote client can supply a key whose derived value exceeds 32 bits, causing a Buffer range exception that crashes the process on Node.js v22 and below. This issue is fixed in version 0.8.0.
+</code>
+
+- [googlesky/CVE-2026-140003](https://github.com/googlesky/CVE-2026-140003)
+
 ### CVE-2026-140004 (2026-11-30)
 
 <code>websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.0, a bug in the draft75 and draft76 message parser mishandles a short crafted byte sequence. An unauthenticated remote client can send this sequence over a legacy WebSocket connection, causing a received message to be emitted twice or causing the server process to crash. This issue is fixed in version 0.8.0.
@@ -30116,12 +30267,33 @@
 
 - [googlesky/CVE-2026-140004](https://github.com/googlesky/CVE-2026-140004)
 
+### CVE-2026-140005 (2026-11-30)
+
+<code>websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.0, pong payloads are used directly as property names in an ordinary JavaScript callback object, allowing inherited Object properties to be selected even when no matching ping callback was registered. An unauthenticated remote peer can send a pong whose payload names a property such as __proto__ or hasOwnProperty, causing the driver to call a non-callback value or an unbound built-in method and crash the process on Node.js v22 and below. This issue is fixed in version 0.8.0.
+</code>
+
+- [googlesky/CVE-2026-140005](https://github.com/googlesky/CVE-2026-140005)
+
+### CVE-2026-140008 (2026-11-30)
+
+<code>minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 11.0.0 until 11.0.7, mergeRows() in src/index.ts repeatedly copies and joins an entire pattern row while iterating each wildcard position, causing quadratic compilation time for long wildcard-only path patterns even when only one row exists. An attacker who can supply uncached patterns to new Minimatch or another compiling entry point can block the JavaScript event loop and cause a denial of service, with brace-generated rows further multiplying the work. This issue is fixed in version 11.0.7.
+</code>
+
+- [googlesky/CVE-2026-140008](https://github.com/googlesky/CVE-2026-140008)
+
 ### CVE-2026-140009 (2026-11-30)
 
 <code>ws is an open source WebSocket client and server for Node.js. Prior to 5.2.8, 6.2.7, 7.5.14, and 8.23.0, a malicious WebSocket peer can send Ping frames while stopping reads, causing ws to generate and buffer automatic Pong responses without a pending-response bound. The queued Pong frames can exhaust process memory and terminate the application; disabling autoPong where available or combining rate limiting with heartbeats mitigates the issue. This issue is fixed in versions 5.2.8, 6.2.7, 7.5.14, and 8.23.0.
 </code>
 
 - [googlesky/CVE-2026-140009](https://github.com/googlesky/CVE-2026-140009)
+
+### CVE-2026-140010 (2026-11-30)
+
+<code>HTML Minifier Next is a configurable HTML minifier and the enhanced successor to HTML Minifier. Prior to html-minifier-next 9.1.2, and from html-minifier 3.1.1 until 5.0.1, minify() in src/htmlminifier.js uses ambiguous regular expressions that can repeatedly rescan ignored or custom-fragment content. The ignoreCustomFragments whitespace-splitting variant dates to html-minifier 3.1.1, while html-minifier 5.0.0 carries both that variant and the RE_LAST_HTML_TAG variant used for htmlmin:ignore content. With collapseWhitespace enabled, a long htmlmin:ignore block without a matching tag reaches RE_LAST_HTML_TAG when the ignore-block placeholder and intervening text are followed by a real element; independently, a long whitespace run in a default custom fragment reaches the whitespace-splitting expression. Either form can cause quadratic regular-expression backtracking and occupy a CPU core for seconds or minutes. This issue is fixed in html-minifier-next 9.1.2 and html-minifier 5.0.1.
+</code>
+
+- [googlesky/CVE-2026-140010](https://github.com/googlesky/CVE-2026-140010)
 
 ### CVE-2026-140095 (2026-11-30)
 
@@ -30144,12 +30316,61 @@
 
 - [begzaad/CVE-2026-140123-poc](https://github.com/begzaad/CVE-2026-140123-poc)
 
+### CVE-2026-140235 (2026-12-01)
+
+<code>node-tar is a tar archive manipulation library for Node.js. From 7.5.0 until 8.0.0, parseKV splits length-delimited PAX records on newline characters, so a newline inside a record value can drop the original field and turn a trailing fragment into a forged path, size, linkpath, or other entry attribute. Default extraction confines a forged path to the extraction root. When preservePaths is enabled, the forged path may instead be absolute or contain a parent-directory component. This issue is fixed in version 8.0.0.
+</code>
+
+- [googlesky/CVE-2026-140235](https://github.com/googlesky/CVE-2026-140235)
+
 ### CVE-2026-140238 (2026-12-01)
 
 <code>node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, newline splitting of PAX extended header records permits attacker-controlled entry attributes to be forged. Direct node-tar extraction without strip can overwrite a path within the extraction target. The npm execution chain additionally requires Windows strip:1 normalization, an overwrite of package.json, and later execution of the injected postinstall script; POSIX npm processing with strip:1 is not affected by that chain. This issue is fixed in version 8.0.0.
 </code>
 
 - [googlesky/CVE-2026-140238](https://github.com/googlesky/CVE-2026-140238)
+
+### CVE-2026-140239 (2026-12-01)
+
+<code>node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, a PAX Global Extended Header containing linkpath can populate entry.linkpath on every entry returned by tar.Parser without a strict-mode warning. Direct tar.Parser or tar.list consumers that trust this value can create paths or symlinks outside their intended directory, resulting in arbitrary file read or write. Node-tar's own tar.x and tar.extract operations are not affected because Unpack separately rejects an escaping linkpath. This issue is fixed in version 8.0.0.
+</code>
+
+- [googlesky/CVE-2026-140239](https://github.com/googlesky/CVE-2026-140239)
+
+### CVE-2026-140240 (2026-12-01)
+
+<code>node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.2, a small crafted archive can exhaust memory or CPU through several path bookkeeping paths. Asynchronous PathReservations performs excessive work for unbounded linkpath depth and long path components, retains completed reservation state, and stores long names in the normalizeUnicode cache whose entry-count limit does not bound bytes. Separately, filesFilter memoizes path prefixes when the caller supplies a file list. This issue is fixed in version 8.0.2.
+</code>
+
+- [googlesky/CVE-2026-140240](https://github.com/googlesky/CVE-2026-140240)
+
+### CVE-2026-140241 (2026-12-01)
+
+<code>node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, node-tar fails to handle an exception when automatically detecting Zstandard (zstd) compression on Node.js runtimes without native zstd support. An attacker who can supply a specially crafted input file to the asynchronous file listing or extraction API can cause an uncaught exception that terminates the process, resulting in denial of service. This issue is fixed in version 8.0.0.
+</code>
+
+- [googlesky/CVE-2026-140241](https://github.com/googlesky/CVE-2026-140241)
+
+### CVE-2026-140242 (2026-12-01)
+
+<code>node-tar is a tar archive manipulation library for Node.js. From 7.0.0 until 7.5.24, tar: non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing. The affected security path includes tar, size, 17 size=Infinity\n. This issue is fixed in version 7.5.24.
+</code>
+
+- [googlesky/CVE-2026-140242](https://github.com/googlesky/CVE-2026-140242)
+
+### CVE-2026-140245 (2026-12-01)
+
+<code>node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, symlink linkpath containment bypass via entry paths ending in '/.'. A crafted archive can create a symlink pointing outside the extraction directory using default options and without any warning. The affected security path includes [STRIPABSOLUTEPATH], linkpath, path.posix.dirname(entry.path). This issue is fixed in version 8.0.0.
+</code>
+
+- [googlesky/CVE-2026-140245](https://github.com/googlesky/CVE-2026-140245)
+
+### CVE-2026-140249 (2026-12-01)
+
+<code>node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, symlink target escapes the extraction directory through an in-archive symlink chain. An attacker who supplies a tarball can make tar.x() with default options leave symlinks inside the extraction directory that point to any path on the system. tar itself does not write through them, but any later read or write of the extracted files by the application follows them: the demonstration overwrites a file outside the extraction directory and resolves a link to /etc/hostname. This gives arbitrary file read and write as the extracting user. This issue is fixed in version 8.0.0.
+</code>
+
+- [googlesky/CVE-2026-140249](https://github.com/googlesky/CVE-2026-140249)
 
 ### CVE-2026-140250 (2026-12-01)
 
@@ -30206,6 +30427,13 @@
 </code>
 
 - [dquangpt/CVE-2026-142507-CyberPanel-AI-Scanner-Live-Progress-Auth](https://github.com/dquangpt/CVE-2026-142507-CyberPanel-AI-Scanner-Live-Progress-Auth)
+
+### CVE-2026-142612 (2026-12-02)
+
+<code>Laravel is a web application framework. Prior to 13.38.0 and 12.74.0, A specially crafted JSON request of ordinary size can make a Laravel application use far too much CPU and memory while it handles the request. An unauthenticated attacker can send a small number of these requests at once to use up every PHP worker and take the application offline. This issue is fixed in versions 13.38.0 and 12.74.0.
+</code>
+
+- [googlesky/CVE-2026-142612](https://github.com/googlesky/CVE-2026-142612)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -35948,6 +36176,7 @@
 - [zColdWater/vibeshield-cli](https://github.com/zColdWater/vibeshield-cli)
 - [gabrielchv/seguranca-informacao-cve-2025-29927](https://github.com/gabrielchv/seguranca-informacao-cve-2025-29927)
 - [gabrielchv/trabalho-seguranca-cve-2025-29927](https://github.com/gabrielchv/trabalho-seguranca-cve-2025-29927)
+- [bruno-soares-meerkat/shield-canary](https://github.com/bruno-soares-meerkat/shield-canary)
 
 ### CVE-2025-29943 (2026-01-16)
 
@@ -39454,6 +39683,13 @@
 </code>
 
 - [iQingshan/Blackash-CVE-2025-53833](https://github.com/iQingshan/Blackash-CVE-2025-53833)
+
+### CVE-2025-53837 (2026-09-18)
+
+<code>XWiki Rendering is a generic rendering system that converts textual input in a given syntax (wiki syntax, HTML, etc) into another syntax (XHTML, etc). Prior to versions 14.10.2 and 15.0 RC1, any user who can edit their own user profile or any other document can execute arbitrary script macros including Groovy and Python macros that allow remote code execution including unrestricted read and write access to all wiki contents. The reason is that rendering output is included as content of HTML macros without further escaping and it is thus possible to close the HTML macro and inject script macros that are executed with programming rights. This has been patched in XWiki 14.10.2 and 15.0 RC1 by making sure that rendering output cannot close the surrounding HTML macro. A possible workaround is available. It is, in principle, possible to add escaping to all places where rendering output is used in wiki documents, but at the moment there is no list of them.
+</code>
+
+- [googlesky/CVE-2025-53837](https://github.com/googlesky/CVE-2025-53837)
 
 ### CVE-2025-53887 (2025-07-14)
 
@@ -101942,6 +102178,7 @@
 - [nabeelapu/vsftpd-2.3.4-backdoor-vulnerability_analysis](https://github.com/nabeelapu/vsftpd-2.3.4-backdoor-vulnerability_analysis)
 - [Davidrs000/Tproot-Dockerlabs](https://github.com/Davidrs000/Tproot-Dockerlabs)
 - [SelimcanG/security-home-lab](https://github.com/SelimcanG/security-home-lab)
+- [jamesudu/-DSA-Cybersecurity-Lab](https://github.com/jamesudu/-DSA-Cybersecurity-Lab)
 
 ### CVE-2011-2553
 - [carlosrpastrana/cve-2011-2553](https://github.com/carlosrpastrana/cve-2011-2553)
