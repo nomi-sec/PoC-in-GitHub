@@ -2939,6 +2939,13 @@
 
 - [googlesky/CVE-2026-10054](https://github.com/googlesky/CVE-2026-10054)
 
+### CVE-2026-10055 (2026-07-03)
+
+<code>In Eclipse Theia since version 1.26.0, the backend /services/request-service RPC accepts an attacker-controlled URL from any client connected to the standard /services messaging endpoint, performs the HTTP request server-side, and returns the full response body to the caller.\n\n\n\n\nBecause the destination URL is neither validated nor allowlisted, a remote attacker with access to the Theia service connection can issue server-side HTTP requests to localhost or other backend-reachable hosts and read their responses, exposing internal administrative endpoints, cloud instance metadata services, and other resources that are intentionally outside the browser network boundary.\n\n\n\n\nThe vulnerability affects deployments where the Theia service connection is reachable by untrusted users (for example, multi-tenant or publicly-reachable Theia deployments).
+</code>
+
+- [googlesky/CVE-2026-10055](https://github.com/googlesky/CVE-2026-10055)
+
 ### CVE-2026-10104 (2026-07-02)
 
 <code>The Product Video Gallery for Woocommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via custom_thumbnail Parameter in all versions up to, and including, 1.5.1.8 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with shop manager-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.
@@ -13611,6 +13618,9 @@
 
 - [Saku0512/CVE-2026-48732-poc](https://github.com/Saku0512/CVE-2026-48732-poc)
 
+### CVE-2026-48739
+- [foxcornlab/coolify-scanner](https://github.com/foxcornlab/coolify-scanner)
+
 ### CVE-2026-48751 (2026-08-21)
 
 <code>Incus is a system container and virtual machine manager. Prior to version 7.2.0, instance snapshots ignore the `restricted.containers.lowlevel=block` setting; allowing for arbitrary command execution on the Incus server by abusing lowlevel hooks such as `raw.lxc` and `raw.qemu`. Version 7.2.0 patches the issue.
@@ -15102,6 +15112,13 @@
 </code>
 
 - [rootdirective-sec/CVE-2026-56011-Lab](https://github.com/rootdirective-sec/CVE-2026-56011-Lab)
+
+### CVE-2026-56081 (2026-06-19)
+
+<code>Cap-go before 12.128.2 contains an authentication logic flaw that lets an attacker register and control an account bound to a victim's email address before that email is verified. By enabling two-factor authentication on the pre-registered account, the attacker gains control over the account claimed under the victim's identity, allowing them to read and modify its state and enforce organization-level policies, while the legitimate user is denied access to the account tied to their own email.
+</code>
+
+- [Theeherbie/theepikajayasekaran](https://github.com/Theeherbie/theepikajayasekaran)
 
 ### CVE-2026-56096 (2026-08-25)
 
@@ -17427,6 +17444,13 @@
 </code>
 
 - [cveForge/CVE-2026-69158](https://github.com/cveForge/CVE-2026-69158)
+
+### CVE-2026-69180 (2026-12-02)
+
+<code>TastyIgniter is an open-source online ordering, table reservation, and restaurant management system. From version 4.0.0 to before version 4.3.1, the Stripe payment gateway webhook handler accepts forged webhook payloads without signature verification when the webhook secret is not configured. Because the webhook secret is an optional field (not enforced by validation), an unauthenticated attacker can send a crafted payment_intent.succeeded webhook to mark any order as paid without making an actual payment. This issue has been patched in version 4.3.1.
+</code>
+
+- [googlesky/CVE-2026-69180](https://github.com/googlesky/CVE-2026-69180)
 
 ### CVE-2026-69210 (2026-09-15)
 
@@ -21517,6 +21541,7 @@
 - [achrafzaryouh/CVE-2026-98232](https://github.com/achrafzaryouh/CVE-2026-98232)
 - [Pauloxc6/usb2shell-check](https://github.com/Pauloxc6/usb2shell-check)
 - [tc4dy/CVE-2026-98232-PoC-Exploit](https://github.com/tc4dy/CVE-2026-98232-PoC-Exploit)
+- [3tternp/usb2shell-cve-2026-98232-check](https://github.com/3tternp/usb2shell-cve-2026-98232-check)
 
 ### CVE-2026-98256 (2026-10-06)
 
@@ -21837,6 +21862,7 @@
 - [wsztdd-ui/StepX-Neo-CVE-2026-99491](https://github.com/wsztdd-ui/StepX-Neo-CVE-2026-99491)
 - [Rachamchen/CVE-2026-99491-iQOO12-10.5-port](https://github.com/Rachamchen/CVE-2026-99491-iQOO12-10.5-port)
 - [miaocuijiaoo/CVE-2026-99491-Root](https://github.com/miaocuijiaoo/CVE-2026-99491-Root)
+- [gsmchen/CVE-2026-99491-SAMSUNG-S25-POC](https://github.com/gsmchen/CVE-2026-99491-SAMSUNG-S25-POC)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -25265,6 +25291,7 @@
 
 - [Ghost-Bx1/cve-2026-115252-wordpress-php-injection-rce](https://github.com/Ghost-Bx1/cve-2026-115252-wordpress-php-injection-rce)
 - [evenomn/CVE-2026-115252](https://github.com/evenomn/CVE-2026-115252)
+- [SangSenimanWartefak/CVE-2026-115252](https://github.com/SangSenimanWartefak/CVE-2026-115252)
 
 ### CVE-2026-115290 (2026-11-03)
 
@@ -26909,6 +26936,7 @@
 - [joshuavanderpoll/CVE-2026-124827](https://github.com/joshuavanderpoll/CVE-2026-124827)
 - [linoMlv/CVE-2026-124827-PoC-and-Lab](https://github.com/linoMlv/CVE-2026-124827-PoC-and-Lab)
 - [achrafzaryouh/CVE-2026-124827](https://github.com/achrafzaryouh/CVE-2026-124827)
+- [kaizensecurity/CVE-2026-124827](https://github.com/kaizensecurity/CVE-2026-124827)
 
 ### CVE-2026-124851 (2026-11-23)
 
@@ -27049,6 +27077,7 @@
 - [joshuavanderpoll/CVE-2026-125812](https://github.com/joshuavanderpoll/CVE-2026-125812)
 - [dinosn/cve-2026-125812-poc](https://github.com/dinosn/cve-2026-125812-poc)
 - [foxcornlab/wp-rocket-scanner](https://github.com/foxcornlab/wp-rocket-scanner)
+- [kurumisanz/CVE-2026-125812](https://github.com/kurumisanz/CVE-2026-125812)
 
 ### CVE-2026-125855 (2026-11-13)
 
@@ -29393,6 +29422,13 @@
 
 - [googlesky/CVE-2026-135260](https://github.com/googlesky/CVE-2026-135260)
 
+### CVE-2026-135273 (2026-12-02)
+
+<code>The WP Directory Kit plugin for WordPress is vulnerable to SQL Injection via the 'post_id' parameter of the 'map_infowindow' action of the 'wdk_public_action' AJAX handler in versions up to, and including, 1.6.3 This is due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query — $_POST['post_id'] is stripslashed, passed through a tag-stripping filter that performs no SQL escaping, promoted to the global $wdk_listing_id inside wdk_listing_card(), and then concatenated raw (no quotes, no cast, no $wpdb-&gt;prepare()) into the WHERE clause of the Similar Listings widget query that is executed via $wpdb-&gt;query(). This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.
+</code>
+
+- [rxsklife/CVE-2026-135273](https://github.com/rxsklife/CVE-2026-135273)
+
 ### CVE-2026-135288 (2026-11-23)
 
 <code>AIOStreams 2.9.0 through 2.38.1 contains an information disclosure vulnerability in makeRequest() that leaks the internal secret header by matching URLs against INTERNAL_URL using a string-prefix check. Attackers can supply a custom addon manifest URL or redirect to a prefix-matching host or port to capture the secret and directly call internal addon routes.
@@ -29442,6 +29478,13 @@
 </code>
 
 - [googlesky/CVE-2026-135388](https://github.com/googlesky/CVE-2026-135388)
+
+### CVE-2026-135389 (2026-11-24)
+
+<code>Pion DTLS is a Go implementation of Datagram Transport Layer Security. From 2.1.0 until 3.1.14, a server with a SessionStore saved the session ID and master secret after ClientKeyExchange, before receiving a valid Finished message and before enforcing the configured client-authentication checks. A remote client can omit its Certificate message, send ClientKeyExchange, leave the first handshake unfinished, and then resume the cached session using the master secret it learned during key exchange. The server must use a SessionStore and negotiate a certificate-based cipher suite. The attack can bypass client certificates required through RequireAnyClientCert or RequireAndVerifyClientCert, or a rejecting VerifyConnection callback. WebRTC users are not affected. The abbreviated handshake can allow unauthorized access to application data. The issue is fixed in version 3.1.14.
+</code>
+
+- [googlesky/CVE-2026-135389](https://github.com/googlesky/CVE-2026-135389)
 
 ### CVE-2026-135392 (2026-11-24)
 
@@ -30434,6 +30477,9 @@
 </code>
 
 - [googlesky/CVE-2026-142612](https://github.com/googlesky/CVE-2026-142612)
+
+### CVE-2026-142711
+- [Element2023H/USafe-CVE-2026-142711](https://github.com/Element2023H/USafe-CVE-2026-142711)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -45935,7 +45981,7 @@
 - [xaitax/CVE-2024-6387_Check](https://github.com/xaitax/CVE-2024-6387_Check)
 - [bigb0x/CVE-2024-6387](https://github.com/bigb0x/CVE-2024-6387)
 - [wiggels/regresshion-check](https://github.com/wiggels/regresshion-check)
-- [P4x1s/CVE-2024-6387](https://github.com/P4x1s/CVE-2024-6387)
+- [CKevens/CVE-2024-6387](https://github.com/CKevens/CVE-2024-6387)
 - [betancour/OpenSSH-Vulnerability-test](https://github.com/betancour/OpenSSH-Vulnerability-test)
 - [muyuanlove/CVE-2024-6387fixshell](https://github.com/muyuanlove/CVE-2024-6387fixshell)
 - [TAM-K592/CVE-2024-6387](https://github.com/TAM-K592/CVE-2024-6387)
@@ -48804,7 +48850,7 @@
 - [xaitax/CVE-2024-23897](https://github.com/xaitax/CVE-2024-23897)
 - [vmtyan/poc-cve-2024-23897](https://github.com/vmtyan/poc-cve-2024-23897)
 - [yoryio/CVE-2024-23897](https://github.com/yoryio/CVE-2024-23897)
-- [P4x1s/CVE-2024-23897](https://github.com/P4x1s/CVE-2024-23897)
+- [CKevens/CVE-2024-23897](https://github.com/CKevens/CVE-2024-23897)
 - [10T4/PoC-Fix-jenkins-rce_CVE-2024-23897](https://github.com/10T4/PoC-Fix-jenkins-rce_CVE-2024-23897)
 - [wjlin0/CVE-2024-23897](https://github.com/wjlin0/CVE-2024-23897)
 - [Vozec/CVE-2024-23897](https://github.com/Vozec/CVE-2024-23897)
@@ -55843,7 +55889,7 @@
 - [Satheesh575555/linux-4.19.72_CVE-2023-0386](https://github.com/Satheesh575555/linux-4.19.72_CVE-2023-0386)
 - [xkaneiki/CVE-2023-0386](https://github.com/xkaneiki/CVE-2023-0386)
 - [chenaotian/CVE-2023-0386](https://github.com/chenaotian/CVE-2023-0386)
-- [P4x1s/CVE-2023-0386](https://github.com/P4x1s/CVE-2023-0386)
+- [CKevens/CVE-2023-0386](https://github.com/CKevens/CVE-2023-0386)
 - [sxlmnwb/CVE-2023-0386](https://github.com/sxlmnwb/CVE-2023-0386)
 - [Fanxiaoyao66/CVE-2023-0386](https://github.com/Fanxiaoyao66/CVE-2023-0386)
 - [puckiestyle/CVE-2023-0386](https://github.com/puckiestyle/CVE-2023-0386)
@@ -56026,7 +56072,7 @@
 
 - [gobysec/CVE-2023-1454](https://github.com/gobysec/CVE-2023-1454)
 - [cjybao/CVE-2023-1454](https://github.com/cjybao/CVE-2023-1454)
-- [P4x1s/CVE-2023-1454-EXP](https://github.com/P4x1s/CVE-2023-1454-EXP)
+- [CKevens/CVE-2023-1454-EXP](https://github.com/CKevens/CVE-2023-1454-EXP)
 - [BugFor-Pings/CVE-2023-1454](https://github.com/BugFor-Pings/CVE-2023-1454)
 - [padbergpete47/CVE-2023-1454](https://github.com/padbergpete47/CVE-2023-1454)
 - [Sweelg/CVE-2023-1454-Jeecg-Boot-qurestSql-SQLvuln](https://github.com/Sweelg/CVE-2023-1454-Jeecg-Boot-qurestSql-SQLvuln)
@@ -58017,7 +58063,7 @@
 - [Xnuvers007/CVE-2023-21716](https://github.com/Xnuvers007/CVE-2023-21716)
 - [gyaansastra/CVE-2023-21716](https://github.com/gyaansastra/CVE-2023-21716)
 - [mikesxrs/CVE-2023-21716_YARA_Results](https://github.com/mikesxrs/CVE-2023-21716_YARA_Results)
-- [P4x1s/CVE-2023-21716-POC](https://github.com/P4x1s/CVE-2023-21716-POC)
+- [CKevens/CVE-2023-21716-POC](https://github.com/CKevens/CVE-2023-21716-POC)
 - [hv0l/CVE-2023-21716_exploit](https://github.com/hv0l/CVE-2023-21716_exploit)
 - [JMousqueton/CVE-2023-21716](https://github.com/JMousqueton/CVE-2023-21716)
 - [MojithaR/CVE-2023-21716-EXPLOIT.py](https://github.com/MojithaR/CVE-2023-21716-EXPLOIT.py)
@@ -58073,7 +58119,7 @@
 - [cl4ym0re/cve-2023-21768-compiled](https://github.com/cl4ym0re/cve-2023-21768-compiled)
 - [SamuelTulach/nullmap](https://github.com/SamuelTulach/nullmap)
 - [Malwareman007/CVE-2023-21768](https://github.com/Malwareman007/CVE-2023-21768)
-- [P4x1s/CVE-2023-21768-POC](https://github.com/P4x1s/CVE-2023-21768-POC)
+- [CKevens/CVE-2023-21768-POC](https://github.com/CKevens/CVE-2023-21768-POC)
 - [h1bAna/CVE-2023-21768](https://github.com/h1bAna/CVE-2023-21768)
 - [zoemurmure/CVE-2023-21768-AFD-for-WinSock-EoP-exploit](https://github.com/zoemurmure/CVE-2023-21768-AFD-for-WinSock-EoP-exploit)
 - [ivanovick1/Windows_AFD_LPE_CVE-2023-21768](https://github.com/ivanovick1/Windows_AFD_LPE_CVE-2023-21768)
@@ -58330,7 +58376,7 @@
 
 - [n3m1sys/CVE-2023-22809-sudoedit-privesc](https://github.com/n3m1sys/CVE-2023-22809-sudoedit-privesc)
 - [M4fiaB0y/CVE-2023-22809](https://github.com/M4fiaB0y/CVE-2023-22809)
-- [P4x1s/CVE-2023-22809-sudo-POC](https://github.com/P4x1s/CVE-2023-22809-sudo-POC)
+- [CKevens/CVE-2023-22809-sudo-POC](https://github.com/CKevens/CVE-2023-22809-sudo-POC)
 - [hello4r1end/patch_CVE-2023-22809](https://github.com/hello4r1end/patch_CVE-2023-22809)
 - [Chan9Yan9/CVE-2023-22809](https://github.com/Chan9Yan9/CVE-2023-22809)
 - [pashayogi/CVE-2023-22809](https://github.com/pashayogi/CVE-2023-22809)
@@ -58462,7 +58508,7 @@
 - [Cyb3rMaddy/CVE-2023-23397-Report](https://github.com/Cyb3rMaddy/CVE-2023-23397-Report)
 - [Zeppperoni/CVE-2023-23397-Patch](https://github.com/Zeppperoni/CVE-2023-23397-Patch)
 - [jacquesquail/CVE-2023-23397](https://github.com/jacquesquail/CVE-2023-23397)
-- [P4x1s/CVE-2023-23397-POC](https://github.com/P4x1s/CVE-2023-23397-POC)
+- [CKevens/CVE-2023-23397-POC](https://github.com/CKevens/CVE-2023-23397-POC)
 - [vlad-a-man/CVE-2023-23397](https://github.com/vlad-a-man/CVE-2023-23397)
 - [Muhammad-Ali007/OutlookNTLM_CVE-2023-23397](https://github.com/Muhammad-Ali007/OutlookNTLM_CVE-2023-23397)
 - [Pushkarup/CVE-2023-23397](https://github.com/Pushkarup/CVE-2023-23397)
@@ -58503,7 +58549,7 @@
 
 - [X1r0z/dubbo-rce](https://github.com/X1r0z/dubbo-rce)
 - [YYHYlh/Apache-Dubbo-CVE-2023-23638-exp](https://github.com/YYHYlh/Apache-Dubbo-CVE-2023-23638-exp)
-- [P4x1s/CVE-2023-23638-Tools](https://github.com/P4x1s/CVE-2023-23638-Tools)
+- [CKevens/CVE-2023-23638-Tools](https://github.com/CKevens/CVE-2023-23638-Tools)
 - [cuijiung/dubbo-CVE-2023-23638](https://github.com/cuijiung/dubbo-CVE-2023-23638)
 
 ### CVE-2023-23752 (2023-02-16)
@@ -59787,7 +59833,7 @@
 </code>
 
 - [1820112015/CVE-2023-29923](https://github.com/1820112015/CVE-2023-29923)
-- [P4x1s/CVE-2023-29923-Scan](https://github.com/P4x1s/CVE-2023-29923-Scan)
+- [CKevens/CVE-2023-29923-Scan](https://github.com/CKevens/CVE-2023-29923-Scan)
 - [Le1a/CVE-2023-29923](https://github.com/Le1a/CVE-2023-29923)
 
 ### CVE-2023-29929 (2024-08-21)
@@ -60654,7 +60700,7 @@
 - [Le1a/CVE-2023-33246](https://github.com/Le1a/CVE-2023-33246)
 - [SuperZero/CVE-2023-33246](https://github.com/SuperZero/CVE-2023-33246)
 - [Malayke/CVE-2023-33246_RocketMQ_RCE_EXPLOIT](https://github.com/Malayke/CVE-2023-33246_RocketMQ_RCE_EXPLOIT)
-- [P4x1s/CVE-2023-33246](https://github.com/P4x1s/CVE-2023-33246)
+- [CKevens/CVE-2023-33246](https://github.com/CKevens/CVE-2023-33246)
 - [d0rb/CVE-2023-33246](https://github.com/d0rb/CVE-2023-33246)
 - [vulncheck-oss/fetch-broker-conf](https://github.com/vulncheck-oss/fetch-broker-conf)
 - [0xKayala/CVE-2023-33246](https://github.com/0xKayala/CVE-2023-33246)
@@ -60852,7 +60898,7 @@
 </code>
 
 - [n3gox/CVE-2023-33829](https://github.com/n3gox/CVE-2023-33829)
-- [P4x1s/CVE-2023-33829-POC](https://github.com/P4x1s/CVE-2023-33829-POC)
+- [CKevens/CVE-2023-33829-POC](https://github.com/CKevens/CVE-2023-33829-POC)
 
 ### CVE-2023-33831 (2023-09-18)
 
@@ -61658,7 +61704,7 @@
 - [zaenhaxor/CVE-2023-36845](https://github.com/zaenhaxor/CVE-2023-36845)
 - [simrotion13/CVE-2023-36845](https://github.com/simrotion13/CVE-2023-36845)
 - [cyberh3als/CVE-2023-36845-POC](https://github.com/cyberh3als/CVE-2023-36845-POC)
-- [P4x1s/ansible-cve-2023-36845](https://github.com/P4x1s/ansible-cve-2023-36845)
+- [CKevens/ansible-cve-2023-36845](https://github.com/CKevens/ansible-cve-2023-36845)
 - [Asbawy/Automation-for-Juniper-cve-2023-36845](https://github.com/Asbawy/Automation-for-Juniper-cve-2023-36845)
 - [jahithoque/Juniper-CVE-2023-36845-Mass-Hunting](https://github.com/jahithoque/Juniper-CVE-2023-36845-Mass-Hunting)
 - [cyb3rzest/Juniper-Bug-Automation-CVE-2023-36845](https://github.com/cyb3rzest/Juniper-Bug-Automation-CVE-2023-36845)
@@ -72019,7 +72065,7 @@
 - [scrt/cve-2022-42475](https://github.com/scrt/cve-2022-42475)
 - [Amir-hy/cve-2022-42475](https://github.com/Amir-hy/cve-2022-42475)
 - [Mustafa1986/cve-2022-42475-Fortinet](https://github.com/Mustafa1986/cve-2022-42475-Fortinet)
-- [P4x1s/CVE-2022-42475-RCE-POC](https://github.com/P4x1s/CVE-2022-42475-RCE-POC)
+- [CKevens/CVE-2022-42475-RCE-POC](https://github.com/CKevens/CVE-2022-42475-RCE-POC)
 - [natceil/cve-2022-42475](https://github.com/natceil/cve-2022-42475)
 - [0xhaggis/CVE-2022-42475](https://github.com/0xhaggis/CVE-2022-42475)
 - [ArthurHendrich/CVE-2022-42475-POC](https://github.com/ArthurHendrich/CVE-2022-42475-POC)
@@ -97173,7 +97219,7 @@
 - [xxnbyy/CVE-2017-15944-POC](https://github.com/xxnbyy/CVE-2017-15944-POC)
 - [surajraghuvanshi/PaloAltoRceDetectionAndExploit](https://github.com/surajraghuvanshi/PaloAltoRceDetectionAndExploit)
 - [yukar1z0e/CVE-2017-15944](https://github.com/yukar1z0e/CVE-2017-15944)
-- [P4x1s/PaloAlto_EXP](https://github.com/P4x1s/PaloAlto_EXP)
+- [CKevens/PaloAlto_EXP](https://github.com/CKevens/PaloAlto_EXP)
 
 ### CVE-2017-15950 (2017-10-31)
 
