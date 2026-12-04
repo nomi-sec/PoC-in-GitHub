@@ -180,6 +180,7 @@
 </code>
 
 - [Ife-ella/CVE-vulnerability](https://github.com/Ife-ella/CVE-vulnerability)
+- [joomo-enterprises/pan-os-cve-2026-0322](https://github.com/joomo-enterprises/pan-os-cve-2026-0322)
 
 ### CVE-2026-04321
 - [gduma-phData/patch-CVE-2026-04321](https://github.com/gduma-phData/patch-CVE-2026-04321)
@@ -12333,6 +12334,7 @@
 - [zfgysyuef/CVE-2026-43499-ALN](https://github.com/zfgysyuef/CVE-2026-43499-ALN)
 - [lsteiner13/ghostlock-70pus7906](https://github.com/lsteiner13/ghostlock-70pus7906)
 - [173808933/cve-2026-43499-419-poc](https://github.com/173808933/cve-2026-43499-419-poc)
+- [LuckyEnough-Z/NOH-AN00-temp-root-magisk](https://github.com/LuckyEnough-Z/NOH-AN00-temp-root-magisk)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -21698,7 +21700,7 @@
 - [k-o-n-t-o-r/sm-s936b-cve-2026-98260](https://github.com/k-o-n-t-o-r/sm-s936b-cve-2026-98260)
 - [CrystalXYN/cve-2026-98260](https://github.com/CrystalXYN/cve-2026-98260)
 - [laobinggunzhao-lab/TimerRoot-Next](https://github.com/laobinggunzhao-lab/TimerRoot-Next)
-- [lovelisy/CVE-2026-98260-GhostKey](https://github.com/lovelisy/CVE-2026-98260-GhostKey)
+- [lovelisy/CVE-2026-98260-GhostKeyNext](https://github.com/lovelisy/CVE-2026-98260-GhostKeyNext)
 - [cv-superding/vivo-pad5-temp-root](https://github.com/cv-superding/vivo-pad5-temp-root)
 - [askyh-aa/ROL-W60-temp-root](https://github.com/askyh-aa/ROL-W60-temp-root)
 - [kirito787-neet/k90-temp-root](https://github.com/kirito787-neet/k90-temp-root)
@@ -21706,6 +21708,8 @@
 - [whz52skw/LkyRT](https://github.com/whz52skw/LkyRT)
 - [GSvegetable/TimerRoot-vivo](https://github.com/GSvegetable/TimerRoot-vivo)
 - [Krittzer/rmg-payloads-e1s-dzf2](https://github.com/Krittzer/rmg-payloads-e1s-dzf2)
+- [brinand/v2339fa-unlock-and-root](https://github.com/brinand/v2339fa-unlock-and-root)
+- [liangliangwenxian8-tech/cve-2026-98260-annibale](https://github.com/liangliangwenxian8-tech/cve-2026-98260-annibale)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -21930,6 +21934,7 @@
 - [miaocuijiaoo/CVE-2026-99491-Root](https://github.com/miaocuijiaoo/CVE-2026-99491-Root)
 - [gsmchen/CVE-2026-99491-SAMSUNG-S25-POC](https://github.com/gsmchen/CVE-2026-99491-SAMSUNG-S25-POC)
 - [MaheshSharan/T3Ultra-CVE-2026-99491](https://github.com/MaheshSharan/T3Ultra-CVE-2026-99491)
+- [mingzun09/K90-CVE-2026-99491](https://github.com/mingzun09/K90-CVE-2026-99491)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -25638,6 +25643,7 @@
 </code>
 
 - [notdenied/CVE-2026-116331-PoC](https://github.com/notdenied/CVE-2026-116331-PoC)
+- [Hakchandara/CVE-2026-116331-PostgreSQL](https://github.com/Hakchandara/CVE-2026-116331-PostgreSQL)
 
 ### CVE-2026-116366 (2026-10-30)
 
@@ -27160,6 +27166,13 @@
 
 - [googlesky/CVE-2026-125683](https://github.com/googlesky/CVE-2026-125683)
 
+### CVE-2026-125742 (2026-11-10)
+
+<code>7-Zip before 26.06 contains a heap out-of-bounds write vulnerability in the LZX decoder that lets attackers corrupt memory when a continuation CAB volume declares a smaller window. Attackers can entice victims to extract crafted multi-volume CAB archives, where a stale _pos value bypasses bounds checks, enabling arbitrary code execution.
+</code>
+
+- [ThomasAtlantis/CVE-2026-125742](https://github.com/ThomasAtlantis/CVE-2026-125742)
+
 ### CVE-2026-125753 (2026-11-10)
 
 <code>ABP Framework 2.9.0 before 10.6.2 and 10.7.0 pre-releases before 10.7.0 contain a path traversal vulnerability in DefaultBlobFilePathCalculator that allows unauthenticated attackers to access files outside the blob container. Attackers can send %5C-encoded backslashes through the Blogging api/blogging/files/{name} endpoint on Windows hosts to read files like appsettings.json containing signing keys and connection strings.
@@ -27544,6 +27557,7 @@
 </code>
 
 - [dinosn/cve-2026-127148-poc](https://github.com/dinosn/cve-2026-127148-poc)
+- [Christbowel/CVE-2026-127148-POC](https://github.com/Christbowel/CVE-2026-127148-POC)
 
 ### CVE-2026-127222 (2026-11-18)
 
@@ -28636,6 +28650,7 @@
 </code>
 
 - [googlesky/CVE-2026-133469](https://github.com/googlesky/CVE-2026-133469)
+- [alpha-bet-404/CVE-2026-133469-Exploit](https://github.com/alpha-bet-404/CVE-2026-133469-Exploit)
 
 ### CVE-2026-133481 (2026-11-19)
 
@@ -30141,6 +30156,13 @@
 
 - [googlesky/CVE-2026-136950](https://github.com/googlesky/CVE-2026-136950)
 
+### CVE-2026-136988 (2026-12-04)
+
+<code>The Extra Product Options &amp; Add-Ons for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 7.6.2 via the `upload_file()` function called through the `wc_bookings_calculate_costs` AJAX action. This is due to the plugin's extension and MIME allow-list check existing exclusively inside the `woocommerce_add_to_cart_validation()` callback, which is never triggered when EPO's `adjust_booking_cost()` method calls `tm_add_cart_item_data()` directly — a path that reaches `wp_handle_upload()` with `test_type=false` and `ALLOW_UNFILTERED_UPLOADS` defined as `true`, fully bypassing WordPress core's filetype checks. This makes it possible for unauthenticated attackers to upload files of any extension, including `.php`, to the `wp-content/uploads/extra_product_options/` directory, potentially enabling remote code execution on the server. Exploitation requires WooCommerce Bookings or Easy Booking to be active and at least one bookable product to be configured with an EPO file-upload element.
+</code>
+
+- [im0xfay/CVE-2026-136988](https://github.com/im0xfay/CVE-2026-136988)
+
 ### CVE-2026-136991 (2026-11-26)
 
 <code>A weakness has been identified in Spotweb up to 1.5.8. This issue affects the function redirect of the file lib/SpotTemplateHelper.php of the component Login. Executing a manipulation of the argument http_referer can lead to open redirect. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. This patch is called 0853d646d615225b35f466a960976d1492b786a9. Applying a patch is advised to resolve this issue.
@@ -30429,6 +30451,15 @@
 </code>
 
 - [googlesky/CVE-2026-138445](https://github.com/googlesky/CVE-2026-138445)
+
+### CVE-2026-139281 (2026-11-30)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset\n\nfind_prev_fhdr() returns the offset of the Next Header field before an\nIPv6 Fragment header through an int pointer, but stores the offset in a\nu8 local.  An extension header chain can put this field beyond byte 255,\ncausing the offset to wrap before it is saved in the fragment queue.\n\nReassembly later uses the wrapped value to update the preceding Next\nHeader field.  This overwrites another byte in the IPv6 header chain and\ncan make conntrack parse a different transport tuple from the one used\nby IPv6 local delivery.  A two-fragment packet can, for example, be\nrecorded as UDP destination port 53 while its payload is delivered to\nUDP port 9999.\n\nUse int for the working offset, matching the output argument and the\nother offset variables in this path.
+</code>
+
+- [techdevfun/fraggate](https://github.com/techdevfun/fraggate)
+- [Quaerendir/cve-2026-139281-99362-netfs-audit](https://github.com/Quaerendir/cve-2026-139281-99362-netfs-audit)
+- [coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust](https://github.com/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust)
 
 ### CVE-2026-139877 (2026-11-30)
 
@@ -33201,13 +33232,6 @@
 </code>
 
 - [monzaviman/CVE-2025-9816](https://github.com/monzaviman/CVE-2025-9816)
-
-### CVE-2025-9876 (2025-10-03)
-
-<code>The Ird Slider plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the plugin's 'irdslider' shortcode in all versions up to, and including, 1.0.2 due to insufficient input sanitization and output escaping on user supplied attributes. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.
-</code>
-
-- [titanmaster96/cve-2025-9876](https://github.com/titanmaster96/cve-2025-9876)
 
 ### CVE-2025-9886 (2025-10-04)
 
@@ -45933,6 +45957,7 @@
 - [art-of-defence/CVE-2024-4956](https://github.com/art-of-defence/CVE-2024-4956)
 - [Buff3st-0v3rfl0w/CVE-2024-4956](https://github.com/Buff3st-0v3rfl0w/CVE-2024-4956)
 - [amalpvatayam67/day04-nexus-4956](https://github.com/amalpvatayam67/day04-nexus-4956)
+- [Orewek/Charykov_Danila_HW10](https://github.com/Orewek/Charykov_Danila_HW10)
 
 ### CVE-2024-5009 (2024-06-25)
 
@@ -50565,6 +50590,7 @@
 - [repo4Chu/CVE-2024-30088__Windows-TOCTOU-exploit](https://github.com/repo4Chu/CVE-2024-30088__Windows-TOCTOU-exploit)
 - [th3g3ntl3m4n84/CVE-2024-30088__Windows-TOCTOU-exploit](https://github.com/th3g3ntl3m4n84/CVE-2024-30088__Windows-TOCTOU-exploit)
 - [FangFang-Yi/CVE-2024-30088](https://github.com/FangFang-Yi/CVE-2024-30088)
+- [nyanfox87/CVE-2024-30088-IORING](https://github.com/nyanfox87/CVE-2024-30088-IORING)
 
 ### CVE-2024-30090 (2024-06-11)
 
@@ -59921,13 +59947,6 @@
 
 - [ohnonoyesyes/CVE-2023-29084](https://github.com/ohnonoyesyes/CVE-2023-29084)
 
-### CVE-2023-29201 (2023-04-15)
-
-<code>XWiki Commons are technical libraries common to several other top level XWiki projects. The &quot;restricted&quot; mode of the HTML cleaner in XWiki, introduced in version 4.2-milestone-1, only escaped `&lt;script&gt;` and `&lt;style&gt;`-tags but neither attributes that can be used to inject scripts nor other dangerous HTML tags like `&lt;iframe&gt;`. As a consequence, any code relying on this &quot;restricted&quot; mode for security is vulnerable to JavaScript injection (&quot;cross-site scripting&quot;/XSS). When a privileged user with programming rights visits such a comment in XWiki, the malicious JavaScript code is executed in the context of the user session. This allows server-side code execution with programming rights, impacting the confidentiality, integrity and availability of the XWiki instance. This problem has been patched in XWiki 14.6 RC1 with the introduction of a filter with allowed HTML elements and attributes that is enabled in restricted mode. There are no known workarounds apart from upgrading to a version including the fix.
-</code>
-
-- [shoucheng3/xwiki__xwiki-commons_CVE-2023-29201_14-5](https://github.com/shoucheng3/xwiki__xwiki-commons_CVE-2023-29201_14-5)
-
 ### CVE-2023-29324 (2023-05-09)
 
 <code>Windows MSHTML Platform Security Feature Bypass Vulnerability
@@ -66846,7 +66865,6 @@
 <code>Keycloak, an open-source identity and access management solution, has a cross-site scripting (XSS) vulnerability in the SAML or OIDC providers. The vulnerability can allow an attacker to execute malicious scripts by setting the AssertionConsumerServiceURL value or the redirect_uri.
 </code>
 
-- [shoucheng3/keycloak__keycloak_CVE-2022-4361_21-1-1](https://github.com/shoucheng3/keycloak__keycloak_CVE-2022-4361_21-1-1)
 - [faccimatteo/CVE-2022-4361](https://github.com/faccimatteo/CVE-2022-4361)
 
 ### CVE-2022-4510 (2023-01-25)
@@ -67709,6 +67727,7 @@
 - [ciri3/spring-cloud-gateway-cve-2022-22947-report](https://github.com/ciri3/spring-cloud-gateway-cve-2022-22947-report)
 - [entr0pie/demo-cve-2022-22947](https://github.com/entr0pie/demo-cve-2022-22947)
 - [CyberCTF/vulhub-spring-cve-2022-22947](https://github.com/CyberCTF/vulhub-spring-cve-2022-22947)
+- [windshock/spring-actuator-attack-lab](https://github.com/windshock/spring-actuator-attack-lab)
 
 ### CVE-2022-22948 (2022-03-29)
 
@@ -76913,13 +76932,6 @@
 
 - [shoucheng3/apache__dubbo_CVE-2021-30180_2-7-9](https://github.com/shoucheng3/apache__dubbo_CVE-2021-30180_2-7-9)
 
-### CVE-2021-30181 (2021-05-29)
-
-<code>Apache Dubbo prior to 2.6.9 and 2.7.9 supports Script routing which will enable a customer to route the request to the right server. These rules are used by the customers when making a request in order to find the right endpoint. When parsing these rules, Dubbo customers use ScriptEngine and run the rule provided by the script which by default may enable executing arbitrary code.
-</code>
-
-- [shoucheng3/apache__incubator-dubbo_CVE-2021-30181_2-6-8](https://github.com/shoucheng3/apache__incubator-dubbo_CVE-2021-30181_2-6-8)
-
 ### CVE-2021-30327 (2022-06-14)
 
 <code>Buffer overflow in sahara protocol while processing commands leads to overwrite of secure configuration data in Snapdragon Mobile, Snapdragon Compute, Snapdragon Auto, Snapdragon IOT, Snapdragon Connectivity, Snapdragon Voice &amp; Music
@@ -79480,6 +79492,7 @@
 - [Kishan-shah12/Personal-Data-Leak-Detector](https://github.com/Kishan-shah12/Personal-Data-Leak-Detector)
 - [gitstq/GlyphGuard](https://github.com/gitstq/GlyphGuard)
 - [mehul82099/trojan-source-check](https://github.com/mehul82099/trojan-source-check)
+- [Unskilled0ne/reveal](https://github.com/Unskilled0ne/reveal)
 
 ### CVE-2021-42662 (2021-11-05)
 
@@ -92991,13 +93004,6 @@
 
 - [tafamace/CVE-2018-8039](https://github.com/tafamace/CVE-2018-8039)
 
-### CVE-2018-8041 (2018-09-17)
-
-<code>Apache Camel's Mail 2.20.0 through 2.20.3, 2.21.0 through 2.21.1 and 2.22.0 is vulnerable to path traversal.
-</code>
-
-- [shoucheng3/apache__camel_CVE-2018-8041_2-20-3](https://github.com/shoucheng3/apache__camel_CVE-2018-8041_2-20-3)
-
 ### CVE-2018-8045 (2018-03-14)
 
 <code>In Joomla! 3.5.0 through 3.8.5, the lack of type casting of a variable in a SQL statement leads to a SQL injection vulnerability in the User Notes list view.
@@ -102560,13 +102566,6 @@
 </code>
 
 - [SECFORCE/CVE-2011-4107](https://github.com/SECFORCE/CVE-2011-4107)
-
-### CVE-2011-4367 (2014-06-19)
-
-<code>Multiple directory traversal vulnerabilities in MyFaces JavaServer Faces (JSF) in Apache MyFaces Core 2.0.x before 2.0.12 and 2.1.x before 2.1.6 allow remote attackers to read arbitrary files via a .. (dot dot) in the (1) ln parameter to faces/javax.faces.resource/web.xml or (2) the PATH_INFO to faces/javax.faces.resource/.
-</code>
-
-- [shoucheng3/apache__myfaces_CVE-2011-4367_2-0-11](https://github.com/shoucheng3/apache__myfaces_CVE-2011-4367_2-0-11)
 
 ### CVE-2011-4825 (2011-12-15)
 
