@@ -12094,6 +12094,7 @@
 - [SameerAlSahab/twentysixify](https://github.com/SameerAlSahab/twentysixify)
 - [fakehec/plex2shell-to-root](https://github.com/fakehec/plex2shell-to-root)
 - [nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup)
+- [Star-ZER0/DirtyFrag](https://github.com/Star-ZER0/DirtyFrag)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -13743,9 +13744,9 @@
 - [ChiefYoru/CVE-2026-48907_PoC](https://github.com/ChiefYoru/CVE-2026-48907_PoC)
 - [CerberusMrXi/JCEzploit-CVE-2026-48907](https://github.com/CerberusMrXi/JCEzploit-CVE-2026-48907)
 - [ksotaria1337/-CVE-2026-48907-](https://github.com/ksotaria1337/-CVE-2026-48907-)
-- [NONAME-ELV/CVE-2026-48907](https://github.com/NONAME-ELV/CVE-2026-48907)
 - [CoNistical/CVE-2026-48907](https://github.com/CoNistical/CVE-2026-48907)
 - [BastianHxr/CVE-2026-48907](https://github.com/BastianHxr/CVE-2026-48907)
+- [mackosec47/CVE-2026-48907](https://github.com/mackosec47/CVE-2026-48907)
 - [aramosf/poc-cve-2026-48907](https://github.com/aramosf/poc-cve-2026-48907)
 
 ### CVE-2026-48908 (2026-06-20)
@@ -13816,6 +13817,7 @@
 
 - [shinthink/CVE-2026-49049](https://github.com/shinthink/CVE-2026-49049)
 - [frada321/asdsadsadasdasdsadsad](https://github.com/frada321/asdsadsadasdasdsadsad)
+- [moritakaaz/CVE-2026-49049](https://github.com/moritakaaz/CVE-2026-49049)
 - [Dr-D25/CVE-2026-49049](https://github.com/Dr-D25/CVE-2026-49049)
 - [ExDev994/CVE-2026-49049](https://github.com/ExDev994/CVE-2026-49049)
 - [6ickzone/Helix3-Mass-Exploiter](https://github.com/6ickzone/Helix3-Mass-Exploiter)
@@ -19499,6 +19501,7 @@
 </code>
 
 - [OhWelp/CVE-2026-83603-LPE-PoC](https://github.com/OhWelp/CVE-2026-83603-LPE-PoC)
+- [ice-wzl/Netdata-CVE-2026-83603](https://github.com/ice-wzl/Netdata-CVE-2026-83603)
 
 ### CVE-2026-83681 (2026-10-13)
 
@@ -26124,6 +26127,13 @@
 
 - [hyderpwn/CVE-pipeshub](https://github.com/hyderpwn/CVE-pipeshub)
 
+### CVE-2026-119741 (2026-11-03)
+
+<code>rsync before 3.5.2 contains a denial of service vulnerability in the delta-transfer sender's hash_search() in match.c that allows malicious receivers to trigger unbounded strong-checksum work at consecutive offsets. Unauthenticated attackers pulling from a public daemon module can supply weak checksums colliding with consecutive rolling windows plus non-matching strong checksums, exhausting sender CPU across concurrent connections.
+</code>
+
+- [0417jinze-glitch/CVE-2026-119741-](https://github.com/0417jinze-glitch/CVE-2026-119741-)
+
 ### CVE-2026-119776 (2026-11-04)
 
 <code>In all prior released versions of FRRouting, the OSPFv3 (for IPv6) implementation does not check that OSPFv3 packets have a link-local source address and either a link-local destination or one of the protocol multicast destination groups.  This may enable malicious actors to establish OSPFv3 adjacencies from unexpectedly, distant IPv6 hosts. Proper usage of OSPFv3 authentication trailers (RFC 7166, as is best practice) prevents full exploitation of this issue, though may allow a malicious actor to waste CPU on authentication checks.\n\n\nNote the linked PR #23935 is not sufficient to fix the issue as it only verifies the source address. It is the destination address that must be checked.\n\n\nRequired configuration: The OSPFv3 for IPv6 routing protocol must be running (ospf6d process) and in use (enabled globally with &quot;router ospf6&quot; and on specific interfaces with &quot;ipv6 ospf6 area&quot;.)\n\n\nWorkaround: either:\n\n  *  configure OSPFv3 authentication trailers (&quot;ipv6 ospf6 authentication&quot;)\n  *  or ensure through firewall configuration that only packets with link-local or multicast destination addresses are accepted on input for IPv6 protocol 89 (OSPF). Note that checking the source address is insufficient, as some routers may (unexpectedly) forward packets with global-scoped IPv6 destination addresses even if they have link-local source addresses.
@@ -28224,6 +28234,13 @@
 
 - [cveForge/CVE-2026-132079](https://github.com/cveForge/CVE-2026-132079)
 
+### CVE-2026-132092 (2026-12-02)
+
+<code>An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20.\nThe `range` and `in` lookups are subject to SQL injection in a query involving aliases or key transforms containing percent signs.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Cristian Panaro for reporting this issue.
+</code>
+
+- [foxcornlab/django-scanner](https://github.com/foxcornlab/django-scanner)
+
 ### CVE-2026-132147 (2026-11-22)
 
 <code>An arbitrary file read vulnerability was discovered in debbugs, a bug tracking system based on the active Debian BTS. versions.cgi failed to correctly sanitize package name inputs in found\n\nand fixed query parameters. Crafted query parameters could cause version.cgi to output any lines of the target file which contained spaces.
@@ -30320,6 +30337,7 @@
 
 - [Christbowel/CVE-2026-137330-POC](https://github.com/Christbowel/CVE-2026-137330-POC)
 - [zepilintraleet/CVE-2026-137330](https://github.com/zepilintraleet/CVE-2026-137330)
+- [evenomn/CVE-2026-137330](https://github.com/evenomn/CVE-2026-137330)
 
 ### CVE-2026-137389 (2026-11-26)
 
@@ -30621,12 +30639,33 @@
 
 - [dquangpt/CVE-2026-142507-CyberPanel-AI-Scanner-Live-Progress-Auth](https://github.com/dquangpt/CVE-2026-142507-CyberPanel-AI-Scanner-Live-Progress-Auth)
 
+### CVE-2026-142596 (2026-12-02)
+
+<code>Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 8.5.0 until 8.24.10 and 9.12.2, Mongoose's sanitizeProjection can be bypassed by +path selections, object or array aggregation expressions, nested and parent projections, positional projections, $meta, discriminator-specific exclusions, an own __proto__ key, and projection-cast error paths. Applications that pass attacker-controlled data to select(), find(filter, projection), or the projection option while relying on sanitizeProjection can return fields marked select: false, including password hashes, reset tokens, API keys, and nested secrets. Nested exclusion objects, $elemMatch combined with an exclusion or a cast error, and discriminator filters can also cause ordinary queries that do not enable sanitizeProjection to omit the select: false exclusions that Mongoose normally adds. This issue is fixed in versions 8.24.10 and 9.12.2.
+</code>
+
+- [googlesky/CVE-2026-142596](https://github.com/googlesky/CVE-2026-142596)
+
 ### CVE-2026-142612 (2026-12-02)
 
 <code>Laravel is a web application framework. Prior to 13.38.0 and 12.74.0, A specially crafted JSON request of ordinary size can make a Laravel application use far too much CPU and memory while it handles the request. An unauthenticated attacker can send a small number of these requests at once to use up every PHP worker and take the application offline. This issue is fixed in versions 13.38.0 and 12.74.0.
 </code>
 
 - [googlesky/CVE-2026-142612](https://github.com/googlesky/CVE-2026-142612)
+
+### CVE-2026-142651 (2026-12-03)
+
+<code>WhoDB is an open source database management tool. From 0.47.0 until 0.134.0, legacy Bearer and Token cookie credentials decode attacker-controlled data into Credentials.IsProfile, allowing an unauthenticated requester to forge profile trust and pass allowAllFiles through the shared GORM connection parser to the MySQL driver. An attacker operating a MySQL server reachable from the WhoDB host can use LOAD DATA LOCAL INFILE handling to receive a chosen file readable by the WhoDB process without an account, session, CSRF token, or user interaction. Exposed files may contain configuration, database credentials, API keys, or other host secrets. This issue is fixed in version 0.134.0.
+</code>
+
+- [googlesky/CVE-2026-142651](https://github.com/googlesky/CVE-2026-142651)
+
+### CVE-2026-142652 (2026-12-03)
+
+<code>Agenta is an open-source LLMOps platform. Prior to 0.122.5, the full-text content filter accepted by POST /api/spans/query passes a user-supplied search term through api/oss/src/dbs/postgres/tracing/utils.py in _handle_fts_field without parameter binding or escaping, allowing an authenticated user who can view spans in one project to alter a query against the tracing database. The attacker can use blind boolean or timing conditions to read traces and spans from every project and tenant, while the separate database containing users, API keys, and secrets is not reachable through this query. This issue is fixed in version 0.122.5.
+</code>
+
+- [googlesky/CVE-2026-142652](https://github.com/googlesky/CVE-2026-142652)
 
 ### CVE-2026-142711 (2026-12-03)
 
