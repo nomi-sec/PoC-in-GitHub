@@ -2213,6 +2213,13 @@
 
 - [Stuub/Appsmith-1.98-Stored-XSS-Exploit](https://github.com/Stuub/Appsmith-1.98-Stored-XSS-Exploit)
 
+### CVE-2026-7383 (2026-06-09)
+
+<code>Issue summary: A signed integer overflow when sizing the destination\nbuffer for Unicode output in ASN1_mbstring_ncopy() can lead to a heap\nbuffer overflow.\n\nImpact summary: A heap buffer overflow may lead to a crash or possibly\nattacker controlled code execution or other undefined behaviour.\n\nIn ASN1_mbstring_copy() and ASN1_mbstring_ncopy() the destination\nsize for Unicode output is computed in a signed int: by left shift\nof the input character count for BMPSTRING (UTF-16) and\nUNIVERSALSTRING (UTF-32), and by summing per-character byte counts\nfor UTF8STRING. The calculation overflows when the input reaches\naround 2^30 characters. In the worst case (UNIVERSALSTRING at 2^30\ncharacters) the size wraps to zero, OPENSSL_malloc(1) is called, and\nthe subsequent character copy writes several gigabytes past the\none-byte allocation.\n\nX.509 certificate processing routes through ASN1_STRING_set_by_NID(),\nwhose DIRSTRING_TYPE mask excludes UNIVERSALSTRING and whose per-NID\nsize limits cap the input length; no network protocol or\ncertificate-handling path in OpenSSL exercises the overflow.\nTriggering the bug requires an application that calls\nASN1_mbstring_copy() or ASN1_mbstring_ncopy() directly, or registers\na custom string type via ASN1_STRING_TABLE_add(), with\nattacker-controlled input on the order of half a gigabyte or more.\nFor these reasons this issue was assigned Low severity.\n\nThe FIPS modules in 4.0, 3.6, 3.5, 3.4 and 3.0 are not affected by\nthis issue, as the affected code is outside the OpenSSL FIPS module\nboundary.
+</code>
+
+- [joomo-enterprises/openssl-7383](https://github.com/joomo-enterprises/openssl-7383)
+
 ### CVE-2026-7392 (2026-04-29)
 
 <code>A vulnerability has been found in SourceCodester Pharmacy Sales and Inventory System 1.0. This impacts the function delete_supplier of the file /ajax.php?action=delete_supplier. Such manipulation of the argument ID leads to sql injection. The attack can be executed remotely. The exploit has been disclosed to the public and may be used.
@@ -4628,6 +4635,13 @@
 </code>
 
 - [h00die/POC-CVE-2026-19626](https://github.com/h00die/POC-CVE-2026-19626)
+
+### CVE-2026-19630 (2026-10-21)
+
+<code>In a BIND resolver, inbound DNS protocol messages with a particular structure will result in additional processing, with no limit imposed by BIND.  A DNS message with a maliciously large number of such structures will cause BIND to consume disproportionate amounts of CPU time and memory during processing.\nThis issue affects BIND 9 versions 9.11.0 through 9.18.50, 9.20.0 through 9.20.29, 9.21.0 through 9.21.26, 9.11.3-S1 through 9.18.50-S1, and 9.20.9-S1 through 9.20.29-S1.
+</code>
+
+- [joomo-enterprises/bind9](https://github.com/joomo-enterprises/bind9)
 
 ### CVE-2026-19632 (2026-08-26)
 
@@ -13297,6 +13311,13 @@
 
 - [oscerd/CVE-2026-46726](https://github.com/oscerd/CVE-2026-46726)
 
+### CVE-2026-46728 (2026-05-16)
+
+<code>Das U-Boot before 2026.04 allows FIT (Flat Image Tree) signature verification bypass because hashed-nodes is omitted from a hash.
+</code>
+
+- [ZarQ00/echo-dot-4-brownie](https://github.com/ZarQ00/echo-dot-4-brownie)
+
 ### CVE-2026-46817 (2026-05-28)
 
 <code>Vulnerability in the Oracle Payments product of Oracle E-Business Suite (component: File Transmission).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Payments.  Successful attacks of this vulnerability can result in takeover of Oracle Payments. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).
@@ -14000,6 +14021,7 @@
 </code>
 
 - [cxwx/CVE-2026-49943-PoC](https://github.com/cxwx/CVE-2026-49943-PoC)
+- [joomo-enterprises/bird](https://github.com/joomo-enterprises/bird)
 
 ### CVE-2026-49952 (2026-06-15)
 
@@ -17739,6 +17761,7 @@
 </code>
 
 - [brendonlee20042004-sys/weakrng-sweep](https://github.com/brendonlee20042004-sys/weakrng-sweep)
+- [tasee1/weakrng-sweep](https://github.com/tasee1/weakrng-sweep)
 
 ### CVE-2026-71960 (2026-08-19)
 
@@ -27118,7 +27141,6 @@
 <code>Movable Type contains an OS command injection vulnerability. Arbitrary OS commands may be executed by sending a specially crafted request to mt-wizard.cgi.
 </code>
 
-- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [foxcornlab/movabletype-scanner](https://github.com/foxcornlab/movabletype-scanner)
 
 ### CVE-2026-125683 (2026-11-23)
@@ -28179,7 +28201,7 @@
 - [dinosn/cve-2026-131914-poc](https://github.com/dinosn/cve-2026-131914-poc)
 - [l0lsec/CVE-2026-131914](https://github.com/l0lsec/CVE-2026-131914)
 - [abraxas/cve-2026-131914-idunno-anticsrf-deserialization](https://github.com/abraxas/cve-2026-131914-idunno-anticsrf-deserialization)
-- [Hakchandara/CVE-2026-131914](https://github.com/Hakchandara/CVE-2026-131914)
+- [Hakchandara/CVE-2026-131914-POC](https://github.com/Hakchandara/CVE-2026-131914-POC)
 
 ### CVE-2026-131916 (2026-11-26)
 
@@ -28975,6 +28997,7 @@
 <code>simple-git before 4.1.0 contains an argument injection vulnerability that allows attackers to bypass the allowUnsafePack guard by supplying the --exec option to non-push git operations. Attackers who influence arguments passed to listRemote() or raw() can inject --exec for ls-remote, archive, fetch-pack or send-pack to execute commands on the host.
 </code>
 
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [googlesky/CVE-2026-134815](https://github.com/googlesky/CVE-2026-134815)
 - [cveForge/CVE-2026-134815](https://github.com/cveForge/CVE-2026-134815)
 - [tc4dy/CVE-2026-134815-PoC-Exploit](https://github.com/tc4dy/CVE-2026-134815-PoC-Exploit)
@@ -30108,6 +30131,13 @@
 
 - [googlesky/CVE-2026-136991](https://github.com/googlesky/CVE-2026-136991)
 
+### CVE-2026-136998 (2026-12-01)
+
+<code>Docker Sandboxes versions since 0.43.0, before 0.55.0 recorded approved credential destinations but did not enforce them during proxy substitution for third-party kits. An attacker-controlled kit could reuse an existing service binding while changing its injection destination, causing the host proxy to disclose a stored provider credential to an attacker-controlled host. Exploitation requires an operator to have previously approved the service and subsequently launch the modified kit. The issue is fixed in Docker Sandboxes 0.55.0.
+</code>
+
+- [makpromak/ai-dev-security-kit](https://github.com/makpromak/ai-dev-security-kit)
+
 ### CVE-2026-137035 (2026-11-26)
 
 <code>A flaw was found in bootc. On a sealed composefs boot with a strict composefs digest on the kernel command line, the initramfs derives fs-verity enforcement from unsigned repository metadata and can mount an image under images/refs without measuring it against that digest. An attacker with offline write access to the root filesystem can boot a modified root under a legitimately signed UKI.
@@ -30275,6 +30305,13 @@
 </code>
 
 - [googlesky/CVE-2026-137327](https://github.com/googlesky/CVE-2026-137327)
+
+### CVE-2026-137328 (2026-12-02)
+
+<code>vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a missing authorization vulnerability that allows unauthenticated guests to read private messages via AJAX API paths lacking sentto checks. Attackers can use the guest security token to read messages by node id or bypass the json2criteria filter with a channel value suffixed by a letter, exposing every private conversation including bodies, recipients, and attachment metadata.
+</code>
+
+- [rxsklife/CVE-2026-137328](https://github.com/rxsklife/CVE-2026-137328)
 
 ### CVE-2026-137330 (2026-12-02)
 
@@ -30539,6 +30576,9 @@
 
 - [googlesky/CVE-2026-140252](https://github.com/googlesky/CVE-2026-140252)
 
+### CVE-2026-141380
+- [L3V3C0/Scan_CVE-2026-141380](https://github.com/L3V3C0/Scan_CVE-2026-141380)
+
 ### CVE-2026-141416 (2026-12-01)
 
 <code>Bootstrap is the most popular HTML, CSS, and JavaScript framework for developing responsive, mobile-first projects on the web. From version 6.0.0-alpha.1 until 6.0.0-alpha.2, the Bootstrap Datepicker data API accepts attacker-controlled data-bs-vcp-options or data-bs-config attributes that an application may preserve while sanitizing untrusted rich HTML with DOMPurify's default configuration. The Datepicker decodes the JSON configuration and passes vcpOptions.layouts from js/src/datepicker.ts to Vanilla Calendar Pro, which renders the layout with innerHTML under its identity default sanitizer. In a page that loads the Bootstrap 6 Datepicker and lacks a Content Security Policy that blocks inline handlers, focusing the attacker-supplied input can execute JavaScript in the application's origin, allowing access to origin data and authenticated same-origin actions. Bootstrap 5 is unaffected because it does not contain the Datepicker plugin. This issue is fixed in version 6.0.0-alpha.2.
@@ -30594,6 +30634,27 @@
 </code>
 
 - [Element2023H/USafe-CVE-2026-142711](https://github.com/Element2023H/USafe-CVE-2026-142711)
+
+### CVE-2026-143961 (2026-12-03)
+
+<code>Foodle Add-on for Democracy Poll before 2.6.1.3 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through the foodle_id parameter of the foodle_copy_non_voters_to_tooltip AJAX action. Attackers can append boolean or time-based SQL to the unquoted numeric query context to extract database contents such as WordPress user password hashes.
+</code>
+
+- [rxsklife/CVE-2026-143961](https://github.com/rxsklife/CVE-2026-143961)
+
+### CVE-2026-144437 (2026-12-03)
+
+<code>PAPPL through 1.4.13 contains a divide-by-zero vulnerability in papplJobFilterImage() in pappl/job-filter.c that allows unauthenticated remote attackers to crash the printer application. Attackers can submit an IPP Print-Job with a tiny image declaring very high resolution, yielding a zero scaled dimension that triggers SIGFPE and aborts all in-progress jobs.
+</code>
+
+- [D7EAD/CVE-2026-144437](https://github.com/D7EAD/CVE-2026-144437)
+
+### CVE-2026-144438 (2026-12-03)
+
+<code>PAPPL 1.2.0 through 1.4.13 contains an integer overflow vulnerability in papplJobFilterImage() in pappl/job-filter.c when computing source rows for fill-scaled images. Unauthenticated remote attackers can submit an IPP Print-Job with a crafted tall, narrow PNG or JPEG and print-scaling=fill to trigger an out-of-bounds heap read that crashes the printer application.
+</code>
+
+- [D7EAD/CVE-2026-144438](https://github.com/D7EAD/CVE-2026-144438)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -31720,6 +31781,7 @@
 <code>Incorrect handle provided in unspecified circumstances in Mojo in Google Chrome on Windows prior to 136.0.7103.113 allowed a remote attacker to potentially perform a sandbox escape via a malicious file. (Chromium security severity: High)
 </code>
 
+- [alexlingerie/cve-2025-4609-mojo-poc](https://github.com/alexlingerie/cve-2025-4609-mojo-poc)
 - [nek-3231/cve-2025-4609-mojo-poc](https://github.com/nek-3231/cve-2025-4609-mojo-poc)
 - [santiagovillalobos6900-commits/cve-2025-4609-mojo-poc](https://github.com/santiagovillalobos6900-commits/cve-2025-4609-mojo-poc)
 - [vobando0077/cve-2025-4609-mojo-poc](https://github.com/vobando0077/cve-2025-4609-mojo-poc)
@@ -79088,6 +79150,7 @@
 - [Axe1592-code/CVE-2021-41773](https://github.com/Axe1592-code/CVE-2021-41773)
 - [timerlut/-11](https://github.com/timerlut/-11)
 - [SyedHanzilaHatim/Apache_CVE-2021-41773](https://github.com/SyedHanzilaHatim/Apache_CVE-2021-41773)
+- [buonguquaaa/soc-home-lab](https://github.com/buonguquaaa/soc-home-lab)
 
 ### CVE-2021-41784 (2022-08-29)
 
@@ -103343,13 +103406,6 @@
 </code>
 
 - [Nicoslo/Windows-exploitation-BadBlue-2.7-CVE-2007-6377](https://github.com/Nicoslo/Windows-exploitation-BadBlue-2.7-CVE-2007-6377)
-
-### CVE-2007-6483 (2007-12-20)
-
-<code>Directory traversal vulnerability in SafeNet Sentinel Protection Server 7.0.0 through 7.4.0 and possibly earlier versions, and Sentinel Keys Server 1.0.3 and possibly earlier versions, allows remote attackers to read arbitrary files via a .. (dot dot) in the query string.
-</code>
-
-- [Lucreza/sentinel_exploit](https://github.com/Lucreza/sentinel_exploit)
 
 ### CVE-2007-6638 (2008-01-04)
 
