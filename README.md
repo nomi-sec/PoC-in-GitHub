@@ -5458,6 +5458,7 @@
 - [qianlijaingshan/n8n-cve-2026-21858](https://github.com/qianlijaingshan/n8n-cve-2026-21858)
 - [Giangdurian/CVE-2026-21858-and-CVE-2025-68613](https://github.com/Giangdurian/CVE-2026-21858-and-CVE-2025-68613)
 - [yym8538/CVE-2026-21858](https://github.com/yym8538/CVE-2026-21858)
+- [spleyapp/n8n-hardened-railway](https://github.com/spleyapp/n8n-hardened-railway)
 
 ### CVE-2026-21876 (2026-01-08)
 
@@ -12336,7 +12337,7 @@
 - [barmxds6ch/ghostlock-pd2156](https://github.com/barmxds6ch/ghostlock-pd2156)
 - [zephyr-xiao/z9x-ghostlock](https://github.com/zephyr-xiao/z9x-ghostlock)
 - [www741327947-lang/Some-Redmi-4-series-models-temp-root](https://github.com/www741327947-lang/Some-Redmi-4-series-models-temp-root)
-- [zfgysyuef/CVE-2026-43499-ALN](https://github.com/zfgysyuef/CVE-2026-43499-ALN)
+- [Misaka-Zhao/CVE-2026-43499-ALN](https://github.com/Misaka-Zhao/CVE-2026-43499-ALN)
 - [lsteiner13/ghostlock-70pus7906](https://github.com/lsteiner13/ghostlock-70pus7906)
 - [173808933/cve-2026-43499-419-poc](https://github.com/173808933/cve-2026-43499-419-poc)
 - [LuckyEnough-Z/NOH-AN00-temp-root-magisk](https://github.com/LuckyEnough-Z/NOH-AN00-temp-root-magisk)
@@ -12895,6 +12896,7 @@
 - [fabriziosalmi/tanstack-compromise-checker](https://github.com/fabriziosalmi/tanstack-compromise-checker)
 - [digi4care/shai-scan](https://github.com/digi4care/shai-scan)
 - [nkopylov/tanscript-exploit-check](https://github.com/nkopylov/tanscript-exploit-check)
+- [Lappy000/lockfile-lint](https://github.com/Lappy000/lockfile-lint)
 - [renewablehacking/CVE-2026-45321-Tanstack](https://github.com/renewablehacking/CVE-2026-45321-Tanstack)
 - [7starL/CVE-2026-45321-Tanstack](https://github.com/7starL/CVE-2026-45321-Tanstack)
 - [ghapvharmo/gha-lab-b113cc39e8](https://github.com/ghapvharmo/gha-lab-b113cc39e8)
@@ -16038,6 +16040,7 @@
 
 - [aramosf/CVE-2026-61500](https://github.com/aramosf/CVE-2026-61500)
 - [foxcornlab/hfs-scanner](https://github.com/foxcornlab/hfs-scanner)
+- [Nostraxiten/CVE-2026-61500](https://github.com/Nostraxiten/CVE-2026-61500)
 
 ### CVE-2026-61511 (2026-07-27)
 
@@ -24364,6 +24367,7 @@
 - [ljt1018168/tp8-upgrade-kit](https://github.com/ljt1018168/tp8-upgrade-kit)
 - [patrickgrady321/PHP2Shell_exploit_capstone](https://github.com/patrickgrady321/PHP2Shell_exploit_capstone)
 - [rbtsecurity/php2shell-lab](https://github.com/rbtsecurity/php2shell-lab)
+- [KaulikMakwana/php2shell-lab](https://github.com/KaulikMakwana/php2shell-lab)
 - [JAvito-GC/php2shell-check](https://github.com/JAvito-GC/php2shell-check)
 - [Cybersecly-LLC/php2shell-lab](https://github.com/Cybersecly-LLC/php2shell-lab)
 - [0xnoobsec/PHP2SHELL](https://github.com/0xnoobsec/PHP2SHELL)
@@ -25172,6 +25176,13 @@
 </code>
 
 - [cveForge/CVE-2026-114202](https://github.com/cveForge/CVE-2026-114202)
+
+### CVE-2026-114432 (2026-11-08)
+
+<code>The Contact Form 7 WordPress plugin before 6.2.4 does not validate the type or extension of files uploaded through a form file field, and a flaw in its temporary-file cleanup leaves the uploaded file on disk, allowing unauthenticated users to upload arbitrary files to the site. On a stock Debian or Ubuntu Apache configuration, which lists directory contents and maps .phar to the PHP handler, the stored file can be located and executed, leading to Remote Code Execution. On other configurations, including nginx and Apache with .htaccess overrides enabled, the issue is limited to an arbitrary file written into the uploads directory, which may still be served as active content such as HTML or SVG from the site's own origin.
+</code>
+
+- [5ilver-bullet/cve-2026-114432-lab](https://github.com/5ilver-bullet/cve-2026-114432-lab)
 
 ### CVE-2026-114466 (2026-11-12)
 
@@ -26550,6 +26561,13 @@
 </code>
 
 - [cveForge/CVE-2026-121810](https://github.com/cveForge/CVE-2026-121810)
+
+### CVE-2026-121827 (2026-12-04)
+
+<code>ZohoCorp ManageEngine Applications Manager versions 182800 and below were affected by an remote command execution vulnerability in the management socket.
+</code>
+
+- [foxcornlab/applications-manager-scanner](https://github.com/foxcornlab/applications-manager-scanner)
 
 ### CVE-2026-121971 (2026-11-04)
 
