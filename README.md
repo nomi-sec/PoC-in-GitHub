@@ -12320,7 +12320,6 @@
 - [Cyb3rCr0wCC/CVE-2026-43499_study](https://github.com/Cyb3rCr0wCC/CVE-2026-43499_study)
 - [nnka3/root-my-s24-on-oneui6.1](https://github.com/nnka3/root-my-s24-on-oneui6.1)
 - [chjwoo7/ghostlock-a55x](https://github.com/chjwoo7/ghostlock-a55x)
-- [kipcloud120/MiTV-MFTP0-GhostLock](https://github.com/kipcloud120/MiTV-MFTP0-GhostLock)
 - [Viper-Boss/iqoo-neo5-temp-root](https://github.com/Viper-Boss/iqoo-neo5-temp-root)
 - [BlackIce417/root-oplusace5](https://github.com/BlackIce417/root-oplusace5)
 - [DarkDevil-937/make-it-root](https://github.com/DarkDevil-937/make-it-root)
@@ -22981,6 +22980,7 @@
 </code>
 
 - [RayanAlmulhim/CVE-2026-105134-lab](https://github.com/RayanAlmulhim/CVE-2026-105134-lab)
+- [Jonathan1010/CVE-2026-105134](https://github.com/Jonathan1010/CVE-2026-105134)
 
 ### CVE-2026-105192 (2026-10-07)
 
@@ -27232,6 +27232,7 @@
 </code>
 
 - [foxcornlab/movabletype-scanner](https://github.com/foxcornlab/movabletype-scanner)
+- [Augmaster/POC-CVE-2026-125615](https://github.com/Augmaster/POC-CVE-2026-125615)
 
 ### CVE-2026-125683 (2026-11-23)
 
@@ -30823,6 +30824,13 @@
 
 - [googlesky/CVE-2026-144409](https://github.com/googlesky/CVE-2026-144409)
 
+### CVE-2026-144419 (2026-12-04)
+
+<code>Istio is an open platform to connect, manage, and secure microservices. From 1.29.0 until 1.29.9, 1.30.6, and 1.31.2, AuthorizationPolicy rules using methods in DENY policies or notMethods in ALLOW policies compile to a case-sensitive :method matcher. An HTTP/2 request can change only the method case, such as post instead of POST, avoid the rule, and reach the workload. HTTP/1.1 is not affected because its codec rejects non-uppercase methods. This issue is fixed in versions 1.29.9, 1.30.6, and 1.31.2.
+</code>
+
+- [googlesky/CVE-2026-144419](https://github.com/googlesky/CVE-2026-144419)
+
 ### CVE-2026-144437 (2026-12-03)
 
 <code>PAPPL through 1.4.13 contains a divide-by-zero vulnerability in papplJobFilterImage() in pappl/job-filter.c that allows unauthenticated remote attackers to crash the printer application. Attackers can submit an IPP Print-Job with a tiny image declaring very high resolution, yielding a zero scaled dimension that triggers SIGFPE and aborts all in-progress jobs.
@@ -30843,6 +30851,13 @@
 </code>
 
 - [rahulreddykarne/CVE-2026-144944-dolibarr](https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr)
+
+### CVE-2026-145364 (2026-12-04)
+
+<code>Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.8 and 1.31.4, an operator-precedence error in convertPeerAuthentication() in pilot/pkg/serviceregistry/ambient/authorization.go omitted the workload-policy-unset guard from the mesh-level STRICT check. When a workload-level PeerAuthentication is PERMISSIVE or DISABLE with portLevelMtls: STRICT, the namespace has no STRICT policy, and the root-namespace mesh policy is STRICT, the converter can leave a dangling policy reference and let ztunnel accept plaintext on the port configured for mTLS. This issue is fixed in versions 1.30.8 and 1.31.4.
+</code>
+
+- [googlesky/CVE-2026-145364](https://github.com/googlesky/CVE-2026-145364)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -42005,7 +42020,6 @@
 <code>Claude Code is an agentic coding tool. Versions before 1.0.111 were vulnerable to Code Injection due to a bug in the startup trust dialog implementation. Claude Code could be tricked to execute code contained in a project before the user accepted the startup trust dialog. Exploiting this requires a user to start Claude Code in an untrusted directory. Users on standard Claude Code auto-update will have received this fix automatically. Users performing manual updates are advised to update to the latest version. This issue is fixed in version 1.0.111.
 </code>
 
-- [Rohitberiwala/Claude-Code-MCP-Injection-PoC](https://github.com/Rohitberiwala/Claude-Code-MCP-Injection-PoC)
 - [AetherAi4/AETHER-PROTOCOL-P](https://github.com/AetherAi4/AETHER-PROTOCOL-P)
 - [TreRB/ai-ide-config-guard](https://github.com/TreRB/ai-ide-config-guard)
 - [Razi-Interactive/claude-project-scanner](https://github.com/Razi-Interactive/claude-project-scanner)
@@ -42990,6 +43004,7 @@
 - [DodgeNefoli/CVE-2025-64512](https://github.com/DodgeNefoli/CVE-2025-64512)
 - [oguzylmzx/CVE-2025-64512-pdfminer-PoC](https://github.com/oguzylmzx/CVE-2025-64512-pdfminer-PoC)
 - [Jinook-Kim/CVE-2025-64512_PoC](https://github.com/Jinook-Kim/CVE-2025-64512_PoC)
+- [frexyy8989/CVE-2025-64512-Exploit-PoC](https://github.com/frexyy8989/CVE-2025-64512-Exploit-PoC)
 
 ### CVE-2025-64513 (2025-11-10)
 
@@ -43718,6 +43733,7 @@
 </code>
 
 - [Chocapikk/CVE-2025-67494](https://github.com/Chocapikk/CVE-2025-67494)
+- [Augmaster/POC-CVE-2025-67494](https://github.com/Augmaster/POC-CVE-2025-67494)
 
 ### CVE-2025-67511 (2025-12-10)
 
@@ -46493,6 +46509,7 @@
 - [dolapoojone/CVE-2024-6387-Vulnerability-Anaysis](https://github.com/dolapoojone/CVE-2024-6387-Vulnerability-Anaysis)
 - [ohackercego/CVE-2024-6387-how-to-fix](https://github.com/ohackercego/CVE-2024-6387-how-to-fix)
 - [axisops/CVE-2024-6387](https://github.com/axisops/CVE-2024-6387)
+- [GabrieleDattile/CVE-2024-6387](https://github.com/GabrieleDattile/CVE-2024-6387)
 
 ### CVE-2024-6460 (2024-08-16)
 
@@ -47596,7 +47613,6 @@
 - [Egi08/CVE-2024-10914](https://github.com/Egi08/CVE-2024-10914)
 - [Bu0uCat/D-Link-NAS-CVE-2024-10914-](https://github.com/Bu0uCat/D-Link-NAS-CVE-2024-10914-)
 - [ThemeHackers/CVE-2024-10914](https://github.com/ThemeHackers/CVE-2024-10914)
-- [retuci0/cve-2024-10914-port](https://github.com/retuci0/cve-2024-10914-port)
 - [K3ysTr0K3R/CVE-2024-10914-EXPLOIT](https://github.com/K3ysTr0K3R/CVE-2024-10914-EXPLOIT)
 - [jahithoque/CVE-2024-10914-Exploit](https://github.com/jahithoque/CVE-2024-10914-Exploit)
 - [redspy-sec/D-Link](https://github.com/redspy-sec/D-Link)
@@ -66496,7 +66512,6 @@
 - [anupamojha-eng/sentinel-transitive-cve-demo](https://github.com/anupamojha-eng/sentinel-transitive-cve-demo)
 - [seal-sec-demo-2/yaml-payload-2](https://github.com/seal-sec-demo-2/yaml-payload-2)
 - [aykhan019/cve-2022-1471-jira-lab](https://github.com/aykhan019/cve-2022-1471-jira-lab)
-- [odysseas404/ITC4247-Final-Project-Security-analysis-of-the-Pippo-Java-web-framework](https://github.com/odysseas404/ITC4247-Final-Project-Security-analysis-of-the-Pippo-Java-web-framework)
 
 ### CVE-2022-1565 (2022-07-18)
 
@@ -75657,6 +75672,7 @@
 - [K3ysTr0K3R/CVE-2021-22205](https://github.com/K3ysTr0K3R/CVE-2021-22205)
 - [CyberCTF/vulhub-gitlab-cve-2021-22205](https://github.com/CyberCTF/vulhub-gitlab-cve-2021-22205)
 - [d4ytox/CVE-2021-22205](https://github.com/d4ytox/CVE-2021-22205)
+- [sedstef/CVE-2021-22205-GitLab-RCE](https://github.com/sedstef/CVE-2021-22205-GitLab-RCE)
 
 ### CVE-2021-22206 (2021-05-06)
 
