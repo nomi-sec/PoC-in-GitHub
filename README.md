@@ -4737,6 +4737,7 @@
 </code>
 
 - [on3sk-0x1/cve-2026-19900-PoC](https://github.com/on3sk-0x1/cve-2026-19900-PoC)
+- [K3ysTr0K3R/CVE-2026-19900](https://github.com/K3ysTr0K3R/CVE-2026-19900)
 
 ### CVE-2026-19912 (2026-08-25)
 
@@ -9505,7 +9506,6 @@
 - [amis13/openam-clean](https://github.com/amis13/openam-clean)
 - [TeoVMP/CVE-2026-33439](https://github.com/TeoVMP/CVE-2026-33439)
 - [stapat1245/CVE-2026-33439_poc](https://github.com/stapat1245/CVE-2026-33439_poc)
-- [duohnson/CVE-2026-33439-PoC](https://github.com/duohnson/CVE-2026-33439-PoC)
 - [RockKingdom/CVE-2026-33439-Python-PoC](https://github.com/RockKingdom/CVE-2026-33439-Python-PoC)
 
 ### CVE-2026-33453 (2026-04-27)
@@ -18867,7 +18867,7 @@
 <code>Gogs through 0.14.4 contains an information disclosure vulnerability that allows authenticated users to view private forks by querying fork listings without per-fork read checks. Attackers with read access to a private base repository can call GET /api/v1/repos/{owner}/{repo}/forks or the Forks web handler to obtain other users' private fork owners, names, descriptions and clone URLs.
 </code>
 
-- [z3r0s6/gogs-private-fork-disclosure-CVE-2026-77918](https://github.com/z3r0s6/gogs-private-fork-disclosure-CVE-2026-77918)
+- [z3r0s6/CVE-2026-77918](https://github.com/z3r0s6/CVE-2026-77918)
 - [googlesky/CVE-2026-77918](https://github.com/googlesky/CVE-2026-77918)
 
 ### CVE-2026-77991 (2026-08-27)
@@ -21885,6 +21885,12 @@
 - [gsymasd/CVE-2026-99233](https://github.com/gsymasd/CVE-2026-99233)
 - [Aoki-Shinshi/CVE-2026-99233](https://github.com/Aoki-Shinshi/CVE-2026-99233)
 
+### CVE-2026-99235 (2026-11-02)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\ntracing: Save the event file instead of the compatible histogram\n\ncreate_field_var_hist() creates a histogram on the matched event to\nsupply a field variable, and records it on the target so it can be torn\ndown later:\n\n</code>
+
+- [Aoki-Shinshi/CVE-2026-99235](https://github.com/Aoki-Shinshi/CVE-2026-99235)
+
 ### CVE-2026-99273 (2026-11-07)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: reserve space for the UTF-16 terminator in stream info\n\nsmb_strtoUTF16() always writes a terminating zero UTF-16 unit after the\nconverted characters, but get_file_stream_info() budgets only\nsizeof(struct smb2_file_stream_info) + streamlen * 2 for a stream entry\nand sizeof(struct smb2_file_stream_info) + 7 * 2 for the trailing\n&quot;::$DATA&quot; entry. When an entry exactly fills the 448-byte small response\nbuffer, the terminator is written two bytes past the allocation.\n\nReserve one extra UTF-16 unit in both budget checks. The terminator is\nnot part of the wire format, so the reported lengths are unchanged.
@@ -21955,6 +21961,13 @@
 </code>
 
 - [Aoki-Shinshi/CVE-2026-99489](https://github.com/Aoki-Shinshi/CVE-2026-99489)
+
+### CVE-2026-99490 (2026-11-19)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nHID: wacom: Fix Use-After-Free in wacom_bamboo_pad\n\nwacom_bamboo_pad_pen_event() accesses wacom-&gt;shared-&gt;pen locklessly\nrelative to wacom_remove_shared_data() which nullifies it.  This\ncan lead to a Use-After-Free if the sibling device is removed while\nevents are being processed.\n\nResolve this by introducing RCU protection for pen and touch\npointers:\n\n - Annotate 'pen' and 'touch' in wacom_shared struct with __rcu.\n - Wrap lockless readers in wacom_bamboo_pad_pen_event() with\n   rcu_read_lock() and rcu_dereference().\n - Update writers in wacom_sys.c using rcu_assign_pointer().\n - Use rcu_dereference_protected for comparisons under\n   wacom_udev_list_lock.\n - Also use rcu_access_pointer in wacom_sibling_pending() and\n   wacom_mode_change_work() to avoid warnings (while lockless access in\n   the latter remains a pre-existing issue).
+</code>
+
+- [Aoki-Shinshi/CVE-2026-99490](https://github.com/Aoki-Shinshi/CVE-2026-99490)
 
 ### CVE-2026-99491 (2026-11-19)
 
@@ -23405,6 +23418,13 @@
 </code>
 
 - [foxcornlab/zyxel-gs1900-scanner](https://github.com/foxcornlab/zyxel-gs1900-scanner)
+
+### CVE-2026-107493 (2026-11-17)
+
+<code>Issue summary: When an application passes a stack to\nPEM_X509_INFO_read_bio_ex() to add entries to, and reading fails,\nOpenSSL frees every entry in the stack, both the old ones and any new\nones, but leaves them in the stack.\n\nImpact summary: An application that passes an existing stack to\nPEM_X509_INFO_read_bio_ex() and keeps using it after a failed read may\nuse memory that was already freed. This can cause a crash or, in\nprinciple, memory corruption. Malformed PEM data can make the read fail,\nbut only applications that pass an existing stack are affected, and\nOpenSSL itself does not do this.\n\nCWE: CWE-416: Use After Free\n\nDescription: PEM_X509_INFO_read_bio_ex() reads certificates, CRLs and\nprivate keys from PEM data and adds them to a stack of X509_INFO\nstructures. If the application passes a stack that is not NULL, the\nfunction adds the new entries to it and must leave the entries that are\nalready there unchanged.\n\nIf reading fails, the function frees every entry in the stack. This\nincludes the entries that were there before the call, and the entries\nadded by the call. It does not remove these entries from the stack, so\nthe stack keeps pointers to freed memory. The failure can happen at any\npoint, even before any entry was added. A PEM item with invalid content\nis enough.  This also happens if the stack was empty: entries added\nbefore the failure are freed but stay in the stack.\n\nAn application that then reads or frees the stack will use memory that\nwas already freed. This can crash the application or, in principle,\ncorrupt memory.\n\nOnly applications that pass a stack that is not NULL are affected.\nOpenSSL itself never does this. Its own callers, including the code that\nTLS uses to load CA certificates, always pass NULL. When the stack is\nNULL, the function frees only the entries that it created itself, which\nis safe. We expect that very few applications pass an existing stack. An\nattacker can make the read fail with malformed PEM data, but cannot make\nan application pass an existing stack.\n\nThe same problem affects PEM_X509_INFO_read_bio(), PEM_X509_INFO_read()\nand PEM_X509_INFO_read_ex(), which use the same code. OpenSSL 1.1.1 and\n1.0.2 have only the first two of these functions.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.
+</code>
+
+- [suominen/CVE-2026-107493](https://github.com/suominen/CVE-2026-107493)
 
 ### CVE-2026-107654 (2026-11-21)
 
@@ -28482,7 +28502,7 @@
 <code>Gogs through 0.14.4 contains an authorization bypass vulnerability that allows collaborators with write access to push to protected branches by merging pull requests. Because MergePullRequest skips branch protection checks and PullRequest.Merge omits hook environment variables, attackers can merge commits into branches restricted to allowlisted users.
 </code>
 
-- [z3r0s6/gogs-protected-branch-bypass-CVE-2026-133113](https://github.com/z3r0s6/gogs-protected-branch-bypass-CVE-2026-133113)
+- [z3r0s6/CVE-2026-133113](https://github.com/z3r0s6/CVE-2026-133113)
 - [cveForge/CVE-2026-133113](https://github.com/cveForge/CVE-2026-133113)
 
 ### CVE-2026-133114 (2026-11-19)
@@ -30535,6 +30555,13 @@
 
 - [googlesky/CVE-2026-138445](https://github.com/googlesky/CVE-2026-138445)
 
+### CVE-2026-138480 (2026-12-05)
+
+<code>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Booknetic Booknetic booknetic allows SQL Injection.This issue affects Booknetic: from n/a before 6.2.0.
+</code>
+
+- [rxsklife/CVE-2026-138480](https://github.com/rxsklife/CVE-2026-138480)
+
 ### CVE-2026-139281 (2026-11-30)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset\n\nfind_prev_fhdr() returns the offset of the Next Header field before an\nIPv6 Fragment header through an int pointer, but stores the offset in a\nu8 local.  An extension header chain can put this field beyond byte 255,\ncausing the offset to wrap before it is saved in the fragment queue.\n\nReassembly later uses the wrapped value to update the preceding Next\nHeader field.  This overwrites another byte in the IPv6 header chain and\ncan make conntrack parse a different transport tuple from the one used\nby IPv6 local delivery.  A two-fragment packet can, for example, be\nrecorded as UDP destination port 53 while its payload is delivered to\nUDP port 9999.\n\nUse int for the working offset, matching the output argument and the\nother offset variables in this path.
@@ -30639,6 +30666,13 @@
 
 - [begzaad/CVE-2026-140123-poc](https://github.com/begzaad/CVE-2026-140123-poc)
 
+### CVE-2026-140229 (2026-12-01)
+
+<code>node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, when node-tar processes compressed attacker-controlled input, node zlib can materialize the inflated output before maxDecompressionRatio is evaluated. The guard therefore observes an allocation after it occurred rather than bounding it, allowing memory exhaustion despite the configured ratio limit. This issue is fixed in version 8.0.0.
+</code>
+
+- [googlesky/CVE-2026-140229](https://github.com/googlesky/CVE-2026-140229)
+
 ### CVE-2026-140235 (2026-12-01)
 
 <code>node-tar is a tar archive manipulation library for Node.js. From 7.5.0 until 8.0.0, parseKV splits length-delimited PAX records on newline characters, so a newline inside a record value can drop the original field and turn a trailing fragment into a forged path, size, linkpath, or other entry attribute. Default extraction confines a forged path to the extraction root. When preservePaths is enabled, the forged path may instead be absolute or contain a parent-directory component. This issue is fixed in version 8.0.0.
@@ -30708,6 +30742,13 @@
 </code>
 
 - [googlesky/CVE-2026-140252](https://github.com/googlesky/CVE-2026-140252)
+
+### CVE-2026-141047 (2026-12-05)
+
+<code>Deserialization of Untrusted Data vulnerability in Tribulant Software Newsletters newsletters-lite allows Object Injection.This issue affects Newsletters: from n/a before 4.18.3.
+</code>
+
+- [rxsklife/CVE-2026-141047](https://github.com/rxsklife/CVE-2026-141047)
 
 ### CVE-2026-141380
 - [L3V3C0/Scan_CVE-2026-141380](https://github.com/L3V3C0/Scan_CVE-2026-141380)
@@ -30788,6 +30829,27 @@
 </code>
 
 - [googlesky/CVE-2026-142652](https://github.com/googlesky/CVE-2026-142652)
+
+### CVE-2026-142698 (2026-12-03)
+
+<code>ModStartCMS before 10.2.0 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server issue arbitrary requests via the member_data/ueditor_guest route's catch action. Attackers can supply URLs in the source[] parameter to reach internal services and cloud metadata endpoints, with image-typed responses saved to storage and publicly retrievable.
+</code>
+
+- [vaibhav1466/CVE-2026-142698](https://github.com/vaibhav1466/CVE-2026-142698)
+
+### CVE-2026-142699 (2026-12-03)
+
+<code>ModStartCMS before 10.2.0 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to upload unsanitized SVG files through the member_data/ueditor_guest endpoint. Attackers can upload SVGs with script elements or event handlers, then lure administrators to the public URL to run script with their session.
+</code>
+
+- [vaibhav1466/CVE-2026-142699](https://github.com/vaibhav1466/CVE-2026-142699)
+
+### CVE-2026-142700 (2026-12-03)
+
+<code>ModStartCMS before 10.2.0 contains an open redirect vulnerability that allows unauthenticated attackers to redirect users externally via the redirect parameter of admin/util/switch_lang. Attackers can craft links on the trusted ModStartCMS domain using absolute or protocol-relative URLs, which UtilController::switchLang() passes unvalidated to Response::redirect(), enabling phishing and credential harvesting.
+</code>
+
+- [vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700)
 
 ### CVE-2026-142711 (2026-12-03)
 
@@ -31221,6 +31283,7 @@
 </code>
 
 - [gmh5225/CVE-2025-1562](https://github.com/gmh5225/CVE-2025-1562)
+- [Jonathan1010/CVE-2025-1562](https://github.com/Jonathan1010/CVE-2025-1562)
 
 ### CVE-2025-1639 (2025-03-04)
 
@@ -35708,6 +35771,13 @@
 </code>
 
 - [RoNiXxCybSeC0101/CVE-2025-25461](https://github.com/RoNiXxCybSeC0101/CVE-2025-25461)
+
+### CVE-2025-25570 (2025-02-27)
+
+<code>Vue Vben Admin 2.10.1 allows unauthorized login to the backend due to an issue with hardcoded credentials.
+</code>
+
+- [Jonathan1010/CVE-2025-25570](https://github.com/Jonathan1010/CVE-2025-25570)
 
 ### CVE-2025-25599
 - [Certitude-Consulting/CVE-2025-25599](https://github.com/Certitude-Consulting/CVE-2025-25599)
@@ -48457,7 +48527,6 @@
 - [mmathivanan17/CVE-2024-21413](https://github.com/mmathivanan17/CVE-2024-21413)
 - [eylommaayan/THM---CVE-2024-21413-Moniker-Link-Microsoft-Outlook-](https://github.com/eylommaayan/THM---CVE-2024-21413-Moniker-Link-Microsoft-Outlook-)
 - [ViniciusFariasDev/cve-2024-21413-outlook-monikerlink-lab](https://github.com/ViniciusFariasDev/cve-2024-21413-outlook-monikerlink-lab)
-- [dionissh/CVE-2024-21413](https://github.com/dionissh/CVE-2024-21413)
 - [securenetexpert/CVE-2024-21413-Moniker-Link-Writeup](https://github.com/securenetexpert/CVE-2024-21413-Moniker-Link-Writeup)
 - [SallocinAvalcante/lab-SMB-responder-CVE-2024-21413](https://github.com/SallocinAvalcante/lab-SMB-responder-CVE-2024-21413)
 - [E-m-e-k-a/Moniker-Link-Lab-Setup](https://github.com/E-m-e-k-a/Moniker-Link-Lab-Setup)
@@ -57470,6 +57539,7 @@
 - [jarpex/cve-2023-4911-exploit-optimized](https://github.com/jarpex/cve-2023-4911-exploit-optimized)
 - [baeseungwon1010/CVE-2023-4911](https://github.com/baeseungwon1010/CVE-2023-4911)
 - [adewlee87-rgb/cve-2023-4911-looney-tunables](https://github.com/adewlee87-rgb/cve-2023-4911-looney-tunables)
+- [LuciaSantibanez/Looney-Tunables-Security-Lab](https://github.com/LuciaSantibanez/Looney-Tunables-Security-Lab)
 
 ### CVE-2023-4966 (2023-10-10)
 
@@ -57920,6 +57990,7 @@
 - [K0n9-log/CVE-2023-6931](https://github.com/K0n9-log/CVE-2023-6931)
 - [Yutori-Natsu/cve-2023-6931-pipa](https://github.com/Yutori-Natsu/cve-2023-6931-pipa)
 - [koast18/cve-2023-6931-hitv205n](https://github.com/koast18/cve-2023-6931-hitv205n)
+- [salvere002/sony-tv-root](https://github.com/salvere002/sony-tv-root)
 
 ### CVE-2023-6933 (2024-02-05)
 
@@ -73169,6 +73240,7 @@
 - [nicostan15/CVE-2022-46169](https://github.com/nicostan15/CVE-2022-46169)
 - [K4PXD/CVE-2022-46169](https://github.com/K4PXD/CVE-2022-46169)
 - [CyberCTF/vulhub-cacti-cve-2022-46169](https://github.com/CyberCTF/vulhub-cacti-cve-2022-46169)
+- [Natow7/monitorstwo-csec-lab](https://github.com/Natow7/monitorstwo-csec-lab)
 
 ### CVE-2022-46175 (2022-12-24)
 
@@ -78979,6 +79051,7 @@
 - [UncleJ4ck/CVE-2021-41091](https://github.com/UncleJ4ck/CVE-2021-41091)
 - [jrbH4CK/CVE-2021-41091](https://github.com/jrbH4CK/CVE-2021-41091)
 - [SNE-M23-SN/Vulnerable-Docker-Engine](https://github.com/SNE-M23-SN/Vulnerable-Docker-Engine)
+- [Natow7/monitorstwo-csec-lab](https://github.com/Natow7/monitorstwo-csec-lab)
 
 ### CVE-2021-41117 (2021-10-11)
 
