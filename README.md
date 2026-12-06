@@ -9506,6 +9506,7 @@
 - [amis13/openam-clean](https://github.com/amis13/openam-clean)
 - [TeoVMP/CVE-2026-33439](https://github.com/TeoVMP/CVE-2026-33439)
 - [stapat1245/CVE-2026-33439_poc](https://github.com/stapat1245/CVE-2026-33439_poc)
+- [duohnson/CVE-2026-33439-PoC](https://github.com/duohnson/CVE-2026-33439-PoC)
 - [RockKingdom/CVE-2026-33439-Python-PoC](https://github.com/RockKingdom/CVE-2026-33439-Python-PoC)
 
 ### CVE-2026-33453 (2026-04-27)
@@ -12347,6 +12348,7 @@
 - [LuckyEnough-Z/NOH-AN00-temp-root-magisk](https://github.com/LuckyEnough-Z/NOH-AN00-temp-root-magisk)
 - [ak47king/ghostlock](https://github.com/ak47king/ghostlock)
 - [felix021/ghostlock](https://github.com/felix021/ghostlock)
+- [Misaka-Zhao/CVE-2026-43499-NOP](https://github.com/Misaka-Zhao/CVE-2026-43499-NOP)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -15710,6 +15712,7 @@
 - [januththedev/SMS-Of-Death-CVE-2026-58882-Fix](https://github.com/januththedev/SMS-Of-Death-CVE-2026-58882-Fix)
 - [Lucifer7794/sms-of-death-recovery](https://github.com/Lucifer7794/sms-of-death-recovery)
 - [warsecurity/-CVE-2026-58882](https://github.com/warsecurity/-CVE-2026-58882)
+- [mm1389m/sms-of-death](https://github.com/mm1389m/sms-of-death)
 
 ### CVE-2026-59191 (2026-11-11)
 
@@ -16778,6 +16781,13 @@
 </code>
 
 - [googlesky/CVE-2026-64855](https://github.com/googlesky/CVE-2026-64855)
+
+### CVE-2026-64883 (2026-12-04)
+
+<code>Path traversal in the WebDAV interface (DotWebdavHelper and the WebDAV temporary-file COPY and MOVE handling) in dotCMS versions before 26.10.19-01 (25.07.10 LTS before v21) allows any authenticated user, including a front-end-only account, to read and write files outside the WebDAV temporary directory with the privileges of the dotCMS service account. This exposes sensitive files such as signing keys and allows remote code execution, because plugins written to the OSGi upload folder are installed automatically. Fixed in 26.10.19-01 and later, and in 25.07.10 LTS v21. WebDAV temporary storage now uses its own directory, every temporary path is confined to it, and names used to create, copy or move temporary files must be a single path segment.
+</code>
+
+- [Oramkz/CVE-2026-64883](https://github.com/Oramkz/CVE-2026-64883)
 
 ### CVE-2026-65008 (2026-07-21)
 
@@ -21741,7 +21751,6 @@
 - [k-o-n-t-o-r/sm-s936b-cve-2026-98260](https://github.com/k-o-n-t-o-r/sm-s936b-cve-2026-98260)
 - [CrystalXYN/cve-2026-98260](https://github.com/CrystalXYN/cve-2026-98260)
 - [laobinggunzhao-lab/TimerRoot-Next](https://github.com/laobinggunzhao-lab/TimerRoot-Next)
-- [lovelisy/CVE-2026-98260-GhostKeyNext](https://github.com/lovelisy/CVE-2026-98260-GhostKeyNext)
 - [cv-superding/vivo-pad5-temp-root](https://github.com/cv-superding/vivo-pad5-temp-root)
 - [askyh-aa/ROL-W60-temp-root](https://github.com/askyh-aa/ROL-W60-temp-root)
 - [kirito787-neet/k90-temp-root](https://github.com/kirito787-neet/k90-temp-root)
@@ -21890,6 +21899,7 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\ntracing: Save the event file instead of the compatible histogram\n\ncreate_field_var_hist() creates a histogram on the matched event to\nsupply a field variable, and records it on the target so it can be torn\ndown later:\n\n</code>
 
 - [Aoki-Shinshi/CVE-2026-99235](https://github.com/Aoki-Shinshi/CVE-2026-99235)
+- [FatBrother1/CVE-2026-99235-f171](https://github.com/FatBrother1/CVE-2026-99235-f171)
 
 ### CVE-2026-99273 (2026-11-07)
 
@@ -21990,6 +22000,7 @@
 - [MaheshSharan/T3Ultra-CVE-2026-99491](https://github.com/MaheshSharan/T3Ultra-CVE-2026-99491)
 - [mingzun09/K90-CVE-2026-99491](https://github.com/mingzun09/K90-CVE-2026-99491)
 - [Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate)
+- [Shiho-Patch/cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/cve-2026-99491-kernel-elevate)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -30252,6 +30263,13 @@
 
 - [googlesky/CVE-2026-136716](https://github.com/googlesky/CVE-2026-136716)
 
+### CVE-2026-136858 (2026-12-02)
+
+<code>In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents
+</code>
+
+- [foxcornlab/teamcity-scanner](https://github.com/foxcornlab/teamcity-scanner)
+
 ### CVE-2026-136950 (2026-11-26)
 
 <code>A security vulnerability has been detected in Ghostty up to 1.3.1. The impacted element is an unknown function of the component macOS OSC 8 Hyperlink Handler. Such manipulation leads to injection. The attack can be launched remotely. Upgrading to version 1.4.0 is sufficient to resolve this issue. The name of the patch is 54fe8e188552977249a084db687e75aee6bf12e9. Upgrading the affected component is advised.
@@ -35551,6 +35569,7 @@
 - [Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813](https://github.com/Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813)
 - [alinaclark672377250/CVE-2025-24813](https://github.com/alinaclark672377250/CVE-2025-24813)
 - [johnyProDev/CVE-2025-24813-PoC](https://github.com/johnyProDev/CVE-2025-24813-PoC)
+- [wazuhuserwazuh-afk/CVE-2025-24813](https://github.com/wazuhuserwazuh-afk/CVE-2025-24813)
 
 ### CVE-2025-24893 (2025-02-20)
 
@@ -56637,6 +56656,13 @@
 - [W01fh4cker/CVE-2023-1671-POC](https://github.com/W01fh4cker/CVE-2023-1671-POC)
 - [csffs/cve-2023-1671](https://github.com/csffs/cve-2023-1671)
 
+### CVE-2023-1679 (2023-03-28)
+
+<code>In DriverGenius 9.70.0.346 wurde eine Schwachstelle entdeckt. Sie wurde als kritisch eingestuft. Das betrifft die Funktion 0x9C406104/0x9C40A108 in der Bibliothek mydrivers64.sys der Komponente IOCTL Handler. Dank Manipulation mit unbekannten Daten kann eine memory corruption-Schwachstelle ausgenutzt werden. Die Umsetzung des Angriffs hat dabei lokal zu erfolgen. Der Exploit steht zur öffentlichen Verfügung.
+</code>
+
+- [gabgab1209/FanControl.ThinkPadECPlugin](https://github.com/gabgab1209/FanControl.ThinkPadECPlugin)
+
 ### CVE-2023-1698 (2023-05-15)
 
 <code>In multiple products of WAGO a vulnerability allows an unauthenticated, remote attacker to create new users and change the device configuration which can result in unintended behaviour, Denial of Service and full system compromise.
@@ -63220,6 +63246,9 @@
 </code>
 
 - [sealldeveloper/CVE-2023-40933-PoC](https://github.com/sealldeveloper/CVE-2023-40933-PoC)
+
+### CVE-2023-40949
+- [u84u/smsofdeath](https://github.com/u84u/smsofdeath)
 
 ### CVE-2023-40989 (2023-09-22)
 
