@@ -10644,6 +10644,9 @@
 ### CVE-2026-37643
 - [umair9747/CVE-2026-37643-tenda-hg21-omcishell-rce](https://github.com/umair9747/CVE-2026-37643-tenda-hg21-omcishell-rce)
 
+### CVE-2026-37702
+- [p0dalirius/CVE-2026-37702-LimeSurvey-SQLi-to-PHP-PopChain-to-RCE](https://github.com/p0dalirius/CVE-2026-37702-LimeSurvey-SQLi-to-PHP-PopChain-to-RCE)
+
 ### CVE-2026-37748 (2026-04-21)
 
 <code>Visitor Management System 1.0 by sanjay1313 is vulnerable to Unrestricted File Upload in vms/php/admin_user_insert.php and vms/php/update_1.php. The move_uploaded_file() function is called without any MIME type, extension, or content validation, allowing an authenticated admin to upload a PHP webshell and achieve Remote Code Execution on the server.
@@ -14662,6 +14665,7 @@
 
 - [suominen/ipv6_frag_escape](https://github.com/suominen/ipv6_frag_escape)
 - [sol4ce503/cve-2026-53362-ipv6-frag-escape](https://github.com/sol4ce503/cve-2026-53362-ipv6-frag-escape)
+- [fax77829yz/CVE-2026-53362_ipv6_frag_escape](https://github.com/fax77829yz/CVE-2026-53362_ipv6_frag_escape)
 
 ### CVE-2026-53365 (2026-07-13)
 
@@ -17479,6 +17483,13 @@
 
 - [fixedbyreboot/CVE-2026-68524-POC](https://github.com/fixedbyreboot/CVE-2026-68524-POC)
 
+### CVE-2026-68548 (2026-11-12)
+
+<code>Algernon is a small self-contained pure-Go web server. Prior to version 1.17.10, Algernon's URL-prefix authorization gate matches its protected prefixes (/admin, /repo, /data) with case-sensitive strings.HasPrefix, while the exact same raw req.URL.Path is later resolved against the filesystem. On case-insensitive filesystems (Windows NTFS — always; macOS APFS/HFS+ — default), a request for /Admin/secret.lua evades every protected-prefix check, falls through to the public-prefix accept branch, and then resolves on disk to admin/secret.lua. The result is an unauthenticated bypass of the /admin, /repo, and /data authorization boundary, enabling read (and, for Lua files, execution) of protected content. The permission system is active in the default configuration. This issue has been patched in version 1.17.10.
+</code>
+
+- [googlesky/CVE-2026-68548](https://github.com/googlesky/CVE-2026-68548)
+
 ### CVE-2026-68582 (2026-08-02)
 
 <code>Vikunja versions &gt;= 0.24.0 and &lt;= 2.3.0 contain a broken object level authorization (BOLA) vulnerability in the task-collection endpoint (GET /api/v1/projects/{project}/views/{view}/tasks). The endpoint loads the requested project view from the URL path without verifying the caller is authorized for it. For a link-share token holder, the task scope is pinned to the share's own project, but the view is taken from the attacker-controlled path and never re-validated. As a result, a holder of any project share link can read any other tenant's kanban bucket records — bucket titles and the full created_by user object (username, name, id) — for every view in the instance. The same missing pre-authorization view load also creates a project/view-ID existence oracle (404 vs. non-404) usable by link shares and ordinary authenticated users. Task contents remain constrained to the share's own project and are not disclosed. Fixed in 2.4.0.
@@ -17838,6 +17849,7 @@
 
 - [brendonlee20042004-sys/weakrng-sweep](https://github.com/brendonlee20042004-sys/weakrng-sweep)
 - [tasee1/weakrng-sweep](https://github.com/tasee1/weakrng-sweep)
+- [nftboy07/illbloom-hunt](https://github.com/nftboy07/illbloom-hunt)
 
 ### CVE-2026-71960 (2026-08-19)
 
@@ -21620,6 +21632,7 @@
 - [slabbdev/uefi-pxe-cve-2026-97631](https://github.com/slabbdev/uefi-pxe-cve-2026-97631)
 - [Try2Take/CVE-2026-97631-PoC](https://github.com/Try2Take/CVE-2026-97631-PoC)
 - [RayanZiani/Bootjack](https://github.com/RayanZiani/Bootjack)
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 
 ### CVE-2026-97657 (2026-10-14)
 
@@ -29265,7 +29278,6 @@
 <code>simple-git before 4.1.0 contains an argument injection vulnerability that allows attackers to bypass the allowUnsafePack guard by supplying the --exec option to non-push git operations. Attackers who influence arguments passed to listRemote() or raw() can inject --exec for ls-remote, archive, fetch-pack or send-pack to execute commands on the host.
 </code>
 
-- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [googlesky/CVE-2026-134815](https://github.com/googlesky/CVE-2026-134815)
 - [cveForge/CVE-2026-134815](https://github.com/cveForge/CVE-2026-134815)
 - [tc4dy/CVE-2026-134815-PoC-Exploit](https://github.com/tc4dy/CVE-2026-134815-PoC-Exploit)
@@ -36925,6 +36937,7 @@
 - [gabrielchv/seguranca-informacao-cve-2025-29927](https://github.com/gabrielchv/seguranca-informacao-cve-2025-29927)
 - [gabrielchv/trabalho-seguranca-cve-2025-29927](https://github.com/gabrielchv/trabalho-seguranca-cve-2025-29927)
 - [bruno-soares-meerkat/shield-canary](https://github.com/bruno-soares-meerkat/shield-canary)
+- [dante2798/nextjs-cve-2025-29927-lab](https://github.com/dante2798/nextjs-cve-2025-29927-lab)
 
 ### CVE-2025-29943 (2026-01-16)
 
@@ -37993,7 +38006,6 @@
 
 - [SeanHeelan/o3_finds_cve-2025-37899](https://github.com/SeanHeelan/o3_finds_cve-2025-37899)
 - [vett3x/SMB-LINUX-CVE-2025-37899](https://github.com/vett3x/SMB-LINUX-CVE-2025-37899)
-- [ccss17/o3_finds_cve-2025-37899](https://github.com/ccss17/o3_finds_cve-2025-37899)
 
 ### CVE-2025-37947 (2025-05-20)
 
