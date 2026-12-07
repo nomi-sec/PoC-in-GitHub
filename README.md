@@ -7181,6 +7181,13 @@
 - [mbanyamer/CVE-2026-26030-Microsoft-Semantic-Kernel-1.39.4-RCE](https://github.com/mbanyamer/CVE-2026-26030-Microsoft-Semantic-Kernel-1.39.4-RCE)
 - [InertFluid/sk-cve-2026-26030-lab](https://github.com/InertFluid/sk-cve-2026-26030-lab)
 
+### CVE-2026-26048 (2026-02-20)
+
+<code>The Wi-Fi router is vulnerable to de-authentication attacks due to the \nabsence of management frame protection, allowing forged deauthentication\n and disassociation frames to be broadcast without authentication or \nencryption. An attacker can use this to cause unauthorized disruptions \nand create a denial-of-service condition.
+</code>
+
+- [crdiazo/Proyecto-Redes-de-Computadores](https://github.com/crdiazo/Proyecto-Redes-de-Computadores)
+
 ### CVE-2026-26080 (2026-07-20)
 
 <code>HAProxy Community Edition 3.2.x through 3.3.x before 3.3.3 can enter a loop or crash because varint is mishandled. HAProxy Enterprise and ALOHA are also affected.
@@ -12374,6 +12381,7 @@
 - [Misaka-Zhao/CVE-2026-43499-NOP](https://github.com/Misaka-Zhao/CVE-2026-43499-NOP)
 - [Dytchem/honor-pad-v8pro-gms](https://github.com/Dytchem/honor-pad-v8pro-gms)
 - [color88/CVE-2022-22706-CVE-2026-43499-y70t-app](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app)
+- [LeslieChou7/GhostLock-umi-mi10](https://github.com/LeslieChou7/GhostLock-umi-mi10)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -19473,6 +19481,13 @@
 
 - [abraxas/CVE-2026-82226](https://github.com/abraxas/CVE-2026-82226)
 
+### CVE-2026-82270 (2026-08-28)
+
+<code>Portkey AI Gateway through 1.15.2 contains a server-side request forgery vulnerability in the /v1/proxy/* route that lacks requestValidator middleware. Attackers can set the x-portkey-custom-host header to internal addresses and forward requests with Authorization headers to reach internal services and exfiltrate provider API keys.
+</code>
+
+- [Teycir/portkey-gateway-cve](https://github.com/Teycir/portkey-gateway-cve)
+
 ### CVE-2026-82286 (2026-08-28)
 
 <code>gpt-crawler through 1.5.1 fails to validate the outputFileName parameter in the POST /crawl endpoint, allowing unauthenticated attackers to write arbitrary files to any filesystem path. Attackers can supply absolute paths or parent-directory segments to overwrite existing files with content sourced from attacker-controlled URLs.
@@ -21786,6 +21801,7 @@
 - [brinand/v2339fa-unlock-and-root](https://github.com/brinand/v2339fa-unlock-and-root)
 - [liangliangwenxian8-tech/cve-2026-98260-annibale](https://github.com/liangliangwenxian8-tech/cve-2026-98260-annibale)
 - [mlsplays/ROOTBEER-Lantern](https://github.com/mlsplays/ROOTBEER-Lantern)
+- [faithfultester1/CVE-2026-98260-timer-exploit](https://github.com/faithfultester1/CVE-2026-98260-timer-exploit)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -22028,6 +22044,7 @@
 - [mingzun09/K90-CVE-2026-99491](https://github.com/mingzun09/K90-CVE-2026-99491)
 - [Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate)
 - [Shiho-Patch/cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/cve-2026-99491-kernel-elevate)
+- [Denisboi/CVE-2026-99491-PD2403-port](https://github.com/Denisboi/CVE-2026-99491-PD2403-port)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -22572,6 +22589,13 @@
 </code>
 
 - [hyderpwn/CVE-aisoc](https://github.com/hyderpwn/CVE-aisoc)
+
+### CVE-2026-103085 (2026-10-05)
+
+<code>Improper Access Control vulnerability in WP User Manager WP User Manager wp-user-manager allows Privilege Abuse.This issue affects WP User Manager: from n/a through 2.9.20.
+</code>
+
+- [pjdelgadov/CVE-2026-103085-WP-User-Manager](https://github.com/pjdelgadov/CVE-2026-103085-WP-User-Manager)
 
 ### CVE-2026-103355 (2026-10-04)
 
@@ -23789,7 +23813,6 @@
 - [adamtamenne/php2shell-lab](https://github.com/adamtamenne/php2shell-lab)
 - [Liam-G/php2shell-audit](https://github.com/Liam-G/php2shell-audit)
 - [luivc1/php-vuln-responder](https://github.com/luivc1/php-vuln-responder)
-- [maikbehring/php-notbetrieb](https://github.com/maikbehring/php-notbetrieb)
 - [the-berlin/bitrixvm-php-hotfix](https://github.com/the-berlin/bitrixvm-php-hotfix)
 - [SPOTWHALE/php2shell-check](https://github.com/SPOTWHALE/php2shell-check)
 - [denizkoekden/php56-el-backports](https://github.com/denizkoekden/php56-el-backports)
@@ -28661,7 +28684,7 @@
 <code>Incorrect privilege assignment in the user and group reconciliation logic in AWS ssosync before 2.9.5 might allow an authenticated remote user who is assigned a reused Google Workspace e-mail address or group name to inherit the IAM Identity Center group memberships and permission set assignments of a previously synchronized, unrelated identity, via automatic synchronization of that Google Workspace account or group.\n\n\n\nTo remediate this issue, users should upgrade to version 2.9.5 or later.
 </code>
 
-- [sarathkrishna2018/ssosync-reuse-audit](https://github.com/sarathkrishna2018/ssosync-reuse-audit)
+- [sarath-krishna-prasad/ssosync-reuse-audit](https://github.com/sarath-krishna-prasad/ssosync-reuse-audit)
 
 ### CVE-2026-133202 (2026-11-26)
 
@@ -36418,6 +36441,7 @@
 </code>
 
 - [Atlas-ghostshell/CVE-2025-27558_Patching](https://github.com/Atlas-ghostshell/CVE-2025-27558_Patching)
+- [crdiazo/Proyecto-Redes-de-Computadores](https://github.com/crdiazo/Proyecto-Redes-de-Computadores)
 
 ### CVE-2025-27580 (2025-04-23)
 
@@ -44818,7 +44842,6 @@
 
 - [watchtowrlabs/palo-alto-panos-cve-2024-0012](https://github.com/watchtowrlabs/palo-alto-panos-cve-2024-0012)
 - [Sachinart/CVE-2024-0012-POC](https://github.com/Sachinart/CVE-2024-0012-POC)
-- [greaselovely/CVE-2024-0012](https://github.com/greaselovely/CVE-2024-0012)
 - [iSee857/CVE-2024-0012-poc](https://github.com/iSee857/CVE-2024-0012-poc)
 - [Gr-1m/cve-2024-0012-poc](https://github.com/Gr-1m/cve-2024-0012-poc)
 - [punitdarji/Paloalto-CVE-2024-0012](https://github.com/punitdarji/Paloalto-CVE-2024-0012)
@@ -78955,6 +78978,7 @@
 - [alexOarga/CVE-2021-40346](https://github.com/alexOarga/CVE-2021-40346)
 - [BoianEduard/CVE-2021-40346](https://github.com/BoianEduard/CVE-2021-40346)
 - [jmg0929/CVE-2021-40346](https://github.com/jmg0929/CVE-2021-40346)
+- [Lumyos/CVE-2021-40346](https://github.com/Lumyos/CVE-2021-40346)
 
 ### CVE-2021-40352 (2021-09-01)
 
@@ -81858,6 +81882,7 @@
 </code>
 
 - [ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452](https://github.com/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452)
+- [Saral-09/cve-2020-0452-libexif-analysis](https://github.com/Saral-09/cve-2020-0452-libexif-analysis)
 
 ### CVE-2020-0453 (2020-11-10)
 
