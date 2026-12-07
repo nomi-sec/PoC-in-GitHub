@@ -8108,21 +8108,21 @@
 <code>A vulnerability has been found in some Dahua products. An attacker\nmay obtain the device’s CA root certificate. If that CA is installed and\ntrusted on client systems, the attacker could issue fraudulent certificates\ntrusted by those clients and undermine the certificate trust chain.
 </code>
 
-- [CrimsonfiedOfficial/CVE-2026-29114](https://github.com/CrimsonfiedOfficial/CVE-2026-29114)
+- [bigbodytonka22282/CVE-2026-29114](https://github.com/bigbodytonka22282/CVE-2026-29114)
 
 ### CVE-2026-29115 (2026-06-10)
 
 <code>A vulnerability has been found in some Dahua products could allow an authenticated remote attacker to send a specially crafted packet, triggering an exception that causes the system to reboot unexpectedly, resulting in a denial of service.
 </code>
 
-- [CrimsonfiedOfficial/CVE-2026-29115](https://github.com/CrimsonfiedOfficial/CVE-2026-29115)
+- [bigbodytonka22282/CVE-2026-29115](https://github.com/bigbodytonka22282/CVE-2026-29115)
 
 ### CVE-2026-29116 (2026-06-10)
 
 <code>A vulnerability has been found in some Dahua products could\nallow an unauthenticated remote attacker to send a specially crafted packet,\ntriggering an exception that causes the system to reboot unexpectedly,\nresulting in a denial of service.
 </code>
 
-- [CrimsonfiedOfficial/CVE-2026-29116](https://github.com/CrimsonfiedOfficial/CVE-2026-29116)
+- [bigbodytonka22282/CVE-2026-29116](https://github.com/bigbodytonka22282/CVE-2026-29116)
 
 ### CVE-2026-29145 (2026-04-09)
 
@@ -10233,6 +10233,13 @@
 </code>
 
 - [killercd/CVE-2026-35414](https://github.com/killercd/CVE-2026-35414)
+
+### CVE-2026-35418 (2026-05-12)
+
+<code>Use after free in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.
+</code>
+
+- [0xUnd3adBeef/CVE-2026-35418-rePOC](https://github.com/0xUnd3adBeef/CVE-2026-35418-rePOC)
 
 ### CVE-2026-35455 (2026-04-08)
 
@@ -19822,6 +19829,7 @@
 - [atiilla/CVE-2026-85046](https://github.com/atiilla/CVE-2026-85046)
 - [jamezx32/CVE-2026-85046](https://github.com/jamezx32/CVE-2026-85046)
 - [joomo-enterprises/chrome](https://github.com/joomo-enterprises/chrome)
+- [prince-unk/bluemoon-exploit-chain-research](https://github.com/prince-unk/bluemoon-exploit-chain-research)
 
 ### CVE-2026-85048 (2026-09-03)
 
@@ -20234,6 +20242,13 @@
 </code>
 
 - [bobmarleyfaruk9/CVE-2026-86962](https://github.com/bobmarleyfaruk9/CVE-2026-86962)
+
+### CVE-2026-86974 (2026-10-26)
+
+<code>A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to memory corruption.
+</code>
+
+- [3j27/jsToWasm-CVE-2026-86974-partial-register-control](https://github.com/3j27/jsToWasm-CVE-2026-86974-partial-register-control)
 
 ### CVE-2026-86998
 - [squeeze440/pasteguard-PoC](https://github.com/squeeze440/pasteguard-PoC)
@@ -21815,6 +21830,7 @@
 - [liangliangwenxian8-tech/cve-2026-98260-annibale](https://github.com/liangliangwenxian8-tech/cve-2026-98260-annibale)
 - [mlsplays/ROOTBEER-Lantern](https://github.com/mlsplays/ROOTBEER-Lantern)
 - [faithfultester1/CVE-2026-98260-timer-exploit](https://github.com/faithfultester1/CVE-2026-98260-timer-exploit)
+- [ch1y1z1/cve-2026-98260-timer-build](https://github.com/ch1y1z1/cve-2026-98260-timer-build)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -21913,6 +21929,7 @@
 - [hardenedlinux/linux-rce-poc](https://github.com/hardenedlinux/linux-rce-poc)
 - [Agency-Tool-Company/jetson-cve-2026-98432](https://github.com/Agency-Tool-Company/jetson-cve-2026-98432)
 - [cveForge/CVE-2026-98432](https://github.com/cveForge/CVE-2026-98432)
+- [CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432](https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432)
 
 ### CVE-2026-98499 (2026-10-18)
 
@@ -26534,6 +26551,13 @@
 
 - [googlesky/CVE-2026-120439](https://github.com/googlesky/CVE-2026-120439)
 
+### CVE-2026-120442 (2026-11-02)
+
+<code>ape-volo-admin before 3.6.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge administrator tokens using a hardcoded JWT signing key in appsettings.json. Attackers can sign tokens offline with the jti claim set to the seeded administrator id to gain full API control over users, roles, permissions and data.
+</code>
+
+- [Jonathan1010/CVE-2026-120442](https://github.com/Jonathan1010/CVE-2026-120442)
+
 ### CVE-2026-120490 (2026-11-12)
 
 <code>On Scalable Platforms, an administrator with permissions to edit and install the Access Control Policy and NAT rules can create a NAT rule that redirects traffic to the Gateway's Sync interface, bypassing the built-in Sync protection. This could allow the administrator to execute operating system commands and write files on the Gateway with superuser privileges.
@@ -30396,6 +30420,7 @@
 </code>
 
 - [googlesky/CVE-2026-136716](https://github.com/googlesky/CVE-2026-136716)
+- [Jonathan1010/CVE-2026-136716](https://github.com/Jonathan1010/CVE-2026-136716)
 
 ### CVE-2026-136858 (2026-12-02)
 
@@ -30903,6 +30928,13 @@
 
 - [googlesky/CVE-2026-140252](https://github.com/googlesky/CVE-2026-140252)
 
+### CVE-2026-140348 (2026-12-01)
+
+<code>PraisonAI before 0.3.155 contains an authentication bypass vulnerability that allows unauthenticated attackers to access protected handlers by requesting unprefixed routes. AuthEnforcementMiddleware only checks paths under /api/, so attackers can call /agents, /teams, /sessions and /run to read configuration, create sessions and execute agents.
+</code>
+
+- [Jonathan1010/CVE-2026-140348](https://github.com/Jonathan1010/CVE-2026-140348)
+
 ### CVE-2026-141047 (2026-12-05)
 
 <code>Deserialization of Untrusted Data vulnerability in Tribulant Software Newsletters newsletters-lite allows Object Injection.This issue affects Newsletters: from n/a before 4.18.3.
@@ -31067,6 +31099,13 @@
 
 - [D7EAD/CVE-2026-144438](https://github.com/D7EAD/CVE-2026-144438)
 
+### CVE-2026-144509 (2026-12-04)
+
+<code>A weakness has been identified in W3 Eden Premium Packages Plugin up to 7.3.0 on WordPress. The impacted element is an unknown function of the file src/Api/Endpoints/CheckoutEndpoint.php of the component Checkout REST API. Executing a manipulation of the argument order_id can lead to missing authorization. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 7.3.1 is sufficient to resolve this issue. You should upgrade the affected component.
+</code>
+
+- [QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation](https://github.com/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation)
+
 ### CVE-2026-144944 (2026-12-04)
 
 <code>Dolibarr ERP CRM versions 22.0.0 through 24.0.3 contain a broken object-level authorization vulnerability in the EventAttendees REST API that allows authenticated users with generic project permissions, but without access to all projects, to bypass project-level access checks. The create, update, and delete methods call the access check with a project ID of 0, which the check treats as authorized, instead of validating the attendee's actual project. Attackers with a valid low-privilege API token can create, modify, and delete event attendees in private projects they cannot read, and can move attendees into a project they can access to expose private notes, resulting in unauthorized data disclosure, persistent unauthorized modification, and deletion of other users' project data.
@@ -31094,6 +31133,9 @@
 </code>
 
 - [googlesky/CVE-2026-145366](https://github.com/googlesky/CVE-2026-145366)
+
+### CVE-2026-145693
+- [AmesianX/CVE-2026-145693-poc](https://github.com/AmesianX/CVE-2026-145693-poc)
 
 ### CVE-2026-145800 (2026-12-06)
 
@@ -31509,7 +31551,6 @@
 - [gbrsh/CVE-2025-1661](https://github.com/gbrsh/CVE-2025-1661)
 - [MuhammadWaseem29/CVE-2025-1661](https://github.com/MuhammadWaseem29/CVE-2025-1661)
 - [shahwarshah/CVE-2025-1661](https://github.com/shahwarshah/CVE-2025-1661)
-- [alinaclark672377250/CVE-2025-1661](https://github.com/alinaclark672377250/CVE-2025-1661)
 - [Jonathan1010/CVE-2025-1661](https://github.com/Jonathan1010/CVE-2025-1661)
 
 ### CVE-2025-1716 (2025-02-26)
@@ -31696,7 +31737,6 @@
 - [sparrowhawk1113/Exploit-for-CVE-2025-2304](https://github.com/sparrowhawk1113/Exploit-for-CVE-2025-2304)
 - [CsuriBird/CVE-2025-2304](https://github.com/CsuriBird/CVE-2025-2304)
 - [estebanzarate/CVE-2025-2304-Camaleon-CMS-Mass-Assignment-Privilege-Escalation-PoC](https://github.com/estebanzarate/CVE-2025-2304-Camaleon-CMS-Mass-Assignment-Privilege-Escalation-PoC)
-- [mattiapertusati/htb-facts](https://github.com/mattiapertusati/htb-facts)
 - [Jeanback1/CVE-2025-2304-exploit](https://github.com/Jeanback1/CVE-2025-2304-exploit)
 - [karimelsheikh1/HTB-Facts-Writeup](https://github.com/karimelsheikh1/HTB-Facts-Writeup)
 - [askiesec/CVE-2025-2304-POC](https://github.com/askiesec/CVE-2025-2304-POC)
@@ -35464,7 +35504,6 @@
 - [cybersecplayground/CVE-2025-24016-Wazuh-Remote-Code-Execution-RCE-PoC](https://github.com/cybersecplayground/CVE-2025-24016-Wazuh-Remote-Code-Execution-RCE-PoC)
 - [rxerium/CVE-2025-24016](https://github.com/rxerium/CVE-2025-24016)
 - [guinea-offensive-security/Wazuh-RCE](https://github.com/guinea-offensive-security/Wazuh-RCE)
-- [alinaclark672377250/CVE-2025-24016](https://github.com/alinaclark672377250/CVE-2025-24016)
 - [Jonathan1010/CVE-2025-24016](https://github.com/Jonathan1010/CVE-2025-24016)
 
 ### CVE-2025-24035 (2025-03-11)
@@ -35682,7 +35721,6 @@
 - [ryhnmhrdka/CVE-2025-24799](https://github.com/ryhnmhrdka/CVE-2025-24799)
 - [airbus-cert/CVE-2025-24799-scanner](https://github.com/airbus-cert/CVE-2025-24799-scanner)
 - [galisko/CVE-2025-24799](https://github.com/galisko/CVE-2025-24799)
-- [alinaclark672377250/CVE-2025-24799](https://github.com/alinaclark672377250/CVE-2025-24799)
 
 ### CVE-2025-24801 (2025-03-18)
 
@@ -35758,7 +35796,6 @@
 - [HwangEojin/CVE-2025-24813-Tomcat11-Lab](https://github.com/HwangEojin/CVE-2025-24813-Tomcat11-Lab)
 - [toyplan/cve-2025-24813](https://github.com/toyplan/cve-2025-24813)
 - [Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813](https://github.com/Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813)
-- [alinaclark672377250/CVE-2025-24813](https://github.com/alinaclark672377250/CVE-2025-24813)
 - [johnyProDev/CVE-2025-24813-PoC](https://github.com/johnyProDev/CVE-2025-24813-PoC)
 - [wazuhuserwazuh-afk/CVE-2025-24813](https://github.com/wazuhuserwazuh-afk/CVE-2025-24813)
 
@@ -36931,13 +36968,14 @@
 - [goheesheng/sc3010](https://github.com/goheesheng/sc3010)
 - [elkhaoudari/CVE-2025-29927-Python](https://github.com/elkhaoudari/CVE-2025-29927-Python)
 - [dexteon/nextjs-middleware-auth-bypass-cve-2025-29927](https://github.com/dexteon/nextjs-middleware-auth-bypass-cve-2025-29927)
-- [alinaclark672377250/CVE-2025-29927-POC](https://github.com/alinaclark672377250/CVE-2025-29927-POC)
+- [Hacck3y/CVE-2025-29927-POC](https://github.com/Hacck3y/CVE-2025-29927-POC)
 - [Seif-Abdelhamid/nextjs-middleware-bypass-lab](https://github.com/Seif-Abdelhamid/nextjs-middleware-bypass-lab)
 - [zColdWater/vibeshield-cli](https://github.com/zColdWater/vibeshield-cli)
 - [gabrielchv/seguranca-informacao-cve-2025-29927](https://github.com/gabrielchv/seguranca-informacao-cve-2025-29927)
 - [gabrielchv/trabalho-seguranca-cve-2025-29927](https://github.com/gabrielchv/trabalho-seguranca-cve-2025-29927)
 - [bruno-soares-meerkat/shield-canary](https://github.com/bruno-soares-meerkat/shield-canary)
 - [dante2798/nextjs-cve-2025-29927-lab](https://github.com/dante2798/nextjs-cve-2025-29927-lab)
+- [Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab)
 
 ### CVE-2025-29943 (2026-01-16)
 
@@ -37132,7 +37170,6 @@
 - [MuhammadWaseem29/Vitejs-exploit](https://github.com/MuhammadWaseem29/Vitejs-exploit)
 - [0xgh057r3c0n/CVE-2025-31125](https://github.com/0xgh057r3c0n/CVE-2025-31125)
 - [harshgupptaa/Path-Transversal-CVE-2025-31125-](https://github.com/harshgupptaa/Path-Transversal-CVE-2025-31125-)
-- [alinaclark672377250/Vitejs-exploit](https://github.com/alinaclark672377250/Vitejs-exploit)
 
 ### CVE-2025-31129 (2025-03-31)
 
@@ -37148,7 +37185,6 @@
 
 - [MuhammadWaseem29/CVE-2025-31131](https://github.com/MuhammadWaseem29/CVE-2025-31131)
 - [gmh5225/Blackash-CVE-2025-31131](https://github.com/gmh5225/Blackash-CVE-2025-31131)
-- [alinaclark672377250/CVE-2025-31131](https://github.com/alinaclark672377250/CVE-2025-31131)
 
 ### CVE-2025-31133 (2025-11-06)
 
@@ -40411,7 +40447,6 @@
 - [doerrdan/it-sec-toolshell](https://github.com/doerrdan/it-sec-toolshell)
 - [mfarshad-abdullah-khan/cve-2025-53770-research](https://github.com/mfarshad-abdullah-khan/cve-2025-53770-research)
 - [thiconickid/sharepoint-zero-day-cs50-cybersecurity](https://github.com/thiconickid/sharepoint-zero-day-cs50-cybersecurity)
-- [alinaclark672377250/CVE-2025-53770](https://github.com/alinaclark672377250/CVE-2025-53770)
 
 ### CVE-2025-53772 (2025-08-12)
 
@@ -41282,7 +41317,6 @@
 - [Certbn/CVE-2025-55182-React-Server-Components-Flight-React2Shell-](https://github.com/Certbn/CVE-2025-55182-React-Server-Components-Flight-React2Shell-)
 - [sg-evals/react--v19.2.1](https://github.com/sg-evals/react--v19.2.1)
 - [cloud-on-demand/React2Shell](https://github.com/cloud-on-demand/React2Shell)
-- [alinaclark672377250/React2Shell_Rce-cve-2025-55182](https://github.com/alinaclark672377250/React2Shell_Rce-cve-2025-55182)
 
 ### CVE-2025-55183 (2025-12-11)
 
@@ -41989,7 +42023,6 @@
 - [kelltich-756/FreePBX-Breaker](https://github.com/kelltich-756/FreePBX-Breaker)
 - [foxcornlab/freepbx-rce-detector](https://github.com/foxcornlab/freepbx-rce-detector)
 - [Wayang1337/CVE-2025-57819](https://github.com/Wayang1337/CVE-2025-57819)
-- [alinaclark672377250/SQL-Injection-and-RCE_CVE-2025-57819](https://github.com/alinaclark672377250/SQL-Injection-and-RCE_CVE-2025-57819)
 
 ### CVE-2025-57833 (2025-09-03)
 
@@ -48460,7 +48493,7 @@
 <code>A command injection vulnerability in Dahua EIMS versions prior to 2240008 allows unauthenticated remote attackers to execute arbitrary system commands via the capture_handle.action interface. The flaw stems from improper input validation in the captureCommand parameter, which is processed without sanitization or authentication. By sending crafted HTTP requests, attackers can inject OS-level commands that are executed on the server, leading to full system compromise. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-04-06 UTC.
 </code>
 
-- [CrimsonfiedOfficial/CVE-2024-13985](https://github.com/CrimsonfiedOfficial/CVE-2024-13985)
+- [bigbodytonka22282/CVE-2024-13985](https://github.com/bigbodytonka22282/CVE-2024-13985)
 
 ### CVE-2024-14027 (2026-03-09)
 
@@ -61391,7 +61424,6 @@
 - [264312431/picohaxx](https://github.com/264312431/picohaxx)
 - [miyoubi/Fracture](https://github.com/miyoubi/Fracture)
 - [TaTrap/Pixel4XL_GPU_TempRoot](https://github.com/TaTrap/Pixel4XL_GPU_TempRoot)
-- [fenny-org/cve-2023-33107-pixel5-redfin](https://github.com/fenny-org/cve-2023-33107-pixel5-redfin)
 
 ### CVE-2023-33177 (2023-05-30)
 
@@ -87488,6 +87520,7 @@
 - [NatteeSetobol/CVE-2019-0567-MS-Edge](https://github.com/NatteeSetobol/CVE-2019-0567-MS-Edge)
 - [ntdelta/chakra-exploit-framework](https://github.com/ntdelta/chakra-exploit-framework)
 - [jamezx32/CVE-2019-0567](https://github.com/jamezx32/CVE-2019-0567)
+- [00xAuto/MSEdge-CVE-2019-0567-Type-Confusion](https://github.com/00xAuto/MSEdge-CVE-2019-0567-Type-Confusion)
 
 ### CVE-2019-0604 (2019-03-06)
 
@@ -88077,6 +88110,7 @@
 - [neohob/odinroot](https://github.com/neohob/odinroot)
 - [Swcct553/shv34-root](https://github.com/Swcct553/shv34-root)
 - [RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI](https://github.com/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI)
+- [PerDaw/CVE-2019-2215-Samsung-SM-G930F](https://github.com/PerDaw/CVE-2019-2215-Samsung-SM-G930F)
 
 ### CVE-2019-2525 (2019-01-16)
 
