@@ -14712,6 +14712,7 @@
 
 - [tar-xz/CVE-2026-53519-PoC](https://github.com/tar-xz/CVE-2026-53519-PoC)
 - [ivanesk315/CVE-2026-53519](https://github.com/ivanesk315/CVE-2026-53519)
+- [Jonathan1010/CVE-2026-53519](https://github.com/Jonathan1010/CVE-2026-53519)
 
 ### CVE-2026-53552 (2026-08-31)
 
@@ -14735,6 +14736,7 @@
 - [TamatahYT/CVE-2026-53576](https://github.com/TamatahYT/CVE-2026-53576)
 - [AtlasVector/Kestra-cve-2026-53576](https://github.com/AtlasVector/Kestra-cve-2026-53576)
 - [emitsco768/Vulnerability-lab-cve-2026-53576](https://github.com/emitsco768/Vulnerability-lab-cve-2026-53576)
+- [Jonathan1010/CVE-2026-53576](https://github.com/Jonathan1010/CVE-2026-53576)
 
 ### CVE-2026-53582 (2026-10-15)
 
@@ -14798,6 +14800,7 @@
 </code>
 
 - [BiiTts/CVE-2026-53753-Crawl4AI-RCE](https://github.com/BiiTts/CVE-2026-53753-Crawl4AI-RCE)
+- [Jonathan1010/CVE-2026-53753](https://github.com/Jonathan1010/CVE-2026-53753)
 
 ### CVE-2026-53767
 - [iltosec/chyrp-lite-rce-poc](https://github.com/iltosec/chyrp-lite-rce-poc)
@@ -14808,6 +14811,7 @@
 </code>
 
 - [karthi-the-hacker/CVE-2026-53787](https://github.com/karthi-the-hacker/CVE-2026-53787)
+- [Jonathan1010/CVE-2026-53787](https://github.com/Jonathan1010/CVE-2026-53787)
 
 ### CVE-2026-53805 (2026-06-17)
 
@@ -14844,6 +14848,13 @@
 </code>
 
 - [SaiTeja-Erukude/CVE-2026-53995-mlflow-path-traversal](https://github.com/SaiTeja-Erukude/CVE-2026-53995-mlflow-path-traversal)
+
+### CVE-2026-53998 (2026-11-16)
+
+<code>Phoenix is an AI observability and evaluation platform. From 13.0.0 until 15.7.0, the applyChatTemplate GraphQL query passed attacker-controlled F-string templates to FStringTemplateFormatter._format, while DotDict.__getattr__ did not prevent traversal through Python private attributes. A crafted field could traverse object internals such as __class__, __init__, and __globals__ to read process environment variables and internal module state. The endpoint is unauthenticated on default installations, and any account can reach it when authentication is enabled. Exposure of PHOENIX_SECRET can allow administrative session-token forgery and decryption of credentials protected by keys derived from that secret. This issue is fixed in version 15.7.0.
+</code>
+
+- [Jonathan1010/CVE-2026-53998](https://github.com/Jonathan1010/CVE-2026-53998)
 
 ### CVE-2026-54017 (2026-06-18)
 
@@ -14935,6 +14946,13 @@
 
 - [abdugafforov-bobur/CVE-2026-54415-PoC](https://github.com/abdugafforov-bobur/CVE-2026-54415-PoC)
 
+### CVE-2026-54419 (2026-06-18)
+
+<code>claudiopizzillo PIAF-HMS (PBX-In-A-Flash Hotel Management System; no released versions, latest commit 389d2633441b65ced1c104212cd62be2bfca21e5) contains multiple unauthenticated SQL injection vulnerabilities. The application has no authentication mechanism and passes user-supplied HTTP parameters directly into deprecated mysql_query calls via string concatenation, without sanitization, escaping, or parameterization.
+</code>
+
+- [Jonathan1010/CVE-2026-54419](https://github.com/Jonathan1010/CVE-2026-54419)
+
 ### CVE-2026-54420 (2026-06-14)
 
 <code>LiteSpeed cPanel plugin before 2.4.8 (as distributed in LiteSpeed WHM PlugIn before 5.3.2.0) mishandles symlinks provided by a user with FTP or web shell access on a shared hosting server running CloudLinux/CageFS, as exploited in the wild in May 2026.
@@ -15016,6 +15034,13 @@
 
 - [iltosec/CVE-2026-54597](https://github.com/iltosec/CVE-2026-54597)
 
+### CVE-2026-54617 (2026-09-17)
+
+<code>GravitLauncher is an open-source Minecraft launcher based on sashok724's v3. Prior to 5.7.12, an unauthenticated remote actor can send a raw HTTP request target without a leading slash to the default LaunchServer file server on port 9274. FileServerHandler.channelRead0 in components/launchserver/src/main/java/pro/gravit/launchserver/socket/handlers/fileserver/FileServerHandler.java strips the first request-target character and resolves the remaining path against updatesDir without re-normalizing and verifying containment. This leaves parent-directory components in a no-leading-slash request and allows reading any file accessible to the LaunchServer process, including .keys/ecdsa_id, .keys/legacySalt, and LaunchServer.json. Disclosure of those files can expose signing keys, refresh-token material, and database credentials, enabling forged administrative access tokens and full authentication bypass. A normalizing L7 proxy may block the primary request form, but direct exposure and L4/TCP proxies remain affected, and netty.fileServerEnabled is enabled by default. This issue is fixed in 5.7.12.
+</code>
+
+- [Jonathan1010/CVE-2026-54617](https://github.com/Jonathan1010/CVE-2026-54617)
+
 ### CVE-2026-54686 (2026-06-24)
 
 <code>Warp is an agentic development environment. From 0.2021.04.25.23.05.stable_00 until 0.2026.05.06.15.42.stable_01, Warp accepted certain state-mutating terminal lifecycle hooks from the PTY stream without verifying that the hooks were emitted by Warp's shell integration for the active session. An attacker who could cause a victim to view attacker-controlled terminal output in Warp could spoof selected lifecycle metadata, including the current working directory reported for the active block or SSH session transport metadata. This vulnerability is fixed in 0.2026.05.06.15.42.stable_01.
@@ -15043,6 +15068,13 @@
 </code>
 
 - [izxci/CVE-2026-54807](https://github.com/izxci/CVE-2026-54807)
+
+### CVE-2026-54836 (2026-06-25)
+
+<code>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in YMC Filter allows SQL Injection.\n\nThis issue affects YMC Filter: from n/a through 3.11.5.
+</code>
+
+- [Jonathan1010/CVE-2026-54836](https://github.com/Jonathan1010/CVE-2026-54836)
 
 ### CVE-2026-54900 (2026-06-30)
 
@@ -15082,6 +15114,7 @@
 - [zenzue/CVE-2026-55040](https://github.com/zenzue/CVE-2026-55040)
 - [maxprog-svg/CVE-2026-55040-Mass-Exploit](https://github.com/maxprog-svg/CVE-2026-55040-Mass-Exploit)
 - [virologi-info/mssharepoint-scanner](https://github.com/virologi-info/mssharepoint-scanner)
+- [Jonathan1010/CVE-2026-55040](https://github.com/Jonathan1010/CVE-2026-55040)
 
 ### CVE-2026-55061 (2026-09-17)
 
@@ -15225,6 +15258,20 @@
 
 - [rootdirective-sec/CVE-2026-56011-Lab](https://github.com/rootdirective-sec/CVE-2026-56011-Lab)
 
+### CVE-2026-56062 (2026-06-26)
+
+<code>Unauthenticated SQL Injection in Quotes llama &lt;= 3.1.5 versions.
+</code>
+
+- [Jonathan1010/CVE-2026-56062](https://github.com/Jonathan1010/CVE-2026-56062)
+
+### CVE-2026-56070 (2026-06-26)
+
+<code>Unauthenticated SQL Injection in Advance Product Search &lt;= 1.4.4 versions.
+</code>
+
+- [Jonathan1010/CVE-2026-56070](https://github.com/Jonathan1010/CVE-2026-56070)
+
 ### CVE-2026-56081 (2026-06-19)
 
 <code>Cap-go before 12.128.2 contains an authentication logic flaw that lets an attacker register and control an account bound to a victim's email address before that email is verified. By enabling two-factor authentication on the pre-registered account, the attacker gains control over the account claimed under the victim's identity, allowing them to read and modify its state and enforce organization-level policies, while the legitimate user is denied access to the account tied to their own email.
@@ -15278,6 +15325,7 @@
 </code>
 
 - [sam00/POC-CVE-2026-56164-exploit](https://github.com/sam00/POC-CVE-2026-56164-exploit)
+- [Jonathan1010/CVE-2026-56164](https://github.com/Jonathan1010/CVE-2026-56164)
 
 ### CVE-2026-56190 (2026-07-14)
 
@@ -15285,6 +15333,13 @@
 </code>
 
 - [danarhirany300-ctrl/CVE-2026-56190-Full-RCE-Chainn](https://github.com/danarhirany300-ctrl/CVE-2026-56190-Full-RCE-Chainn)
+
+### CVE-2026-56265 (2026-06-21)
+
+<code>Crawl4AI before 0.8.7 contains an authentication bypass vulnerability due to a hardcoded default JWT signing key in the Docker API server. Attackers who know the default key can forge valid authentication tokens for any user, bypassing authentication and gaining full access to protected functionality.
+</code>
+
+- [Jonathan1010/CVE-2026-56265](https://github.com/Jonathan1010/CVE-2026-56265)
 
 ### CVE-2026-56290 (2026-06-29)
 
@@ -19543,6 +19598,7 @@
 - [yora1928/PaperCut-CVE-2026-81578-82078](https://github.com/yora1928/PaperCut-CVE-2026-81578-82078)
 - [virologi-info/papercut-toolkit](https://github.com/virologi-info/papercut-toolkit)
 - [Jonathan1010/CVE-2026-81578](https://github.com/Jonathan1010/CVE-2026-81578)
+- [pap4yo/papercut-RCE-2026](https://github.com/pap4yo/papercut-RCE-2026)
 
 ### CVE-2026-81642 (2026-09-16)
 
@@ -23010,6 +23066,13 @@
 
 - [eev4n/smartermail](https://github.com/eev4n/smartermail)
 
+### CVE-2026-104088 (2026-12-07)
+
+<code>OpenBao is an open source identity-based secrets management system. Prior to 2.6.2, non-HTTP requests created through inline authentication or workflows did not validate the operation type. Certain internal operations handled as login requests could issue tokens, and identity entity resolution could attach policies to those tokens. Community-maintained plugins did not resolve policies for internal operations, limiting token scope by default. This issue is fixed in version 2.6.2.
+</code>
+
+- [googlesky/CVE-2026-104088](https://github.com/googlesky/CVE-2026-104088)
+
 ### CVE-2026-104099 (2026-11-19)
 
 <code>Fabio is an HTTP(S) and TCP router for deploying applications managed by consul. Prior to 1.7.3, route/table.go selects targets using raw req.URL.Path, while proxy/http_proxy.go applies per-route ACL and basic-auth checks to the selected target and forwards the raw path to the origin. Dot-segment, encoded-dot, or repeated-slash variants can fall through to a less restrictive route that reaches the same backend; the backend then normalizes the path and serves the protected resource without the configured access controls. A less restrictive fallback route must reach the same backend; without one, the request returns 404. This issue is fixed in version 1.7.3.
@@ -23189,16 +23252,32 @@
 
 - [federiconbaez/cortex9-fsspec-reference-jinja-ssti-model](https://github.com/federiconbaez/cortex9-fsspec-reference-jinja-ssti-model)
 
-### CVE-2026-104881
+### CVE-2026-104881 (2026-12-07)
+
+<code>Contao is an Open Source CMS. From 5.0.0 until 5.3.50 and 5.7.12, the newsletter module enforces channel access only through the DataContainer voters NewsletterChannelAccessVoter and NewsletterRecipientsAccessVoter, which require USER_CAN_EDIT_CHANNEL but only run for create, read, update, and delete actions dispatched inside DC_Table operations. The newsletter custom key actions are dispatched directly by Backend::getBackendModule() after only the module level USER_CAN_ACCESS_MODULE check, no per-record read vote is performed for a key action, and the key action handlers in Newsletter.php perform no permission checks of their own. A newsletter editor restricted to specific channels can therefore inject recipients into and send mass mailings for channels that editor is not authorized to edit and, on release lines that provide the recipient deny-list action, delete or deny-list recipients of those channels, defeating the per-channel permission model and abusing the mail-sending capability. This issue is fixed in versions 5.3.50 and 5.7.12.
+</code>
+
 - [googlesky/CVE-2026-104881](https://github.com/googlesky/CVE-2026-104881)
 
-### CVE-2026-104882
+### CVE-2026-104882 (2026-12-07)
+
+<code>Contao is an Open Source CMS. From 5.0.0 until 5.3.50 and 5.7.12, the CSV import wizard used by the list, table, and option wizards is dispatched as a custom back end module key action by Backend::getBackendModule() after only the module level USER_CAN_ACCESS_MODULE check, and no per-record access voter runs before the imported data is written to the target record. A non-admin back end editor whose permissions are limited to certain pages or forms can therefore use the CSV import to overwrite the tableitems, listitems, or options fields of arbitrary tl_content and tl_form_field records outside that scope, defeating per-record access control. The stored value is the serialized array of plain strings parsed from the uploaded CSV file, so the impact is limited to blind modification of record content and does not allow object injection. This issue is fixed in versions 5.3.50 and 5.7.12.
+</code>
+
 - [googlesky/CVE-2026-104882](https://github.com/googlesky/CVE-2026-104882)
 
-### CVE-2026-104883
+### CVE-2026-104883 (2026-12-07)
+
+<code>Contao is an Open Source CMS. From 5.0.0 until 5.3.50 and 5.7.12, a non-admin back end user who can manage users or user groups can grant the theme_import permission in the themes field of tl_user and tl_user_group to their own or a managed account. The protection that prevents non-admin users from self-granting the template editor, TemplateEditorModuleVoter together with CheckTemplateEditorSaveListener, only checks the tpl_editor value of the modules field, and the themes field has no save callback or voter. Because the theme_import permission is as capable of leading to code execution as the template editor, a delegated user or group manager who adds the themes module and the theme_import permission can escalate to arbitrary PHP execution on the server and fully compromise the installation, bypassing the restriction intended to keep such users away from code execution capabilities. This issue is fixed in versions 5.3.50 and 5.7.12.
+</code>
+
 - [googlesky/CVE-2026-104883](https://github.com/googlesky/CVE-2026-104883)
 
-### CVE-2026-104884
+### CVE-2026-104884 (2026-12-07)
+
+<code>Contao is an Open Source CMS. From 4.9.0 until 5.3.50 and 5.7.12, ModuleSearch::compile() assigns the entity-decoded indexed page title of each front end search result to the link template variable without escaping it. An earlier hardening change escaped only the separate title template variable, but the legacy search_default.html5 search result template does not use title and prints the raw link variable instead. A back end user who can edit pages can therefore store script in a page title that executes in the browsers of anonymous front end visitors and administrators who view the search results, resulting in stored cross-site scripting. Exploitation requires the legacy search_default.html5 template to be active for the search module; the Twig search_default.html.twig template, which is the default in 5.7, does not use the link variable and escapes its output automatically. This issue is fixed in versions 5.3.50 and 5.7.12.
+</code>
+
 - [googlesky/CVE-2026-104884](https://github.com/googlesky/CVE-2026-104884)
 
 ### CVE-2026-104885 (2026-11-19)
@@ -27495,6 +27574,13 @@
 
 - [cveForge/CVE-2026-124216](https://github.com/cveForge/CVE-2026-124216)
 
+### CVE-2026-124286 (2026-11-24)
+
+<code>Improper Verification of Cryptographic Signature vulnerability in Erlang OTP ssl (ssl_handshake module) allows an on-path attacker to impersonate any server to a TLS 1.2 or DTLS client.\n\nWhen a server sends no Certificate message and a ServerKeyExchange without a signature, ssl_handshake:decode_server_key/3 reports the signature algorithm as anon, and ssl_handshake:verify_signature/5 returns true for anon without a public key. The client does not require a certificate for a certificate-authenticated key exchange, so the handshake completes for the ecdhe_rsa, ecdhe_ecdsa, dhe_rsa and dhe_dss key exchanges with a cipher suite the client offered. Certificate path validation, verify_fun and the hostname check do not run, and ssl:connect/3 returns {ok, Socket} with {verify, verify_peer} set. The TLS 1.3 client is not affected.\n\nThis issue affects OTP from OTP 17.0 before OTP 27.3.4.14, OTP 28.5.0.9, and OTP 29.0.3, corresponding to ssl from 5.3.4 before 11.2.12.10, 11.6.0.8, and 11.7.3.
+</code>
+
+- [Quaerendir/cve-2026-124286-erlang-audit](https://github.com/Quaerendir/cve-2026-124286-erlang-audit)
+
 ### CVE-2026-124450 (2026-11-08)
 
 <code>OpenEMR before 8.3.0 contains a broken access control and path traversal vulnerability in the fax/sms module disposeDocument action via an unvalidated file_path parameter. Authenticated low-privilege users can read sqlconf.php to recover database credentials and write arbitrary files as the web user, enabling remote code execution.
@@ -27653,6 +27739,13 @@
 </code>
 
 - [googlesky/CVE-2026-125683](https://github.com/googlesky/CVE-2026-125683)
+
+### CVE-2026-125690 (2026-12-07)
+
+<code>A chain of vulnerabilities in TeamViewer Remote,\nTensor and ONE clients could allow an unauthenticated attacker to achieve\nremote code execution (RCE). Fixed versions are available for all affected\nproducts and platforms. Users are strongly advised to update immediately.\nFurther technical details are withheld temporarily to reduce the risk of\nexploitation.
+</code>
+
+- [CoreUpdate-com/CVE-2026-125690-selfassessment](https://github.com/CoreUpdate-com/CVE-2026-125690-selfassessment)
 
 ### CVE-2026-125742 (2026-11-10)
 
@@ -31237,6 +31330,20 @@
 
 - [dquangpt/CVE-2026-141600-CyberPanel-AI-Scanner-Command-Injection](https://github.com/dquangpt/CVE-2026-141600-CyberPanel-AI-Scanner-Command-Injection)
 
+### CVE-2026-142118 (2026-12-07)
+
+<code>ONLYOFFICE Workspace versions 12.8.0 and earlier use a shared default key to sign authentication tokens. An unauthenticated remote attacker who knows this key can forge authentication tokens and obtain administrator-level access to the Workspace portal.
+</code>
+
+- [himfatihoner/CVE-2026-142118](https://github.com/himfatihoner/CVE-2026-142118)
+
+### CVE-2026-142119 (2026-12-07)
+
+<code>ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.
+</code>
+
+- [himfatihoner/CVE-2026-142119](https://github.com/himfatihoner/CVE-2026-142119)
+
 ### CVE-2026-142505 (2026-12-02)
 
 <code>CyberPanel before 3.0.9 contains a missing authorization vulnerability in the SaveBackupSchedule and AddWPsiteforRemoteBackup handlers that allows authenticated panel users to access other tenants' objects by supplying raw primary keys. Attackers can bind another tenant's WordPress site to a schedule using an attacker-controlled S3 or SFTP destination to exfiltrate site files and database contents.
@@ -31321,6 +31428,13 @@
 
 - [Element2023H/USafe-CVE-2026-142711](https://github.com/Element2023H/USafe-CVE-2026-142711)
 
+### CVE-2026-143532 (2026-12-07)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket\n\nWhen the port is in the FASTREUSEPORT_STRICT state, inet_csk_get_port()\nskips the bind conflict check if sk_reuseport_match() finds the new\nsocket's address covered by the socket cached in tb-&gt;fast_*.\n\nThis is only safe if both sockets match on everything\ninet_bind_conflict() reads. The cache misses some of it:\n\n- It does not record sk_bound_dev_if or sk_reuse.\n- It records the family and IPV6_V6ONLY but never compares them with\n  the new socket, so a cached v6only [::] (or 0.0.0.0) socket covers\n  a dual-stack [::] socket.\n\nAs a result, an unprivileged user can bind and listen on a port that\nanother user is listening on, for example a dual-stack [::] socket on\ntop of a 0.0.0.0 listener:\n\n  victim:   bind(0.0.0.0:P), listen()\n  attacker: SO_REUSEPORT + IPV6_V6ONLY, bind([::]:P)   /* fills cache */\n  attacker: SO_REUSEPORT, bind([::]:P), listen()       /* should fail */\n\nOnly take the fast path when the new socket matches the cached one in\nfamily, IPV6_V6ONLY, bound device and SO_REUSEADDR. Identical\nSO_REUSEPORT listeners, the workload this cache was added for, still\nskip the scan (binding 16384 of them: 9.80 ms before, 9.86 ms after,\n5874 ms with the full check every time).
+</code>
+
+- [suominen/CVE-2026-143532](https://github.com/suominen/CVE-2026-143532)
+
 ### CVE-2026-143961 (2026-12-03)
 
 <code>Foodle Add-on for Democracy Poll before 2.6.1.3 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through the foodle_id parameter of the foodle_copy_non_voters_to_tooltip AJAX action. Attackers can append boolean or time-based SQL to the unquoted numeric query context to extract database contents such as WordPress user password hashes.
@@ -31369,6 +31483,13 @@
 </code>
 
 - [D7EAD/CVE-2026-144438](https://github.com/D7EAD/CVE-2026-144438)
+
+### CVE-2026-144503 (2026-12-03)
+
+<code>Jirafeau 4.7.1 allows an unauthenticated attacker to abuse the asynchronous upload workflow to write attacker-controlled data outside the intended VAR_ASYNC directory and finalize it as a real Jirafeau file/link object. The resulting public link is immediately considered expired because of degraded metadata. The administrative cleanup skips it because the link has an empty time value. To fix this, Jirafeau now validates upload references and the corresponding files before opening. Jirafeau now also an empty time value stored in a reference now invalidates this file and marks it for deletion.
+</code>
+
+- [pjdelgadov/CVE-2026-144503-Jirafeau](https://github.com/pjdelgadov/CVE-2026-144503-Jirafeau)
 
 ### CVE-2026-144509 (2026-12-04)
 
@@ -31425,6 +31546,7 @@
 </code>
 
 - [AmesianX/CVE-2026-145693-poc](https://github.com/AmesianX/CVE-2026-145693-poc)
+- [ubitquity/cve-2026-145693-exchange-virtual-patch](https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch)
 
 ### CVE-2026-145800 (2026-12-06)
 
@@ -37335,7 +37457,7 @@
 - [Checkmarx/Checkmarx-CVE-2025-30066-Detection-Tool](https://github.com/Checkmarx/Checkmarx-CVE-2025-30066-Detection-Tool)
 - [Super-Vulnerable-Org/compromised-action](https://github.com/Super-Vulnerable-Org/compromised-action)
 - [Seif-Abdelhamid/actions-compromise-scoper](https://github.com/Seif-Abdelhamid/actions-compromise-scoper)
-- [sebastienborne42/runnerproof](https://github.com/sebastienborne42/runnerproof)
+- [oriancy/runnerproof](https://github.com/oriancy/runnerproof)
 
 ### CVE-2025-30144 (2025-03-19)
 
@@ -62475,7 +62597,6 @@
 </code>
 
 - [Lserein/CVE-2023-35843](https://github.com/Lserein/CVE-2023-35843)
-- [b3nguang/CVE-2023-35843](https://github.com/b3nguang/CVE-2023-35843)
 
 ### CVE-2023-35844 (2023-06-19)
 
@@ -77457,6 +77578,13 @@
 </code>
 
 - [g33xter/CVE-2021-28079](https://github.com/g33xter/CVE-2021-28079)
+
+### CVE-2021-28139 (2021-09-07)
+
+<code>The Bluetooth Classic implementation in Espressif ESP-IDF 4.4 and earlier does not properly restrict the Feature Page upon reception of an LMP Feature Response Extended packet, allowing attackers in radio range to trigger arbitrary code execution in ESP32 via a crafted Extended Features bitfield payload.
+</code>
+
+- [guilhermefernandesk/CVE-2021-28139](https://github.com/guilhermefernandesk/CVE-2021-28139)
 
 ### CVE-2021-28164 (2021-04-01)
 
