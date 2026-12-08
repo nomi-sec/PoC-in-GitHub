@@ -12148,7 +12148,6 @@
 - [SameerAlSahab/twentysixify](https://github.com/SameerAlSahab/twentysixify)
 - [fakehec/plex2shell-to-root](https://github.com/fakehec/plex2shell-to-root)
 - [nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup)
-- [Star-ZER0/DirtyFrag](https://github.com/Star-ZER0/DirtyFrag)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -14058,6 +14057,7 @@
 - [izxci/CVE-2026-49777](https://github.com/izxci/CVE-2026-49777)
 - [HORKimhab/CVE-Wordpress](https://github.com/HORKimhab/CVE-Wordpress)
 - [katranSefa/CVE-2026-49777](https://github.com/katranSefa/CVE-2026-49777)
+- [Jonathan1010/CVE-2026-49777](https://github.com/Jonathan1010/CVE-2026-49777)
 
 ### CVE-2026-49844 (2026-07-10)
 
@@ -14074,6 +14074,7 @@
 - [Ap0dexMe0/CVE-2026-49869](https://github.com/Ap0dexMe0/CVE-2026-49869)
 - [EQSTLab/CVE-2026-49869](https://github.com/EQSTLab/CVE-2026-49869)
 - [cveForge/CVE-2026-49869](https://github.com/cveForge/CVE-2026-49869)
+- [Jonathan1010/CVE-2026-49869](https://github.com/Jonathan1010/CVE-2026-49869)
 
 ### CVE-2026-49881 (2026-09-08)
 
@@ -14101,6 +14102,7 @@
 - [passwa11/CVE-2026-49952](https://github.com/passwa11/CVE-2026-49952)
 - [CerberusMrXi/Discuz-X5.0-Authentication-Bypass-Exploit-Framework](https://github.com/CerberusMrXi/Discuz-X5.0-Authentication-Bypass-Exploit-Framework)
 - [caviar-dynamo/CVE-2026-49952](https://github.com/caviar-dynamo/CVE-2026-49952)
+- [Jonathan1010/CVE-2026-49952](https://github.com/Jonathan1010/CVE-2026-49952)
 
 ### CVE-2026-49965 (2026-11-23)
 
@@ -14127,6 +14129,13 @@
 - [Manisso/http2-bomb](https://github.com/Manisso/http2-bomb)
 - [yym8538/CVE-2026-49975](https://github.com/yym8538/CVE-2026-49975)
 - [naheeju/POC-CVE-2026-49975](https://github.com/naheeju/POC-CVE-2026-49975)
+
+### CVE-2026-49980 (2026-06-24)
+
+<code>Rclone is a command-line program to sync files and directories to and from different cloud storage providers. From 1.46.0 until 1.74.3, rclone rcd --rc-serve accepts unauthenticated GET and HEAD requests to paths of the form: /[remote:path]/object. The remote value is parsed from the URL and passed to normal backend initialization. Inline remote configuration can set backend options that execute local commands during initialization. As a result, a single unauthenticated GET or HEAD request can execute a command as the rclone process user. This vulnerability is fixed in 1.74.3.
+</code>
+
+- [Jonathan1010/CVE-2026-49980](https://github.com/Jonathan1010/CVE-2026-49980)
 
 ### CVE-2026-50011 (2026-06-12)
 
@@ -14156,6 +14165,13 @@
 </code>
 
 - [MuhammedHussein17/libheif-cve-2026-50142](https://github.com/MuhammedHussein17/libheif-cve-2026-50142)
+
+### CVE-2026-50160 (2026-07-01)
+
+<code>Hoppscotch is an API development ecosystem. In self-hosted deployments of hoppscotch-backend from version 2026.4.1 and earlier, the unauthenticated POST /v1/onboarding/config endpoint is vulnerable to mass assignment. The global NestJS ValidationPipe is configured without whitelist: true, so extra properties on the request body that are not declared in SaveOnboardingConfigRequest are not stripped and are iterated in the service layer as if they were legitimate InfraConfig entries. Because keys such as JWT_SECRET and SESSION_SECRET are valid InfraConfigEnum values and are not explicitly rejected during validation, an unauthenticated attacker who can reach a fresh instance before onboarding completes (or when no users exist) can overwrite these values in the database. Overwriting JWT_SECRET gives the attacker control of the JWT signing key, allowing them to forge tokens for any user, including administrators, and results in full server compromise. The issue is fixed in hoppscotch 2026.5.0.
+</code>
+
+- [Jonathan1010/CVE-2026-50160](https://github.com/Jonathan1010/CVE-2026-50160)
 
 ### CVE-2026-50181 (2026-07-09)
 
@@ -14224,6 +14240,7 @@
 - [WismanSec/sharepoint-2026-poc](https://github.com/WismanSec/sharepoint-2026-poc)
 - [ChPratik/CVE-2026-50522](https://github.com/ChPratik/CVE-2026-50522)
 - [darses/CVE-2026-50522](https://github.com/darses/CVE-2026-50522)
+- [Jonathan1010/CVE-2026-50522](https://github.com/Jonathan1010/CVE-2026-50522)
 
 ### CVE-2026-50656 (2026-06-16)
 
@@ -14276,6 +14293,7 @@
 - [WadesWeaponShed/CheckPoint-CVE-Webscanner](https://github.com/WadesWeaponShed/CheckPoint-CVE-Webscanner)
 - [e4zyy/Project-CVE-2026-50751](https://github.com/e4zyy/Project-CVE-2026-50751)
 - [uLl0a/CVE-2026-50751](https://github.com/uLl0a/CVE-2026-50751)
+- [Jonathan1010/CVE-2026-50751](https://github.com/Jonathan1010/CVE-2026-50751)
 
 ### CVE-2026-50787 (2026-10-23)
 
@@ -14499,6 +14517,7 @@
 </code>
 
 - [686f6c61/POC-GeoLeak-CVE-2026-52715](https://github.com/686f6c61/POC-GeoLeak-CVE-2026-52715)
+- [Jonathan1010/CVE-2026-52715](https://github.com/Jonathan1010/CVE-2026-52715)
 
 ### CVE-2026-52774 (2026-09-04)
 
@@ -14520,6 +14539,7 @@
 </code>
 
 - [portbuster1337/CVE-2026-52806](https://github.com/portbuster1337/CVE-2026-52806)
+- [Jonathan1010/CVE-2026-52806](https://github.com/Jonathan1010/CVE-2026-52806)
 
 ### CVE-2026-52810 (2026-06-24)
 
@@ -14541,6 +14561,7 @@
 </code>
 
 - [AzureADTrent/CVE-2026-52824](https://github.com/AzureADTrent/CVE-2026-52824)
+- [Jonathan1010/CVE-2026-52824](https://github.com/Jonathan1010/CVE-2026-52824)
 
 ### CVE-2026-52832 (2026-09-02)
 
@@ -15364,6 +15385,7 @@
 - [0xdenis77/CVE-2026-56291](https://github.com/0xdenis77/CVE-2026-56291)
 - [ChiefYoru/CVE-2026-56291_PoC](https://github.com/ChiefYoru/CVE-2026-56291_PoC)
 - [Jonathan1010/CVE-2026-56291](https://github.com/Jonathan1010/CVE-2026-56291)
+- [SangSenimanWartefak/CVE-2026-56291](https://github.com/SangSenimanWartefak/CVE-2026-56291)
 
 ### CVE-2026-56292 (2026-07-09)
 
@@ -16950,6 +16972,13 @@
 - [isaca0315/CVE-2026-64849-poc-lab](https://github.com/isaca0315/CVE-2026-64849-poc-lab)
 - [maxprog-svg/CVE-2026-64849](https://github.com/maxprog-svg/CVE-2026-64849)
 - [federiconbaez/cortex9-mlflow-webhook-dns-rebinding-toctou-model](https://github.com/federiconbaez/cortex9-mlflow-webhook-dns-rebinding-toctou-model)
+
+### CVE-2026-64854 (2026-12-07)
+
+<code>Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, when LDAP IAM is configured through --iam-ldap-*, LdapIAMService.buildSearchFilter() in auth/iam_ldap.go interpolates an unescaped access-key ID into an LDAP filter before the request signature is verified. Presigned URL X-Amz-Credential and browser POST x-amz-credential values can inject filter syntax; the Authorization header path limits full sub-filter injection but permits wildcard enumeration. The different InvalidAccessKeyId and SignatureDoesNotMatch responses create a blind oracle that an unauthenticated network attacker can use to recover LDAP-backed users' S3 secrets and other attributes readable by the gateway bind account, then authenticate with the victim's privileges. The CLI-configured gateway root account and the internal, IPA, Vault, and S3 IAM backends are not affected. This issue is fixed in version 1.7.0.
+</code>
+
+- [googlesky/CVE-2026-64854](https://github.com/googlesky/CVE-2026-64854)
 
 ### CVE-2026-64855 (2026-11-11)
 
@@ -19126,6 +19155,7 @@
 
 - [rismabadog-svg/CVE-2026-78006-POC](https://github.com/rismabadog-svg/CVE-2026-78006-POC)
 - [antid00t/CVE-2026-78006-CVE-2026-78159](https://github.com/antid00t/CVE-2026-78006-CVE-2026-78159)
+- [Jonathan1010/CVE-2026-78006](https://github.com/Jonathan1010/CVE-2026-78006)
 
 ### CVE-2026-78070 (2026-08-28)
 
@@ -19456,6 +19486,13 @@
 </code>
 
 - [oscerd/CVE-2026-80312](https://github.com/oscerd/CVE-2026-80312)
+
+### CVE-2026-80325 (2026-12-02)
+
+<code>Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.
+</code>
+
+- [Jonathan1010/CVE-2026-80325](https://github.com/Jonathan1010/CVE-2026-80325)
 
 ### CVE-2026-80343 (2026-10-19)
 
@@ -22055,6 +22092,7 @@
 - [skyrocketingHong/CVE-2026-98260_nezha](https://github.com/skyrocketingHong/CVE-2026-98260_nezha)
 - [jonrazta89/OneSamAKAGhostKey](https://github.com/jonrazta89/OneSamAKAGhostKey)
 - [linux-tools/Shark-Root-Folk_for_VIVO_Y500i](https://github.com/linux-tools/Shark-Root-Folk_for_VIVO_Y500i)
+- [mrlihx/galaxy-s24-e1q-dzj3-temp-root](https://github.com/mrlihx/galaxy-s24-e1q-dzj3-temp-root)
 - [BKV0369/CVE-2026-98260-Motorola](https://github.com/BKV0369/CVE-2026-98260-Motorola)
 - [Yunxi422/CVE-2026-98260-OPD2405](https://github.com/Yunxi422/CVE-2026-98260-OPD2405)
 - [idk12345-desigh/lapis-mt6878-root](https://github.com/idk12345-desigh/lapis-mt6878-root)
@@ -22081,6 +22119,7 @@
 - [mlsplays/ROOTBEER-Lantern](https://github.com/mlsplays/ROOTBEER-Lantern)
 - [faithfultester1/CVE-2026-98260-timer-exploit](https://github.com/faithfultester1/CVE-2026-98260-timer-exploit)
 - [ch1y1z1/cve-2026-98260-timer-build](https://github.com/ch1y1z1/cve-2026-98260-timer-build)
+- [YOUIMARK/cve-2026-98260-vivo-x100s-temproot](https://github.com/YOUIMARK/cve-2026-98260-vivo-x100s-temproot)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -22280,6 +22319,7 @@
 - [Quaerendir/cve-2026-99362-audit](https://github.com/Quaerendir/cve-2026-99362-audit)
 - [Oviainc/nfs2root-check-ovia-inc](https://github.com/Oviainc/nfs2root-check-ovia-inc)
 - [CaptainAI-Labs/CVE-2026-99362](https://github.com/CaptainAI-Labs/CVE-2026-99362)
+- [The-DevOps-Daily/nfs2root-check](https://github.com/The-DevOps-Daily/nfs2root-check)
 - [Jonathan1010/CVE-2026-99362](https://github.com/Jonathan1010/CVE-2026-99362)
 
 ### CVE-2026-99477 (2026-11-19)
@@ -24041,7 +24081,6 @@
 - [zenzue/CVE-2026-109618_19](https://github.com/zenzue/CVE-2026-109618_19)
 - [slabbdev/php2shell-cve-2026-109618-109619](https://github.com/slabbdev/php2shell-cve-2026-109618-109619)
 - [MakFly/php2shell-check](https://github.com/MakFly/php2shell-check)
-- [daffa001/php-CVE-2026-109618-CVE-2026-109619](https://github.com/daffa001/php-CVE-2026-109618-CVE-2026-109619)
 - [achrafzaryouh/CVE-2026-109618](https://github.com/achrafzaryouh/CVE-2026-109618)
 - [WeszNL/directadmin-php2shell-ansible-mitigation](https://github.com/WeszNL/directadmin-php2shell-ansible-mitigation)
 - [ecomyseo/ecom_blockrceflaws](https://github.com/ecomyseo/ecom_blockrceflaws)
@@ -24443,7 +24482,6 @@
 - [Galeax/php2shell-scanner](https://github.com/Galeax/php2shell-scanner)
 - [dhloyola/php2shell-fix-php7](https://github.com/dhloyola/php2shell-fix-php7)
 - [ali-security/php-5.6.40-sp1-build](https://github.com/ali-security/php-5.6.40-sp1-build)
-- [Officerwasu/php2shell](https://github.com/Officerwasu/php2shell)
 - [bahartanir/php2shell](https://github.com/bahartanir/php2shell)
 - [itzen300/php2shell_RCE](https://github.com/itzen300/php2shell_RCE)
 - [wasdthedebugger/php2shell](https://github.com/wasdthedebugger/php2shell)
@@ -24600,7 +24638,7 @@
 - [87sunitasingh-droid/RHYTHM-SINGH](https://github.com/87sunitasingh-droid/RHYTHM-SINGH)
 - [imaginal/docker-php74-trixie](https://github.com/imaginal/docker-php74-trixie)
 - [nikhilyadav551/php2shel](https://github.com/nikhilyadav551/php2shel)
-- [ngenieer/php-eol-backports](https://github.com/ngenieer/php-eol-backports)
+- [sizlon/php-eol-backports](https://github.com/sizlon/php-eol-backports)
 - [bogdik/php2shell-el7-el8-rpm-fixed](https://github.com/bogdik/php2shell-el7-el8-rpm-fixed)
 - [sajjadh47/php2shell-php](https://github.com/sajjadh47/php2shell-php)
 - [Rahat463/patchferry-check](https://github.com/Rahat463/patchferry-check)
@@ -27062,6 +27100,7 @@
 </code>
 
 - [foxcornlab/applications-manager-scanner](https://github.com/foxcornlab/applications-manager-scanner)
+- [Hann1bl3L3ct3r/CVE-2026-121827](https://github.com/Hann1bl3L3ct3r/CVE-2026-121827)
 
 ### CVE-2026-121971 (2026-11-04)
 
@@ -27746,6 +27785,7 @@
 </code>
 
 - [CoreUpdate-com/CVE-2026-125690-selfassessment](https://github.com/CoreUpdate-com/CVE-2026-125690-selfassessment)
+- [foxcornlab/teamviewer-scanner](https://github.com/foxcornlab/teamviewer-scanner)
 
 ### CVE-2026-125742 (2026-11-10)
 
@@ -30817,6 +30857,7 @@
 
 - [makpromak/ai-dev-security-kit](https://github.com/makpromak/ai-dev-security-kit)
 - [makpromak/agent-doctor](https://github.com/makpromak/agent-doctor)
+- [viehgroup/sandboxwatch](https://github.com/viehgroup/sandboxwatch)
 
 ### CVE-2026-137035 (2026-11-26)
 
@@ -31215,6 +31256,13 @@
 
 - [begzaad/CVE-2026-140123-poc](https://github.com/begzaad/CVE-2026-140123-poc)
 
+### CVE-2026-140128 (2026-12-01)
+
+<code>A flaw has been found in Baison E3 Omni-Channel Retail Platform up to 2.5.1. Affected is an unknown function of the component KHATTACH Controller. Executing a manipulation of the argument retObjs can lead to sql injection. It is possible to launch the attack remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
+- [SDshadow/CVE-2026-140128](https://github.com/SDshadow/CVE-2026-140128)
+
 ### CVE-2026-140229 (2026-12-01)
 
 <code>node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, when node-tar processes compressed attacker-controlled input, node zlib can materialize the inflated output before maxDecompressionRatio is evaluated. The guard therefore observes an allocation after it occurred rather than bounding it, allowing memory exhaustion despite the configured ratio limit. This issue is fixed in version 8.0.0.
@@ -31428,6 +31476,13 @@
 
 - [Element2023H/USafe-CVE-2026-142711](https://github.com/Element2023H/USafe-CVE-2026-142711)
 
+### CVE-2026-143147 (2026-12-03)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: keep XFRM headers out of corked skb lengths\n\n__ip_append_data() allocates space for dst.header_len in the first skb,\nbut includes that space in skb-&gt;len until __ip_make_skb() pulls it.\nFragment accounting uses an MTU that already excludes the XFRM headers.\nAs a result, the next skb can have a fraggap larger than its capped\ndatalen, and skb_copy_and_csum_bits() can overwrite its shared info.\n\nFor example, five AH tunnel states can reserve 500 bytes while leaving\nan effective MTU of 348. With 40 bytes of IPv4 options, the second skb\nhas room for 288 bytes of fragment data but receives a 500-byte gap\ncopy. The overwritten shared info is subsequently consumed by the skb\nrelease paths.\n\nReserve the XFRM headers together with the link-layer headroom instead.\nThis keeps skb-&gt;len, the gap-copy offsets and the trim lengths relative\nto the IPv4 packet throughout corking. The network and transport header\naddresses and the headroom available to XFRM at output are unchanged.\nBoth paged and linear allocations, including subsequent corked appends,\nuse the corrected accounting.
+</code>
+
+- [tsalulsatou/CVE-2026-143147-PoC](https://github.com/tsalulsatou/CVE-2026-143147-PoC)
+
 ### CVE-2026-143532 (2026-12-07)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket\n\nWhen the port is in the FASTREUSEPORT_STRICT state, inet_csk_get_port()\nskips the bind conflict check if sk_reuseport_match() finds the new\nsocket's address covered by the socket cached in tb-&gt;fast_*.\n\nThis is only safe if both sockets match on everything\ninet_bind_conflict() reads. The cache misses some of it:\n\n- It does not record sk_bound_dev_if or sk_reuse.\n- It records the family and IPV6_V6ONLY but never compares them with\n  the new socket, so a cached v6only [::] (or 0.0.0.0) socket covers\n  a dual-stack [::] socket.\n\nAs a result, an unprivileged user can bind and listen on a port that\nanother user is listening on, for example a dual-stack [::] socket on\ntop of a 0.0.0.0 listener:\n\n  victim:   bind(0.0.0.0:P), listen()\n  attacker: SO_REUSEPORT + IPV6_V6ONLY, bind([::]:P)   /* fills cache */\n  attacker: SO_REUSEPORT, bind([::]:P), listen()       /* should fail */\n\nOnly take the fast path when the new socket matches the cached one in\nfamily, IPV6_V6ONLY, bound device and SO_REUSEADDR. Identical\nSO_REUSEPORT listeners, the workload this cache was added for, still\nskip the scan (binding 16384 of them: 9.80 ms before, 9.86 ms after,\n5874 ms with the full check every time).
@@ -31596,6 +31651,13 @@
 </code>
 
 - [D7EAD/CVE-2026-146594](https://github.com/D7EAD/CVE-2026-146594)
+
+### CVE-2026-146825 (2026-12-07)
+
+<code>GNU libcdio 0.93 through 2.4.0 contains a NULL pointer dereference vulnerability in udf_ff_traverse() that allows attackers to crash applications via malformed UDF filenames. Attackers can induce users to open a crafted UDF image with an invalid UCS-2BE File Identifier Descriptor filename, causing strcmp() on a NULL psz_name and denial of service.
+</code>
+
+- [Try2Take/CVE-2026-146825](https://github.com/Try2Take/CVE-2026-146825)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -38480,6 +38542,7 @@
 
 - [SeanHeelan/o3_finds_cve-2025-37899](https://github.com/SeanHeelan/o3_finds_cve-2025-37899)
 - [vett3x/SMB-LINUX-CVE-2025-37899](https://github.com/vett3x/SMB-LINUX-CVE-2025-37899)
+- [ccss17/o3_finds_cve-2025-37899](https://github.com/ccss17/o3_finds_cve-2025-37899)
 
 ### CVE-2025-37947 (2025-05-20)
 
@@ -51023,6 +51086,13 @@
 
 - [0xilis/CVE-2024-27821](https://github.com/0xilis/CVE-2024-27821)
 
+### CVE-2024-27840 (2024-06-10)
+
+<code>The issue was addressed with improved memory handling. This issue is fixed in iOS 16.7.8 and iPadOS 16.7.8, iOS 17.5 and iPadOS 17.5, macOS Monterey 12.7.5, macOS Ventura 13.6.7, tvOS 17.5, visionOS 1.2, watchOS 10.5. An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections.
+</code>
+
+- [marianJeez/CVE-2024-27840](https://github.com/marianJeez/CVE-2024-27840)
+
 ### CVE-2024-27876 (2024-09-16)
 
 <code>A race condition was addressed with improved locking. This issue is fixed in iOS 17.7 and iPadOS 17.7, iOS 18 and iPadOS 18, macOS Sequoia 15, macOS Sonoma 14.7, macOS Ventura 13.7, visionOS 2. Unpacking a maliciously crafted archive may allow an attacker to write arbitrary files.
@@ -51555,7 +51625,6 @@
 </code>
 
 - [ekfkawl/CVE-2024-30804](https://github.com/ekfkawl/CVE-2024-30804)
-- [Geozstevenzz/CVE-2024-30804](https://github.com/Geozstevenzz/CVE-2024-30804)
 
 ### CVE-2024-30850
 - [chebuya/CVE-2024-30850-chaos-rat-rce-poc](https://github.com/chebuya/CVE-2024-30850-chaos-rat-rce-poc)
