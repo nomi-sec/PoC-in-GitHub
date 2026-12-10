@@ -182,6 +182,13 @@
 - [Ife-ella/CVE-vulnerability](https://github.com/Ife-ella/CVE-vulnerability)
 - [joomo-enterprises/pan-os-cve-2026-0322](https://github.com/joomo-enterprises/pan-os-cve-2026-0322)
 
+### CVE-2026-0342 (2026-12-09)
+
+<code>An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).\n\n\n\nThe security risk posed by this issue is partially minimized if you secure access to the management  interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1  and the  User-ID™ Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  (also known as Captive Portal) by restricting access to only trusted internal IP addresses.\n\n\n\nCloud NGFW is not affected by this vulnerability.
+</code>
+
+- [donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook](https://github.com/donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook)
+
 ### CVE-2026-04321
 - [gduma-phData/patch-CVE-2026-04321](https://github.com/gduma-phData/patch-CVE-2026-04321)
 
@@ -5193,6 +5200,7 @@
 - [0xjohnnydev/CVE-2026-20687-AppleJPEGDriver-UAF](https://github.com/0xjohnnydev/CVE-2026-20687-AppleJPEGDriver-UAF)
 - [enfilade-labs/CVE-2026-20687-AppleJPEGDriver-UAF](https://github.com/enfilade-labs/CVE-2026-20687-AppleJPEGDriver-UAF)
 - [hidra0x/hidra](https://github.com/hidra0x/hidra)
+- [enzodejorge10/lab-ios27x-icloud-bypass](https://github.com/enzodejorge10/lab-ios27x-icloud-bypass)
 
 ### CVE-2026-20698 (2026-03-25)
 
@@ -6521,6 +6529,13 @@
 
 - [dwisiswant0/next-16.2.4-pocs](https://github.com/dwisiswant0/next-16.2.4-pocs)
 - [emresandikci/nextjs-cve-2026-23870-checker](https://github.com/emresandikci/nextjs-cve-2026-23870-checker)
+
+### CVE-2026-23871 (2026-11-20)
+
+<code>Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.
+</code>
+
+- [fevar54/cve-2026-23871-detections-](https://github.com/fevar54/cve-2026-23871-detections-)
 
 ### CVE-2026-23876 (2026-01-20)
 
@@ -12584,6 +12599,7 @@
 - [SameerAlSahab/twentysixify](https://github.com/SameerAlSahab/twentysixify)
 - [fakehec/plex2shell-to-root](https://github.com/fakehec/plex2shell-to-root)
 - [nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup)
+- [dannisiai/iqooNeo8-V2301A-DirtyFrag](https://github.com/dannisiai/iqooNeo8-V2301A-DirtyFrag)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -12829,6 +12845,7 @@
 - [color88/CVE-2022-22706-CVE-2026-43499-y70t-app](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app)
 - [LeslieChou7/GhostLock-umi-mi10](https://github.com/LeslieChou7/GhostLock-umi-mi10)
 - [mouyase/ghostlock-cve-2026-43499-4.19-alioth](https://github.com/mouyase/ghostlock-cve-2026-43499-4.19-alioth)
+- [caoyang202245-ui/jad-al80-research](https://github.com/caoyang202245-ui/jad-al80-research)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -21138,22 +21155,46 @@
 
 - [3j27/jsToWasm-CVE-2026-86974-partial-register-control](https://github.com/3j27/jsToWasm-CVE-2026-86974-partial-register-control)
 
-### CVE-2026-86998
+### CVE-2026-86998 (2026-12-10)
+
+<code>PasteGuard is a privacy proxy that masks personal data and secrets before forwarding requests to AI providers. Prior to 0.9.2, PasteGuard applies wildcard cross-origin resource sharing to the /openai, /anthropic, and /codex proxy routes, allowing an attacker-controlled website visited by an operator to send requests to a browser-reachable PasteGuard instance and read the responses. When configured provider-key fallback is enabled and the browser supplies no provider authorization, PasteGuard attaches its configured upstream key, allowing attacker-triggered billed requests, quota consumption, disclosure of responses to attacker-chosen requests, and attacker-chosen entries in provider and PasteGuard audit logs. The standalone /api/mask endpoint is not part of this issue. This issue is fixed in version 0.9.2.
+</code>
+
 - [squeeze440/pasteguard-PoC](https://github.com/squeeze440/pasteguard-PoC)
 
-### CVE-2026-86999
+### CVE-2026-86999 (2026-12-10)
+
+<code>Supernote (Unofficial) is an Obsidian community plugin that integrates Supernote devices with Obsidian vaults. Prior to 3.0.2-beta.25, the device auto-sync workflow accepts a device-controlled uri field from the unauthenticated local HTTP directory listing without ensuring that it matches the separately validated name field. scanDeviceSupernoteTree() accepts the entry based on name, while deviceUriToVaultPath() preserves dot-dot path segments from uri and runDeviceSync() passes the resulting path to Obsidian file-creation APIs. A malicious device or an adjacent attacker impersonating the configured device can therefore cause a user who invokes auto-sync to create an attacker-controlled new file outside the configured sync folder and outside the vault at any path writable by the desktop process. Existing destination files cannot be silently overwritten, and other import and attachment paths that use getAvailablePathForAttachment() are not affected. This issue is fixed in version 3.0.2-beta.25.
+</code>
+
 - [squeeze440/supernote-obsidian-plugin-PoC](https://github.com/squeeze440/supernote-obsidian-plugin-PoC)
 
-### CVE-2026-87000
+### CVE-2026-87000 (2026-12-10)
+
+<code>ZotLit is a Zotero research desk for Obsidian that supports browsing libraries, annotating PDFs, taking notes, and creating citations. From 2.0.0-beta.1 until 2.0.0-beta.4, ZotLit Attachment Import trusts attachment path metadata from the local Zotero database and can copy a linked attachment from an unapproved local path into the Obsidian vault. Exploitation requires attacker-influenced attachment metadata to reach the victim's local Zotero database and the victim to process the attachment through ZotLit's import or annotation workflow. The copied file may then be exposed through the user's vault synchronization, publishing, or version-control workflow. This issue is fixed in 2.0.0-beta.4.
+</code>
+
 - [squeeze440/zotlit-PoC](https://github.com/squeeze440/zotlit-PoC)
 
-### CVE-2026-87001
+### CVE-2026-87001 (2026-12-10)
+
+<code>OpenLore analyzes source repositories and generates OpenSpec specifications. Prior to 2.1.8, the openlore generate command sends raw analyzed-repository content to the Stage-3 extraction call, accepts an attacker-influenced ExtractedService.domain value, and passes it through OpenSpecFormatGenerator into OpenSpecWriter without traversal sanitization or project-root confinement. An operator who runs the LLM-backed generation command against a malicious repository can therefore be induced to write partially attacker-controlled Markdown outside the target project, while the deterministic analyze, orient, and MCP guardrail paths are not affected. This issue is fixed in version 2.1.8.
+</code>
+
 - [squeeze440/openlore-PoC](https://github.com/squeeze440/openlore-PoC)
 
-### CVE-2026-87002
+### CVE-2026-87002 (2026-12-10)
+
+<code>Note Toolbar is an Obsidian plugin that adds customizable, context-aware toolbars to notes. Prior to 1.34.13, Note Toolbar substitutes raw note frontmatter values referenced through {{prop_NAME}} in src/Toolbar/VariableResolver.ts replaceVars() before checking whether the resulting text begins with a {{js: ...}} directive. When the Scripting setting is enabled, an attacker who can modify a note in a shared or synchronized vault can supply a property value that JavaScriptAdapter evaluates through an unsandboxed AsyncFunction when a toolbar label, tooltip, or link references that property. Opening or viewing the note automatically renders the toolbar, so exploitation does not require a toolbar click and can execute arbitrary code with the privileges of the local Obsidian user. This issue is fixed in versions 1.34.13.
+</code>
+
 - [squeeze440/obsidian-note-toolbar-PoC](https://github.com/squeeze440/obsidian-note-toolbar-PoC)
 
-### CVE-2026-87003
+### CVE-2026-87003 (2026-12-10)
+
+<code>Gortex is a high-performance code-intelligence engine for AI agents and integrated development environments. Prior to 0.63.0, the repository file walk in internal/indexer/indexer.go admits a symlinked file whose target is outside the indexed repository because path-based language detection accepts the link name without verifying its resolved target. The search_text tool then uses internal/search/trigram/searcher.go to open the indexed path without repository-root confinement, so a matching literal or regular expression can return the target file's content. A repository containing such a link can therefore expose any file readable by the daemon user, including files in sibling repositories managed by a multi-repository daemon. This read-path issue is distinct from the earlier write-path flaw in CVE-2026-62964. This issue is fixed in version 0.63.0.
+</code>
+
 - [squeeze440/gortex-PoC](https://github.com/squeeze440/gortex-PoC)
 
 ### CVE-2026-87004 (2026-09-30)
@@ -21163,13 +21204,25 @@
 
 - [squeeze440/tugtainer-PoC](https://github.com/squeeze440/tugtainer-PoC)
 
-### CVE-2026-87005
+### CVE-2026-87005 (2026-12-10)
+
+<code>linux-entra-sso is a browser plugin for Linux to SSO on Microsoft Entra ID. Prior to 1.10.2, the onBeforeSendHeaders handler in platform/firefox/js/platform-firefox.js uses startsWith to compare request URLs with Platform.SSO_URL for login.microsoftonline.com instead of validating the parsed origin. After a victim grants the Firefox extension host access covering an attacker-controlled look-alike origin and navigates to it, the prefix check accepts the request, passes the attacker's URL to broker.acquirePrtSsoCookie(), and injects the returned Entra ID PRT SSO cookie into the outbound request to the attacker-controlled server. The cookie can be replayed against the legitimate Microsoft login service to obtain access and ID tokens for applications the victim has consented to. The Chrome adapter uses an anchored domain filter and is unaffected, while Thunderbird does not currently expose the arbitrary-origin permission path needed to reach the flawed check. This issue is fixed in versions 1.10.2 and 1.11.0.
+</code>
+
 - [squeeze440/linux-entra-sso-PoC](https://github.com/squeeze440/linux-entra-sso-PoC)
 
-### CVE-2026-87006
+### CVE-2026-87006 (2026-12-10)
+
+<code>Terrapod is a self-hosted, open-source platform for OpenTofu, Terraform, Pulumi, and Ansible. Prior to 1.2.3 and 1.3.3, the GPG-key management routes in services/terrapod/api/routers/gpg_keys.py require only an authenticated principal and do not enforce an authorization capability before create_gpg_key_endpoint, revoke_gpg_key_endpoint, or delete_gpg_key_endpoint mutates the platform-wide trust-anchor store. Because _verify_and_store_shasums_signature uses that shared store when verifying detached provider checksum signatures, a low-privilege authenticated user can add an unauthorized trusted key or revoke or delete another publisher's key, allowing unapproved signatures to be trusted or breaking signature verification for previously published provider versions. Read-only key operations expose public keys and are not part of the vulnerable security boundary. This issue is fixed in versions 1.2.3 and 1.3.3.
+</code>
+
 - [squeeze440/terrapod-PoC](https://github.com/squeeze440/terrapod-PoC)
 
-### CVE-2026-87007
+### CVE-2026-87007 (2026-12-10)
+
+<code>fastCRW is a fast, lightweight Rust web scraper, crawler, and search API with an MCP server for AI agents. Prior to 0.30.0, crw-server applies crw_core::url_safety only to the caller-supplied URL before a request with renderJs:true enters the Chrome or LightPanda CDP rendering tiers in crates/crw-renderer/src/cdp.rs. The shared Page.navigate path then permits browser-followed redirects, script-driven navigations, and in-page requests to proceed without another destination check, so a caller can pivot a self-hosted deployment to private, loopback, or link-local services and receive their responses through the scrape, crawl, map, extract, batch, v2, or equivalent MCP interfaces. The non-JavaScript HTTP tier is not affected because it revalidates redirect hops. This issue is fixed in version 0.30.0.
+</code>
+
 - [squeeze440/crw-PoC](https://github.com/squeeze440/crw-PoC)
 
 ### CVE-2026-87008 (2026-11-05)
@@ -22208,6 +22261,12 @@
 ### CVE-2026-94795
 - [ilmercu/CVE-2026-94795](https://github.com/ilmercu/CVE-2026-94795)
 
+### CVE-2026-94796
+- [ilmercu/CVE-2026-94796](https://github.com/ilmercu/CVE-2026-94796)
+
+### CVE-2026-94798
+- [ilmercu/CVE-2026-94798](https://github.com/ilmercu/CVE-2026-94798)
+
 ### CVE-2026-95149
 - [reputati0n/CVE-2026-95149](https://github.com/reputati0n/CVE-2026-95149)
 
@@ -22750,7 +22809,6 @@
 - [brinand/v2339fa-unlock-and-root](https://github.com/brinand/v2339fa-unlock-and-root)
 - [liangliangwenxian8-tech/cve-2026-98260-annibale](https://github.com/liangliangwenxian8-tech/cve-2026-98260-annibale)
 - [mlsplays/ROOTBEER-Lantern](https://github.com/mlsplays/ROOTBEER-Lantern)
-- [faithfultester1/CVE-2026-98260-timer-exploit](https://github.com/faithfultester1/CVE-2026-98260-timer-exploit)
 - [ch1y1z1/cve-2026-98260-timer-build](https://github.com/ch1y1z1/cve-2026-98260-timer-build)
 - [YOUIMARK/cve-2026-98260-vivo-x100s-temproot](https://github.com/YOUIMARK/cve-2026-98260-vivo-x100s-temproot)
 - [AlingQ/Meizu-Note16Pro-TempRoot](https://github.com/AlingQ/Meizu-Note16Pro-TempRoot)
@@ -23002,8 +23060,10 @@
 - [Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate)
 - [Shiho-Patch/cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/cve-2026-99491-kernel-elevate)
 - [Denisboi/CVE-2026-99491-PD2403-port](https://github.com/Denisboi/CVE-2026-99491-PD2403-port)
+- [lyFit873/pd2505-oneroot](https://github.com/lyFit873/pd2505-oneroot)
 - [xiaoyuyu6420/GTPro-TempRoot](https://github.com/xiaoyuyu6420/GTPro-TempRoot)
 - [jonrazta89/s948_poc_draft](https://github.com/jonrazta89/s948_poc_draft)
+- [Dounx/pico-box](https://github.com/Dounx/pico-box)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -25871,6 +25931,13 @@
 
 - [ExDev994/CVE-2026-111058-CVE-2026-111057-mercury-rce](https://github.com/ExDev994/CVE-2026-111058-CVE-2026-111057-mercury-rce)
 
+### CVE-2026-111182 (2026-12-10)
+
+<code>Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same document or in a later request handled by the same process. This can overwrite or hide a field used for authorization, potentially bypassing access controls even when the application first verifies a signature over the byte-level contents as in a JWT.\n\nUnfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.
+</code>
+
+- [coboliqcom/cve-2026-111182-orjson-safe-rust](https://github.com/coboliqcom/cve-2026-111182-orjson-safe-rust)
+
 ### CVE-2026-111183 (2026-10-21)
 
 <code>GStreamer rtpL16depay Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of GStreamer. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation.\n\nThe specific flaw exists within the processing of RTP payload elements. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process. Was ZDI-CAN-31143.
@@ -27159,6 +27226,13 @@
 - [watchtowrlabs/watchTowr-vs-Barracuda-RCE-CVE-2026-116606-CVE-2026-111560](https://github.com/watchtowrlabs/watchTowr-vs-Barracuda-RCE-CVE-2026-116606-CVE-2026-111560)
 - [cveForge/CVE-2026-116606](https://github.com/cveForge/CVE-2026-116606)
 - [Jonathan1010/CVE-2026-116606](https://github.com/Jonathan1010/CVE-2026-116606)
+
+### CVE-2026-116625 (2026-12-10)
+
+<code>The LocateAndFilter plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.7.1 via the 'locate-anything-marker-symbol' parameter. This is due to missing authentication and nonce validation on both the directly accessible preview partial and the nopriv getMarkers AJAX handler, combined with unsanitized marker input written to a cache file that is subsequently executed via include. This makes it possible for unauthenticated attackers to execute code on the server. This is exploitable in two unauthenticated POST requests with no cookie or nonce required, as the only guards on both the preview partial and the getMarkers AJAX handler were commented out before release.
+</code>
+
+- [YongSheng109/CVE-2026-116625](https://github.com/YongSheng109/CVE-2026-116625)
 
 ### CVE-2026-116628 (2026-12-03)
 
@@ -32185,6 +32259,9 @@
 </code>
 
 - [striga-ai/CVE-2026-137827](https://github.com/striga-ai/CVE-2026-137827)
+- [achrafzaryouh/CVE-2026-137827](https://github.com/achrafzaryouh/CVE-2026-137827)
+- [Masriyan/CVE-2026-137827](https://github.com/Masriyan/CVE-2026-137827)
+- [GabinFqt/CVE-2026-137827-nuclei](https://github.com/GabinFqt/CVE-2026-137827-nuclei)
 
 ### CVE-2026-137907 (2026-11-27)
 
@@ -32692,8 +32769,8 @@
 - [shiyeshu/NemesIIS-CVE-2026-142748-GUI](https://github.com/shiyeshu/NemesIIS-CVE-2026-142748-GUI)
 - [MorphyKutay/CVE-2026-142748-POC](https://github.com/MorphyKutay/CVE-2026-142748-POC)
 - [0xh7ml/CVE-2026-142748](https://github.com/0xh7ml/CVE-2026-142748)
-- [chihy525/CVE-2026-142748](https://github.com/chihy525/CVE-2026-142748)
 - [Y4y17/NemeScan-Burp](https://github.com/Y4y17/NemeScan-Burp)
+- [techdevfun/iisgate](https://github.com/techdevfun/iisgate)
 - [sunggongoffice-tech/dotnet-cve-2026-142748-check](https://github.com/sunggongoffice-tech/dotnet-cve-2026-142748-check)
 - [catnotfish/nemesiis-cve-2026-142748-detection](https://github.com/catnotfish/nemesiis-cve-2026-142748-detection)
 - [YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI](https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI)
@@ -32718,6 +32795,28 @@
 - [turturikaboy87/NEMESIIS-CVE-2026-142748](https://github.com/turturikaboy87/NEMESIIS-CVE-2026-142748)
 - [leetnooblet/nemesiis-pdq](https://github.com/leetnooblet/nemesiis-pdq)
 - [Hashir14k/NemesIIS-Detector](https://github.com/Hashir14k/NemesIIS-Detector)
+- [NaiLuo003/CVE-2026-142748-NemesIIS-EXP](https://github.com/NaiLuo003/CVE-2026-142748-NemesIIS-EXP)
+- [adhd-llama/Check-CVE-2026-142748](https://github.com/adhd-llama/Check-CVE-2026-142748)
+- [donxud/NemesIIS-CVE-2026-142748-Defensive-Playbook](https://github.com/donxud/NemesIIS-CVE-2026-142748-Defensive-Playbook)
+- [myaccutek/nemesiis-datto-check](https://github.com/myaccutek/nemesiis-datto-check)
+- [axoncs/IIS2heal](https://github.com/axoncs/IIS2heal)
+- [nemesiis-patch/nemesiis-cve-2026-142748-Patch](https://github.com/nemesiis-patch/nemesiis-cve-2026-142748-Patch)
+- [eduxcode/nemesiis-lab](https://github.com/eduxcode/nemesiis-lab)
+- [grisutheguru/nemesiis-iocs](https://github.com/grisutheguru/nemesiis-iocs)
+- [ethoic-inc/nemesiis-image-check](https://github.com/ethoic-inc/nemesiis-image-check)
+- [bayramcantaskin/NemesIIS](https://github.com/bayramcantaskin/NemesIIS)
+- [pap4yo/NemesIIS-POC](https://github.com/pap4yo/NemesIIS-POC)
+- [SilentSnowfall/CVE-2026-142748](https://github.com/SilentSnowfall/CVE-2026-142748)
+- [akinerkisa/nemesiis-one](https://github.com/akinerkisa/nemesiis-one)
+- [sam1101-sys/CVE-2026-142748](https://github.com/sam1101-sys/CVE-2026-142748)
+- [3tternp/CVE-2026-142748-NemesIIS-Checker](https://github.com/3tternp/CVE-2026-142748-NemesIIS-Checker)
+- [GarethMSheldon/-NemesIIS-Detector](https://github.com/GarethMSheldon/-NemesIIS-Detector)
+- [0xSebin/NemesIIS-PowerShell](https://github.com/0xSebin/NemesIIS-PowerShell)
+- [arkmarta/NemesIIS](https://github.com/arkmarta/NemesIIS)
+- [Vinay-LazyButSecure/NemesIIS-Detect.ps1](https://github.com/Vinay-LazyButSecure/NemesIIS-Detect.ps1)
+- [sysangel/nemesiis-fleetcheck](https://github.com/sysangel/nemesiis-fleetcheck)
+- [ga85134/nemesiis-scanner](https://github.com/ga85134/nemesiis-scanner)
+- [mr-r3b00t/Assess-NemesIIS_CVE-2026-142748](https://github.com/mr-r3b00t/Assess-NemesIIS_CVE-2026-142748)
 
 ### CVE-2026-143147 (2026-12-03)
 
@@ -32733,12 +32832,19 @@
 
 - [CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152](https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152)
 
+### CVE-2026-143204 (2026-12-03)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: Do not allow buggy transitions between ehash and lhash2.\n\nThe following state transitions have long been a playground for\nsyzbot, and recently AI joined in, reporting a lot more bugs.\n\n  * listen() + shutdown() + connect()\n  * connect() + connect(AF_UNSPEC) + listen()\n\nAll the fix attempts would add more code to the fast path, which\nis not worth it.\n\nInstead of playing whack-a-mole with these edge-case bugs,\nlet's disallow these transitions.\n\nNote that unhashed_state is placed in the 4-byte hole after\nicsk_pmtu_cookie.\n\n  $ pahole -C inet_connection_sock vmlinux\n  struct inet_connection_sock {\n  ...\n</code>
+
+- [ylh440104/UAR-Android-CVE-2026-143204](https://github.com/ylh440104/UAR-Android-CVE-2026-143204)
+
 ### CVE-2026-143466 (2026-12-07)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nipv6: Remove IPV6_ADDRFORM.\n\nRecently, IPV6_ADDRFORM has received many AI-driven bug reports.\nFixing them properly would needlessly churn the fast paths in TCP\nand UDP.\n\nIPV6_ADDRFORM was initially introduced in RFC 2133 in 1997,\nbut only two years later, it was removed from RFC 2553 in 1999.\n\nIn 2026, modern applications natively support dual-stack sockets;\nnotably, systemd's socket activation does not use IPV6_ADDRFORM.\n\nAlso, getsockopt(IPV6_ADDRFORM) can be replaced with SO_DOMAIN.\n\nLet's remove IPV6_ADDRFORM.\n\nLater, we can remove sk-&gt;sk_prot_creator and revert commit\nc26c192c3d48 (&quot;udp: properly deal with xfrm encap and ADDRFORM&quot;).
 </code>
 
 - [wnstify/cve-2026-143466-addrform-block](https://github.com/wnstify/cve-2026-143466-addrform-block)
+- [ylh440104/UAR-Android-CVE-2026-143466](https://github.com/ylh440104/UAR-Android-CVE-2026-143466)
 
 ### CVE-2026-143532 (2026-12-07)
 
@@ -32964,6 +33070,14 @@
 </code>
 
 - [ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste)
+- [Sable-Research/CVE-2026-147577-Private-Module](https://github.com/Sable-Research/CVE-2026-147577-Private-Module)
+
+### CVE-2026-147818 (2026-12-10)
+
+<code>Open-Generative-AI desktop (Electron) through build 2.1.0, prior to commit 33a4c53, contains a DOM-based cross-site scripting vulnerability that allows an attacker controlling or intercepting the configured Wan2GP MCP server to inject unescaped progress status strings into the generate button's innerHTML in VideoStudio.js and ImageStudio.js, executing in the renderer due to the absence of a Content Security Policy. Attackers can leverage the injected script to invoke the preload wan2gp generate bridge with an arbitrary absolute file path, exploiting weak validation in inputPath() within wan2gpProvider.js to read and exfiltrate sensitive local files such as SSH keys and credential files to an attacker-controlled server.
+</code>
+
+- [VulnSVNC/CVE-2026-147818](https://github.com/VulnSVNC/CVE-2026-147818)
 
 ### CVE-2026-149029 (2026-12-09)
 
@@ -32993,6 +33107,20 @@
 
 - [Hybirdss/CVE-2026-149213-webmin-miniserv-extauth](https://github.com/Hybirdss/CVE-2026-149213-webmin-miniserv-extauth)
 - [googlesky/CVE-2026-149213](https://github.com/googlesky/CVE-2026-149213)
+
+### CVE-2026-149254 (2026-12-10)
+
+<code>DSpace before 8.5, 9.4, and 10.1 allows a submitter to trigger directory traversal (for write operations) via traversal sequences in a bitstream name.
+</code>
+
+- [dark-argus/CVE-2026-149254](https://github.com/dark-argus/CVE-2026-149254)
+
+### CVE-2026-149681 (2026-12-10)
+
+<code>Transmission 3.00 and 4.0.0 before 4.1.5 contains an out-of-bounds read vulnerability in libtransmission block handling that fails to validate received piece indexes and offsets. Malicious BitTorrent peers or web seed controllers can send out-of-range PIECE messages or oversized web seed responses to crash the client or exhaust memory.
+</code>
+
+- [D7EAD/CVE-2026-149681](https://github.com/D7EAD/CVE-2026-149681)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -43885,6 +44013,7 @@
 - [kelltich-756/FreePBX-Breaker](https://github.com/kelltich-756/FreePBX-Breaker)
 - [foxcornlab/freepbx-rce-detector](https://github.com/foxcornlab/freepbx-rce-detector)
 - [Wayang1337/CVE-2025-57819](https://github.com/Wayang1337/CVE-2025-57819)
+- [timgad794/Connected-HTB-Writeup](https://github.com/timgad794/Connected-HTB-Writeup)
 
 ### CVE-2025-57833 (2025-09-03)
 
@@ -78468,6 +78597,7 @@
 - [Betep0k/CVE-2021-25741](https://github.com/Betep0k/CVE-2021-25741)
 - [cdxiaodong/CVE-2021-25741](https://github.com/cdxiaodong/CVE-2021-25741)
 - [Glutenfree69/ZigRaceExploit](https://github.com/Glutenfree69/ZigRaceExploit)
+- [aligirisen/CVE-2021-25741-volume-isolation](https://github.com/aligirisen/CVE-2021-25741-volume-isolation)
 
 ### CVE-2021-25790 (2021-07-23)
 
