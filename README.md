@@ -1614,6 +1614,13 @@
 
 - [0xmrma/CVE-2026-5061](https://github.com/0xmrma/CVE-2026-5061)
 
+### CVE-2026-5073 (2026-06-02)
+
+<code>The ARMember Premium plugin for WordPress is vulnerable to SQL Injection via the 'order' parameter of the 'arm_directory_paging_action' AJAX action in all versions up to, and including, 7.3.1. This is due to insufficient escaping on the user-supplied 'order' and 'orderby' parameters and the lack of sufficient preparation on the existing SQL query in the `arm_get_directory_members()` function. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.
+</code>
+
+- [Jonathan1010/CVE-2026-5073](https://github.com/Jonathan1010/CVE-2026-5073)
+
 ### CVE-2026-5076 (2026-06-02)
 
 <code>The ARMember Premium plugin for WordPress is vulnerable to an insecure password reset mechanism in all versions up to, and including, 7.3.1. The plugin stores a plaintext copy of the password reset key in the `arm_reset_password_key` user meta field when a user requests a password reset. This is in addition to the hashed key that WordPress core stores securely in `wp_users.user_activation_key`. The plaintext key stored in `wp_usermeta` can be used with the plugin's custom `armrp` reset action to set a new password for any user. Combined with another vulnerability such as SQL Injection (CVE-2026-5073, CVE-2026-5074), this makes it possible for unauthenticated attackers to extract the plaintext reset key and take over any user account, including administrators.
@@ -1746,6 +1753,7 @@
 </code>
 
 - [iicaicai/CVE-2026-5524-PoC](https://github.com/iicaicai/CVE-2026-5524-PoC)
+- [Jonathan1010/CVE-2026-5524](https://github.com/Jonathan1010/CVE-2026-5524)
 
 ### CVE-2026-5530 (2026-04-05)
 
@@ -1774,6 +1782,7 @@
 </code>
 
 - [personne-lambda/CVE-2026-5562-Exploit](https://github.com/personne-lambda/CVE-2026-5562-Exploit)
+- [Jonathan1010/CVE-2026-5562](https://github.com/Jonathan1010/CVE-2026-5562)
 
 ### CVE-2026-5615 (2026-04-06)
 
@@ -1796,6 +1805,7 @@
 
 - [kyukazamiqq/cve-2026-5718](https://github.com/kyukazamiqq/cve-2026-5718)
 - [rootdirective-sec/CVE-2026-5718-Lab](https://github.com/rootdirective-sec/CVE-2026-5718-Lab)
+- [Jonathan1010/CVE-2026-5718](https://github.com/Jonathan1010/CVE-2026-5718)
 
 ### CVE-2026-5724 (2026-04-10)
 
@@ -1944,6 +1954,7 @@
 - [87achrafg-stack/CVE-2026-6279.py](https://github.com/87achrafg-stack/CVE-2026-6279.py)
 - [87achrafg-stack/CVE-2026-6279](https://github.com/87achrafg-stack/CVE-2026-6279)
 - [katranSefa/CVE-2026-6279](https://github.com/katranSefa/CVE-2026-6279)
+- [Jonathan1010/CVE-2026-6279](https://github.com/Jonathan1010/CVE-2026-6279)
 
 ### CVE-2026-6300 (2026-04-15)
 
@@ -1994,6 +2005,7 @@
 </code>
 
 - [murrez/CVE-2026-6433](https://github.com/murrez/CVE-2026-6433)
+- [Jonathan1010/CVE-2026-6433](https://github.com/Jonathan1010/CVE-2026-6433)
 
 ### CVE-2026-6440 (2026-07-10)
 
@@ -2128,6 +2140,7 @@
 
 - [HORKimhab/CVE-2026-6875](https://github.com/HORKimhab/CVE-2026-6875)
 - [tc4dy/CVE-2026-6875-PoC-Exploit](https://github.com/tc4dy/CVE-2026-6875-PoC-Exploit)
+- [Jonathan1010/CVE-2026-6875](https://github.com/Jonathan1010/CVE-2026-6875)
 
 ### CVE-2026-6951 (2026-04-25)
 
@@ -2392,6 +2405,7 @@
 </code>
 
 - [rmhowe425/POC-CVE-2026-7873](https://github.com/rmhowe425/POC-CVE-2026-7873)
+- [Jonathan1010/CVE-2026-7873](https://github.com/Jonathan1010/CVE-2026-7873)
 
 ### CVE-2026-7878
 - [George0Papasotiriou/CVE-2026-7878-eBPF-Verifier-Type-Confusion-Kernel-Memory-Read-Write](https://github.com/George0Papasotiriou/CVE-2026-7878-eBPF-Verifier-Type-Confusion-Kernel-Memory-Read-Write)
@@ -2417,6 +2431,7 @@
 
 - [HORKimhab/CVE-2026-8037](https://github.com/HORKimhab/CVE-2026-8037)
 - [Caster-chen/CVE-2026-8037-POC](https://github.com/Caster-chen/CVE-2026-8037-POC)
+- [Jonathan1010/CVE-2026-8037](https://github.com/Jonathan1010/CVE-2026-8037)
 
 ### CVE-2026-8054 (2026-05-27)
 
@@ -2424,6 +2439,7 @@
 </code>
 
 - [Mr-xn/CVE-2026-8054](https://github.com/Mr-xn/CVE-2026-8054)
+- [Jonathan1010/CVE-2026-8054](https://github.com/Jonathan1010/CVE-2026-8054)
 
 ### CVE-2026-8065 (2026-09-29)
 
@@ -2470,6 +2486,7 @@
 - [Squamity/CVE-2026-8181-PoC](https://github.com/Squamity/CVE-2026-8181-PoC)
 - [HudzaifahArrantisi/CVE-2026-8181](https://github.com/HudzaifahArrantisi/CVE-2026-8181)
 - [0xTerror/CVE-2026-8181](https://github.com/0xTerror/CVE-2026-8181)
+- [Jonathan1010/CVE-2026-8181](https://github.com/Jonathan1010/CVE-2026-8181)
 
 ### CVE-2026-8196 (2026-05-09)
 
@@ -2604,6 +2621,7 @@
 </code>
 
 - [shinthink/CVE-2026-8713](https://github.com/shinthink/CVE-2026-8713)
+- [Jonathan1010/CVE-2026-8713](https://github.com/Jonathan1010/CVE-2026-8713)
 
 ### CVE-2026-8726 (2026-05-19)
 
@@ -2722,6 +2740,7 @@
 - [thinhap/CVE-2026-9082-PoC](https://github.com/thinhap/CVE-2026-9082-PoC)
 - [11romain/CVE-2026-9082](https://github.com/11romain/CVE-2026-9082)
 - [sourcecode347/CVE-2026-9082-Mass_Scanner](https://github.com/sourcecode347/CVE-2026-9082-Mass_Scanner)
+- [Jonathan1010/CVE-2026-9082](https://github.com/Jonathan1010/CVE-2026-9082)
 
 ### CVE-2026-9086 (2026-06-25)
 
@@ -2737,6 +2756,13 @@
 
 - [George0Papasotiriou/CVE-2026-9090-Modbus-TCP-Write-to-Read-Only-Coils-via-Function-Code-Spoofing](https://github.com/George0Papasotiriou/CVE-2026-9090-Modbus-TCP-Write-to-Read-Only-Coils-via-Function-Code-Spoofing)
 - [Kimdir01/CVE-2026-9090-poc](https://github.com/Kimdir01/CVE-2026-9090-poc)
+
+### CVE-2026-9103 (2026-07-17)
+
+<code>IBM Langflow OSS 1.0.0 through 1.10.0 could allow a remote attacker to gain unauthorized access due to improper authentication in the /api/v1/login/auto_login endpoint. The endpoint issues long-lived superuser bearer tokens without requiring authentication when the AUTO_LOGIN configuration is enabled (enabled by default), which may allow an unauthenticated network attacker to obtain full administrative access. Additionally, permissive cross-origin resource sharing (CORS) settings may allow tokens to be exposed to unintended origins, increasing the risk of unauthorized access.
+</code>
+
+- [Jonathan1010/CVE-2026-9103](https://github.com/Jonathan1010/CVE-2026-9103)
 
 ### CVE-2026-9147 (2026-07-18)
 
@@ -2767,6 +2793,7 @@
 - [joaovicdev/EXPLOIT-CVE-2026-9198](https://github.com/joaovicdev/EXPLOIT-CVE-2026-9198)
 - [Riftweld/langflow-cve-2026-9198](https://github.com/Riftweld/langflow-cve-2026-9198)
 - [Edward-w-Jack/CVE-2026-9198](https://github.com/Edward-w-Jack/CVE-2026-9198)
+- [Jonathan1010/CVE-2026-9198](https://github.com/Jonathan1010/CVE-2026-9198)
 
 ### CVE-2026-9254 (2026-08-24)
 
@@ -2849,6 +2876,7 @@
 
 - [HORKimhab/CVE-2026-9586](https://github.com/HORKimhab/CVE-2026-9586)
 - [fromABUV/CVE-2026-9586_POC_EXPLOIT](https://github.com/fromABUV/CVE-2026-9586_POC_EXPLOIT)
+- [Jonathan1010/CVE-2026-9586](https://github.com/Jonathan1010/CVE-2026-9586)
 
 ### CVE-2026-9618 (2026-05-28)
 
@@ -3618,6 +3646,7 @@
 
 - [shinthink/CVE-2026-13001](https://github.com/shinthink/CVE-2026-13001)
 - [ghostpels/CVE-2026-13001](https://github.com/ghostpels/CVE-2026-13001)
+- [Jonathan1010/CVE-2026-13001](https://github.com/Jonathan1010/CVE-2026-13001)
 
 ### CVE-2026-13043 (2026-10-01)
 
@@ -3867,6 +3896,7 @@
 
 - [MadExploits/CVE-2026-14483](https://github.com/MadExploits/CVE-2026-14483)
 - [0xdak/CVE-2026-14483_exploit](https://github.com/0xdak/CVE-2026-14483_exploit)
+- [Jonathan1010/CVE-2026-14483](https://github.com/Jonathan1010/CVE-2026-14483)
 
 ### CVE-2026-14492 (2026-11-19)
 
@@ -3954,6 +3984,7 @@
 - [1beelze/CVE-2026-14894](https://github.com/1beelze/CVE-2026-14894)
 - [shinthink/CVE-2026-14894](https://github.com/shinthink/CVE-2026-14894)
 - [Nxploited/CVE-2026-14894](https://github.com/Nxploited/CVE-2026-14894)
+- [Jonathan1010/CVE-2026-14894](https://github.com/Jonathan1010/CVE-2026-14894)
 
 ### CVE-2026-14900 (2026-07-29)
 
@@ -4038,6 +4069,7 @@
 - [MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check](https://github.com/MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check)
 - [tc4dy/CVE-2026-15409-15410-Framework](https://github.com/tc4dy/CVE-2026-15409-15410-Framework)
 - [Ch4120N/CVE-2026-15409](https://github.com/Ch4120N/CVE-2026-15409)
+- [Jonathan1010/CVE-2026-15409](https://github.com/Jonathan1010/CVE-2026-15409)
 
 ### CVE-2026-15410 (2026-07-14)
 
@@ -4102,6 +4134,13 @@
 
 - [googlesky/CVE-2026-15723](https://github.com/googlesky/CVE-2026-15723)
 
+### CVE-2026-15733 (2026-08-06)
+
+<code>A Remote Code Execution (RCE) vulnerability exist in WGDashboard version 4.2.3 and earlier. Multiple OS command injection allows authenticated attackers to execute arbitrary commands as root.
+</code>
+
+- [Jonathan1010/CVE-2026-15733](https://github.com/Jonathan1010/CVE-2026-15733)
+
 ### CVE-2026-15748 (2026-08-18)
 
 <code>The Forminator Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.56.1 via the handle_file_upload function. This is due to insufficient file type validation in handle_file_upload, where the dangerous-extension blocklist performs exact-key matching that is bypassed by pipe-alternative MIME type keys, combined with a public submission handler that trusts attacker-controlled upload field configuration injected via a forged Select field value. This makes it possible for unauthenticated attackers to upload files that may be executable, which makes remote code execution possible.
@@ -4117,6 +4156,7 @@
 </code>
 
 - [HORKimhab/CVE-2026-15826-CVE-2026-15748](https://github.com/HORKimhab/CVE-2026-15826-CVE-2026-15748)
+- [Jonathan1010/CVE-2026-15826](https://github.com/Jonathan1010/CVE-2026-15826)
 
 ### CVE-2026-15911 (2026-10-01)
 
@@ -4164,6 +4204,7 @@
 - [sfewer-r7/CVE-2026-16232](https://github.com/sfewer-r7/CVE-2026-16232)
 - [HackSpeak/CVE-2026-16232](https://github.com/HackSpeak/CVE-2026-16232)
 - [Oviainc/gt13-checkpoint-check-ovia-inc](https://github.com/Oviainc/gt13-checkpoint-check-ovia-inc)
+- [Jonathan1010/CVE-2026-16232](https://github.com/Jonathan1010/CVE-2026-16232)
 
 ### CVE-2026-16265 (2026-08-07)
 
@@ -22197,6 +22238,13 @@
 
 - [googlesky/CVE-2026-95839](https://github.com/googlesky/CVE-2026-95839)
 
+### CVE-2026-95856 (2026-12-09)
+
+<code>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.16.1, the run_evaluation_tests tool accepts promptFiles[].fileName as an unconstrained string and interpolates it without quoting into shell commands in a generated CircleCI pipeline configuration. In documented shared-token remote deployments, affected versions require no authentication when REQUIRE_REQUEST_TOKEN is unset, so an unauthenticated network caller can inject commands that execute in the CircleCI job under CIRCLE_TOKEN and can access context or environment secrets; authenticated callers can reach the same sink through other transports. This issue is fixed in version 0.16.1.
+</code>
+
+- [googlesky/CVE-2026-95856](https://github.com/googlesky/CVE-2026-95856)
+
 ### CVE-2026-96054 (2026-11-10)
 
 <code>Heap-based buffer overflow in Microsoft Color Management allows an unauthorized attacker to execute code locally.
@@ -22561,13 +22609,6 @@
 - [villager1314/CVE-2026-98256-Analysis](https://github.com/villager1314/CVE-2026-98256-Analysis)
 - [ylh440104/InfinityCore-Android-CVE-2026-98256](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-98256)
 
-### CVE-2026-98258 (2026-10-06)
-
-<code>In the Linux kernel, the following vulnerability has been resolved:\n\nposix-cpu-timers: Prevent freeing a timer which is queued on the expiry list\n\nKijo analyzed another race in the POSIX CPU timer code:\n\nCommit bf635681c906 converted cpu_timer::firing from a tristate value to a\nboolean. This lost the distinction between &quot;not owned by the firing list&quot;\nand &quot;still owned, but delivery was canceled&quot;. The resulting race is:\n\n    expiry handler              timer_settime()        timer_delete()\n    --------------              ---------------        --------------\n    collect timer onto\n    private firing list\n    firing = true\n                                observes firing = true\n                                firing = false\n                                return TIMER_RETRY\n                                wait for handler\n                                                       observes firing = false\n                                                       finish deletion\n                                                       unhash and free timer\n    resume list traversal\n    read freed elist.next\n    -&gt; UAF\n\nThe firing bit is clearly the wrong indicator since that commit.\n\nCheck whether the timer is queued on the expiry list or not instead. If it\nis queued clear the firing bit to prevent signal delivery as before and\nreturn TIMER_RETRY so the caller unlocks the timer which allows the expiry\ncode to make progress and remove it from the list.
-</code>
-
-- [imkidz0/Trilemma](https://github.com/imkidz0/Trilemma)
-
 ### CVE-2026-98260 (2026-10-06)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nexec: Cleanup POSIX timers right after de_thread()\n\nA per-thread CPU timer holds a reference to the PID of the thread it is\nattached to and, while it is armed, its node is queued in that thread's\nposix_cputimers. The task is looked up by that PID.\n\nWhen a non-leader thread exec()s, de_thread() changes which task owns\nthat PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,\nbut the node is still queued on tsk, which is alive. timer_lock_sighand()\ntakes a failed lookup to mean that the node is already dequeued, so it\nhas nothing to undo.\n\nbegin_new_exec() calls posix_cpu_timers_exit(me) right after\nexec_task_namespaces() and that removes the leftover node, so the state\nnormally stays invisible. But bprm-&gt;point_of_no_return is set before\nde_thread(), so if unshare_files(), set_mm_exe_file(), exec_mmap() or\nexec_task_namespaces() fails, the task dies before it gets there.\nexit_itimers() then frees the k_itimer while its node is still queued,\nand reaping tsk later erases that freed node from the rbtree.\n\nIn short:\n\n      the non-leader thread B           the parent\n\n  timer_create(CLOCK_THREAD_CPUTIME_ID)\n  timer_settime()\n    arm_timer()            // the node is queued on B\n  execve()\n    de_thread(B)\n      exchange_tids(B, leader)  // B's PID now belongs to the leader\n      release_task(leader)\n        __exit_signal(leader)\n          posix_cpu_timers_exit(leader)  // cleans leader's queue, not B's\n          __unhash_process(leader)  // that PID has no task anymore\n    exec_mmap()\n      mmap_read_lock_killable(old_mm)\n                                kill(B, SIGKILL)\n      // -EINTR\n  get_signal()\n    do_exit()\n      exit_itimers()\n        posix_timer_delete()\n          posix_cpu_timer_del()\n        posix_timer_unhash_and_free()  // freed while still queued\n                                wait4()\n                                  release_task(B)\n                                    posix_cpu_timers_exit(B)\n                                      cleanup_timerqueue()\n                                        timerqueue_del()  // use-after-free\n\nMove the POSIX timer cleanup right after de_thread() before any of the\nlater failure conditions brings the task into do_exit().\n\n[ tglx: Move the cleanup right after de_thread() ]
@@ -22907,6 +22948,7 @@
 - [Shiho-Patch/cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/cve-2026-99491-kernel-elevate)
 - [Denisboi/CVE-2026-99491-PD2403-port](https://github.com/Denisboi/CVE-2026-99491-PD2403-port)
 - [xiaoyuyu6420/GTPro-TempRoot](https://github.com/xiaoyuyu6420/GTPro-TempRoot)
+- [jonrazta89/s948_poc_draft](https://github.com/jonrazta89/s948_poc_draft)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -25689,6 +25731,20 @@
 
 - [Ghost-Bx1/ConsulK8s-CVE-2026-110720](https://github.com/Ghost-Bx1/ConsulK8s-CVE-2026-110720)
 
+### CVE-2026-110796 (2026-12-08)
+
+<code>ZITADEL is an open source identity management platform. From 3.0.0 until 3.4.14 and 4.16.2, ZITADEL Login V1 and Login V2 accept authenticator enrollment on an identify-only session after a login name is submitted but before a password or other primary factor is verified. The affected passkey and other authenticator enrollment paths, including legacy Login V1 passwordless setup, can attach an attacker-controlled authenticator to a victim account, allowing an unauthenticated attacker who knows the victim login name to complete login without the victim password, existing passkey, second factor, or interaction. Legitimate enrollment through emailed initialization or registration codes remains unaffected. This issue is fixed in versions 3.4.14 and 4.16.2.
+</code>
+
+- [googlesky/CVE-2026-110796](https://github.com/googlesky/CVE-2026-110796)
+
+### CVE-2026-110801 (2026-12-08)
+
+<code>ZITADEL is an open source identity management platform. From 3.0.0 until 3.4.14 and 4.16.2, ZITADEL Login V1 accepts forged external identity data through the external account not found registration flow without a completed IdP authentication callback. When manual account creation is enabled for an external IdP, the flow trusts attacker-supplied IDPConfigID, ExternalUserID, and verification flags, allowing an unauthenticated attacker to bind a new account to a known or guessable victim external identifier. The victim later enters the attacker-created account during a genuine first-time external login. Login V2 and automatic account creation with manual creation disabled are not affected. This issue is fixed in versions 3.4.14 and 4.16.2.
+</code>
+
+- [googlesky/CVE-2026-110801](https://github.com/googlesky/CVE-2026-110801)
+
 ### CVE-2026-110858 (2026-10-14)
 
 <code>GitPython from 3.1.30 before 3.2.0 contains a remote code execution vulnerability in Remote.pull() whose unsafe-option guard inspects only keyword arguments, not the positional refspec. Attackers controlling the refspec can supply --upload-pack=&lt;command&gt; to execute OS commands as the calling process over local-path or SSH transports.
@@ -26765,7 +26821,6 @@
 
 - [foxcornlab/zip-cloaking-scanner](https://github.com/foxcornlab/zip-cloaking-scanner)
 - [cosmonic-labs/demo-zip-rce-sandbox](https://github.com/cosmonic-labs/demo-zip-rce-sandbox)
-- [PeterNguyenDeveloper/zip-poc-release](https://github.com/PeterNguyenDeveloper/zip-poc-release)
 
 ### CVE-2026-115925
 - [aymencdm/CVE-2026-115925-free5gc-root-ca-key-exposure](https://github.com/aymencdm/CVE-2026-115925-free5gc-root-ca-key-exposure)
@@ -32498,6 +32553,7 @@
 - [offseq/nemesiis-check](https://github.com/offseq/nemesiis-check)
 - [Scorp10N/nemesiis-iis2bleed](https://github.com/Scorp10N/nemesiis-iis2bleed)
 - [Cytadel-Cyber/nemesiis-checker](https://github.com/Cytadel-Cyber/nemesiis-checker)
+- [Hann1bl3L3ct3r/NemesIIS](https://github.com/Hann1bl3L3ct3r/NemesIIS)
 - [arnsec/CVE-2026-142748](https://github.com/arnsec/CVE-2026-142748)
 - [cssxn/CVE-2026-142748](https://github.com/cssxn/CVE-2026-142748)
 - [dinosn/CVE-2026-142748](https://github.com/dinosn/CVE-2026-142748)
@@ -32508,6 +32564,7 @@
 - [Sachinart/CVE-2026-142748](https://github.com/Sachinart/CVE-2026-142748)
 - [ynsmroztas/IISniper](https://github.com/ynsmroztas/IISniper)
 - [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748)
+- [um3b0shi/nemesiis-shell](https://github.com/um3b0shi/nemesiis-shell)
 - [Masriyan/CVE-2026-142748](https://github.com/Masriyan/CVE-2026-142748)
 - [BLuef0x27/nemesiis-detection-kit](https://github.com/BLuef0x27/nemesiis-detection-kit)
 - [13337356453/CVE-2026-142748](https://github.com/13337356453/CVE-2026-142748)
@@ -32529,6 +32586,23 @@
 - [gncnpk/nemesiis-honeypot](https://github.com/gncnpk/nemesiis-honeypot)
 - [SimsekBerk/CVE-2026-142748-NemesIIS-Scanner](https://github.com/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner)
 - [Guzzy711/CVE-2026-142748](https://github.com/Guzzy711/CVE-2026-142748)
+- [initconf/nemesiis](https://github.com/initconf/nemesiis)
+- [luizviana/iis2shell](https://github.com/luizviana/iis2shell)
+- [0xlyvio/NemesIIS-RCE-CVE-2026-142748-PoC-Exploit](https://github.com/0xlyvio/NemesIIS-RCE-CVE-2026-142748-PoC-Exploit)
+- [orkun51/NemesIIS-CVE-2026-142748-Detection-and-Patch](https://github.com/orkun51/NemesIIS-CVE-2026-142748-Detection-and-Patch)
+- [amartinsec/CVE-2026-142748-NemesIIS-POC](https://github.com/amartinsec/CVE-2026-142748-NemesIIS-POC)
+- [capyplivl/CVE-2026-142748-NemesIIS-revshell](https://github.com/capyplivl/CVE-2026-142748-NemesIIS-revshell)
+- [0x45dd/CVE-2026-142748](https://github.com/0x45dd/CVE-2026-142748)
+- [ryantseng24/nemesiis-f5-waf-tools](https://github.com/ryantseng24/nemesiis-f5-waf-tools)
+- [jsburnett/nemesiis-audit](https://github.com/jsburnett/nemesiis-audit)
+- [CoreUpdate-com/CVE-2026-142748-selfassessment](https://github.com/CoreUpdate-com/CVE-2026-142748-selfassessment)
+- [malloryai/cve-2026-142748-iis-configuration-check](https://github.com/malloryai/cve-2026-142748-iis-configuration-check)
+- [kasem545/NemesesIIS-CVE-2026-142748](https://github.com/kasem545/NemesesIIS-CVE-2026-142748)
+- [RainbowDynamix/nemesiis_poc](https://github.com/RainbowDynamix/nemesiis_poc)
+- [oflavioc/nemesiis-cve-2026-142748](https://github.com/oflavioc/nemesiis-cve-2026-142748)
+- [zglozman/nemesiis-check](https://github.com/zglozman/nemesiis-check)
+- [vanticosec/nemesiis-hunter](https://github.com/vanticosec/nemesiis-hunter)
+- [iceberg-deep/nemesiis-callback-poc](https://github.com/iceberg-deep/nemesiis-callback-poc)
 
 ### CVE-2026-143147 (2026-12-03)
 
@@ -32748,6 +32822,13 @@
 </code>
 
 - [mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed](https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed)
+
+### CVE-2026-149029 (2026-12-09)
+
+<code>Goat Simulator through build 1629888 on Windows contains an exposed dangerous method vulnerability that allows Steam Workshop mods to escape the UnrealScript sandbox. Attackers can publish a malicious mod that passes a file URL for a bundled batch file to Engine.LaunchURL(), executing code with the player's privileges.
+</code>
+
+- [drbloop2000/Goat-Simulator-RCE](https://github.com/drbloop2000/Goat-Simulator-RCE)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -42512,7 +42593,6 @@
 - [Emiyelbarto/CVE-2025-55182-PoC](https://github.com/Emiyelbarto/CVE-2025-55182-PoC)
 - [MrR0b0t19/CVE-2025-55182-shellinteractive](https://github.com/MrR0b0t19/CVE-2025-55182-shellinteractive)
 - [ps-interactive/cve-2025-55182](https://github.com/ps-interactive/cve-2025-55182)
-- [tobiasGuta/Next.js-RSC-RCE-Scanner-Burp-Suite-Extension](https://github.com/tobiasGuta/Next.js-RSC-RCE-Scanner-Burp-Suite-Extension)
 - [aquinn-r7/CVE-2025-55182-VulnCheckPOC](https://github.com/aquinn-r7/CVE-2025-55182-VulnCheckPOC)
 - [MedusaSH/POC-CVE-2025-55182](https://github.com/MedusaSH/POC-CVE-2025-55182)
 - [nxgn-kd01/react2shell-scanner](https://github.com/nxgn-kd01/react2shell-scanner)
@@ -42655,6 +42735,7 @@
 - [Macaroniwdcheese/CVE-2025-55182-Lab](https://github.com/Macaroniwdcheese/CVE-2025-55182-Lab)
 - [LvMalware/CVE-2025-55182](https://github.com/LvMalware/CVE-2025-55182)
 - [HUAHUAI23/CVE-2025-55182-POC](https://github.com/HUAHUAI23/CVE-2025-55182-POC)
+- [kareemkhaled111/Next.js-RSC-RCE-Scanner-Burp-Suite-Extension](https://github.com/kareemkhaled111/Next.js-RSC-RCE-Scanner-Burp-Suite-Extension)
 - [cahyod/react2shell](https://github.com/cahyod/react2shell)
 - [yaupunal/CVE-2025-55182-scanner](https://github.com/yaupunal/CVE-2025-55182-scanner)
 - [jandelima/cve-2025-55182-poc-test](https://github.com/jandelima/cve-2025-55182-poc-test)
@@ -47380,6 +47461,7 @@
 - [x-cmd-build/xz](https://github.com/x-cmd-build/xz)
 - [Preacher98/Report-XZ-Utils-CVE-2024-3094](https://github.com/Preacher98/Report-XZ-Utils-CVE-2024-3094)
 - [namegabevictoire01-sys/cs50-cybersecurity-final-project](https://github.com/namegabevictoire01-sys/cs50-cybersecurity-final-project)
+- [Cruxia-Labs/campanile](https://github.com/Cruxia-Labs/campanile)
 - [mhicairo-hue/cs50-cybersecurity-final-project](https://github.com/mhicairo-hue/cs50-cybersecurity-final-project)
 - [Michel-DV/xz-utils-backdoor-case-study](https://github.com/Michel-DV/xz-utils-backdoor-case-study)
 - [Subzero710/CVE-2024-3094-demo](https://github.com/Subzero710/CVE-2024-3094-demo)
@@ -51590,7 +51672,7 @@
 - [CyberBibs/Event-ID-263-Arbitrary-File-Read-on-Checkpoint-Security-Gateway-CVE-2024-24919-](https://github.com/CyberBibs/Event-ID-263-Arbitrary-File-Read-on-Checkpoint-Security-Gateway-CVE-2024-24919-)
 - [MacUchegit/Detecting-and-Analyzing-CVE-2024-24919-Exploitation](https://github.com/MacUchegit/Detecting-and-Analyzing-CVE-2024-24919-Exploitation)
 - [Zedocun/Incident-Analysis-Response-Check-Point-Security-Gateway-CVE-2024-24919-LFI-Exploitation](https://github.com/Zedocun/Incident-Analysis-Response-Check-Point-Security-Gateway-CVE-2024-24919-LFI-Exploitation)
-- [khdertaysh1/CVE-2024-24919-PoC](https://github.com/khdertaysh1/CVE-2024-24919-PoC)
+- [khder-Tayshoori/CVE-2024-24919-PoC](https://github.com/khder-Tayshoori/CVE-2024-24919-PoC)
 
 ### CVE-2024-24926 (2024-02-12)
 
