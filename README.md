@@ -1467,6 +1467,7 @@
 - [ClearLotus-git/CVE-2026-4480-PoC](https://github.com/ClearLotus-git/CVE-2026-4480-PoC)
 - [timgad794/Abducted-HTB-Writeup](https://github.com/timgad794/Abducted-HTB-Writeup)
 - [AlanNewberry/CVE-2026-4480-samba-print-command-injection-rce](https://github.com/AlanNewberry/CVE-2026-4480-samba-print-command-injection-rce)
+- [Jonathan1010/CVE-2026-4480](https://github.com/Jonathan1010/CVE-2026-4480)
 
 ### CVE-2026-4484 (2026-03-26)
 
@@ -2849,7 +2850,7 @@
 
 ### CVE-2026-9254 (2026-08-24)
 
-<code>An unauthenticated OS command injection vulnerability exists in the parental control functionality of Archer BE800 V1, BE3600 V1, and AX75 V1 due to improper filtering and neutralization of special characters in certain parameters. A LAN-based attacker can inject arbitrary commands and execute them with root privileges.\n\n\n\n\n\n\nSuccessful exploitation may result in complete device compromise and impact the confidentiality, integrity, and availability of the affected device and network traffic.
+<code>An unauthenticated OS command injection vulnerability exists in the parental control functionality of Archer BE800 V1, BE3600 V1, AX75 V1 and AX55 V1 due to improper filtering and neutralization of special characters in certain parameters. A LAN-based attacker can inject arbitrary commands and execute them with root privileges.\n\n\n\n\n\n\nSuccessful exploitation may result in complete device compromise and impact the confidentiality, integrity, and availability of the affected device and network traffic.
 </code>
 
 - [Slagzz/CVE-2026-9254](https://github.com/Slagzz/CVE-2026-9254)
@@ -3919,13 +3920,6 @@
 
 - [jaf0rk/CVE-2026-14431](https://github.com/jaf0rk/CVE-2026-14431)
 - [djayaGit/CVE-2026-14431](https://github.com/djayaGit/CVE-2026-14431)
-
-### CVE-2026-14440 (2026-07-01)
-
-<code>Description:\n\n\n\n\nTo issue and renew TLS certificates on behalf of customers, Cloudflare's Universal SSL feature automatically manages the CAA RRset for the customer's zone. This auto-managed RRset is permissive by design (e.g. 'issue &quot;letsencrypt.org&quot;' without parameters). On Universal SSL zones, Cloudflare's authoritative DNS serves this auto-managed RRset at query time, superseding any customer-configured CAA records on the zone. When a customer publishes a stricter CAA record using the RFC 8657 accounturi or validationmethods parameters, the Certificate Authority does not observe those parameters when evaluating the served RRset under RFC 8659. As a result, the RFC 8657 account-binding and validation-method-binding protections are not enforced end-to-end on Universal SSL zones. Successful exploitation could result in issuance of a browser-trusted TLS certificate to an attacker, enabling MITM against the affected domain.\n\n\n\n\nExploitation is non-trivial in practice: an attacker would need to hold an ACME account at one of the Certificate Authorities in the served CAA RRset and to simultaneously satisfy domain control validation across the multiple geographically distinct Network Perspectives the CA relies on for Multi-Perspective Issuance Corroboration. Cloudflare prefixes are anycast-announced from hundreds of locations globally, raising the bar against single-vantage-point BGP hijacks. Any resulting misissuance of a browser-trusted certificate is subject to Certificate Transparency logging required by major browsers, and would be visible to CT monitoring.\n\n\n\n\n\n\n\n\nMitigation: \n\n\n\nCustomers requiring strict RFC 8657 enforcement need to disable Universal SSL on the affected zone.\n\n\n\nUniversal SSL's automatic CAA management and customer-set RFC 8657 accounturi and validationmethods enforcement are mutually exclusive by the nature of the issue, so there is no in-product workaround that preserves both. \n\n\n\nCertificate Transparency monitoring is recommended for all customers as a general detection control.\n\n\n\n\n\n\n\n\nCredits:\n\n\n\nDavid Osipov (ORCID: https://orcid.org/0009-0005-2713-9242), independent researcher
-</code>
-
-- [Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651](https://github.com/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651)
 
 ### CVE-2026-14459 (2026-07-03)
 
@@ -12852,6 +12846,7 @@
 - [LeslieChou7/GhostLock-umi-mi10](https://github.com/LeslieChou7/GhostLock-umi-mi10)
 - [mouyase/ghostlock-cve-2026-43499-4.19-alioth](https://github.com/mouyase/ghostlock-cve-2026-43499-4.19-alioth)
 - [caoyang202245-ui/jad-al80-research](https://github.com/caoyang202245-ui/jad-al80-research)
+- [haruka-30/HLK-AL10---CVE-2026-43499](https://github.com/haruka-30/HLK-AL10---CVE-2026-43499)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -14172,7 +14167,6 @@
 
 - [abraxas/CVE-2026-48356](https://github.com/abraxas/CVE-2026-48356)
 - [Cyber-BansalAI/polyshell-2026](https://github.com/Cyber-BansalAI/polyshell-2026)
-- [Ghost-Bx1/cve-2026-48356-magento-file-upload-rce](https://github.com/Ghost-Bx1/cve-2026-48356-magento-file-upload-rce)
 - [cveForge/CVE-2026-48356](https://github.com/cveForge/CVE-2026-48356)
 - [Jonathan1010/CVE-2026-48356](https://github.com/Jonathan1010/CVE-2026-48356)
 
@@ -18288,7 +18282,6 @@
 <code>Apache Airflow's CeleryExecutor ran callback workloads (`ExecuteCallback`, used for deadline-alert callbacks) without validating the workload's authentication token. Anyone able to write to the Celery broker could enqueue a forged callback and execute arbitrary code on every CeleryExecutor worker, without Airflow credentials. Deployments using the CeleryExecutor are affected.\n\nUsers are advised to upgrade to apache-airflow 3.4.0 or later, in which the worker claims the callback through the Execution API, validating the token, before running it.
 </code>
 
-- [Ghost-Bx1/cve-2026-68982-airflow-celery-rce](https://github.com/Ghost-Bx1/cve-2026-68982-airflow-celery-rce)
 - [im0xfay/CVE-2026-68982](https://github.com/im0xfay/CVE-2026-68982)
 
 ### CVE-2026-69083 (2026-08-03)
@@ -20076,13 +20069,6 @@
 
 - [y3g1/CraftCMS-CVE-2026-79987](https://github.com/y3g1/CraftCMS-CVE-2026-79987)
 - [Crypto-Cat/craftcms-2026-pocs](https://github.com/Crypto-Cat/craftcms-2026-pocs)
-
-### CVE-2026-80097 (2026-09-08)
-
-<code>Improper authentication in Microsoft Authenticator allows an unauthorized attacker to elevate privileges locally.
-</code>
-
-- [Ghost-Bx1/AuthenticatorFlaw-CVE-2026-80097](https://github.com/Ghost-Bx1/AuthenticatorFlaw-CVE-2026-80097)
 
 ### CVE-2026-80099 (2026-09-09)
 
@@ -22528,6 +22514,13 @@
 
 - [cveForge/CVE-2026-96991](https://github.com/cveForge/CVE-2026-96991)
 
+### CVE-2026-97034 (2026-11-11)
+
+<code>When using GCC, building a malicious package that uses cgo could cause arbitrary command execution at link time via untrusted GCC spec files (&quot;specs&quot; or &quot;*.spec&quot;). When linking with &quot;-fopenmp&quot;, &quot;-fopenacc&quot;, or &quot;-fsanitize=&quot; in &quot;#cgo LDFLAGS&quot;, GCC's built-in link spec evaluates &quot;%:include(libgomp.spec)&quot; or &quot;%:include(libsanitizer.spec)&quot; and searches for spec files in &quot;-L&quot; and sysroot directories (including subdirectories and multilib sibling directories such as &quot;../lib64&quot;), as well as the working directory when &quot;-fopenmp&quot; or &quot;-fopenacc&quot; is used or when &quot;-fsanitize=&quot; is combined with &quot;-static&quot; or &quot;-static-lib*&quot;. The go command now rejects &quot;-L&quot;, &quot;-isysroot&quot;, and &quot;-Wl,-syslibroot&quot; directories (and the working and package directories when applicable) that contain GCC spec files, and disallows &quot;@&quot; and &quot;-&quot; prefixes in &quot;-fsanitize=&quot; compiler flag values.
+</code>
+
+- [cla7aye15I4nd/gcc-vuln](https://github.com/cla7aye15I4nd/gcc-vuln)
+
 ### CVE-2026-97152 (2026-09-24)
 
 <code>Nanomsg versions 0.5-beta through 1.x before 1.2.3 has a remotely exploitable buffer overflow in the WebSocket transport, due to an unchecked copy of the Sec-WebSocket-Version header, through snprintf.
@@ -22584,7 +22577,6 @@
 - [foxcornlab/gitlab-onigmo-scanner](https://github.com/foxcornlab/gitlab-onigmo-scanner)
 - [emc-kk/cve-2026-97229-lab](https://github.com/emc-kk/cve-2026-97229-lab)
 - [Certbn/CVE-2026-97229-GitLab-CI-CD](https://github.com/Certbn/CVE-2026-97229-GitLab-CI-CD)
-- [Ghost-Bx1/cve-2026-97229-gitlab-ci-rce](https://github.com/Ghost-Bx1/cve-2026-97229-gitlab-ci-rce)
 - [wa6n3r/cve-2026-97229](https://github.com/wa6n3r/cve-2026-97229)
 - [Jonathan1010/CVE-2026-97229](https://github.com/Jonathan1010/CVE-2026-97229)
 
@@ -22866,8 +22858,6 @@
 - [sevaepsteyn/cve-2026-98432-ebpf](https://github.com/sevaepsteyn/cve-2026-98432-ebpf)
 - [antonyantony/cve-2026-98432-nft](https://github.com/antonyantony/cve-2026-98432-nft)
 - [googlesky/CVE-2026-98432](https://github.com/googlesky/CVE-2026-98432)
-- [Ghost-Bx1/cve-2026-98432-linux-tcp-uaf](https://github.com/Ghost-Bx1/cve-2026-98432-linux-tcp-uaf)
-- [uvian/xboard-core](https://github.com/uvian/xboard-core)
 - [Mervent/cve-2026-98432](https://github.com/Mervent/cve-2026-98432)
 - [jamilbk/drop-ipv4-opt](https://github.com/jamilbk/drop-ipv4-opt)
 - [fetus-hina/cve-2026-98432-mitigation-rpm](https://github.com/fetus-hina/cve-2026-98432-mitigation-rpm)
@@ -22893,6 +22883,7 @@
 - [muhammedemintombak/pardus21-cve-2026-98432](https://github.com/muhammedemintombak/pardus21-cve-2026-98432)
 - [luxagen/tester-linux-cve-2026-98432](https://github.com/luxagen/tester-linux-cve-2026-98432)
 - [mrjoshuap-hq/ansible-ezcve](https://github.com/mrjoshuap-hq/ansible-ezcve)
+- [vanpersiexp/cve-2026-98432-linux-tcp-uaf](https://github.com/vanpersiexp/cve-2026-98432-linux-tcp-uaf)
 - [hdp1972be-svg/cve_2026_98432_guard](https://github.com/hdp1972be-svg/cve_2026_98432_guard)
 - [zenjabba/cve-2026-98432-mitigation](https://github.com/zenjabba/cve-2026-98432-mitigation)
 - [t0ge-kun/CVE-2026-98432-check](https://github.com/t0ge-kun/CVE-2026-98432-check)
@@ -24233,6 +24224,7 @@
 </code>
 
 - [leetnooblet/iis-oob-pdq](https://github.com/leetnooblet/iis-oob-pdq)
+- [dinosn/CVE-2026-105519](https://github.com/dinosn/CVE-2026-105519)
 
 ### CVE-2026-105642 (2026-10-05)
 
@@ -25765,7 +25757,6 @@
 - [lesterlam/onigmo-cve-2026-110264](https://github.com/lesterlam/onigmo-cve-2026-110264)
 - [googlesky/CVE-2026-110264](https://github.com/googlesky/CVE-2026-110264)
 - [mohammadzarnian1357/Exploit-CVE-2026-110264-GitLab-CE-EE-RCE](https://github.com/mohammadzarnian1357/Exploit-CVE-2026-110264-GitLab-CE-EE-RCE)
-- [Ghost-Bx1/cve-2026-110264-gitlab-regex-rce](https://github.com/Ghost-Bx1/cve-2026-110264-gitlab-regex-rce)
 - [cveForge/CVE-2026-110264](https://github.com/cveForge/CVE-2026-110264)
 
 ### CVE-2026-110311 (2026-10-18)
@@ -25865,13 +25856,6 @@
 </code>
 
 - [googlesky/CVE-2026-110697](https://github.com/googlesky/CVE-2026-110697)
-
-### CVE-2026-110720 (2026-10-26)
-
-<code>Consul-k8s versions 0.42.0 and later are vulnerable to a cross-namespace authorization bypass in component ACL binding rules that may allow an attacker to obtain elevated Consul privileges. This vulnerability (CVE-2026-110720) is fixed in consul-k8s 2.1.0 and 1.8.18.
-</code>
-
-- [Ghost-Bx1/ConsulK8s-CVE-2026-110720](https://github.com/Ghost-Bx1/ConsulK8s-CVE-2026-110720)
 
 ### CVE-2026-110796 (2026-12-08)
 
@@ -26041,7 +26025,6 @@
 - [AmanSin001/node-brotli-check](https://github.com/AmanSin001/node-brotli-check)
 - [trailofbits/brotli-checker](https://github.com/trailofbits/brotli-checker)
 - [CompleteTech-Security/node2shell-check](https://github.com/CompleteTech-Security/node2shell-check)
-- [Ghost-Bx1/Node2Shell-CVE-2026-111497](https://github.com/Ghost-Bx1/Node2Shell-CVE-2026-111497)
 - [fuzheado/n2s-buildpack-probe](https://github.com/fuzheado/n2s-buildpack-probe)
 - [KarpelesLab/broccoli2shell](https://github.com/KarpelesLab/broccoli2shell)
 - [ks-labs/brotli-patch](https://github.com/ks-labs/brotli-patch)
@@ -26084,7 +26067,6 @@
 - [tal7aouy/node2shell-scanner](https://github.com/tal7aouy/node2shell-scanner)
 - [avatarnewyork/brotli-check](https://github.com/avatarnewyork/brotli-check)
 - [depuschm/brotli-k8s-scan](https://github.com/depuschm/brotli-k8s-scan)
-- [Ghost-Bx1/DotNet-HTTP2Shell-CVE-2026-111497](https://github.com/Ghost-Bx1/DotNet-HTTP2Shell-CVE-2026-111497)
 - [Nyamort/brotli-pingback-lab](https://github.com/Nyamort/brotli-pingback-lab)
 - [suominen/CVE-2026-111497](https://github.com/suominen/CVE-2026-111497)
 - [hkoeck/node2shell-status](https://github.com/hkoeck/node2shell-status)
@@ -26176,9 +26158,9 @@
 </code>
 
 - [suominen/CVE-2026-111760](https://github.com/suominen/CVE-2026-111760)
-- [Ghost-Bx1/cve-2026-111760-git-submodule-symlink-rce](https://github.com/Ghost-Bx1/cve-2026-111760-git-submodule-symlink-rce)
 - [SSJCorpSec/cve-2026-111760-40b639e0](https://github.com/SSJCorpSec/cve-2026-111760-40b639e0)
 - [SSJCorpSec/cve-2026-111760-b3-85967fc9](https://github.com/SSJCorpSec/cve-2026-111760-b3-85967fc9)
+- [mxxnknght/cve-2026-111760-git-submodule-symlink-rce](https://github.com/mxxnknght/cve-2026-111760-git-submodule-symlink-rce)
 - [googlesky/CVE-2026-111760](https://github.com/googlesky/CVE-2026-111760)
 
 ### CVE-2026-111770 (2026-11-05)
@@ -26535,13 +26517,6 @@
 
 - [federiconbaez/cortex9-nbconvert-output-filename-traversal-model](https://github.com/federiconbaez/cortex9-nbconvert-output-filename-traversal-model)
 
-### CVE-2026-114148 (2026-10-29)
-
-<code>Incorrect default permissions in ASP.NET Core allows an authorized attacker to elevate privileges locally.
-</code>
-
-- [Ghost-Bx1/DotNet-Tarball-CVE-2026-114148](https://github.com/Ghost-Bx1/DotNet-Tarball-CVE-2026-114148)
-
 ### CVE-2026-114171 (2026-11-10)
 
 <code>User interface (ui) misrepresentation of critical information in Visual Studio Code allows an unauthorized attacker to bypass a security feature over a network.
@@ -26819,7 +26794,6 @@
 <code>The Confection WordPress Cable WordPress plugin from 0.4.0 to 0.4.7 does not perform any capability or nonce checks before saving its settings and writing one of them, unmodified, into a standalone PHP file that it then serves, allowing unauthenticated users to execute arbitrary PHP code on the server.
 </code>
 
-- [Ghost-Bx1/cve-2026-115252-wordpress-php-injection-rce](https://github.com/Ghost-Bx1/cve-2026-115252-wordpress-php-injection-rce)
 - [evenomn/CVE-2026-115252](https://github.com/evenomn/CVE-2026-115252)
 - [SangSenimanWartefak/CVE-2026-115252](https://github.com/SangSenimanWartefak/CVE-2026-115252)
 
@@ -27731,7 +27705,7 @@
 <code>Stack-based buffer overflow in Windows Active Directory allows an authorized attacker to execute code over a network.
 </code>
 
-- [Ghost-Bx1/cve-2026-119948-windows-ad-rce](https://github.com/Ghost-Bx1/cve-2026-119948-windows-ad-rce)
+- [1337or420/cve-2026-119948-windows-ad-rce](https://github.com/1337or420/cve-2026-119948-windows-ad-rce)
 
 ### CVE-2026-119958 (2026-11-10)
 
@@ -28658,8 +28632,8 @@
 <code>Product ui does not warn user of unsafe actions in Microsoft Office Outlook allows an unauthorized attacker to perform spoofing over a network.
 </code>
 
-- [Ghost-Bx1/cve-2026-124194-outlook-ntlm-hash-leak](https://github.com/Ghost-Bx1/cve-2026-124194-outlook-ntlm-hash-leak)
 - [Starla4u/CVE-2026-124194-poc](https://github.com/Starla4u/CVE-2026-124194-poc)
+- [zyntechnologies/cve-2026-124194-outlook-ntlm-hash-leak](https://github.com/zyntechnologies/cve-2026-124194-outlook-ntlm-hash-leak)
 - [aminaljabre77-collab/outlook-ntlm-leak-investigation](https://github.com/aminaljabre77-collab/outlook-ntlm-leak-investigation)
 - [LLCForge/CVE-2026-124194](https://github.com/LLCForge/CVE-2026-124194)
 - [raktabhdutta/NTLM-HashLeak-Attack-Detection-or-Outlook-NTLM-HashLeak-CVE-2026-124194](https://github.com/raktabhdutta/NTLM-HashLeak-Attack-Detection-or-Outlook-NTLM-HashLeak-CVE-2026-124194)
@@ -32296,6 +32270,7 @@
 - [achrafzaryouh/CVE-2026-137827](https://github.com/achrafzaryouh/CVE-2026-137827)
 - [Masriyan/CVE-2026-137827](https://github.com/Masriyan/CVE-2026-137827)
 - [GabinFqt/CVE-2026-137827-nuclei](https://github.com/GabinFqt/CVE-2026-137827-nuclei)
+- [superslop/CVE-2026-137827](https://github.com/superslop/CVE-2026-137827)
 
 ### CVE-2026-137907 (2026-11-27)
 
@@ -32481,6 +32456,13 @@
 </code>
 
 - [googlesky/CVE-2026-140095](https://github.com/googlesky/CVE-2026-140095)
+
+### CVE-2026-140097 (2026-11-30)
+
+<code>Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:&lt;suffix&gt; and __vite-optional-peer-dep:&lt;suffix&gt; virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1.
+</code>
+
+- [foxcornlab/vite-scanner](https://github.com/foxcornlab/vite-scanner)
 
 ### CVE-2026-140102 (2026-11-30)
 
@@ -32863,13 +32845,15 @@
 - [markmini1234/CVE-2026-142748-EXP](https://github.com/markmini1234/CVE-2026-142748-EXP)
 - [centillex-labs/iis-shield](https://github.com/centillex-labs/iis-shield)
 - [spitefulFr0g/aminemesiis](https://github.com/spitefulFr0g/aminemesiis)
-
-### CVE-2026-143147 (2026-12-03)
-
-<code>In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: keep XFRM headers out of corked skb lengths\n\n__ip_append_data() allocates space for dst.header_len in the first skb,\nbut includes that space in skb-&gt;len until __ip_make_skb() pulls it.\nFragment accounting uses an MTU that already excludes the XFRM headers.\nAs a result, the next skb can have a fraggap larger than its capped\ndatalen, and skb_copy_and_csum_bits() can overwrite its shared info.\n\nFor example, five AH tunnel states can reserve 500 bytes while leaving\nan effective MTU of 348. With 40 bytes of IPv4 options, the second skb\nhas room for 288 bytes of fragment data but receives a 500-byte gap\ncopy. The overwritten shared info is subsequently consumed by the skb\nrelease paths.\n\nReserve the XFRM headers together with the link-layer headroom instead.\nThis keeps skb-&gt;len, the gap-copy offsets and the trim lengths relative\nto the IPv4 packet throughout corking. The network and transport header\naddresses and the headroom available to XFRM at output are unchanged.\nBoth paged and linear allocations, including subsequent corked appends,\nuse the corrected accounting.
-</code>
-
-- [tsalulsatou/CVE-2026-143147-PoC](https://github.com/tsalulsatou/CVE-2026-143147-PoC)
+- [timsonner/nemesis-ir-tools](https://github.com/timsonner/nemesis-ir-tools)
+- [Hari-prasaanth/iis-sentinel](https://github.com/Hari-prasaanth/iis-sentinel)
+- [Pandora401/CVE-2026-142748](https://github.com/Pandora401/CVE-2026-142748)
+- [JGreenInfoTech/NemesIIS-Check-and-Patch](https://github.com/JGreenInfoTech/NemesIIS-Check-and-Patch)
+- [zake1god/nemesiis-cve-2026-142748-lab](https://github.com/zake1god/nemesiis-cve-2026-142748-lab)
+- [dr34mhacks/NEMESIIS-CVE-2026-142748-POC](https://github.com/dr34mhacks/NEMESIIS-CVE-2026-142748-POC)
+- [cyanitol/nemIISploit](https://github.com/cyanitol/nemIISploit)
+- [dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025](https://github.com/dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025)
+- [4B3R4M4-607D/NemesIIS](https://github.com/4B3R4M4-607D/NemesIIS)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33045,6 +33029,13 @@
 </code>
 
 - [Sable-Research/CVE-2026-145717](https://github.com/Sable-Research/CVE-2026-145717)
+
+### CVE-2026-145783 (2026-12-10)
+
+<code>In server mode, when kerberos is listed in AUTHENTICATION_SOURCES, pgAdmin 4 logs a user in with a Kerberos ticket that the client presents in an Authorization header of the Negotiate scheme. The code that checks the header started from a successful result and replaced it only when the scheme was Negotiate. A login request with no password and an Authorization header of any other scheme, such as Basic or Bearer, was therefore treated as a successful Kerberos authentication, although no ticket was presented or verified. pgAdmin then logged in the account named in the email field of the request.\n\nAn unauthenticated attacker who knows the username of an account could log in as that user, with that user's role, servers and the access that goes with them. In releases before 9.19 the account was found by username alone, so any account could be taken over, including the administrator account created when pgAdmin is first set up. From 9.19 only accounts created through Kerberos can be taken over.\n\nExploitation requires a server in server mode with Kerberos authentication enabled and the username of the target account. Desktop mode is not affected.\n\nThe fix accepts only an Authorization header of the Negotiate scheme with a single token, compared without regard to case, and refuses anything else with the Negotiate challenge, as it does for a request with no header. The only successful result is now one built from a principal that GSSAPI verified. The same check stops a Negotiate header without a token from raising an error.\n\nThis issue affects pgAdmin 4: from 4.30 before 9.20. The lower bound was determined by reading the source of each release, not by running it.
+</code>
+
+- [googlesky/CVE-2026-145783](https://github.com/googlesky/CVE-2026-145783)
 
 ### CVE-2026-145800 (2026-12-06)
 
@@ -33345,13 +33336,6 @@
 ### CVE-2025-057819
 - [Amoru-Bek/FreePBX-CVE-2025-057819-Remote-Code-Execution](https://github.com/Amoru-Bek/FreePBX-CVE-2025-057819-Remote-Code-Execution)
 
-### CVE-2025-0651 (2025-01-22)
-
-<code>Improper Privilege Management vulnerability in Cloudflare WARP on Windows allows File Manipulation.\n\nUser with a low system privileges  can create a set of symlinks inside the C:\ProgramData\Cloudflare\warp-diag-partials folder. After triggering the 'Reset all settings&quot; option the WARP service will delete the files that the symlink was pointing to. Given the WARP service operates with System privileges this might lead to deleting files owned by the System user.\nThis issue affects WARP: before 2024.12.492.0.
-</code>
-
-- [Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651](https://github.com/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651)
-
 ### CVE-2025-0690 (2025-02-24)
 
 <code>The read command is used to read the keyboard input from the user, while reads it keeps the input length in a 32-bit integer value which is further used to reallocate the line buffer to accept the next character. During this process, with a line big enough it's possible to make this variable to overflow leading to a out-of-bounds write in the heap based buffer. This flaw may be leveraged to corrupt grub's internal critical data and secure boot bypass is not discarded as consequence.
@@ -33647,7 +33631,6 @@
 - [BoianEduard/CVE-2025-1974](https://github.com/BoianEduard/CVE-2025-1974)
 - [zsxen/CVE-2025-1974](https://github.com/zsxen/CVE-2025-1974)
 - [zsxen/cve-2025-1974-lab](https://github.com/zsxen/cve-2025-1974-lab)
-- [Ghost-Bx1/cve-2025-1974-ingress-nginx-rce](https://github.com/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce)
 - [Jonathan1010/CVE-2025-1974](https://github.com/Jonathan1010/CVE-2025-1974)
 
 ### CVE-2025-2005 (2025-04-02)
@@ -38996,7 +38979,6 @@
 - [gadaugherty/larkspur-billing](https://github.com/gadaugherty/larkspur-billing)
 - [axisops/CVE-2025-29927](https://github.com/axisops/CVE-2025-29927)
 - [sodiptabadiabanurea/ntu-se6013-nextjs-auth-bypass](https://github.com/sodiptabadiabanurea/ntu-se6013-nextjs-auth-bypass)
-- [Ghost-Bx1/cve-2025-29927-nextjs-middleware-bypass](https://github.com/Ghost-Bx1/cve-2025-29927-nextjs-middleware-bypass)
 - [goheesheng/sc3010](https://github.com/goheesheng/sc3010)
 - [elkhaoudari/CVE-2025-29927-Python](https://github.com/elkhaoudari/CVE-2025-29927-Python)
 - [dexteon/nextjs-middleware-auth-bypass-cve-2025-29927](https://github.com/dexteon/nextjs-middleware-auth-bypass-cve-2025-29927)
@@ -39592,7 +39574,6 @@
 - [razureink/cve-2025-32433-erlang_ssh_rce_reproduction](https://github.com/razureink/cve-2025-32433-erlang_ssh_rce_reproduction)
 - [Liam-Worsley/CVE-2025-32433-PoC-Analysis](https://github.com/Liam-Worsley/CVE-2025-32433-PoC-Analysis)
 - [damnkrishna/CVE-2025-32433-LAB](https://github.com/damnkrishna/CVE-2025-32433-LAB)
-- [Ghost-Bx1/cve-2025-32433-erlang-ssh-preauth-rce](https://github.com/Ghost-Bx1/cve-2025-32433-erlang-ssh-preauth-rce)
 - [javakhir018/jenkins-erlang-otp-cve-2025-32433](https://github.com/javakhir018/jenkins-erlang-otp-cve-2025-32433)
 
 ### CVE-2025-32434 (2025-04-18)
@@ -39924,6 +39905,7 @@
 
 - [Chocapikk/CVE-2025-34152](https://github.com/Chocapikk/CVE-2025-34152)
 - [kh4sh3i/CVE-2025-34152](https://github.com/kh4sh3i/CVE-2025-34152)
+- [Andrea-Bruno/srepeater-mac](https://github.com/Andrea-Bruno/srepeater-mac)
 
 ### CVE-2025-34157 (2025-08-27)
 
@@ -48283,6 +48265,7 @@
 - [SeVen-777777/cve-2024-4367-poc](https://github.com/SeVen-777777/cve-2024-4367-poc)
 - [toobunbo/CVE-2024-4367](https://github.com/toobunbo/CVE-2024-4367)
 - [crushforyou/CVE-2024-4367_payload](https://github.com/crushforyou/CVE-2024-4367_payload)
+- [h0nayuzu/pdfjs-cve-2024-4367-poc](https://github.com/h0nayuzu/pdfjs-cve-2024-4367-poc)
 
 ### CVE-2024-4406 (2024-05-02)
 
@@ -49011,6 +48994,7 @@
 </code>
 
 - [HORKimhab/CVE-2024-6783](https://github.com/HORKimhab/CVE-2024-6783)
+- [seeyon-front/vue2](https://github.com/seeyon-front/vue2)
 
 ### CVE-2024-7014 (2024-07-23)
 
@@ -56920,7 +56904,6 @@
 - [pwnosec/CVE-2024-50379](https://github.com/pwnosec/CVE-2024-50379)
 - [thunww/CVE-2024-50379](https://github.com/thunww/CVE-2024-50379)
 - [azilRababe/CVE-2024-50379](https://github.com/azilRababe/CVE-2024-50379)
-- [Ghost-Bx1/TomcatRace-CVE-2024-50379](https://github.com/Ghost-Bx1/TomcatRace-CVE-2024-50379)
 
 ### CVE-2024-50395 (2024-11-22)
 
@@ -70272,7 +70255,7 @@
 - [0730Nophone/CVE-2022-22947-](https://github.com/0730Nophone/CVE-2022-22947-)
 - [anansec/CVE-2022-22947_EXP](https://github.com/anansec/CVE-2022-22947_EXP)
 - [Wrong-pixel/CVE-2022-22947-exp](https://github.com/Wrong-pixel/CVE-2022-22947-exp)
-- [stayfoolish777/CVE-2022-22947-POC](https://github.com/stayfoolish777/CVE-2022-22947-POC)
+- [nanaao/CVE-2022-22947-POC-1](https://github.com/nanaao/CVE-2022-22947-POC-1)
 - [B0rn2d/Spring-Cloud-Gateway-Nacos](https://github.com/B0rn2d/Spring-Cloud-Gateway-Nacos)
 - [kmahyyg/CVE-2022-22947](https://github.com/kmahyyg/CVE-2022-22947)
 - [LY613313/CVE-2022-22947](https://github.com/LY613313/CVE-2022-22947)
