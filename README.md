@@ -429,6 +429,9 @@
 ### CVE-2026-30
 - [itsismarcos/ICS-MoxieManager-FileUpload-PoC](https://github.com/itsismarcos/ICS-MoxieManager-FileUpload-PoC)
 
+### CVE-2026-142
+- [nmmorette/NemesIIS-Check-CVE-2026-142-748](https://github.com/nmmorette/NemesIIS-Check-CVE-2026-142-748)
+
 ### CVE-2026-442
 - [HORKimhab/CVE-2026-442_](https://github.com/HORKimhab/CVE-2026-442_)
 
@@ -4107,6 +4110,13 @@
 - [HORKimhab/CVE-2026-15315](https://github.com/HORKimhab/CVE-2026-15315)
 - [moyaiix/Tapo-CVE-2026-15315-Poc](https://github.com/moyaiix/Tapo-CVE-2026-15315-Poc)
 
+### CVE-2026-15347 (2026-12-10)
+
+<code>The Easy Upload Files During Checkout plugin for WordPress is vulnerable to generic SQL Injection via the 'eufdc' parameter in all versions up to and including 3.0.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The vulnerability is exploitable because sanitization via sanitize_text_field() and sanitize_eufdc_data() is applied to the base64-encoded form of the input before decoding, meaning SQL metacharacters introduced by the attacker in the base64-encoded payload survive intact in the decoded string that reaches the SQL query.
+</code>
+
+- [rxsklife/CVE-2026-15347](https://github.com/rxsklife/CVE-2026-15347)
+
 ### CVE-2026-15409 (2026-07-14)
 
 <code>A Server-side request forgery (SSRF) vulnerability has been identified in the SMA1000 Appliance Work Place interface. A remote unauthenticated attacker could potentially cause the appliance to make requests to unintended location.
@@ -5670,8 +5680,6 @@
 - [qianlijaingshan/n8n-cve-2026-21858](https://github.com/qianlijaingshan/n8n-cve-2026-21858)
 - [Giangdurian/CVE-2026-21858-and-CVE-2025-68613](https://github.com/Giangdurian/CVE-2026-21858-and-CVE-2025-68613)
 - [yym8538/CVE-2026-21858](https://github.com/yym8538/CVE-2026-21858)
-- [spleyapp/n8n-hardened-railway](https://github.com/spleyapp/n8n-hardened-railway)
-- [spleyapp/stackbay-mcp](https://github.com/spleyapp/stackbay-mcp)
 - [Jonathan1010/CVE-2026-21858](https://github.com/Jonathan1010/CVE-2026-21858)
 
 ### CVE-2026-21875 (2026-01-07)
@@ -11385,7 +11393,6 @@
 - [gotr00t0day/CVE-2026-39808](https://github.com/gotr00t0day/CVE-2026-39808)
 - [joel-correa/Fortinet-Exploits-CVE-2026-39808-106173-107656](https://github.com/joel-correa/Fortinet-Exploits-CVE-2026-39808-106173-107656)
 - [Ghost-Bx1/fortinet-exploits](https://github.com/Ghost-Bx1/fortinet-exploits)
-- [Ghost-Bx1/Fortinet-Exploits-CVE-2026-39808-106173-107656](https://github.com/Ghost-Bx1/Fortinet-Exploits-CVE-2026-39808-106173-107656)
 - [Jonathan1010/CVE-2026-39808](https://github.com/Jonathan1010/CVE-2026-39808)
 
 ### CVE-2026-39813 (2026-04-14)
@@ -12599,7 +12606,6 @@
 - [SameerAlSahab/twentysixify](https://github.com/SameerAlSahab/twentysixify)
 - [fakehec/plex2shell-to-root](https://github.com/fakehec/plex2shell-to-root)
 - [nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup)
-- [dannisiai/iqooNeo8-V2301A-DirtyFrag](https://github.com/dannisiai/iqooNeo8-V2301A-DirtyFrag)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -23545,6 +23551,13 @@
 
 - [D7EAD/CVE-2026-102827](https://github.com/D7EAD/CVE-2026-102827)
 
+### CVE-2026-102878 (2026-09-29)
+
+<code>mcp-chrome-bridge through 1.0.31 contains an origin validation error in the native-server HTTP API that allows attackers to bypass CORS restrictions. Attackers can craft malicious web pages that make cross-origin requests to the local server and invoke browser automation tools including script execution, page content reading, and screenshot capture.
+</code>
+
+- [1234567Yang/mcp-chrome-oneclick-RCE](https://github.com/1234567Yang/mcp-chrome-oneclick-RCE)
+
 ### CVE-2026-102895 (2026-11-04)
 
 <code>GPUStack is an open-source GPU cluster manager for AI model serving and GPU instance provisioning. Prior to 2.2.0, get_current_user in gpustack/api/auth.py treated a loopback request source as the built-in administrator when force_auth_localhost was false, which was the default. A remote request could appear to originate from 127.0.0.1 because client_ip_getter accepted a same-host reverse proxy peer or a client-supplied X-GPUStack-Real-IP loopback value. The bypass allowed unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml. Exploitation was observed in the wild against a 2.1.1 deployment. This issue is fixed in version 2.2.0.
@@ -24214,6 +24227,13 @@
 
 - [xiaobai718-ab/CVE-2026-105484](https://github.com/xiaobai718-ab/CVE-2026-105484)
 
+### CVE-2026-105519 (2026-12-10)
+
+<code>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.
+</code>
+
+- [leetnooblet/iis-oob-pdq](https://github.com/leetnooblet/iis-oob-pdq)
+
 ### CVE-2026-105642 (2026-10-05)
 
 <code>Ghost is a Node.js content management system. From 6.56.0 until 6.67.0, an image processing library bundled with Ghost contained a vulnerability in its SVG handling. Any staff user, including Contributors, could create a bookmark card for an attacker-controlled website, resulting in arbitrary commands being run on the Ghost server. This issue is fixed in version 6.67.0.
@@ -24726,6 +24746,13 @@
 </code>
 
 - [oscerd/CVE-2026-109112](https://github.com/oscerd/CVE-2026-109112)
+
+### CVE-2026-109113 (2026-12-09)
+
+<code>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user to run code in merge request pipelines with access to secrets and runners reserved for protected branches due to incorrect authorization checks.
+</code>
+
+- [ex-cal1bur/CVE-2026-109113](https://github.com/ex-cal1bur/CVE-2026-109113)
 
 ### CVE-2026-109120 (2026-12-03)
 
@@ -28618,6 +28645,13 @@
 </code>
 
 - [googlesky/CVE-2026-124079](https://github.com/googlesky/CVE-2026-124079)
+
+### CVE-2026-124095 (2026-12-08)
+
+<code>Improper access control in Windows DNS allows an authorized attacker to perform spoofing over a network.
+</code>
+
+- [overgrowncarrot1/ADIDNS-NS-Delegation-Injection](https://github.com/overgrowncarrot1/ADIDNS-NS-Delegation-Injection)
 
 ### CVE-2026-124194 (2026-11-10)
 
@@ -32781,6 +32815,7 @@
 - [peterschmidtdk/NemesIIS-Scan](https://github.com/peterschmidtdk/NemesIIS-Scan)
 - [weilung/nemesiis-check](https://github.com/weilung/nemesiis-check)
 - [prap05/cve-2026-142748-nemesiis-lab](https://github.com/prap05/cve-2026-142748-nemesiis-lab)
+- [orjanj/NemesIIS_threat_hunter](https://github.com/orjanj/NemesIIS_threat_hunter)
 - [xavz1/NemesISSPatch](https://github.com/xavz1/NemesISSPatch)
 - [kayabaguette/cve-2026-142748](https://github.com/kayabaguette/cve-2026-142748)
 - [x3by/CVE-2026-142748-PoC](https://github.com/x3by/CVE-2026-142748-PoC)
@@ -32817,6 +32852,17 @@
 - [sysangel/nemesiis-fleetcheck](https://github.com/sysangel/nemesiis-fleetcheck)
 - [ga85134/nemesiis-scanner](https://github.com/ga85134/nemesiis-scanner)
 - [mr-r3b00t/Assess-NemesIIS_CVE-2026-142748](https://github.com/mr-r3b00t/Assess-NemesIIS_CVE-2026-142748)
+- [Dface1221/NemesIIS-sniper](https://github.com/Dface1221/NemesIIS-sniper)
+- [mrx-arafat/NemesIIS-CVE-2026-142748](https://github.com/mrx-arafat/NemesIIS-CVE-2026-142748)
+- [valystrum/Valystrum-NemesIIS-Hunt](https://github.com/valystrum/Valystrum-NemesIIS-Hunt)
+- [offftherecord/nemesiis](https://github.com/offftherecord/nemesiis)
+- [Cobrastrike62/CVE-2026-142748-NemesIIS](https://github.com/Cobrastrike62/CVE-2026-142748-NemesIIS)
+- [mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit](https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit)
+- [OrnisLab/iis-advisories](https://github.com/OrnisLab/iis-advisories)
+- [basesixtythree/B63-POC-CVE-2026-142748](https://github.com/basesixtythree/B63-POC-CVE-2026-142748)
+- [markmini1234/CVE-2026-142748-EXP](https://github.com/markmini1234/CVE-2026-142748-EXP)
+- [centillex-labs/iis-shield](https://github.com/centillex-labs/iis-shield)
+- [spitefulFr0g/aminemesiis](https://github.com/spitefulFr0g/aminemesiis)
 
 ### CVE-2026-143147 (2026-12-03)
 
@@ -32990,6 +33036,8 @@
 - [caveeroo/IIS2BLEED](https://github.com/caveeroo/IIS2BLEED)
 - [initconf/iis2bleed](https://github.com/initconf/iis2bleed)
 - [ionsec/iis2bleed-detector](https://github.com/ionsec/iis2bleed-detector)
+- [Hann1bl3L3ct3r/IIS2Bleed](https://github.com/Hann1bl3L3ct3r/IIS2Bleed)
+- [YOLOP0wn/iis2bleed-exploit](https://github.com/YOLOP0wn/iis2bleed-exploit)
 
 ### CVE-2026-145717 (2026-12-09)
 
@@ -33100,6 +33148,13 @@
 
 - [D7EAD/CVE-2026-149074](https://github.com/D7EAD/CVE-2026-149074)
 
+### CVE-2026-149136 (2026-12-09)
+
+<code>An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests.
+</code>
+
+- [ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-149136-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-149136-ste)
+
 ### CVE-2026-149213 (2026-12-10)
 
 <code>Webmin before 2.680 and Usermin before 2.580 contain a CRLF injection vulnerability in validate_external_user in miniserv-lib.pl that allows unauthenticated remote attackers to log in as other users. Attackers can send HTTP Basic passwords containing newlines to desynchronize the shared extauth helper socket, then claim a queued OK reply as root to execute commands.
@@ -33114,6 +33169,13 @@
 </code>
 
 - [dark-argus/CVE-2026-149254](https://github.com/dark-argus/CVE-2026-149254)
+
+### CVE-2026-149483 (2026-12-10)
+
+<code>Reposilite from 3.0.0 before 3.6.7 contains an authentication bypass vulnerability in LdapAuthenticator.authenticate that allows unauthenticated attackers to log in by supplying an empty password. Attackers who know an LDAP username can send HTTP Basic credentials with an empty password, triggering an unauthenticated JNDI simple bind to gain that user's read and deploy access to private repositories.
+</code>
+
+- [googlesky/CVE-2026-149483](https://github.com/googlesky/CVE-2026-149483)
 
 ### CVE-2026-149681 (2026-12-10)
 
@@ -37757,7 +37819,6 @@
 - [Si13NTTT/CVE-2025-24813](https://github.com/Si13NTTT/CVE-2025-24813)
 - [HwangEojin/CVE-2025-24813-Tomcat11-Lab](https://github.com/HwangEojin/CVE-2025-24813-Tomcat11-Lab)
 - [toyplan/cve-2025-24813](https://github.com/toyplan/cve-2025-24813)
-- [Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813](https://github.com/Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813)
 - [johnyProDev/CVE-2025-24813-PoC](https://github.com/johnyProDev/CVE-2025-24813-PoC)
 - [wazuhuserwazuh-afk/CVE-2025-24813](https://github.com/wazuhuserwazuh-afk/CVE-2025-24813)
 - [Jonathan1010/CVE-2025-24813](https://github.com/Jonathan1010/CVE-2025-24813)
@@ -43981,6 +44042,13 @@
 
 - [p0et08/DWrwq](https://github.com/p0et08/DWrwq)
 
+### CVE-2025-57801 (2025-08-22)
+
+<code>gnark is a zero-knowledge proof system framework. In versions prior to 0.14.0, the Verify function in eddsa.go and ecdsa.go used the S value from a signature without asserting that 0 ≤ S &lt; order, leading to a signature malleability vulnerability. Because gnark’s native EdDSA and ECDSA circuits lack essential constraints, multiple distinct witnesses can satisfy the same public inputs. In protocols where nullifiers or anti-replay checks are derived from R and S, this enables signature malleability and may allow double spending. This issue has been addressed in version 0.14.0.
+</code>
+
+- [enessubass/hardened-j0-gnark-batch-plume](https://github.com/enessubass/hardened-j0-gnark-batch-plume)
+
 ### CVE-2025-57819 (2025-08-28)
 
 <code>FreePBX is an open-source web-based graphical user interface. FreePBX 15, 16, and 17 endpoints are vulnerable due to insufficiently sanitized user-supplied data allowing unauthenticated access to FreePBX Administrator leading to arbitrary database manipulation and remote code execution. This issue has been patched in endpoint versions 15.0.66, 16.0.89, and 17.0.3.
@@ -48935,6 +49003,7 @@
 - [jdpsl/CVE-2024-6782](https://github.com/jdpsl/CVE-2024-6782)
 - [0xB0y426/CVE-2024-6782-PoC](https://github.com/0xB0y426/CVE-2024-6782-PoC)
 - [NketiahGodfred/CVE-2024-6782](https://github.com/NketiahGodfred/CVE-2024-6782)
+- [M0zartt/CVE-2024-6782-Calibre-Analysis](https://github.com/M0zartt/CVE-2024-6782-Calibre-Analysis)
 
 ### CVE-2024-6783 (2024-07-23)
 
@@ -62428,6 +62497,13 @@
 
 - [ohnonoyesyes/CVE-2023-29084](https://github.com/ohnonoyesyes/CVE-2023-29084)
 
+### CVE-2023-29159 (2023-06-01)
+
+<code>Directory traversal vulnerability in Starlette versions 0.13.5 and later and prior to 0.27.0 allows a remote unauthenticated attacker to view files in a web service which was built using Starlette.
+</code>
+
+- [dangnguyenducanh/cve-variant-hunt](https://github.com/dangnguyenducanh/cve-variant-hunt)
+
 ### CVE-2023-29324 (2023-05-09)
 
 <code>Windows MSHTML Platform Security Feature Bypass Vulnerability
@@ -62825,7 +62901,7 @@
 
 ### CVE-2023-30854 (2023-04-28)
 
-<code>AVideo is an open source video platform. Prior to version 12.4, an OS Command Injection vulnerability in an authenticated endpoint `/plugin/CloneSite/cloneClient.json.php` allows attackers to achieve Remote Code Execution. This issue is fixed in version 12.4.
+<code>AVideo is an open source video platform. Prior to version 14.3, an OS Command Injection vulnerability in an authenticated endpoint `/plugin/CloneSite/cloneClient.json.php` allows attackers to achieve Remote Code Execution. This issue is fixed in version 14.3.
 </code>
 
 - [jmrcsnchz/CVE-2023-30854](https://github.com/jmrcsnchz/CVE-2023-30854)
