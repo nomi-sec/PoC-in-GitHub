@@ -188,6 +188,7 @@
 </code>
 
 - [donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook](https://github.com/donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook)
+- [hashgraph-online/cve-2026-0342-pan-os-saml](https://github.com/hashgraph-online/cve-2026-0342-pan-os-saml)
 
 ### CVE-2026-04321
 - [gduma-phData/patch-CVE-2026-04321](https://github.com/gduma-phData/patch-CVE-2026-04321)
@@ -15120,6 +15121,7 @@
 
 - [Dere3046/ScreenOff](https://github.com/Dere3046/ScreenOff)
 - [yolkfull/cve-2026-52910-poc](https://github.com/yolkfull/cve-2026-52910-poc)
+- [seguridadentrerios/CVE-2026-52910](https://github.com/seguridadentrerios/CVE-2026-52910)
 
 ### CVE-2026-52923 (2026-06-24)
 
@@ -20651,6 +20653,13 @@
 
 - [OwenPawl/CVE-2026-84600](https://github.com/OwenPawl/CVE-2026-84600)
 
+### CVE-2026-84612 (2026-09-14)
+
+<code>An authorization issue was addressed with improved access control. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, tvOS 27, visionOS 27, watchOS 27. An app may be able to read persistent device identifiers.
+</code>
+
+- [Leeksov/ios-devicecheck-research](https://github.com/Leeksov/ios-devicecheck-research)
+
 ### CVE-2026-84616 (2026-09-14)
 
 <code>A type confusion issue was addressed with improved memory handling. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, tvOS 27, visionOS 27, watchOS 27. An app may be able to cause unexpected system termination.
@@ -22824,7 +22833,6 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: free inet_opt and ireq_opt after an RCU grace period\n\ntcp_v4_syn_recv_sock() transfers ownership of ireq-&gt;ireq_opt to the\nchild socket (newinet-&gt;inet_opt) without copying it.\n\nAnother cpu can concurrently process a retransmitted SYN for the same\nrequest socket, and send a SYNACK from tcp_check_req().\ntcp_v4_send_synack() and inet_csk_route_req() read ireq-&gt;ireq_opt\nunder rcu_read_lock() only, and ip_build_and_send_pkt() and\nip_options_build() then read opt-&gt;optlen twice.\n\nNote that the SYNACK timer itself is not an issue: it holds a\nreference on its request socket, and inet_csk_reqsk_queue_drop()\ncalls timer_delete_sync() before the child can be freed.\n\nSince commit 079096f103fa (&quot;tcp/dccp: install syn_recv requests\ninto ehash table&quot;), request sockets are processed without holding\nthe listener lock, so nothing prevents the child socket from being\nfreed while the SYNACK is still being built. TCP child sockets do\nnot have SOCK_RCU_FREE, and inet_sock_destruct() frees inet_opt\nwith a plain kfree(), leading to a use-after-free in\nip_options_build().\n\nA similar issue exists with request socket migration\n(net.ipv4.tcp_migrate_req=1, or a BPF_SK_REUSEPORT_SELECT_OR_MIGRATE\nprogram). reqsk_timer_handler() clones the request socket with\ninet_reqsk_clone(), so that the old request socket and its clone\nshare the same ireq_opt, then reqsk_migrate_reset() clears the\npointer in the old one. Another cpu holding a reference on the old\nrequest socket can still be using these options (sending a SYNACK,\nor creating a child in tcp_v4_syn_recv_sock()) when the clone is\nfreed, and tcp_v4_reqsk_destructor() also uses a plain kfree().\n\nReaders already use RCU, and other paths replacing inet_opt\n(do_ip_setsockopt(), cipso_v4_sock_setattr()...) already use\nkfree_rcu(). Use kfree_rcu() in inet_sock_destruct() and\ntcp_v4_reqsk_destructor() as well.\n\nIPv6 is not affected by the first issue, because tcp_v6_syn_recv_sock()\nduplicates the options. tcp_v6_reqsk_destructor() has the same\nmigration issue with ipv6_opt, which is only set by CALIPSO. This\nwill be addressed in a separate patch.
 </code>
 
-- [mc493/kshield](https://github.com/mc493/kshield)
 - [Quaerendir/cve-2026-98432-audit](https://github.com/Quaerendir/cve-2026-98432-audit)
 - [suominen/CVE-2026-98432](https://github.com/suominen/CVE-2026-98432)
 - [nsrg-fmlorg/kpatch-cve-2026-98432](https://github.com/nsrg-fmlorg/kpatch-cve-2026-98432)
@@ -23033,6 +23041,7 @@
 </code>
 
 - [Aoki-Shinshi/CVE-2026-99490](https://github.com/Aoki-Shinshi/CVE-2026-99490)
+- [mlc727/CVE-2026-99490](https://github.com/mlc727/CVE-2026-99490)
 
 ### CVE-2026-99491 (2026-11-19)
 
@@ -23057,7 +23066,6 @@
 - [Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate)
 - [Shiho-Patch/cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/cve-2026-99491-kernel-elevate)
 - [Denisboi/CVE-2026-99491-PD2403-port](https://github.com/Denisboi/CVE-2026-99491-PD2403-port)
-- [lyFit873/pd2505-oneroot](https://github.com/lyFit873/pd2505-oneroot)
 - [xiaoyuyu6420/GTPro-TempRoot](https://github.com/xiaoyuyu6420/GTPro-TempRoot)
 - [jonrazta89/s948_poc_draft](https://github.com/jonrazta89/s948_poc_draft)
 - [Dounx/pico-box](https://github.com/Dounx/pico-box)
@@ -24225,6 +24233,15 @@
 
 - [leetnooblet/iis-oob-pdq](https://github.com/leetnooblet/iis-oob-pdq)
 - [dinosn/CVE-2026-105519](https://github.com/dinosn/CVE-2026-105519)
+- [alperenkesk/CVE-2026-105519-CVE-2026-142748-Vulnerability-Check](https://github.com/alperenkesk/CVE-2026-105519-CVE-2026-142748-Vulnerability-Check)
+- [MrMusaaa/cve-2026-105519-recon](https://github.com/MrMusaaa/cve-2026-105519-recon)
+- [hasankokk/NemesIISGuard](https://github.com/hasankokk/NemesIISGuard)
+- [rafaelscheel/CVE-2026-105519-checker](https://github.com/rafaelscheel/CVE-2026-105519-checker)
+- [grupooruss/Division81-CVE-2026-105519-IIS](https://github.com/grupooruss/Division81-CVE-2026-105519-IIS)
+- [mrmkollab/Test-CVE-2026-105519](https://github.com/mrmkollab/Test-CVE-2026-105519)
+- [scadastrangelove/CVE-2026-105519](https://github.com/scadastrangelove/CVE-2026-105519)
+- [cyberok-org/CVE-2026-105519](https://github.com/cyberok-org/CVE-2026-105519)
+- [hashgraph-online/cve-2026-105519-iis-forms-auth-bypass](https://github.com/hashgraph-online/cve-2026-105519-iis-forms-auth-bypass)
 
 ### CVE-2026-105642 (2026-10-05)
 
@@ -24787,6 +24804,13 @@
 </code>
 
 - [federiconbaez/cortex9-zitadel-saml-idp-intent-mismatch-model](https://github.com/federiconbaez/cortex9-zitadel-saml-idp-intent-mismatch-model)
+
+### CVE-2026-109379 (2026-10-12)
+
+<code>Cockpit CMS 2.14.1 contains an observable timing discrepancy vulnerability that allows unauthenticated attackers to enumerate accounts due to an incomplete timing fix in /auth/check. Attackers can post login attempts and measure response times, since existing accounts incur two bcrypt operations versus one, revealing valid usernames and email addresses.
+</code>
+
+- [nicolasdeleville-netizen/CVE-2026-109379-PoC](https://github.com/nicolasdeleville-netizen/CVE-2026-109379-PoC)
 
 ### CVE-2026-109384 (2026-10-28)
 
@@ -28827,6 +28851,7 @@
 - [Quaerendir/cve-2026-125690-teamviewer-audit](https://github.com/Quaerendir/cve-2026-125690-teamviewer-audit)
 - [SirajKoka/TeamViewer-CVE-2026-125690](https://github.com/SirajKoka/TeamViewer-CVE-2026-125690)
 - [Christbowel/CVE-2026-125690](https://github.com/Christbowel/CVE-2026-125690)
+- [hashgraph-online/cve-2026-125690-teamviewer-rce](https://github.com/hashgraph-online/cve-2026-125690-teamviewer-rce)
 
 ### CVE-2026-125742 (2026-11-10)
 
@@ -28860,6 +28885,7 @@
 - [kurumisanz/CVE-2026-125812](https://github.com/kurumisanz/CVE-2026-125812)
 - [3tternp/wp-rocket-cve-2026-125812-check](https://github.com/3tternp/wp-rocket-cve-2026-125812-check)
 - [Jonathan1010/CVE-2026-125812](https://github.com/Jonathan1010/CVE-2026-125812)
+- [hashgraph-online/cve-2026-125812-wp-rocket-rce](https://github.com/hashgraph-online/cve-2026-125812-wp-rocket-rce)
 
 ### CVE-2026-125855 (2026-11-13)
 
@@ -30385,6 +30411,13 @@
 
 - [LLCForge/CVE-2026-133325](https://github.com/LLCForge/CVE-2026-133325)
 - [cveForge/CVE-2026-133325](https://github.com/cveForge/CVE-2026-133325)
+
+### CVE-2026-133326 (2026-12-11)
+
+<code>fastify is a fast and low overhead web framework for Node.js. In versions 5.0.0 through 5.12.8, when an async hook rejects a request by sending a response, such as an authentication hook returning a 401, and a later async hook that performs I/O still holds the response, fastify treats the reply as sent as soon as the client disconnects, even though nothing was written, and continues the request lifecycle so the protected route handler runs. An unauthenticated attacker can make a protected handler perform its side effects, such as deleting or writing data, by sending a request and closing the connection immediately, without receiving any response. The end-of-life 4.x line is also affected and does not receive a fix. The issue is fixed in fastify 5.12.9, and users should upgrade to 5.12.9 or later. As a workaround, avoid async onSend or preSerialization hooks and other I/O that hold the response on routes guarded by an async authentication hook, or re-check the authorization decision inside the route handler.
+</code>
+
+- [hashgraph-online/cve-2026-133326-fastify-disconnect-auth-bypass](https://github.com/hashgraph-online/cve-2026-133326-fastify-disconnect-auth-bypass)
 
 ### CVE-2026-133335 (2026-11-25)
 
@@ -32365,6 +32398,7 @@
 - [Quaerendir/cve-2026-139281-99362-netfs-audit](https://github.com/Quaerendir/cve-2026-139281-99362-netfs-audit)
 - [coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust](https://github.com/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust)
 - [inputloop/frag6-healer](https://github.com/inputloop/frag6-healer)
+- [muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass](https://github.com/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass)
 
 ### CVE-2026-139877 (2026-11-30)
 
@@ -32463,6 +32497,7 @@
 </code>
 
 - [foxcornlab/vite-scanner](https://github.com/foxcornlab/vite-scanner)
+- [hashgraph-online/cve-2026-140097-vite-dev-server-rce](https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce)
 
 ### CVE-2026-140102 (2026-11-30)
 
@@ -32622,6 +32657,13 @@
 
 - [himfatihoner/CVE-2026-142119](https://github.com/himfatihoner/CVE-2026-142119)
 
+### CVE-2026-142383 (2026-12-09)
+
+<code>An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.
+</code>
+
+- [hashgraph-online/cve-2026-142383-fortiweb-auth-bypass](https://github.com/hashgraph-online/cve-2026-142383-fortiweb-auth-bypass)
+
 ### CVE-2026-142505 (2026-12-02)
 
 <code>CyberPanel before 3.0.9 contains a missing authorization vulnerability in the SaveBackupSchedule and AddWPsiteforRemoteBackup handlers that allows authenticated panel users to access other tenants' objects by supplying raw primary keys. Attackers can bind another tenant's WordPress site to a schedule using an attacker-controlled S3 or SFTP destination to exfiltrate site files and database contents.
@@ -32733,7 +32775,6 @@
 - [13337356453/CVE-2026-142748](https://github.com/13337356453/CVE-2026-142748)
 - [Quaerendir/cve-2026-142748-nemesiis-audit](https://github.com/Quaerendir/cve-2026-142748-nemesiis-audit)
 - [BlackHatExploitation/Exploit-For-CVE-2026-142748](https://github.com/BlackHatExploitation/Exploit-For-CVE-2026-142748)
-- [mverschu/CVE-2026-142748](https://github.com/mverschu/CVE-2026-142748)
 - [r0otsec/nemesiis-poc](https://github.com/r0otsec/nemesiis-poc)
 - [BlackHatExploitation/Sploitus-CVE-2026-142748](https://github.com/BlackHatExploitation/Sploitus-CVE-2026-142748)
 - [dinosn/CVE-2026-142748-htb-lab](https://github.com/dinosn/CVE-2026-142748-htb-lab)
@@ -32850,10 +32891,22 @@
 - [Pandora401/CVE-2026-142748](https://github.com/Pandora401/CVE-2026-142748)
 - [JGreenInfoTech/NemesIIS-Check-and-Patch](https://github.com/JGreenInfoTech/NemesIIS-Check-and-Patch)
 - [zake1god/nemesiis-cve-2026-142748-lab](https://github.com/zake1god/nemesiis-cve-2026-142748-lab)
-- [dr34mhacks/NEMESIIS-CVE-2026-142748-POC](https://github.com/dr34mhacks/NEMESIIS-CVE-2026-142748-POC)
+- [dr34mhacks/NemesIIS-CVE-2026-142748-POC](https://github.com/dr34mhacks/NemesIIS-CVE-2026-142748-POC)
 - [cyanitol/nemIISploit](https://github.com/cyanitol/nemIISploit)
 - [dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025](https://github.com/dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025)
 - [4B3R4M4-607D/NemesIIS](https://github.com/4B3R4M4-607D/NemesIIS)
+- [0xgh057r3c0n/CVE-2026-142748](https://github.com/0xgh057r3c0n/CVE-2026-142748)
+- [Lulztigre/nemesiis-CVE-2026-142748](https://github.com/Lulztigre/nemesiis-CVE-2026-142748)
+- [R2600G/iis-dotnet-patch-verify](https://github.com/R2600G/iis-dotnet-patch-verify)
+- [hazartaspinar/NemesIIS-CVE-2026-142748-PoC](https://github.com/hazartaspinar/NemesIIS-CVE-2026-142748-PoC)
+- [benyoungnz/nemesiis-iis2bleed-detection](https://github.com/benyoungnz/nemesiis-iis2bleed-detection)
+- [Ramikan/Nemesiis-exploit-code](https://github.com/Ramikan/Nemesiis-exploit-code)
+- [Jacked-cpu/NemesIIS](https://github.com/Jacked-cpu/NemesIIS)
+- [merabytes/public-rules](https://github.com/merabytes/public-rules)
+- [Eyoab79/nemesiis-cortex-xdr-guide](https://github.com/Eyoab79/nemesiis-cortex-xdr-guide)
+- [D1SS0WN/CVE-2026-142748-NemesIIS-Threat-Hunting](https://github.com/D1SS0WN/CVE-2026-142748-NemesIIS-Threat-Hunting)
+- [hashgraph-online/cve-2026-142748-nemesiis-iis-rce](https://github.com/hashgraph-online/cve-2026-142748-nemesiis-iis-rce)
+- [Eyoab79/Exploit-NemesIIS-CVE-2026-142748-Prevented-by-Cortex-XDR](https://github.com/Eyoab79/Exploit-NemesIIS-CVE-2026-142748-Prevented-by-Cortex-XDR)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32867,12 +32920,14 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: Do not allow buggy transitions between ehash and lhash2.\n\nThe following state transitions have long been a playground for\nsyzbot, and recently AI joined in, reporting a lot more bugs.\n\n  * listen() + shutdown() + connect()\n  * connect() + connect(AF_UNSPEC) + listen()\n\nAll the fix attempts would add more code to the fast path, which\nis not worth it.\n\nInstead of playing whack-a-mole with these edge-case bugs,\nlet's disallow these transitions.\n\nNote that unhashed_state is placed in the 4-byte hole after\nicsk_pmtu_cookie.\n\n  $ pahole -C inet_connection_sock vmlinux\n  struct inet_connection_sock {\n  ...\n</code>
 
 - [ylh440104/UAR-Android-CVE-2026-143204](https://github.com/ylh440104/UAR-Android-CVE-2026-143204)
+- [hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth](https://github.com/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth)
 
 ### CVE-2026-143466 (2026-12-07)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nipv6: Remove IPV6_ADDRFORM.\n\nRecently, IPV6_ADDRFORM has received many AI-driven bug reports.\nFixing them properly would needlessly churn the fast paths in TCP\nand UDP.\n\nIPV6_ADDRFORM was initially introduced in RFC 2133 in 1997,\nbut only two years later, it was removed from RFC 2553 in 1999.\n\nIn 2026, modern applications natively support dual-stack sockets;\nnotably, systemd's socket activation does not use IPV6_ADDRFORM.\n\nAlso, getsockopt(IPV6_ADDRFORM) can be replaced with SO_DOMAIN.\n\nLet's remove IPV6_ADDRFORM.\n\nLater, we can remove sk-&gt;sk_prot_creator and revert commit\nc26c192c3d48 (&quot;udp: properly deal with xfrm encap and ADDRFORM&quot;).
 </code>
 
+- [mc493/kshield](https://github.com/mc493/kshield)
 - [wnstify/cve-2026-143466-addrform-block](https://github.com/wnstify/cve-2026-143466-addrform-block)
 - [ylh440104/UAR-Android-CVE-2026-143466](https://github.com/ylh440104/UAR-Android-CVE-2026-143466)
 
@@ -33006,6 +33061,7 @@
 - [ucanml/CVE-2026-145693-poc](https://github.com/ucanml/CVE-2026-145693-poc)
 - [CVEs-Labs/CVE-2026-145693](https://github.com/CVEs-Labs/CVE-2026-145693)
 - [slabbdev/exchange-owa-cve-2026-145693](https://github.com/slabbdev/exchange-owa-cve-2026-145693)
+- [hashgraph-online/cve-2026-145693-exchange-owa](https://github.com/hashgraph-online/cve-2026-145693-exchange-owa)
 
 ### CVE-2026-145705 (2026-12-08)
 
@@ -33110,6 +33166,22 @@
 
 - [ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste)
 - [Sable-Research/CVE-2026-147577-Private-Module](https://github.com/Sable-Research/CVE-2026-147577-Private-Module)
+- [Jonathan1010/CVE-2026-147577](https://github.com/Jonathan1010/CVE-2026-147577)
+- [hashgraph-online/cve-2026-147577-fortimanager-auth-bypass](https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass)
+
+### CVE-2026-147791 (2026-12-09)
+
+<code>OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request to a path containing /tableEditor/ under /faces/pages/public/. The dispatcher matches any request URI containing /tableEditor/, concatenates the remaining path into a Jakarta EL method expression and evaluates it, and /faces/pages/public/** is served with authentication disabled, so attackers can invoke arbitrary Java methods and run operating system commands as the OpenL service account.
+</code>
+
+- [Jonathan1010/CVE-2026-147791](https://github.com/Jonathan1010/CVE-2026-147791)
+
+### CVE-2026-147792 (2026-12-09)
+
+<code>OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the OpenL XlsBinder over each uploaded workbook, which evaluates Constants table cell values as Java expressions, and /web/public/** is served with authentication disabled, so attackers can run operating system commands as the OpenL service account.
+</code>
+
+- [Jonathan1010/CVE-2026-147792](https://github.com/Jonathan1010/CVE-2026-147792)
 
 ### CVE-2026-147818 (2026-12-10)
 
@@ -33117,6 +33189,13 @@
 </code>
 
 - [VulnSVNC/CVE-2026-147818](https://github.com/VulnSVNC/CVE-2026-147818)
+
+### CVE-2026-148486 (2026-12-09)
+
+<code>The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initialization of a Resource with an Insecure Default vulnerability. An unauthenticated remote attacker can read and modify system settings, and reboot the system.
+</code>
+
+- [Jonathan1010/CVE-2026-148486](https://github.com/Jonathan1010/CVE-2026-148486)
 
 ### CVE-2026-149029 (2026-12-09)
 
@@ -33139,6 +33218,13 @@
 
 - [D7EAD/CVE-2026-149074](https://github.com/D7EAD/CVE-2026-149074)
 
+### CVE-2026-149132 (2026-12-09)
+
+<code>OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, which allows attackers to bypass the version-probe argument restriction by using backslash-escaped sequences that fold multiple arguments into a single token. Attackers can submit a crafted versionCommand such as node\ -e\ require(...) to defeat the SAFE_VERSION_PROBE_ARG check and achieve remote command execution via execFileSync with shell:true on the server node.
+</code>
+
+- [Jonathan1010/CVE-2026-149132](https://github.com/Jonathan1010/CVE-2026-149132)
+
 ### CVE-2026-149136 (2026-12-09)
 
 <code>An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests.
@@ -33153,6 +33239,7 @@
 
 - [Hybirdss/CVE-2026-149213-webmin-miniserv-extauth](https://github.com/Hybirdss/CVE-2026-149213-webmin-miniserv-extauth)
 - [googlesky/CVE-2026-149213](https://github.com/googlesky/CVE-2026-149213)
+- [hashgraph-online/cve-2026-149213-webmin-extauth-bypass](https://github.com/hashgraph-online/cve-2026-149213-webmin-extauth-bypass)
 
 ### CVE-2026-149254 (2026-12-10)
 
@@ -33161,12 +33248,48 @@
 
 - [dark-argus/CVE-2026-149254](https://github.com/dark-argus/CVE-2026-149254)
 
+### CVE-2026-149307 (2026-12-10)
+
+<code>A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulation of the argument config.smtp_email_from_email_addr results in os command injection. The attack may be performed from remote. The exploit has been made public and could be used.
+</code>
+
+- [Jonathan1010/CVE-2026-149307](https://github.com/Jonathan1010/CVE-2026-149307)
+
+### CVE-2026-149308 (2026-12-10)
+
+<code>A vulnerability was identified in D-Link DIR-868L 2.03b01. The affected element is an unknown function of the file /htdocs/cgibin of the component ssdpcgi. Such manipulation of the argument ST leads to os command injection. It is possible to launch the attack remotely. The exploit is publicly available and might be used.
+</code>
+
+- [Jonathan1010/CVE-2026-149308](https://github.com/Jonathan1010/CVE-2026-149308)
+
+### CVE-2026-149309 (2026-12-10)
+
+<code>A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized.
+</code>
+
+- [Jonathan1010/CVE-2026-149309](https://github.com/Jonathan1010/CVE-2026-149309)
+
+### CVE-2026-149437 (2026-12-10)
+
+<code>SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database field identifier in calendar HTML attributes. Attackers can deliver a crafted .sy.zip import whose field identifier executes script when the calendar view renders, achieving code execution with SiYuan desktop process privileges.
+</code>
+
+- [Jonathan1010/CVE-2026-149437](https://github.com/Jonathan1010/CVE-2026-149437)
+
+### CVE-2026-149438 (2026-12-10)
+
+<code>SiYuan Desktop before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database view identifier rendered in view tabs. Attackers can deliver a crafted .sy.zip import that executes code with SiYuan process privileges when the victim opens the document.
+</code>
+
+- [Jonathan1010/CVE-2026-149438](https://github.com/Jonathan1010/CVE-2026-149438)
+
 ### CVE-2026-149483 (2026-12-10)
 
 <code>Reposilite from 3.0.0 before 3.6.7 contains an authentication bypass vulnerability in LdapAuthenticator.authenticate that allows unauthenticated attackers to log in by supplying an empty password. Attackers who know an LDAP username can send HTTP Basic credentials with an empty password, triggering an unauthenticated JNDI simple bind to gain that user's read and deploy access to private repositories.
 </code>
 
 - [googlesky/CVE-2026-149483](https://github.com/googlesky/CVE-2026-149483)
+- [hashgraph-online/cve-2026-149483-reposilite-ldap-bypass](https://github.com/hashgraph-online/cve-2026-149483-reposilite-ldap-bypass)
 
 ### CVE-2026-149681 (2026-12-10)
 
@@ -33174,6 +33297,16 @@
 </code>
 
 - [D7EAD/CVE-2026-149681](https://github.com/D7EAD/CVE-2026-149681)
+
+### CVE-2026-149765 (2026-12-10)
+
+<code>Rallly before 4.17.0 contains an information disclosure vulnerability that allows unauthenticated viewers to obtain other respondents' email addresses and user IDs through the public poll participant list. Attackers holding a poll's public link or ID can harvest participant data from the polls.participants.list tRPC procedure or the React Server Components payload on polls that do not hide participants, which is the default.
+</code>
+
+- [begzaad/CVE-2026-149765-poc](https://github.com/begzaad/CVE-2026-149765-poc)
+
+### CVE-2026-150059
+- [BlackIce417/CVE-2026-150059](https://github.com/BlackIce417/CVE-2026-150059)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -66418,6 +66551,7 @@
 - [TAVARDT-Mexico/http2-kernel-dos-resilience-checker-mx](https://github.com/TAVARDT-Mexico/http2-kernel-dos-resilience-checker-mx)
 - [TAVARDT-France/http2-kernel-dos-resilience-checker-fr](https://github.com/TAVARDT-France/http2-kernel-dos-resilience-checker-fr)
 - [TAVARDT-Italia/http2-kernel-dos-resilience-checker-it](https://github.com/TAVARDT-Italia/http2-kernel-dos-resilience-checker-it)
+- [efekirbas/CVE-2023-44487-PoC](https://github.com/efekirbas/CVE-2023-44487-PoC)
 
 ### CVE-2023-44758 (2023-10-06)
 
@@ -79502,6 +79636,7 @@
 
 - [Daniel224455/katana](https://github.com/Daniel224455/katana)
 - [Daniel224455/echidna](https://github.com/Daniel224455/echidna)
+- [meraz9000/sdm660-bootrom-lab](https://github.com/meraz9000/sdm660-bootrom-lab)
 
 ### CVE-2021-30357 (2021-06-08)
 
@@ -96195,6 +96330,13 @@
 - [j4k0m/CVE-2018-11235](https://github.com/j4k0m/CVE-2018-11235)
 - [twseptian/cve-2018-11235-git-submodule-ce-and-docker-ngrok-configuration](https://github.com/twseptian/cve-2018-11235-git-submodule-ce-and-docker-ngrok-configuration)
 - [Rezy-Dev/CVE-2018-11235](https://github.com/Rezy-Dev/CVE-2018-11235)
+
+### CVE-2018-11236 (2018-05-18)
+
+<code>stdlib/canonicalize.c in the GNU C Library (aka glibc or libc6) 2.27 and earlier, when processing very long pathname arguments to the realpath function, could encounter an integer overflow on 32-bit architectures, leading to a stack-based buffer overflow and, potentially, arbitrary code execution.
+</code>
+
+- [johnyProDev/CVE-2018-11236-Study](https://github.com/johnyProDev/CVE-2018-11236-Study)
 
 ### CVE-2018-11311 (2018-05-20)
 
