@@ -17523,6 +17523,13 @@
 
 - [googlesky/CVE-2026-67429](https://github.com/googlesky/CVE-2026-67429)
 
+### CVE-2026-67532 (2026-12-10)
+
+<code>FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss claim and appended it to the allowed issuers passed to jwtVerify, making issuer validation accept any claim on a token signed by a configured JWKS key. session:verify in libs/sdk/src/auth/flows/session.verify.flow.ts accepted successful transparent-mode verification, and the transparent-mode flow did not validate JWT aud. This allowed a token issued for another service using the same identity-provider key material to be replayed against the target service. A low-privileged holder of such a token could authenticate to protected MCP or HTTP routes and access resources or perform actions exposed by the affected server without the intended issuer or service audience. The issuer flaw is in @frontmcp/auth and the audience enforcement flaw is in @frontmcp/sdk. This issue is fixed in version 1.5.4.
+</code>
+
+- [hashgraph-online/frontmcp-67532-jwt-bypass](https://github.com/hashgraph-online/frontmcp-67532-jwt-bypass)
+
 ### CVE-2026-67595 (2026-07-29)
 
 <code>VaahCMS versions 2.0.0 through 2.3.4 contain a malicious obfuscated JavaScript payload embedded in the Blade template responsible for rendering security OTP emails, allowing remote attackers to execute unauthorized code in any browser that renders the affected email template with JavaScript enabled. The payload establishes a WebSocket connection to a hardcoded command-and-control endpoint, installs a password-field keylogger using MutationObserver to capture dynamically added inputs, scrapes WhatsApp Web DOM content, and accepts remote commands to redirect or overwrite the rendered page.
@@ -21106,6 +21113,20 @@
 
 - [MS-0x404/CVE-2026-92099](https://github.com/MS-0x404/CVE-2026-92099)
 
+### CVE-2026-92153 (2026-10-14)
+
+<code>F´ (F Prime) is a framework that enables development and deployment of spaceflight and other embedded software applications. Prior to 4.3.0, Svc::FileUplink handling of Fw::FilePacket::StartPacket destination paths FileUplink copies the packet-controlled destinationPath and opens it for writing without canonicalization or confinement to an upload directory. When a peer able to send file-uplink packets supplies an absolute, traversing, or otherwise attacker-selected writable destination path, files can be created or overwritten at attacker-selected writable filesystem locations, affecting integrity and potentially availability. This issue is fixed in version 4.3.0.
+</code>
+
+- [0xmrma/CVE-2026-92153](https://github.com/0xmrma/CVE-2026-92153)
+
+### CVE-2026-92154 (2026-10-14)
+
+<code>F´ (F Prime) is a framework that enables development and deployment of spaceflight and other embedded software applications. Prior to 4.2.0, Svc::FileUplink handleDataPacket offset and size validation is vulnerable because the component checks byteOffset plus dataSize with wrapping U32 arithmetic and then seeks to the large attacker-controlled offset before writing. When a file-uplink DATA packet supplies a byteOffset and dataSize whose unsigned sum wraps below the declared file size, data can be written beyond the declared upload size, causing file integrity loss and potentially large sparse-file growth or resource exhaustion. This issue is fixed in version 4.2.0.
+</code>
+
+- [0xmrma/CVE-2026-92154](https://github.com/0xmrma/CVE-2026-92154)
+
 ### CVE-2026-92162 (2026-10-20)
 
 <code>Flatpak is a system for building, distributing, and running sandboxed desktop applications on Linux. Prior to version 1.18.1, on systems where at least one OCI remote is configured (most common on Fedora systems), a malicious local user in an active local session could use a crafted architecture name to trick the `flatpak-system-helper` process into creating a root-owned directory tree with contents determined by the OCI remote, plus a root-owned `lock` file and `icons` directory, outside the intended root directory. If this vulnerability is combined with other vulnerabilities also fixed in 1.18.1, the combination can lead to local root privilege escalation. This particular vulnerability is not believed to be exploitable if there are no OCI remotes configured (common on non-Fedora systems). Version 1.18.1 patches the issue.
@@ -21602,6 +21623,9 @@
 
 ### CVE-2026-95149
 - [reputati0n/CVE-2026-95149](https://github.com/reputati0n/CVE-2026-95149)
+
+### CVE-2026-95181
+- [levi-5002/wavlink-cve-2026-95181](https://github.com/levi-5002/wavlink-cve-2026-95181)
 
 ### CVE-2026-95267
 - [netuseradministrator/CVE-2026-95267](https://github.com/netuseradministrator/CVE-2026-95267)
@@ -23567,6 +23591,7 @@
 - [hashgraph-online/cve-2026-105519-iis-forms-auth-bypass](https://github.com/hashgraph-online/cve-2026-105519-iis-forms-auth-bypass)
 - [cve-2026-105519/cve-2026-105519](https://github.com/cve-2026-105519/cve-2026-105519)
 - [covertswarmlabs/IIS-Vuln-Patch-Check](https://github.com/covertswarmlabs/IIS-Vuln-Patch-Check)
+- [valystrum/Valystrum-CVE-2026-105519-Hunt](https://github.com/valystrum/Valystrum-CVE-2026-105519-Hunt)
 
 ### CVE-2026-105642 (2026-10-05)
 
@@ -23581,6 +23606,7 @@
 </code>
 
 - [Iceman2050/mcp-patch-gap-scanner](https://github.com/Iceman2050/mcp-patch-gap-scanner)
+- [PersiaF04/hacktheheck-cve-2026-105697](https://github.com/PersiaF04/hacktheheck-cve-2026-105697)
 
 ### CVE-2026-105761 (2026-10-05)
 
@@ -24192,6 +24218,7 @@
 </code>
 
 - [ms5573/puparazee](https://github.com/ms5573/puparazee)
+- [AlbertoJAMA/albertojama.github.io](https://github.com/AlbertoJAMA/albertojama.github.io)
 - [corelight/php2shell-detect](https://github.com/corelight/php2shell-detect)
 - [zhaoboy9692/CVE-2026-109618](https://github.com/zhaoboy9692/CVE-2026-109618)
 - [zhaoboy9692/CVE-2026-109618_](https://github.com/zhaoboy9692/CVE-2026-109618_)
@@ -24984,6 +25011,7 @@
 - [zufaralam02/php2shell-cve-lab](https://github.com/zufaralam02/php2shell-cve-lab)
 - [php2shell-cve/php2shell-cve-2026-109618-cve-2026-109619](https://github.com/php2shell-cve/php2shell-cve-2026-109618-cve-2026-109619)
 - [idris0001/php2shell-ml-defense](https://github.com/idris0001/php2shell-ml-defense)
+- [AlbertoJAMA/php2shell-scanner](https://github.com/AlbertoJAMA/php2shell-scanner)
 
 ### CVE-2026-109619 (2026-10-21)
 
@@ -27609,6 +27637,7 @@
 - [CaptainAI-Labs/CVE-2026-123007](https://github.com/CaptainAI-Labs/CVE-2026-123007)
 - [googlesky/CVE-2026-123007](https://github.com/googlesky/CVE-2026-123007)
 - [ikow/nginx2root-poc](https://github.com/ikow/nginx2root-poc)
+- [oflavioc/nginx2root](https://github.com/oflavioc/nginx2root)
 
 ### CVE-2026-123010 (2026-11-05)
 
@@ -27703,6 +27732,7 @@
 - [ch3m1cl/CVE-2026-123158](https://github.com/ch3m1cl/CVE-2026-123158)
 - [alpha-bet-404/SSHole-CVE-2026-123158-Exploit](https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit)
 - [BardLaudian/CVE-2026-123158](https://github.com/BardLaudian/CVE-2026-123158)
+- [PatyManuCryBone/CVE-2026-123158-SSHole](https://github.com/PatyManuCryBone/CVE-2026-123158-SSHole)
 
 ### CVE-2026-123210 (2026-11-24)
 
@@ -32074,6 +32104,7 @@
 - [prap05/cve-2026-142748-nemesiis-lab](https://github.com/prap05/cve-2026-142748-nemesiis-lab)
 - [orjanj/NemesIIS_threat_hunter](https://github.com/orjanj/NemesIIS_threat_hunter)
 - [xavz1/NemesISSPatch](https://github.com/xavz1/NemesISSPatch)
+- [bilkil53/DotNet_Zafiyetleri_2026](https://github.com/bilkil53/DotNet_Zafiyetleri_2026)
 - [kayabaguette/cve-2026-142748](https://github.com/kayabaguette/cve-2026-142748)
 - [x3by/CVE-2026-142748-PoC](https://github.com/x3by/CVE-2026-142748-PoC)
 - [RahilSahu/nemesiis-detector](https://github.com/RahilSahu/nemesiis-detector)
@@ -32156,6 +32187,8 @@
 - [BlackArrowsDev/Security-Nemesiis-remediate](https://github.com/BlackArrowsDev/Security-Nemesiis-remediate)
 - [mattm225/IIS_Security_Check](https://github.com/mattm225/IIS_Security_Check)
 - [HS4Solutions/CVE-2026-142748-NemesIIS-Scanner](https://github.com/HS4Solutions/CVE-2026-142748-NemesIIS-Scanner)
+- [cloud-secure-ai/nemesiis-machine-key-rotation](https://github.com/cloud-secure-ai/nemesiis-machine-key-rotation)
+- [owais2003/iishell-CVE-2026-142748](https://github.com/owais2003/iishell-CVE-2026-142748)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32187,7 +32220,6 @@
 
 - [suominen/CVE-2026-143532](https://github.com/suominen/CVE-2026-143532)
 - [ilnarildarovuch2/CVE-2026-143532-PoC](https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC)
-- [privatebyte-com/linux-dec2026-audit](https://github.com/privatebyte-com/linux-dec2026-audit)
 
 ### CVE-2026-143961 (2026-12-03)
 
@@ -32330,6 +32362,7 @@
 - [YOLOP0wn/iis2bleed-exploit](https://github.com/YOLOP0wn/iis2bleed-exploit)
 - [kasem545/IIS2Bleed-CVE-2026-145705](https://github.com/kasem545/IIS2Bleed-CVE-2026-145705)
 - [JW-0042/server-update-manager](https://github.com/JW-0042/server-update-manager)
+- [valystrum/Valystrum-IIS2Bleed-Hunt](https://github.com/valystrum/Valystrum-IIS2Bleed-Hunt)
 
 ### CVE-2026-145717 (2026-12-09)
 
@@ -32530,6 +32563,27 @@
 </code>
 
 - [D7EAD/CVE-2026-150137](https://github.com/D7EAD/CVE-2026-150137)
+
+### CVE-2026-150359 (2026-12-11)
+
+<code>freeDiameter 1.1.0 before 2.0.1 contains a stack-based buffer over-read in the app_radgw auth_diam_ans() function when formatting the Error-Reporting-Host AVP. A Diameter server or agent can send an Error-Reporting-Host value of 233 bytes or more to leak stack memory into RADIUS Reply-Message attributes or crash the daemon.
+</code>
+
+- [D7EAD/CVE-2026-150359](https://github.com/D7EAD/CVE-2026-150359)
+
+### CVE-2026-150504 (2026-12-12)
+
+<code>Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers knowing an admin password to skip the passkey second factor via /complete-2fa. Attackers can submit the password to /login then POST directly to /complete-2fa to obtain an admin session controlling invitations, media server users, and stored credentials.
+</code>
+
+- [begzaad/CVE-2026-150504-poc](https://github.com/begzaad/CVE-2026-150504-poc)
+
+### CVE-2026-150509 (2026-12-12)
+
+<code>Komodo before 2.4.0 contains a missing authorization vulnerability that allows Read-level users to obtain resource webhook_secret values through GetBuild, GetRepo, GetStack and other read handlers. Attackers can sign forged /listener webhooks with the disclosed secret to run builds, stack deploys, syncs, procedures and actions as the administrator Git Webhook user.
+</code>
+
+- [begzaad/CVE-2026-150509-poc](https://github.com/begzaad/CVE-2026-150509-poc)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -105199,7 +105253,6 @@
 - [malredfan/metasploitable2-pentest](https://github.com/malredfan/metasploitable2-pentest)
 - [xsmorl/samba-usermap-script-exploit](https://github.com/xsmorl/samba-usermap-script-exploit)
 - [JamariTorian/Samba-Vulnerability-Assessment-and-Security-Remediation-CVE-2007-2447](https://github.com/JamariTorian/Samba-Vulnerability-Assessment-and-Security-Remediation-CVE-2007-2447)
-- [JamariTorian/JamariTorian](https://github.com/JamariTorian/JamariTorian)
 
 ### CVE-2007-3280 (2007-06-19)
 
