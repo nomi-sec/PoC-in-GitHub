@@ -12464,6 +12464,7 @@
 - [haruka-30/HLK-AL10---CVE-2026-43499](https://github.com/haruka-30/HLK-AL10---CVE-2026-43499)
 - [bxffhss/iqoo-z6-temp-root](https://github.com/bxffhss/iqoo-z6-temp-root)
 - [Angelkawaii2/byd-dilink3-root](https://github.com/Angelkawaii2/byd-dilink3-root)
+- [seele0019/CVE-2026-43499-HBN-AL10-KernelSU](https://github.com/seele0019/CVE-2026-43499-HBN-AL10-KernelSU)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -20713,6 +20714,7 @@
 
 - [crisprss/CVE-2026-88235](https://github.com/crisprss/CVE-2026-88235)
 - [wa6n3r/CVE-2026-88235](https://github.com/wa6n3r/CVE-2026-88235)
+- [araizcorp/CVE-2026-88235-DAEDALUS-CBS](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS)
 
 ### CVE-2026-88533
 - [HEMLOCK-LYK/CVE-2026-88533](https://github.com/HEMLOCK-LYK/CVE-2026-88533)
@@ -30781,13 +30783,6 @@
 
 - [googlesky/CVE-2026-135392](https://github.com/googlesky/CVE-2026-135392)
 
-### CVE-2026-135414 (2026-11-24)
-
-<code>Server-side request forgery in Amazon OpenSearch Service service software before R20260720 might allow an authenticated user with permission to manage snapshots to make the service send requests to network destinations of their choosing via the snapshot repository endpoint setting. This issue is addressed in service software R20260720. Customers should update their domains to R20260720 or later.
-</code>
-
-- [HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF](https://github.com/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF)
-
 ### CVE-2026-135436 (2026-11-23)
 
 <code>KindleEar 3.0.0 through 3.5.3 contains a remote code execution vulnerability that allows authenticated non-admin users to run Python code by uploading malicious recipes. Attackers can submit crafted recipe source to the /recipe/upload action, which calibre compile_recipe executes via exec() without sandboxing, gaining root code execution in the Docker container and access to password hashes.
@@ -31293,6 +31288,13 @@
 </code>
 
 - [googlesky/CVE-2026-136139](https://github.com/googlesky/CVE-2026-136139)
+
+### CVE-2026-136270 (2026-12-08)
+
+<code>The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.
+</code>
+
+- [Ssss4562/cve-2026-136270-poc](https://github.com/Ssss4562/cve-2026-136270-poc)
 
 ### CVE-2026-136351 (2026-12-02)
 
@@ -32196,7 +32198,7 @@
 - [D1SS0WN/CVE-2026-142748-NemesIIS-Threat-Hunting](https://github.com/D1SS0WN/CVE-2026-142748-NemesIIS-Threat-Hunting)
 - [hashgraph-online/cve-2026-142748-nemesiis-iis-rce](https://github.com/hashgraph-online/cve-2026-142748-nemesiis-iis-rce)
 - [Eyoab79/Exploit-NemesIIS-CVE-2026-142748-Prevented-by-Cortex-XDR](https://github.com/Eyoab79/Exploit-NemesIIS-CVE-2026-142748-Prevented-by-Cortex-XDR)
-- [ZSHYSRC/POC_CVE-2026-142748](https://github.com/ZSHYSRC/POC_CVE-2026-142748)
+- [ZSHYSRC/CVE-2026-142748_GUI](https://github.com/ZSHYSRC/CVE-2026-142748_GUI)
 - [pjcampbe11/nemesiis-detection](https://github.com/pjcampbe11/nemesiis-detection)
 - [cloudek-hosting-team/nemesiis-exposure-check](https://github.com/cloudek-hosting-team/nemesiis-exposure-check)
 - [Salehswt/Hunt-NemesIISBleedPass](https://github.com/Salehswt/Hunt-NemesIISBleedPass)
@@ -32212,13 +32214,18 @@
 - [mattm225/IIS_Security_Check](https://github.com/mattm225/IIS_Security_Check)
 - [HS4Solutions/CVE-2026-142748-NemesIIS-Scanner](https://github.com/HS4Solutions/CVE-2026-142748-NemesIIS-Scanner)
 - [cloud-secure-ai/nemesiis-machine-key-rotation](https://github.com/cloud-secure-ai/nemesiis-machine-key-rotation)
-- [owais2003/iishell-CVE-2026-142748](https://github.com/owais2003/iishell-CVE-2026-142748)
 - [zeallag/NemesIISChecker](https://github.com/zeallag/NemesIISChecker)
 - [dexteon/CVE-2026-142748-poc](https://github.com/dexteon/CVE-2026-142748-poc)
 - [r4vencrane/Zero-NemesIIS](https://github.com/r4vencrane/Zero-NemesIIS)
 - [Certbn/CVE-2026-142748-ASP.NET-.NET-Framework-NemesIIS-](https://github.com/Certbn/CVE-2026-142748-ASP.NET-.NET-Framework-NemesIIS-)
 - [sardine-web/nemesiis-CVE-2026-142748](https://github.com/sardine-web/nemesiis-CVE-2026-142748)
-- [ZSHYSRC/CVE-2026-142748_CVE-2026-105519](https://github.com/ZSHYSRC/CVE-2026-142748_CVE-2026-105519)
+- [ZSHYSRC/CVE-2026-142748_CVE-2026-105519_GUI](https://github.com/ZSHYSRC/CVE-2026-142748_CVE-2026-105519_GUI)
+- [Tokami05/NemesIIS-CVE-2026-142748](https://github.com/Tokami05/NemesIIS-CVE-2026-142748)
+- [Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper](https://github.com/Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper)
+- [araizcorp/CVE-2026-142748-ORPHEUS-IIS](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS)
+- [owais2003/iishell-CVE-2026-142748](https://github.com/owais2003/iishell-CVE-2026-142748)
+- [ZafranYusof/nemes-iis-toolkit](https://github.com/ZafranYusof/nemes-iis-toolkit)
+- [secdev02/IISniper](https://github.com/secdev02/IISniper)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32496,6 +32503,7 @@
 - [ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste)
 - [Sable-Research/CVE-2026-147577-Private-Module](https://github.com/Sable-Research/CVE-2026-147577-Private-Module)
 - [hashgraph-online/cve-2026-147577-fortimanager-auth-bypass](https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass)
+- [dexteon/CVE-2026-147577-poc](https://github.com/dexteon/CVE-2026-147577-poc)
 
 ### CVE-2026-147818 (2026-12-10)
 
@@ -32628,6 +32636,13 @@
 </code>
 
 - [begzaad/CVE-2026-150509-poc](https://github.com/begzaad/CVE-2026-150509-poc)
+
+### CVE-2026-150603 (2026-12-12)
+
+<code>Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.2.0 through 0.41.0, nvm downloads each node.js or io.js archive to a fixed path derived from its name, verifies its checksum there, and then uses it. curl opens its output file only when the response body begins, so the download of an earlier, still running `nvm install` of the same version can open that path after a later install has removed it, and write into it after the later install's checksum has passed, while the archive is extracted. The substituted archive is installed and run, and stays in the cache that `nvm install --offline` uses without a checksum. Exploitation requires an attacker who controls the archive downloads but not `SHASUMS256.txt`, such as a mirror (`NVM_NODEJS_ORG_MIRROR`) that serves archives from a different CDN, redirect target, or caching proxy than its checksums, and two overlapping installs of the same version, which the install lock in 0.40.7 and later prevents unless it was removed by `nvm cache clear`, taken over as stale, or deleted by hand. Version 0.42.0 downloads each archive into a new private temporary directory.
+</code>
+
+- [hashgraph-online/cve-2026-150603-nvm-checksum-race](https://github.com/hashgraph-online/cve-2026-150603-nvm-checksum-race)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -46679,6 +46694,7 @@
 - [dopaminauta/onetwoseven-writeup](https://github.com/dopaminauta/onetwoseven-writeup)
 - [Vedantk6403/KOOBE-Guard](https://github.com/Vedantk6403/KOOBE-Guard)
 - [mc493/kshield](https://github.com/mc493/kshield)
+- [JashanVirk07/cve-2024-1086-project](https://github.com/JashanVirk07/cve-2024-1086-project)
 
 ### CVE-2024-1112 (2024-01-31)
 
@@ -48167,7 +48183,6 @@
 - [Symbolexe/CVE-2024-6387](https://github.com/Symbolexe/CVE-2024-6387)
 - [harshinsecurity/sentinelssh](https://github.com/harshinsecurity/sentinelssh)
 - [t3rry327/cve-2024-6387-poc](https://github.com/t3rry327/cve-2024-6387-poc)
-- [jocker2410/CVE-2024-6387_poc](https://github.com/jocker2410/CVE-2024-6387_poc)
 - [turbobit/CVE-2024-6387-OpenSSH-Vulnerability-Checker](https://github.com/turbobit/CVE-2024-6387-OpenSSH-Vulnerability-Checker)
 - [sms2056/CVE-2024-6387](https://github.com/sms2056/CVE-2024-6387)
 - [invaderslabs/regreSSHion-CVE-2024-6387-](https://github.com/invaderslabs/regreSSHion-CVE-2024-6387-)
@@ -59909,6 +59924,7 @@
 - [kasnria001/pwnage24mtk](https://github.com/kasnria001/pwnage24mtk)
 - [wzy114514sb/pwnage24mtk](https://github.com/wzy114514sb/pwnage24mtk)
 - [ELF-RC/mtk_logo_toolkit](https://github.com/ELF-RC/mtk_logo_toolkit)
+- [ELF-RC/mtk_dtbo_toolkit](https://github.com/ELF-RC/mtk_dtbo_toolkit)
 
 ### CVE-2023-20768 (2023-07-04)
 
@@ -95556,6 +95572,7 @@
 </code>
 
 - [johnyProDev/CVE-2018-11236-Study](https://github.com/johnyProDev/CVE-2018-11236-Study)
+- [johnyProDev/CVE-2018-11236-PoC](https://github.com/johnyProDev/CVE-2018-11236-PoC)
 
 ### CVE-2018-11311 (2018-05-20)
 
@@ -101858,6 +101875,7 @@
 - [bcononugbor-source/OpenVAS-Vulnerability-Analysis-Incident-Response-Report](https://github.com/bcononugbor-source/OpenVAS-Vulnerability-Analysis-Incident-Response-Report)
 - [diegslva/cve-2015-3306-lab](https://github.com/diegslva/cve-2015-3306-lab)
 - [cveForge/CVE-2015-3306](https://github.com/cveForge/CVE-2015-3306)
+- [RootedByVivek/kenobi-thm-writeup](https://github.com/RootedByVivek/kenobi-thm-writeup)
 
 ### CVE-2015-3337 (2015-05-01)
 
