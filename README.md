@@ -2768,6 +2768,7 @@
 - [joaovicdev/EXPLOIT-CVE-2026-9198](https://github.com/joaovicdev/EXPLOIT-CVE-2026-9198)
 - [Riftweld/langflow-cve-2026-9198](https://github.com/Riftweld/langflow-cve-2026-9198)
 - [Edward-w-Jack/CVE-2026-9198](https://github.com/Edward-w-Jack/CVE-2026-9198)
+- [RiadhBenlamine/CVE-2026-9198-exploit](https://github.com/RiadhBenlamine/CVE-2026-9198-exploit)
 
 ### CVE-2026-9254 (2026-08-24)
 
@@ -3679,6 +3680,13 @@
 </code>
 
 - [murrez/CVE-2026-13249](https://github.com/murrez/CVE-2026-13249)
+
+### CVE-2026-13341 (2026-07-03)
+
+<code>A vulnerability exists in the Kong Konnect Model Context Protocol (MCP) server prior to version 1.0.0, which could allow a remote attacker to perform an indirect prompt injection attack and execute unintended API requests.
+</code>
+
+- [cokovali10-sketch/BlackBoxGate](https://github.com/cokovali10-sketch/BlackBoxGate)
 
 ### CVE-2026-13355 (2026-09-22)
 
@@ -6176,7 +6184,7 @@
 </code>
 
 - [Augmaster/POC-CVE-2026-23520](https://github.com/Augmaster/POC-CVE-2026-23520)
-- [cypher-21/CVE-2026-23520](https://github.com/cypher-21/CVE-2026-23520)
+- [parosh-sec/CVE-2026-23520](https://github.com/parosh-sec/CVE-2026-23520)
 
 ### CVE-2026-23524 (2026-01-21)
 
@@ -12465,6 +12473,7 @@
 - [bxffhss/iqoo-z6-temp-root](https://github.com/bxffhss/iqoo-z6-temp-root)
 - [Angelkawaii2/byd-dilink3-root](https://github.com/Angelkawaii2/byd-dilink3-root)
 - [seele0019/CVE-2026-43499-HBN-AL10-KernelSU](https://github.com/seele0019/CVE-2026-43499-HBN-AL10-KernelSU)
+- [ZhengWill/GhostLock-HonorFne](https://github.com/ZhengWill/GhostLock-HonorFne)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -20859,6 +20868,13 @@
 
 - [oscerd/CVE-2026-88901](https://github.com/oscerd/CVE-2026-88901)
 
+### CVE-2026-88965 (2026-12-09)
+
+<code>Grafana's signup completion endpoint did not verify that the caller controlled the email address supplied in the request. On an instance where user signup is enabled, an unauthenticated attacker could complete signup for an address they did not control: no verification code was required unless email verification was enabled, and when it was, a code previously issued for that address was accepted even if it had already been used or revoked. Where a pending organization invitation existed for that address, the attacker was granted the invited role, up to Organization Administrator, in the inviting organization without possessing the invitation code, and received an authenticated session in the same response. Where the new account already belonged to the inviting organization, the invitation was consumed without granting any role, so the intended recipient could no longer accept it. Instances where user signup is disabled, which is the default configuration, are not affected.
+</code>
+
+- [ex-cal1bur/CVE-2026-88965](https://github.com/ex-cal1bur/CVE-2026-88965)
+
 ### CVE-2026-88996 (2026-09-25)
 
 <code>The WPForms – AI Form Builder for WordPress – Contact Forms, Payment Forms, Survey Form, Quiz &amp; More plugin for WordPress is vulnerable to Reflected Cross-Site Scripting via 'page_title' POST Parameter via {page_title} Smart Tag in all versions up to, and including, 2.0.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that execute if they can successfully trick a user into performing an action such as clicking on a link. This is only exploitable on forms whose admin-authored confirmation message places the {page_title} Smart Tag inside an HTML attribute context.
@@ -21005,6 +21021,7 @@
 </code>
 
 - [HORKimhab/CVE-2026-90898](https://github.com/HORKimhab/CVE-2026-90898)
+- [hashgraph-online/bifrost-90898-gateway-campaign](https://github.com/hashgraph-online/bifrost-90898-gateway-campaign)
 
 ### CVE-2026-90907 (2026-09-29)
 
@@ -23615,6 +23632,8 @@
 - [valystrum/Valystrum-CVE-2026-105519-Hunt](https://github.com/valystrum/Valystrum-CVE-2026-105519-Hunt)
 - [3tternp/CVE-2026-105519-IIS-Checker](https://github.com/3tternp/CVE-2026-105519-IIS-Checker)
 - [litobro/CVE-2026-105519_check](https://github.com/litobro/CVE-2026-105519_check)
+- [tc4dy/CVE-2026-105519-PoC-Exploit](https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit)
+- [basesixtythree/B63-POC-CVE-2026-105519](https://github.com/basesixtythree/B63-POC-CVE-2026-105519)
 
 ### CVE-2026-105642 (2026-10-05)
 
@@ -25763,6 +25782,7 @@
 
 - [MchinaMd57764/CVE-2026-112706-CoreMedia-fd-leak](https://github.com/MchinaMd57764/CVE-2026-112706-CoreMedia-fd-leak)
 - [794pn2s6fh-hub/CVE-2026-112706-apple-watch](https://github.com/794pn2s6fh-hub/CVE-2026-112706-apple-watch)
+- [DanMianBenMian/CoreMediaPoC](https://github.com/DanMianBenMian/CoreMediaPoC)
 
 ### CVE-2026-112816 (2026-10-30)
 
@@ -26791,6 +26811,13 @@
 </code>
 
 - [al4n4n/CVE-2026-118306](https://github.com/al4n4n/CVE-2026-118306)
+
+### CVE-2026-118368 (2026-11-11)
+
+<code>Akaunting 3.3.0 contains a stored cross-site scripting vulnerability in the XLSX item-import workflow. An authenticated Manager can import an item whose name contains HTML. When another authenticated user selects that item while creating a document, Akaunting places the stored name in an invoice or bill line item through Vue v-html, causing attacker-controlled markup to execute in the victim's Akaunting origin.
+</code>
+
+- [k2nguts/akaunting-3.3.0-stored-xss](https://github.com/k2nguts/akaunting-3.3.0-stored-xss)
 
 ### CVE-2026-118378 (2026-10-28)
 
@@ -30488,7 +30515,7 @@
 
 ### CVE-2026-135173 (2026-11-23)
 
-<code>PdfPig through 0.1.16 contains an uncontrolled recursion vulnerability that allows attackers to crash applications by supplying crafted PDF documents with self-referencing AcroForm /Kids or deeply nested marked content. Attackers can trigger an uncatchable StackOverflowException in AcroFormFactory.GetAcroField or Page.GetOptionalContentsRecursively, terminating any process reading form fields or optional content.
+<code>UglyToad PdfPig through 0.1.16 contains an uncontrolled recursion vulnerability in AcroFormFactory.GetAcroField that allows attackers to crash applications by supplying self-referencing AcroForm field /Kids entries. Attackers can craft PDFs with cyclic or deeply nested form fields that trigger an uncatchable StackOverflowException, terminating any process reading form fields through PdfDocument.TryGetForm.
 </code>
 
 - [googlesky/CVE-2026-135173](https://github.com/googlesky/CVE-2026-135173)
@@ -32198,7 +32225,7 @@
 - [D1SS0WN/CVE-2026-142748-NemesIIS-Threat-Hunting](https://github.com/D1SS0WN/CVE-2026-142748-NemesIIS-Threat-Hunting)
 - [hashgraph-online/cve-2026-142748-nemesiis-iis-rce](https://github.com/hashgraph-online/cve-2026-142748-nemesiis-iis-rce)
 - [Eyoab79/Exploit-NemesIIS-CVE-2026-142748-Prevented-by-Cortex-XDR](https://github.com/Eyoab79/Exploit-NemesIIS-CVE-2026-142748-Prevented-by-Cortex-XDR)
-- [ZSHYSRC/CVE-2026-142748_GUI](https://github.com/ZSHYSRC/CVE-2026-142748_GUI)
+- [lubansec/CVE-2026-142748_GUI](https://github.com/lubansec/CVE-2026-142748_GUI)
 - [pjcampbe11/nemesiis-detection](https://github.com/pjcampbe11/nemesiis-detection)
 - [cloudek-hosting-team/nemesiis-exposure-check](https://github.com/cloudek-hosting-team/nemesiis-exposure-check)
 - [Salehswt/Hunt-NemesIISBleedPass](https://github.com/Salehswt/Hunt-NemesIISBleedPass)
@@ -32219,13 +32246,20 @@
 - [r4vencrane/Zero-NemesIIS](https://github.com/r4vencrane/Zero-NemesIIS)
 - [Certbn/CVE-2026-142748-ASP.NET-.NET-Framework-NemesIIS-](https://github.com/Certbn/CVE-2026-142748-ASP.NET-.NET-Framework-NemesIIS-)
 - [sardine-web/nemesiis-CVE-2026-142748](https://github.com/sardine-web/nemesiis-CVE-2026-142748)
-- [ZSHYSRC/CVE-2026-142748_CVE-2026-105519_GUI](https://github.com/ZSHYSRC/CVE-2026-142748_CVE-2026-105519_GUI)
+- [lubansec/CVE-2026-142748_CVE-2026-105519_GUI](https://github.com/lubansec/CVE-2026-142748_CVE-2026-105519_GUI)
 - [Tokami05/NemesIIS-CVE-2026-142748](https://github.com/Tokami05/NemesIIS-CVE-2026-142748)
 - [Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper](https://github.com/Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper)
 - [araizcorp/CVE-2026-142748-ORPHEUS-IIS](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS)
 - [owais2003/iishell-CVE-2026-142748](https://github.com/owais2003/iishell-CVE-2026-142748)
 - [ZafranYusof/nemes-iis-toolkit](https://github.com/ZafranYusof/nemes-iis-toolkit)
 - [secdev02/IISniper](https://github.com/secdev02/IISniper)
+- [l3tchupkt/NemesIIS-CVE-2026-142748](https://github.com/l3tchupkt/NemesIIS-CVE-2026-142748)
+- [Tenrion618/nemesiis-poc-audit](https://github.com/Tenrion618/nemesiis-poc-audit)
+- [NinjaMinjax/CVE-2026-142748-NemesIIS-Win2012R2-Fix](https://github.com/NinjaMinjax/CVE-2026-142748-NemesIIS-Win2012R2-Fix)
+- [RekhanshRajput/CVE-2026-142748-IIS](https://github.com/RekhanshRajput/CVE-2026-142748-IIS)
+- [davisdre/cve-2026-142748-az-checker](https://github.com/davisdre/cve-2026-142748-az-checker)
+- [kediadz/IIS-Shield](https://github.com/kediadz/IIS-Shield)
+- [m4nbat/iis-exploit-checker-cve-2026-142748-](https://github.com/m4nbat/iis-exploit-checker-cve-2026-142748-)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32407,6 +32441,7 @@
 - [kasem545/IIS2Bleed-CVE-2026-145705](https://github.com/kasem545/IIS2Bleed-CVE-2026-145705)
 - [JW-0042/server-update-manager](https://github.com/JW-0042/server-update-manager)
 - [valystrum/Valystrum-IIS2Bleed-Hunt](https://github.com/valystrum/Valystrum-IIS2Bleed-Hunt)
+- [seifallahhomrani1/CVE-2026-145705](https://github.com/seifallahhomrani1/CVE-2026-145705)
 
 ### CVE-2026-145717 (2026-12-09)
 
@@ -32643,6 +32678,13 @@
 </code>
 
 - [hashgraph-online/cve-2026-150603-nvm-checksum-race](https://github.com/hashgraph-online/cve-2026-150603-nvm-checksum-race)
+
+### CVE-2026-150649 (2026-12-12)
+
+<code>Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and secrets, and run OS commands via COPY FROM PROGRAM.
+</code>
+
+- [hashgraph-online/letta-150649-default-database](https://github.com/hashgraph-online/letta-150649-default-database)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -47181,6 +47223,7 @@
 - [axisops/CVE-2024-3094](https://github.com/axisops/CVE-2024-3094)
 - [Skytheguy7/xz-utils-case-study](https://github.com/Skytheguy7/xz-utils-case-study)
 - [Seif-Abdelhamid/tarball-tag-audit](https://github.com/Seif-Abdelhamid/tarball-tag-audit)
+- [yyerenburh/xz-cve-2024-3094-audit](https://github.com/yyerenburh/xz-cve-2024-3094-audit)
 
 ### CVE-2024-3095 (2024-06-06)
 
@@ -62856,6 +62899,7 @@
 - [264312431/picohaxx](https://github.com/264312431/picohaxx)
 - [miyoubi/Fracture](https://github.com/miyoubi/Fracture)
 - [TaTrap/Pixel4XL_GPU_TempRoot](https://github.com/TaTrap/Pixel4XL_GPU_TempRoot)
+- [lokey0905/nokia34-cve-2023-33107](https://github.com/lokey0905/nokia34-cve-2023-33107)
 
 ### CVE-2023-33177 (2023-05-30)
 
@@ -69819,6 +69863,7 @@
 - [CyberCTF/vulhub-spring-cve-2022-22965](https://github.com/CyberCTF/vulhub-spring-cve-2022-22965)
 - [beulahhh-coder/-CVE-2022-22965-Spring4Shell](https://github.com/beulahhh-coder/-CVE-2022-22965-Spring4Shell)
 - [googlesky/CVE-2022-22965](https://github.com/googlesky/CVE-2022-22965)
+- [K3ysTr0K3R/CVE-2022-22965](https://github.com/K3ysTr0K3R/CVE-2022-22965)
 
 ### CVE-2022-22968 (2022-04-14)
 
@@ -81131,6 +81176,7 @@
 - [SyedHanzilaHatim/Apache_CVE-2021-41773](https://github.com/SyedHanzilaHatim/Apache_CVE-2021-41773)
 - [buonguquaaa/soc-home-lab](https://github.com/buonguquaaa/soc-home-lab)
 - [oubellaismail/CVE-2021-41773-Lab](https://github.com/oubellaismail/CVE-2021-41773-Lab)
+- [Bl00dr4yne/cve-2021-41773-lab](https://github.com/Bl00dr4yne/cve-2021-41773-lab)
 
 ### CVE-2021-41784 (2022-08-29)
 
@@ -81423,6 +81469,7 @@
 - [gitstq/GlyphGuard](https://github.com/gitstq/GlyphGuard)
 - [mehul82099/trojan-source-check](https://github.com/mehul82099/trojan-source-check)
 - [Unskilled0ne/reveal](https://github.com/Unskilled0ne/reveal)
+- [hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine](https://github.com/hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine)
 
 ### CVE-2021-42662 (2021-11-05)
 
