@@ -21253,6 +21253,13 @@
 
 - [Enay-Project/CVE-2026-92555](https://github.com/Enay-Project/CVE-2026-92555)
 
+### CVE-2026-92574 (2026-09-21)
+
+<code>A vulnerability in CRI-O checkpoint restore allows a user who can create a pod from a malicious checkpointed container to bypass the destination Kubernetes security context. The restored process may retain credentials, Linux capabilities, no_new_privs, and seccomp state from the checkpoint instead of enforcing the destination configuration. This can allow execution with elevated privileges across the container security boundary.\nAffected upstream supported versions are CRI-O 1.34 and later. Downstream Red Hat products are affected from OCP 4.17 onward. Fixes have been applied to supported branches but are not yet released.\nExploitation requires permission to create a pod from a malicious checkpoint image and checkpoint restore functionality to be available.
+</code>
+
+- [TeamN4C/SG-2026-0043](https://github.com/TeamN4C/SG-2026-0043)
+
 ### CVE-2026-92592 (2026-09-16)
 
 <code>Craft CMS 4.8.0 through 4.18.5 and 5.0.0 through 5.10.12 sign an authenticated user's attacker-controlled license-shun cookie with the same key and format used to validate signed redirect parameters, because the HMAC signature is not bound to its purpose (Yii's cookieValidationKey is derived from the same Craft securityKey used for signed request parameters). An authenticated, non-administrator user (Control Panel access is not required) can set the cookie via the license-shun endpoint and transplant the signed envelope into the redirect parameter; on a successful login, Craft validates the signature and renders the authenticated bytes as an unsandboxed Twig template, where Twig's map filter accepts a string callback and allows PHP system() to execute arbitrary operating-system commands as the web-server user. Exploitation requires an account using password authentication without active 2FA, the default request configuration, and availability of PHP system(). The issue is fixed in 4.18.6 and 5.10.13.
@@ -21543,6 +21550,7 @@
 </code>
 
 - [hashgraph-online/cve-2026-94182-papercut-release-station-token](https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token)
+- [safebyte-sbc/papercut-cve-2026-94182](https://github.com/safebyte-sbc/papercut-cve-2026-94182)
 
 ### CVE-2026-94300 (2026-10-21)
 
@@ -22052,7 +22060,6 @@
 - [slabbdev/uefi-pxe-cve-2026-97631](https://github.com/slabbdev/uefi-pxe-cve-2026-97631)
 - [Try2Take/CVE-2026-97631-PoC](https://github.com/Try2Take/CVE-2026-97631-PoC)
 - [RayanZiani/Bootjack](https://github.com/RayanZiani/Bootjack)
-- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 
 ### CVE-2026-97657 (2026-10-14)
 
@@ -23664,6 +23671,7 @@
 - [litobro/CVE-2026-105519_check](https://github.com/litobro/CVE-2026-105519_check)
 - [tc4dy/CVE-2026-105519-PoC-Exploit](https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit)
 - [basesixtythree/B63-POC-CVE-2026-105519](https://github.com/basesixtythree/B63-POC-CVE-2026-105519)
+- [funwithscience-org/iis-dec2026-checks](https://github.com/funwithscience-org/iis-dec2026-checks)
 
 ### CVE-2026-105642 (2026-10-05)
 
@@ -25383,6 +25391,7 @@
 - [coboliqcom/cve-2026-111182-orjson-safe-rust](https://github.com/coboliqcom/cve-2026-111182-orjson-safe-rust)
 - [hashgraph-online/orjson-unpatched-rce](https://github.com/hashgraph-online/orjson-unpatched-rce)
 - [dexteon/CVE-2026-111182-poc](https://github.com/dexteon/CVE-2026-111182-poc)
+- [dexteon/cve-2026-111182-orjson-poc](https://github.com/dexteon/cve-2026-111182-orjson-poc)
 
 ### CVE-2026-111183 (2026-10-21)
 
@@ -27164,6 +27173,13 @@
 
 - [Hassham1/CVE-2026-120019-w3tc-mfunc-comment-xss-poc](https://github.com/Hassham1/CVE-2026-120019-w3tc-mfunc-comment-xss-poc)
 
+### CVE-2026-120201 (2026-10-31)
+
+<code>Jpom 2.10.0 through 2.11.12 contains an authentication bypass vulnerability that allows unauthenticated attackers to gain super-administrator access by injecting query conditions into the JPOM-USER-TOKEN header. Attackers can send a value like 'is not null', which Hutool's Condition parser treats as an operator, then execute commands through Jpom's script features.
+</code>
+
+- [Nxploited/CVE-2026-120201](https://github.com/Nxploited/CVE-2026-120201)
+
 ### CVE-2026-120209 (2026-10-31)
 
 <code>AJ-Report through 1.7.1 signs share tokens with a hard-coded JWT secret, allowing attackers to forge valid Share-Tokens offline. Attackers can mint a token with reportCode 'dataSet' to access the testTransform endpoint, which passes scripts to GroovyClassLoader for unauthenticated remote code execution.
@@ -27298,6 +27314,13 @@
 </code>
 
 - [3jee/CVE-2026-120491](https://github.com/3jee/CVE-2026-120491)
+
+### CVE-2026-120506 (2026-12-08)
+
+<code>Out-of-bounds write in the compact serializer of orjson. In affected releases through 3.11.9 the flaw is in Formatter::end_array; in versions 3.12.0 and 3.13.0 it is in CompactFormatter::array_close. Affected versions include orjson 3.10.6 through 3.13.0 on all platforms, together with certain 3.8.x wheels published on PyPI: 3.8.4 through 3.8.9 on macOS and glibc-based Linux (manylinux), 3.8.4 through 3.8.6 on musl-based Linux (musllinux), and 3.8.4 and 3.8.6 on Windows. In versions 3.10.6 through 3.13.0 the buffer-capacity checks performed before writing each closing ] are implemented as debug_assert! calls, which are compiled out in release builds and provide no protection; the affected 3.8.x wheels omit the capacity check entirely. When nested JSON arrays are serialized, they can consume the pre-reserved buffer space, causing closing brackets to be written beyond the allocated buffer boundary and producing a heap buffer overflow.
+</code>
+
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 
 ### CVE-2026-120539 (2026-11-21)
 
@@ -32030,6 +32053,7 @@
 </code>
 
 - [hashgraph-online/cve-2026-142383-fortiweb-auth-bypass](https://github.com/hashgraph-online/cve-2026-142383-fortiweb-auth-bypass)
+- [pouyadarabi/CVE-2026-142383](https://github.com/pouyadarabi/CVE-2026-142383)
 
 ### CVE-2026-142505 (2026-12-02)
 
@@ -32332,6 +32356,10 @@
 - [socanalyst81-dotcom/NemesIIS-CVE-2026-142748---Detections-](https://github.com/socanalyst81-dotcom/NemesIIS-CVE-2026-142748---Detections-)
 - [pseudosu/nemesiis-iocs](https://github.com/pseudosu/nemesiis-iocs)
 - [therealgulltop/NemesIIS-check](https://github.com/therealgulltop/NemesIIS-check)
+- [realarna/checkmk-iis-cve](https://github.com/realarna/checkmk-iis-cve)
+- [fahimalshihab/NemesIIS-CVE-2026-142748-](https://github.com/fahimalshihab/NemesIIS-CVE-2026-142748-)
+- [jbr1337/cve-2026-142748-Reverse-Shell](https://github.com/jbr1337/cve-2026-142748-Reverse-Shell)
+- [lasitha-b/windows-iis-lab](https://github.com/lasitha-b/windows-iis-lab)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32792,6 +32820,14 @@
 </code>
 
 - [hashgraph-online/better-auth-150674-account-takeover](https://github.com/hashgraph-online/better-auth-150674-account-takeover)
+- [googlesky/CVE-2026-150674](https://github.com/googlesky/CVE-2026-150674)
+
+### CVE-2026-150678 (2026-12-12)
+
+<code>Gitoxide gix before 0.91.0 contains a trust bypass vulnerability in ThreadSafeRepository::open_from_paths that keeps repository-local config at full trust after worktree-induced trust demotion. Attackers supplying a repository with a foreign or missing worktree can have filter drivers, core.sshCommand, or credential.helper honored, executing commands during checkout or filtering.
+</code>
+
+- [hashgraph-online/gix-150678-trust-bypass](https://github.com/hashgraph-online/gix-150678-trust-bypass)
 
 ### CVE-2026-150683 (2026-12-12)
 
@@ -73439,6 +73475,7 @@
 - [walnutsecurity/cve-2022-36804](https://github.com/walnutsecurity/cve-2022-36804)
 - [imbas007/Atlassian-Bitbucket-CVE-2022-36804](https://github.com/imbas007/Atlassian-Bitbucket-CVE-2022-36804)
 - [asepsaepdin/CVE-2022-36804](https://github.com/asepsaepdin/CVE-2022-36804)
+- [DanielHallbro/CVE-2022-36804-Bitbucket-RCE-Analysis](https://github.com/DanielHallbro/CVE-2022-36804-Bitbucket-RCE-Analysis)
 - [JohanGabrielson/bitbucket-test](https://github.com/JohanGabrielson/bitbucket-test)
 - [Junohea/cve-2022-36804](https://github.com/Junohea/cve-2022-36804)
 
