@@ -8982,7 +8982,6 @@
 - [ledlight33/copyfail-check-skill](https://github.com/ledlight33/copyfail-check-skill)
 - [Industri4l-H3ll-Xpl0it3rs/CVE-2026-31431-Copy-Fail](https://github.com/Industri4l-H3ll-Xpl0it3rs/CVE-2026-31431-Copy-Fail)
 - [StackOverflowExcept1on/CVE-2026-31431](https://github.com/StackOverflowExcept1on/CVE-2026-31431)
-- [Venshell/copy-fail-CVE-2026-31431-aarch64](https://github.com/Venshell/copy-fail-CVE-2026-31431-aarch64)
 - [abiyeenzo/CVE-2026-31431](https://github.com/abiyeenzo/CVE-2026-31431)
 - [Stlwtrs/CopyFix](https://github.com/Stlwtrs/CopyFix)
 - [ssm-shell/copy-fail-ctypes](https://github.com/ssm-shell/copy-fail-ctypes)
@@ -12414,7 +12413,6 @@
 - [shangu2003/SamsungRootKit](https://github.com/shangu2003/SamsungRootKit)
 - [saltlyfish666/magicpad3-root-research](https://github.com/saltlyfish666/magicpad3-root-research)
 - [MSEDGE-CORE/GhostLock-HonorFne](https://github.com/MSEDGE-CORE/GhostLock-HonorFne)
-- [Venshell/hlk-al00-kernel-build](https://github.com/Venshell/hlk-al00-kernel-build)
 - [Escosis/V2463A-LPE](https://github.com/Escosis/V2463A-LPE)
 - [AuroraMythweaver/iqoo-neo9-ghostlock-pc](https://github.com/AuroraMythweaver/iqoo-neo9-ghostlock-pc)
 - [poisongod/BakaSU-PostLock](https://github.com/poisongod/BakaSU-PostLock)
@@ -14346,6 +14344,7 @@
 - [achrafzaryouh/CVE-2026-50656](https://github.com/achrafzaryouh/CVE-2026-50656)
 - [HORKimhab/CVE-2026-50656](https://github.com/HORKimhab/CVE-2026-50656)
 - [eh-amish/Windows-Defender-Security-Auditor-CVE-2026-50656-](https://github.com/eh-amish/Windows-Defender-Security-Auditor-CVE-2026-50656-)
+- [shanon00/defender-lpe-sigma](https://github.com/shanon00/defender-lpe-sigma)
 
 ### CVE-2026-50657 (2026-07-14)
 
@@ -18114,6 +18113,13 @@
 
 - [BiiTts/CVE-2026-72001-Pangolin-Cross-Org-Auth-Bypass](https://github.com/BiiTts/CVE-2026-72001-Pangolin-Cross-Org-Auth-Bypass)
 
+### CVE-2026-72002 (2026-12-11)
+
+<code>Homarr from 1.65.0 prior to 2.5.0 contains a cross-site request forgery vulnerability in the MCP OAuth authorization endpoint that allows unauthenticated attackers to obtain a persistent API key bound to a logged-in user. The GET /api/mcp/oauth/authorize handler issues an authorization code for any session cookie sent with the request, without a consent step or origin check, and dynamic client registration is unauthenticated. Attackers can register a client with their own redirect URI and lure a logged-in user to a page that navigates to the authorization endpoint, then exchange the returned code for an API key that carries the victim's full privileges, including administrative access when the victim is an administrator.
+</code>
+
+- [hashgraph-online/homarr-72002-mcp-oauth-csrf](https://github.com/hashgraph-online/homarr-72002-mcp-oauth-csrf)
+
 ### CVE-2026-72018 (2026-08-15)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\ndibs: loopback: validate offset and size in move_data()\n\nThe loopback move_data() performs a memcpy into the registered DMB\nwithout checking whether offset + size exceeds the DMB length.  Unlike\nreal ISM hardware, which enforces memory region bounds natively, the\nsoftware loopback has no such protection.\n\nA peer-supplied out-of-bounds offset or oversized write would result in\nan OOB write past the allocated kernel buffer.  Add an explicit bounds\ncheck before the memcpy to reject such requests with -EINVAL.
@@ -21847,6 +21853,13 @@
 
 - [paktiko1986/CVE-2026-96778-pillow](https://github.com/paktiko1986/CVE-2026-96778-pillow)
 
+### CVE-2026-96785 (2026-12-10)
+
+<code>MaxKey is a single sign-on and identity and access management (IAM) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. Prior to 4.2.0, the mobile number login flow does not verify the SMS verification code when two-factor authentication is disabled with LOGIN_MFA_ENABLED=false. The SMS code check for mobile login is placed behind the global two-factor authentication switch, so when the switch is off, a /sign/login/signin request with authType set to mobile, a mobile number, and any otpCaptcha value still looks up the user by the submitted mobile number and creates a login session. An unauthenticated attacker who obtains public login state from /sign/login/get and knows a victim's mobile number can log in as that user without the password or the correct SMS code, including as an administrator, and can then change MaxKey configuration and affect downstream systems integrated with MaxKey. Deployments that keep two-factor authentication enabled, which is the default, are not affected. This issue is fixed in version 4.2.0.
+</code>
+
+- [foxcornlab/maxkey-scanner](https://github.com/foxcornlab/maxkey-scanner)
+
 ### CVE-2026-96838 (2026-09-30)
 
 <code>Unauthenticated Cross Site Request Forgery (CSRF) in Blacklist Manager &amp;#8211; WooCommerce Anti-Fraud, Blacklist &amp;amp; Checkout Verification &lt;= 2.3.1 versions.
@@ -22219,6 +22232,14 @@
 - [YOUIMARK/cve-2026-98260-vivo-x100s-temproot](https://github.com/YOUIMARK/cve-2026-98260-vivo-x100s-temproot)
 - [AlingQ/Meizu-Note16Pro-TempRoot](https://github.com/AlingQ/Meizu-Note16Pro-TempRoot)
 - [Type010/timer](https://github.com/Type010/timer)
+- [Sehan64/TimerRoot-EN](https://github.com/Sehan64/TimerRoot-EN)
+
+### CVE-2026-98276 (2026-10-06)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nnet: lock the socket in sock_gettstamp()\n\nsk-&gt;sk_flags must only be changed while holding the socket lock,\nbecause sock_set_flag() and sock_reset_flag() use non atomic\noperations (__set_bit() and __clear_bit()).\n\nsock_gettstamp() is one of the last places where a bit of sk-&gt;sk_flags\nis changed from a syscall without owning the socket lock, through\nsock_enable_timestamp(sk, SOCK_TIMESTAMP).\n\nsk_set_memalloc() and sk_clear_memalloc() also change sk-&gt;sk_flags\nwithout the socket lock, but their callers (nbd, iscsi_tcp, nvme-tcp,\nsunrpc, wireguard) need a careful audit, this will be addressed in a\nseparate patch.\n\nJungwoo Lee and Wongi Lee reported an UDP socket use-after-free\ncaused by this bug: a SIOCGSTAMPNS_NEW ioctl racing with bind()\ncan cancel the SOCK_RCU_FREE bit that udp_lib_get_port() just set,\nbecause both threads perform a read-modify-write on the same word.\n\n  CPU 0 (bind)                        CPU 1 (SIOCGSTAMPNS_NEW)\n  --------------------------------    ----------------------------\n  read sk_flags = F                   read sk_flags = F\n  compute F | BIT(SOCK_RCU_FREE)      compute F | BIT(SOCK_TIMESTAMP)\n  store F | BIT(SOCK_RCU_FREE)\n  sk_add_node_rcu(sk, ...)\n                                      store F | BIT(SOCK_TIMESTAMP)\n\nAfter the lost update, SOCK_RCU_FREE is clear while the socket is\nvisible to lockless UDP receive lookups. sk_destruct() then frees\nthe socket immediately instead of waiting for a RCU grace period,\nwhile the receive path still holds a reference-less pointer to it:\n\n BUG: KASAN: slab-use-after-free in ipv4_pktinfo_prepare+0x30/0x410\n Read of size 8 at addr ffff888008806610 by task exploit/207\n CPU: 0 UID: 1000 PID: 207 Comm: exploit Not tainted 6.12.95+ #1\n  ipv4_pktinfo_prepare+0x30/0x410\n  udp_queue_rcv_one_skb+0x51c/0x1180\n  udp_unicast_rcv_skb+0x109/0x350\n  ip_protocol_deliver_rcu+0x14b/0x310\n  ip_local_deliver_finish+0x29d/0x390\n  ip_local_deliver+0x24d/0x2a0\n\nOnly grab the socket lock when SOCK_TIMESTAMP has to be set,\nto keep the common case lockless.
+</code>
+
+- [SonaCreator216/mochi](https://github.com/SonaCreator216/mochi)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -22317,6 +22338,7 @@
 - [cveForge/CVE-2026-98432](https://github.com/cveForge/CVE-2026-98432)
 - [CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432](https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432)
 - [SonaCreator216/Rootbeer-Mochi](https://github.com/SonaCreator216/Rootbeer-Mochi)
+- [wzjwzjsd/cve-2026-98432-tcp-uaf](https://github.com/wzjwzjsd/cve-2026-98432-tcp-uaf)
 
 ### CVE-2026-98499 (2026-10-18)
 
@@ -23849,6 +23871,9 @@
 </code>
 
 - [MX-Qulin/CVE-2026-106991](https://github.com/MX-Qulin/CVE-2026-106991)
+
+### CVE-2026-107007
+- [M8seven/cve-2026-107007-urbackup-restore-token-permissions](https://github.com/M8seven/cve-2026-107007-urbackup-restore-token-permissions)
 
 ### CVE-2026-107079 (2026-10-22)
 
@@ -26668,6 +26693,9 @@
 - [pentestershell/CVE-2026-116779](https://github.com/pentestershell/CVE-2026-116779)
 - [achrafzaryouh/CVE-2026-116779](https://github.com/achrafzaryouh/CVE-2026-116779)
 
+### CVE-2026-116991
+- [M8seven/cve-2026-116991-meshcentral-upload-path-traversal](https://github.com/M8seven/cve-2026-116991-meshcentral-upload-path-traversal)
+
 ### CVE-2026-117017
 - [esecforte/PoC_CVE-2026-117017](https://github.com/esecforte/PoC_CVE-2026-117017)
 
@@ -29111,6 +29139,13 @@
 </code>
 
 - [hoarseprairie/CVE-2026-129514-Poc](https://github.com/hoarseprairie/CVE-2026-129514-Poc)
+
+### CVE-2026-129515 (2026-12-09)
+
+<code>In NLnet Labs Unbound, up to and including version 1.26.2, a malicious actor who controls an authoritative server for a delegated zone can crash the resolver with one crafted response to an ANY or RRSIG query. The response places an RRSIG covering CNAME before a CNAME whose RDATA is byte-identical. Unbound's parser leaves a CNAME RRset with no data records, and the response scrubber dereferences its null first-record pointer.
+</code>
+
+- [suominen/CVE-2026-129515](https://github.com/suominen/CVE-2026-129515)
 
 ### CVE-2026-129705 (2026-11-18)
 
@@ -31617,6 +31652,8 @@
 - [superslop/CVE-2026-137827](https://github.com/superslop/CVE-2026-137827)
 - [hashgraph-online/cve-2026-137827-apache-http-server-2472-fixes](https://github.com/hashgraph-online/cve-2026-137827-apache-http-server-2472-fixes)
 - [suominen/CVE-2026-137827](https://github.com/suominen/CVE-2026-137827)
+- [dexteon/CVE-2026-137827-poc](https://github.com/dexteon/CVE-2026-137827-poc)
+- [dexteon/cve-2026-137827-apache-http2-poc](https://github.com/dexteon/cve-2026-137827-apache-http2-poc)
 
 ### CVE-2026-137907 (2026-11-27)
 
@@ -31811,6 +31848,7 @@
 
 - [foxcornlab/vite-scanner](https://github.com/foxcornlab/vite-scanner)
 - [hashgraph-online/cve-2026-140097-vite-dev-server-rce](https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce)
+- [radvansec/CVE-2026-140097](https://github.com/radvansec/CVE-2026-140097)
 
 ### CVE-2026-140102 (2026-11-30)
 
@@ -31924,6 +31962,7 @@
 
 - [hashgraph-online/cve-2026-141110-netscaler-svm-auth-bypass](https://github.com/hashgraph-online/cve-2026-141110-netscaler-svm-auth-bypass)
 - [foxcornlab/netscaler-scanner](https://github.com/foxcornlab/netscaler-scanner)
+- [dinosn/CVE-2026-141110](https://github.com/dinosn/CVE-2026-141110)
 
 ### CVE-2026-141128 (2026-12-09)
 
@@ -31931,6 +31970,13 @@
 </code>
 
 - [suominen/CVE-2026-141128](https://github.com/suominen/CVE-2026-141128)
+
+### CVE-2026-141275 (2026-12-08)
+
+<code>Missing authentication in Ivanti Virtual Traffic Manager before version 22.9R7 allows a remote unauthenticated attacker to bypass administrator authentication, resulting in full administrative access to the application.
+</code>
+
+- [ex-cal1bur/CVE-2026-141275](https://github.com/ex-cal1bur/CVE-2026-141275)
 
 ### CVE-2026-141380
 - [L3V3C0/Scan_CVE-2026-141380](https://github.com/L3V3C0/Scan_CVE-2026-141380)
@@ -32282,6 +32328,10 @@
 - [m4nbat/iis-exploit-checker-cve-2026-142748-](https://github.com/m4nbat/iis-exploit-checker-cve-2026-142748-)
 - [renmizo/msf_nemesiis](https://github.com/renmizo/msf_nemesiis)
 - [fism/nemesiis-host-mitigation](https://github.com/fism/nemesiis-host-mitigation)
+- [cuiwenyuan/DotNet.NemesIIS.Hot.Fix](https://github.com/cuiwenyuan/DotNet.NemesIIS.Hot.Fix)
+- [socanalyst81-dotcom/NemesIIS-CVE-2026-142748---Detections-](https://github.com/socanalyst81-dotcom/NemesIIS-CVE-2026-142748---Detections-)
+- [pseudosu/nemesiis-iocs](https://github.com/pseudosu/nemesiis-iocs)
+- [therealgulltop/NemesIIS-check](https://github.com/therealgulltop/NemesIIS-check)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32721,6 +32771,13 @@
 </code>
 
 - [hashgraph-online/cve-2026-150603-nvm-checksum-race](https://github.com/hashgraph-online/cve-2026-150603-nvm-checksum-race)
+
+### CVE-2026-150648 (2026-12-12)
+
+<code>SGLang 0.5.9 through 1.0.0 with the Mori disaggregation backend contains a missing authentication vulnerability in MoriKVManager's bootstrap worker, which accepts REGISTER and TRANSFER messages from any peer. Network-adjacent attackers can read the ZMQ socket address from the bootstrap /route endpoint and send uncapped registration frames to exhaust prefill memory or forge transfer entries.
+</code>
+
+- [hashgraph-online/sglang-mori-150648](https://github.com/hashgraph-online/sglang-mori-150648)
 
 ### CVE-2026-150649 (2026-12-12)
 
@@ -37258,7 +37315,6 @@
 - [Mattb709/CVE-2025-24813-Scanner](https://github.com/Mattb709/CVE-2025-24813-Scanner)
 - [Erosion2020/CVE-2025-24813-vulhub](https://github.com/Erosion2020/CVE-2025-24813-vulhub)
 - [hakankarabacak/CVE-2025-24813](https://github.com/hakankarabacak/CVE-2025-24813)
-- [ThHardvester/CVE-2025-24813](https://github.com/ThHardvester/CVE-2025-24813)
 - [fatkz/CVE-2025-24813](https://github.com/fatkz/CVE-2025-24813)
 - [mbanyamer/Apache-Tomcat---Remote-Code-Execution-via-Session-Deserialization-CVE-2025-24813-](https://github.com/mbanyamer/Apache-Tomcat---Remote-Code-Execution-via-Session-Deserialization-CVE-2025-24813-)
 - [x1ongsec/CVE-2025-24813](https://github.com/x1ongsec/CVE-2025-24813)
@@ -50398,6 +50454,7 @@
 - [Leven0101/cve-2024-21626-lab](https://github.com/Leven0101/cve-2024-21626-lab)
 - [ghs053020-stack/cve-2024-21626-ctf](https://github.com/ghs053020-stack/cve-2024-21626-ctf)
 - [n3d-d3v/Multi-Tenant-FaaS-Security-Lab-CVE-2024-21626](https://github.com/n3d-d3v/Multi-Tenant-FaaS-Security-Lab-CVE-2024-21626)
+- [prasanna3072/cve-2024-21626-project](https://github.com/prasanna3072/cve-2024-21626-project)
 
 ### CVE-2024-21633 (2024-01-03)
 
@@ -74453,6 +74510,7 @@
 - [gustanini/CVE-2022-42889-Text4Shell-POC](https://github.com/gustanini/CVE-2022-42889-Text4Shell-POC)
 - [adikelty/commons-text-cve-2022-42889](https://github.com/adikelty/commons-text-cve-2022-42889)
 - [Zhaoyi-Fan/text4shell-request-poc](https://github.com/Zhaoyi-Fan/text4shell-request-poc)
+- [khongminh1996/CVE-Security-Research](https://github.com/khongminh1996/CVE-Security-Research)
 
 ### CVE-2022-42896 (2022-11-23)
 
@@ -82548,6 +82606,7 @@
 - [johnyProDev/CVE-2021-44228-Essay](https://github.com/johnyProDev/CVE-2021-44228-Essay)
 - [johnyProDev/CVE-2021-44228-Study](https://github.com/johnyProDev/CVE-2021-44228-Study)
 - [Sardrji/HTB-Threat-Hunting-DNS](https://github.com/Sardrji/HTB-Threat-Hunting-DNS)
+- [khongminh1996/CVE-Security-Research](https://github.com/khongminh1996/CVE-Security-Research)
 
 ### CVE-2021-44255 (2022-01-31)
 
@@ -89674,6 +89733,7 @@
 - [Swcct553/shv34-root](https://github.com/Swcct553/shv34-root)
 - [RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI](https://github.com/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI)
 - [PerDaw/CVE-2019-2215-Samsung-SM-G930F](https://github.com/PerDaw/CVE-2019-2215-Samsung-SM-G930F)
+- [wzjwzjsd/cve-2019-2215-sagit-temp-root](https://github.com/wzjwzjsd/cve-2019-2215-sagit-temp-root)
 
 ### CVE-2019-2525 (2019-01-16)
 
