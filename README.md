@@ -4405,6 +4405,13 @@
 - [ghostpels/CVE-2026-18366](https://github.com/ghostpels/CVE-2026-18366)
 - [katranSefa/CVE-2026-18366](https://github.com/katranSefa/CVE-2026-18366)
 
+### CVE-2026-18407 (2026-12-10)
+
+<code>node-wkhtmltopdf versions 0.3.0 through 0.4.0 derive command-line option names from arbitrary options-object keys and, on macOS and Linux, join the resulting arguments into a command interpreted by a shell. An attacker who can cause a consuming application to pass an attacker-controlled options object can use shell metacharacters in an option name to execute commands with the Node.js process privileges.
+</code>
+
+- [hashgraph-online/wkhtmltopdf-18407-command-injection](https://github.com/hashgraph-online/wkhtmltopdf-18407-command-injection)
+
 ### CVE-2026-18431 (2026-08-26)
 
 <code>The Avada theme for WordPress is vulnerable to Arbitrary File Write in all versions up to, and including, 7.16 when the Fusion Builder plugin is installed and active in versions up to, and including, 3.16. This is due to a chain of authorization and input validation weaknesses across the two components that makes it possible for unauthenticated attackers to write attacker-controlled files to the server. This can be used to create and execute arbitrary PHP files, resulting in remote code execution and complete site compromise. Successful exploitation requires both Avada and Fusion Builder to be installed and active, as well as certain administrator-authored content to be present.
@@ -19090,7 +19097,7 @@
 <code>Sliver is a command and control framework. Prior to 1.7.6, an HTTP(S) listener using the PNG encoder accepts attacker-controlled PNG dimensions without an effective decoded-size or pixel limit in util/encoders/images.go, while the listener nonce space implemented in server/encoders/encoders.go is small enough to search remotely. An unauthenticated attacker who identifies a valid nonce can submit a highly compressed image to PNGEncoder.Decode, where it expands during png.Decode, exhausting server memory and causing a complete loss of availability. This vulnerability is fixed in 1.7.6.
 </code>
 
-- [Squ1shification/PNGboomer-CVE-2026-77622](https://github.com/Squ1shification/PNGboomer-CVE-2026-77622)
+- [Squ1shification/PNGbomb](https://github.com/Squ1shification/PNGbomb)
 
 ### CVE-2026-77635 (2026-08-24)
 
@@ -20874,6 +20881,7 @@
 </code>
 
 - [ex-cal1bur/CVE-2026-88965](https://github.com/ex-cal1bur/CVE-2026-88965)
+- [hashgraph-online/grafana-88965-signup-invite-bypass](https://github.com/hashgraph-online/grafana-88965-signup-invite-bypass)
 
 ### CVE-2026-88996 (2026-09-25)
 
@@ -25349,6 +25357,7 @@
 
 - [coboliqcom/cve-2026-111182-orjson-safe-rust](https://github.com/coboliqcom/cve-2026-111182-orjson-safe-rust)
 - [hashgraph-online/orjson-unpatched-rce](https://github.com/hashgraph-online/orjson-unpatched-rce)
+- [dexteon/CVE-2026-111182-poc](https://github.com/dexteon/CVE-2026-111182-poc)
 
 ### CVE-2026-111183 (2026-10-21)
 
@@ -31322,6 +31331,8 @@
 </code>
 
 - [Ssss4562/cve-2026-136270-poc](https://github.com/Ssss4562/cve-2026-136270-poc)
+- [suominen/CVE-2026-136270](https://github.com/suominen/CVE-2026-136270)
+- [dexteon/CVE-2026-136270-poc](https://github.com/dexteon/CVE-2026-136270-poc)
 
 ### CVE-2026-136351 (2026-12-02)
 
@@ -31605,6 +31616,7 @@
 - [GabinFqt/CVE-2026-137827-nuclei](https://github.com/GabinFqt/CVE-2026-137827-nuclei)
 - [superslop/CVE-2026-137827](https://github.com/superslop/CVE-2026-137827)
 - [hashgraph-online/cve-2026-137827-apache-http-server-2472-fixes](https://github.com/hashgraph-online/cve-2026-137827-apache-http-server-2472-fixes)
+- [suominen/CVE-2026-137827](https://github.com/suominen/CVE-2026-137827)
 
 ### CVE-2026-137907 (2026-11-27)
 
@@ -31913,6 +31925,13 @@
 - [hashgraph-online/cve-2026-141110-netscaler-svm-auth-bypass](https://github.com/hashgraph-online/cve-2026-141110-netscaler-svm-auth-bypass)
 - [foxcornlab/netscaler-scanner](https://github.com/foxcornlab/netscaler-scanner)
 
+### CVE-2026-141128 (2026-12-09)
+
+<code>Description\n\n\nNGINX Plus and NGINX Open Source have a vulnerability when configured with Transport Layer Security (TLS). During a TLS session, SSL_read() may need to write data, notably when processing TLS 1.3 post-handshake messages such as a client-initiated KeyUpdate that requires a server response. If the socket send buffer is full, SSL_read() returns SSL_ERROR_WANT_WRITE. NGINX then saves and substitutes the connection write handler. If the deferred write remains pending while the request finishes and the connection transitions to HTTP keepalive, NGINX may replace the handler and repurpose the connection data pointer for keepalive processing. When NGINX later restores and invokes the previously saved stale write handler, it may be called with a connection data pointer of an unexpected type. This vulnerability may allow a remote unauthenticated attacker to cause the NGINX worker process to restart.\n\n\n\nImpact\n\n\nThis vulnerability may allow an \n\nunauthenticated attacker to restart the NGINX worker process. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
+</code>
+
+- [suominen/CVE-2026-141128](https://github.com/suominen/CVE-2026-141128)
+
 ### CVE-2026-141380
 - [L3V3C0/Scan_CVE-2026-141380](https://github.com/L3V3C0/Scan_CVE-2026-141380)
 
@@ -32131,6 +32150,7 @@
 - [ikow/nemesiis-poc](https://github.com/ikow/nemesiis-poc)
 - [MHT-LAB/nemesiis-cve-2026-142748](https://github.com/MHT-LAB/nemesiis-cve-2026-142748)
 - [Ta0ing/EMN_NemesIIS](https://github.com/Ta0ing/EMN_NemesIIS)
+- [CaptainAI-Labs/CVE-2026-142748-public](https://github.com/CaptainAI-Labs/CVE-2026-142748-public)
 - [ukmihiran/CVE-2026-142748-NemesIIS-PoC](https://github.com/ukmihiran/CVE-2026-142748-NemesIIS-PoC)
 - [Jinxia62/NemesIIS-Detector](https://github.com/Jinxia62/NemesIIS-Detector)
 - [AustinTechnology/nemesiis-fleet-check](https://github.com/AustinTechnology/nemesiis-fleet-check)
@@ -32260,6 +32280,8 @@
 - [davisdre/cve-2026-142748-az-checker](https://github.com/davisdre/cve-2026-142748-az-checker)
 - [kediadz/IIS-Shield](https://github.com/kediadz/IIS-Shield)
 - [m4nbat/iis-exploit-checker-cve-2026-142748-](https://github.com/m4nbat/iis-exploit-checker-cve-2026-142748-)
+- [renmizo/msf_nemesiis](https://github.com/renmizo/msf_nemesiis)
+- [fism/nemesiis-host-mitigation](https://github.com/fism/nemesiis-host-mitigation)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32291,6 +32313,13 @@
 
 - [suominen/CVE-2026-143532](https://github.com/suominen/CVE-2026-143532)
 - [ilnarildarovuch2/CVE-2026-143532-PoC](https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC)
+
+### CVE-2026-143951 (2026-12-09)
+
+<code>A flaw was found in libdbus. When a system service uses libdbus as its D-Bus client library and makes a method call, a local attacker can predict the serial number of that call and send a forged reply as a unicast signal message with a REPLY_SERIAL header. libdbus may treat that forged message as a legitimate reply. Depending on the service, this can allow bypass of authorization checks such as polkit and lead to privilege escalation or loss of confidentiality and integrity.
+</code>
+
+- [suominen/CVE-2026-143951](https://github.com/suominen/CVE-2026-143951)
 
 ### CVE-2026-143961 (2026-12-03)
 
@@ -32368,6 +32397,13 @@
 </code>
 
 - [rahulreddykarne/CVE-2026-144944-dolibarr](https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr)
+
+### CVE-2026-144982 (2026-12-12)
+
+<code>Improper certificate validation vulnerability in elixir-mint mint allows a network attacker to impersonate any host to a client whose trust store contains an end-entity certificate, and read and modify its traffic.\n\nMint installs a default partial_chain handler that returns as the trusted anchor any certificate in the server's chain whose public key matches a certificate in the trust store. When that certificate is the server's own end-entity certificate, OTP validates an empty path from it and doesn't check the hostname. A client that trusts an end-entity certificate, for example to pin one server, therefore accepts that server for every hostname, as long as the server sends its issuer's certificate after it. The holder of that certificate's key can also sign a new certificate for any hostname with it and send the new certificate followed by the trusted one, which the handler then returns as the anchor.\n\nThis issue affects mint: from 0.1.0 before 1.12.0.
+</code>
+
+- [hashgraph-online/mint-144982-cert-validation](https://github.com/hashgraph-online/mint-144982-cert-validation)
 
 ### CVE-2026-145240 (2026-12-04)
 
@@ -32540,6 +32576,13 @@
 - [hashgraph-online/cve-2026-147577-fortimanager-auth-bypass](https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass)
 - [dexteon/CVE-2026-147577-poc](https://github.com/dexteon/CVE-2026-147577-poc)
 
+### CVE-2026-147791 (2026-12-09)
+
+<code>OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request to a path containing /tableEditor/ under /faces/pages/public/. The dispatcher matches any request URI containing /tableEditor/, concatenates the remaining path into a Jakarta EL method expression and evaluates it, and /faces/pages/public/** is served with authentication disabled, so attackers can invoke arbitrary Java methods and run operating system commands as the OpenL service account.
+</code>
+
+- [YongSheng109/CVE-2026-147791](https://github.com/YongSheng109/CVE-2026-147791)
+
 ### CVE-2026-147818 (2026-12-10)
 
 <code>Open-Generative-AI desktop (Electron) through build 2.1.0, prior to commit 33a4c53, contains a DOM-based cross-site scripting vulnerability that allows an attacker controlling or intercepting the configured Wan2GP MCP server to inject unescaped progress status strings into the generate button's innerHTML in VideoStudio.js and ImageStudio.js, executing in the renderer due to the absence of a Content Security Policy. Attackers can leverage the injected script to invoke the preload wan2gp generate bridge with an arbitrary absolute file path, exploiting weak validation in inputPath() within wan2gpProvider.js to read and exfiltrate sensitive local files such as SSH keys and credential files to an attacker-controlled server.
@@ -32685,6 +32728,20 @@
 </code>
 
 - [hashgraph-online/letta-150649-default-database](https://github.com/hashgraph-online/letta-150649-default-database)
+
+### CVE-2026-150674 (2026-12-12)
+
+<code>better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability in the emailOTP plugin that allows unauthenticated attackers to reset victims' passwords. Attackers controlling an accent-variant email address can request a reset via requestPasswordResetEmailOTP or forgetPasswordEmailOTP on accent-insensitive databases, receiving the victim's OTP to take over the account.
+</code>
+
+- [hashgraph-online/better-auth-150674-account-takeover](https://github.com/hashgraph-online/better-auth-150674-account-takeover)
+
+### CVE-2026-150683 (2026-12-12)
+
+<code>Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers claiming local administrator identity, passing permission checks and gaining unrestricted cluster access.
+</code>
+
+- [googlesky/CVE-2026-150683](https://github.com/googlesky/CVE-2026-150683)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -63289,6 +63346,7 @@
 - [googlesky/CVE-2023-34362](https://github.com/googlesky/CVE-2023-34362)
 - [tahmidhasnat22/isft-fortinet-moveit-case-study](https://github.com/tahmidhasnat22/isft-fortinet-moveit-case-study)
 - [mim2021/moveit-sqli-lab](https://github.com/mim2021/moveit-sqli-lab)
+- [Seif-Abdelhamid/moveit-iis-scoper](https://github.com/Seif-Abdelhamid/moveit-iis-scoper)
 
 ### CVE-2023-34468 (2023-06-12)
 
@@ -66412,7 +66470,7 @@
 - [Theocyg/CVE-2023-46604](https://github.com/Theocyg/CVE-2023-46604)
 - [basesixtythree/B63-POC-CVE-2023-46604](https://github.com/basesixtythree/B63-POC-CVE-2023-46604)
 - [krevetkqqq/cve-2023-46604-activemq-lab](https://github.com/krevetkqqq/cve-2023-46604-activemq-lab)
-- [Abdelhalim11/CyberDefenders-OpenWire](https://github.com/Abdelhalim11/CyberDefenders-OpenWire)
+- [Abdelhalim-Mostafa/CyberDefenders-OpenWire](https://github.com/Abdelhalim-Mostafa/CyberDefenders-OpenWire)
 
 ### CVE-2023-46615 (2024-02-12)
 
@@ -81857,7 +81915,7 @@
 - [Asbawy/GrafTraverse-CVE-2021-43798](https://github.com/Asbawy/GrafTraverse-CVE-2021-43798)
 - [Okymi-X/CVE-2021-43798](https://github.com/Okymi-X/CVE-2021-43798)
 - [Lim-ahmin/CVE-2021-43798](https://github.com/Lim-ahmin/CVE-2021-43798)
-- [Squ1shification/Grafana-Plugin-Enumerator-CVE-2021-43798](https://github.com/Squ1shification/Grafana-Plugin-Enumerator-CVE-2021-43798)
+- [Squ1shification/Grafana-Plugin-Enumerator](https://github.com/Squ1shification/Grafana-Plugin-Enumerator)
 - [shivamg2004/-INE_Shivam_Gupta_23104003](https://github.com/shivamg2004/-INE_Shivam_Gupta_23104003)
 - [khanna419/cve-2021-43798-lab](https://github.com/khanna419/cve-2021-43798-lab)
 - [CyberCTF/vulhub-grafana-cve-2021-43798](https://github.com/CyberCTF/vulhub-grafana-cve-2021-43798)
@@ -91879,6 +91937,13 @@
 </code>
 
 - [alealeluyah/CVE-2019-13292-WebERP_4.15](https://github.com/alealeluyah/CVE-2019-13292-WebERP_4.15)
+
+### CVE-2019-13358 (2019-07-05)
+
+<code>lib/DocumentToText.php in OpenCats before 0.9.4-3 has XXE that allows remote users to read files on the underlying operating system. The attacker must upload a file in the docx or odt format.
+</code>
+
+- [DevBlocks42/CVE-2019-13358](https://github.com/DevBlocks42/CVE-2019-13358)
 
 ### CVE-2019-13361 (2019-09-05)
 
