@@ -7842,7 +7842,7 @@
 
 - [Semperis-Community/ResetNightmare](https://github.com/Semperis-Community/ResetNightmare)
 - [mihat2/ResetNightmare-impacket](https://github.com/mihat2/ResetNightmare-impacket)
-- [oxstussz-eng/Kerberos-CVE-2026-27912](https://github.com/oxstussz-eng/Kerberos-CVE-2026-27912)
+- [0xStussz-eng/Kerberos-CVE-2026-27912](https://github.com/0xStussz-eng/Kerberos-CVE-2026-27912)
 
 ### CVE-2026-27938 (2026-02-26)
 
@@ -9023,6 +9023,7 @@
 - [ssm-shell/copy-fail-ctypes](https://github.com/ssm-shell/copy-fail-ctypes)
 - [momokii/shirudo-poc](https://github.com/momokii/shirudo-poc)
 - [Skynoxk/Copy-Fail-CVE-2026-31431](https://github.com/Skynoxk/Copy-Fail-CVE-2026-31431)
+- [OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE](https://github.com/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE)
 
 ### CVE-2026-31525 (2026-04-22)
 
@@ -9456,6 +9457,7 @@
 - [Oieua/CVE-2026-33017](https://github.com/Oieua/CVE-2026-33017)
 - [Industri4l-H3ll-Xpl0it3rs/CVE-2026-33017-Langflow-RCE](https://github.com/Industri4l-H3ll-Xpl0it3rs/CVE-2026-33017-Langflow-RCE)
 - [K3ysTr0K3R/CVE-2026-33017](https://github.com/K3ysTr0K3R/CVE-2026-33017)
+- [OmarllAli/CVE-2026-33017-Langflow-RCE](https://github.com/OmarllAli/CVE-2026-33017-Langflow-RCE)
 
 ### CVE-2026-33032 (2026-03-30)
 
@@ -10175,6 +10177,7 @@
 </code>
 
 - [BishopFox/CVE-2026-34908-check](https://github.com/BishopFox/CVE-2026-34908-check)
+- [achrafzaryouh/CVE-2026-34908](https://github.com/achrafzaryouh/CVE-2026-34908)
 
 ### CVE-2026-34910 (2026-05-22)
 
@@ -13369,7 +13372,7 @@
 
 ### CVE-2026-46453 (2026-07-06)
 
-<code>Improper Input Validation, Authorization Bypass Through User-Controlled Key vulnerability in Apache Camel ElasticSearch Rest Client.\n\nThe camel-elasticsearch-rest-client component reads several Exchange headers to control its behaviour - SEARCH_QUERY (an advanced query body), OPERATION (which Elasticsearch operation to run), INDEX_NAME, INDEX_SETTINGS and ID. The string values of these header constants, defined in ElasticSearchRestClientConstant, are plain unprefixed names ('SEARCH_QUERY', 'OPERATION', 'INDEX_NAME', 'INDEX_SETTINGS', 'ID') rather than the 'Camel'-prefixed names used by every other Camel component (for example CamelSqlQuery, CamelMongoDbCriteria, CamelCqlQuery). Camel's inbound HTTP header filter, HttpHeaderFilterStrategy, blocks only header names that begin with 'Camel' or 'camel'. Because the Elasticsearch header names do not carry that prefix, they pass through the inbound filter unchanged. When a Camel route exposes an HTTP entry point (for example platform-http) in front of an elasticsearch-rest-client producer, an untrusted HTTP client can set these headers directly on its request and override the query and operation that the route author configured: reading every document in the index (SEARCH_QUERY with a match_all query), deleting documents (OPERATION set to Delete together with ID), or exfiltrating selected fields. No credentials are required and the producer reads the headers unconditionally.\nThis issue affects Apache Camel: from 4.3.0 before 4.14.8, from 4.15.0 before 4.18.3, from 4.19.0 before 4.21.0.\n\nUsers are recommended to upgrade to version 4.21.0, which fixes the issue. If users are on the 4.14.x LTS releases stream, then they are suggested to upgrade to 4.14.8. If users are on the 4.18.x releases stream, then they are suggested to upgrade to 4.18.3. The fix renames the camel-elasticsearch-rest-client Exchange header constant string values (ID, SEARCH_QUERY, INDEX_SETTINGS, INDEX_NAME, OPERATION) to carry the Camel prefix (CamelElasticsearchId, CamelElasticsearchSearchQuery, CamelElasticsearchIndexSettings, CamelElasticsearchIndexName, CamelElasticsearchOperation) so that they are blocked by the inbound HttpHeaderFilterStrategy; the Java field names are unchanged. For deployments that cannot upgrade immediately, strip the affected headers from untrusted inbound messages before they reach the producer (for example removeHeader('SEARCH_QUERY'), removeHeader('OPERATION'), removeHeader('INDEX_NAME'), removeHeader('INDEX_SETTINGS') and removeHeader('ID') in front of the elasticsearch-rest-client endpoint), or apply a custom HeaderFilterStrategy that blocks these names.
+<code>Improper Input Validation, Authorization Bypass Through User-Controlled Key vulnerability in Apache Camel ElasticSearch Rest Client.\n\nThe camel-elasticsearch-rest-client component reads several Exchange headers to control its behaviour - SEARCH_QUERY (an advanced query body), OPERATION (which Elasticsearch operation to run), INDEX_NAME, INDEX_SETTINGS and ID. The string values of these header constants, defined in ElasticSearchRestClientConstant, are plain unprefixed names ('SEARCH_QUERY', 'OPERATION', 'INDEX_NAME', 'INDEX_SETTINGS', 'ID') rather than the 'Camel'-prefixed names used by every other Camel component (for example CamelSqlQuery, CamelMongoDbCriteria, CamelCqlQuery). Camel's inbound HTTP header filter, HttpHeaderFilterStrategy, blocks only header names that begin with 'Camel' or 'camel'. Because the Elasticsearch header names do not carry that prefix, they pass through the inbound filter unchanged. When a Camel route exposes an HTTP entry point (for example platform-http) in front of an elasticsearch-rest-client producer, an untrusted HTTP client can set these headers directly on its request and override the query and operation that the route author configured: reading every document in the index (SEARCH_QUERY with a match_all query), deleting documents (OPERATION set to Delete together with ID), or exfiltrating selected fields. No credentials are required and the producer reads the headers unconditionally.\n\n\nThis issue affects Apache Camel: from 4.3.0 before 4.14.8, from 4.15.0 before 4.18.3, from 4.19.0 before 4.21.0.\n\n\n\nUsers are recommended to upgrade to version 4.21.0, which fixes the issue. If users are on the 4.14.x LTS releases stream, then they are suggested to upgrade to 4.14.8. If users are on the 4.18.x releases stream, then they are suggested to upgrade to 4.18.3. The fix renames the camel-elasticsearch-rest-client Exchange header constant string values (ID, SEARCH_QUERY, INDEX_SETTINGS, INDEX_NAME, OPERATION) to carry the Camel prefix (CamelElasticsearchId, CamelElasticsearchSearchQuery, CamelElasticsearchIndexSettings, CamelElasticsearchIndexName, CamelElasticsearchOperation) so that they are blocked by the inbound HttpHeaderFilterStrategy; the Java field names are unchanged. For deployments that cannot upgrade immediately, strip the affected headers from untrusted inbound messages before they reach the producer (for example removeHeader('SEARCH_QUERY'), removeHeader('OPERATION'), removeHeader('INDEX_NAME'), removeHeader('INDEX_SETTINGS') and removeHeader('ID') in front of the elasticsearch-rest-client endpoint), or apply a custom HeaderFilterStrategy that blocks these names.
 </code>
 
 - [oscerd/CVE-2026-46453](https://github.com/oscerd/CVE-2026-46453)
@@ -18308,6 +18311,7 @@
 - [gagaltotal/CVE-2026-72898-metabase](https://github.com/gagaltotal/CVE-2026-72898-metabase)
 - [Jenderal92/metapwn-mass](https://github.com/Jenderal92/metapwn-mass)
 - [moi404/CVE-2026-72898-Metabase-SQLi-PoC](https://github.com/moi404/CVE-2026-72898-Metabase-SQLi-PoC)
+- [securityhamzariaz/CS50-Metabase-SQL-Injection](https://github.com/securityhamzariaz/CS50-Metabase-SQL-Injection)
 
 ### CVE-2026-72920 (2026-08-11)
 
@@ -22554,6 +22558,7 @@
 - [Dounx/pico-box](https://github.com/Dounx/pico-box)
 - [KrisTHL181/diting-temp-root](https://github.com/KrisTHL181/diting-temp-root)
 - [antisuck/KSU_installer](https://github.com/antisuck/KSU_installer)
+- [dimashkrutoi88-lab/KSU_installer](https://github.com/dimashkrutoi88-lab/KSU_installer)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -22985,7 +22990,7 @@
 <code>Ollama versions 0.14.0 before 0.31.2 contain an incorrect authorization vulnerability in the experimental agent mode Bash tool approval mechanism that fails to properly parse shell syntax. Attackers who can influence model output through prompt injection can execute additional shell commands by appending control operators like semicolons or logical operators to approved commands, bypassing the session approval requirement.
 </code>
 
-- [akinerkisa/llamasmuggle-cve-2026-102697](https://github.com/akinerkisa/llamasmuggle-cve-2026-102697)
+- [akinerkisa/blindllama-cve-2026-102697](https://github.com/akinerkisa/blindllama-cve-2026-102697)
 
 ### CVE-2026-102718 (2026-09-29)
 
@@ -28042,6 +28047,7 @@
 - [alpha-bet-404/SSHole-CVE-2026-123158-Exploit](https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit)
 - [BardLaudian/CVE-2026-123158](https://github.com/BardLaudian/CVE-2026-123158)
 - [PatyManuCryBone/CVE-2026-123158-SSHole](https://github.com/PatyManuCryBone/CVE-2026-123158-SSHole)
+- [araizcorp/CVE-2026-123158-SALTPHANTOM-SSH](https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH)
 
 ### CVE-2026-123210 (2026-11-24)
 
@@ -32261,6 +32267,7 @@
 - [I3IT/CVE-2026-142383_FG-IR-26-280](https://github.com/I3IT/CVE-2026-142383_FG-IR-26-280)
 - [hashgraph-online/cve-2026-142383-fortiweb-auth-bypass](https://github.com/hashgraph-online/cve-2026-142383-fortiweb-auth-bypass)
 - [pouyadarabi/CVE-2026-142383](https://github.com/pouyadarabi/CVE-2026-142383)
+- [Hika-sec/Forti-Kill](https://github.com/Hika-sec/Forti-Kill)
 
 ### CVE-2026-142505 (2026-12-02)
 
@@ -32558,6 +32565,7 @@
 - [davisdre/cve-2026-142748-az-checker](https://github.com/davisdre/cve-2026-142748-az-checker)
 - [kediadz/IIS-Shield](https://github.com/kediadz/IIS-Shield)
 - [m4nbat/iis-exploit-checker-cve-2026-142748-](https://github.com/m4nbat/iis-exploit-checker-cve-2026-142748-)
+- [SAMsploit1/nemesiis-wazuh](https://github.com/SAMsploit1/nemesiis-wazuh)
 - [fism/nemesiis-host-mitigation](https://github.com/fism/nemesiis-host-mitigation)
 - [cuiwenyuan/DotNet.NemesIIS.Hot.Fix](https://github.com/cuiwenyuan/DotNet.NemesIIS.Hot.Fix)
 - [socanalyst81-dotcom/NemesIIS-CVE-2026-142748---Detections-](https://github.com/socanalyst81-dotcom/NemesIIS-CVE-2026-142748---Detections-)
@@ -32584,6 +32592,12 @@
 - [xilzsec/NemesllS_CVE-2026-142748-POC](https://github.com/xilzsec/NemesllS_CVE-2026-142748-POC)
 - [jakewarren/nemesiis-tracker](https://github.com/jakewarren/nemesiis-tracker)
 - [L33t33L/NemesIIS-CVE-2026-142748-Honeypot](https://github.com/L33t33L/NemesIIS-CVE-2026-142748-Honeypot)
+- [SomeTech01/NemesIIS-CVE-2026-142748-parser](https://github.com/SomeTech01/NemesIIS-CVE-2026-142748-parser)
+- [BDSuspiciouS/IIS-Check](https://github.com/BDSuspiciouS/IIS-Check)
+- [hhemantth/NemesIIS-CVE-2026-142748-Exploitation-Analysis-Detection-Engineering-Lab](https://github.com/hhemantth/NemesIIS-CVE-2026-142748-Exploitation-Analysis-Detection-Engineering-Lab)
+- [trueTKactual/nemesiis-mitigation-kit](https://github.com/trueTKactual/nemesiis-mitigation-kit)
+- [BanroxArt/nemesiis-sweep](https://github.com/BanroxArt/nemesiis-sweep)
+- [AhmetHan/NemesIIS-Exposure-Assessment-Compromise-Triage](https://github.com/AhmetHan/NemesIIS-Exposure-Assessment-Compromise-Triage)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32990,6 +33004,13 @@
 
 - [begzaad/CVE-2026-149765-poc](https://github.com/begzaad/CVE-2026-149765-poc)
 
+### CVE-2026-149781 (2026-12-11)
+
+<code>Two paths in Pydantic AI converted data back into its file types by its shape. A mapping that a tool returned as data, that a CodeMode snippet built, or that an external answer to a deferred tool call carried, could come back as a file that the next model request downloads or references. A third party who controls such data could make the application download a URL on its local network, or make the model provider read an s3:// object or uploaded file with the application's credentials. This is the same class of issue as GHSA-4cj4-hgwf-4hc4 (CVE-2026-133505).\n\nCodeMode (pydantic-ai-harness) rebuilt file items (ImageUrl, DocumentUrl, AudioUrl, VideoUrl and UploadedFile) in a snippet's return value from any mapping in the serialized shape of one of these items. A mapping a tool returned as data, a field of such a mapping, or a mapping the snippet wrote itself became a file too. The assumed attacker is a third party with no access to the application who controls content that reaches a tool result, such as a record an MCP server or function tool returns from an external system. No injected instructions are needed: a snippet that returns the tool's result is enough.\n\nDeferred tool results (pydantic-ai-slim and pydantic-ai-harness): three paths serialize the answer to an external tool call and validate it back. They are a HandleDeferredToolCalls handler that takes a resume token (and the deprecated RequestInput), including a DeferredToolResults object passed to resolve_external_event, and delegated_results() for a sub-agent run with SubAgents(forward_deferred_calls=True). After that round trip, a mapping shaped as a tool return became a ToolReturn, and the file-shaped mappings in it became files. A record of file digests carried in the mapping was honored too, so the check added for GHSA-4cj4-hgwf-4hc4 did not stop it. The assumed attacker controls what the external tool answers.\n\nA DocumentUrl or ImageUrl with force_download='allow-local' is downloaded with the private-network block turned off; cloud metadata addresses stay blocked. For a plain-text document, and for any model that honors force_download, the response body is sent to the model provider, and the attacker can obtain it if the model can be induced to repeat it. A file URL with a non-HTTP scheme such as s3:// or gs://, or an UploadedFile, is resolved by the model provider with the application's credentials, so the attacker can name any object those credentials can read.\n\nAn application is affected if the model is one Pydantic AI downloads files for, or that honors force_download, or its provider resolves non-HTTP file URLs or uploaded files, and either: the agent uses CodeMode, and tool results can contain data that third parties control, or the model's code can be steered by such content; or an external tool's answer that a third party controls is passed on unchanged through a HandleDeferredToolCalls handler that takes a resume token (pydantic-ai-slim 2.68.0 and later), or through delegated_results() with SubAgents(forward_deferred_calls=True) (pydantic-ai-harness 0.73.0 and later). Pydantic AI v1 is not affected by the deferred tool results path.\n\npydantic-ai-slim and pydantic-ai 2.80.0 and pydantic-ai-harness 0.80.0 fix this. CodeMode rebuilds only the file items it handed into the sandbox, and a plain value answering a deferred tool call stays data across the round trip. Until you can upgrade, leave CodeMode off for agents whose tools return third-party data or whose prompts include third-party content, and answer deferred tool calls through a handler without a resume token, or in the next run with deferred_tool_results.
+</code>
+
+- [xuange-hu/typesmuggle](https://github.com/xuange-hu/typesmuggle)
+
 ### CVE-2026-149920 (2026-12-10)
 
 <code>If you have a Craft site with a public GraphQL endpoint that allows anonymous queries, you should update immediately.\n\n\n\nIf you can’t update right away, disable the public GraphQL schema or block anonymous access to the GraphQL API.\n\n\n\nPreconditions:\n\n  *  The GraphQL API is reachable, and the public schema is enabled with read access to at least one section.\n  *  Dev Mode is disabled, which is the recommended setting for production.\n\n\nImpact\n\nAn attacker without an account can run any SQL query with the same database permissions Craft has. They can read any table Craft can access, including users’ password hashes and GraphQL access tokens.\n\n\n\nOn MySQL and MariaDB, they can also change data.\n\nRemediation\n\nUpdate to Craft CMS 4.18.10, 5.12.6, or 6.0.0-beta.4.\n\n\n\nIf you can’t update right away, disable the public GraphQL schema or block anonymous access to the GraphQL API.\n\n\n\nMore details will be added to  GHSA-vr5f-x4ch-vcpx https://github.com/craftcms/cms/security/advisories/GHSA-vr5f-x4ch-vcpx  on January 4th, 2027, at the latest.
@@ -33013,6 +33034,13 @@
 </code>
 
 - [D7EAD/CVE-2026-150137](https://github.com/D7EAD/CVE-2026-150137)
+
+### CVE-2026-150220 (2026-12-14)
+
+<code>Pathway versions 0.17.0 through 0.34.0 contain an insecure deserialization vulnerability in its input connectors that unpickles pw.PyObjectWrapper column values without integrity verification. Attackers who can write data to a source that a pipeline reads into a PyObjectWrapper column, such as a Kafka topic, object store bucket, file, or database table, can supply a crafted base64-encoded bincode payload that is passed to pickle.loads, executing arbitrary Python code in the Pathway engine process.
+</code>
+
+- [dotlinux26/pathway-disclosure](https://github.com/dotlinux26/pathway-disclosure)
 
 ### CVE-2026-150359 (2026-12-11)
 
@@ -33099,6 +33127,13 @@
 
 - [googlesky/CVE-2026-151154](https://github.com/googlesky/CVE-2026-151154)
 - [hashgraph-online/fusionpbx-151154-caller-id-injection](https://github.com/hashgraph-online/fusionpbx-151154-caller-id-injection)
+
+### CVE-2026-151641 (2026-12-14)
+
+<code>ToolJet before 4.0.11-lts contains an sql injection vulnerability that allows builder accounts to execute SQL as the ToolJet Database admin by injecting unescaped join and column default values. Attackers can inject SQL through buildJoinQuery() join_tables fields, column defaults, or privilege-check schema names to access other workspaces' tables or execute host commands when superuser.
+</code>
+
+- [googlesky/CVE-2026-151641](https://github.com/googlesky/CVE-2026-151641)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -46612,6 +46647,7 @@
 - [kazisabu/CVE-2025-70849-Podinfo](https://github.com/kazisabu/CVE-2025-70849-Podinfo)
 - [deaprojects/CVE-2025-70849](https://github.com/deaprojects/CVE-2025-70849)
 - [HORKimhab/CVE-2025-70849](https://github.com/HORKimhab/CVE-2025-70849)
+- [OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS](https://github.com/OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS)
 
 ### CVE-2025-70886 (2026-02-12)
 
@@ -81617,6 +81653,7 @@
 - [SyedHanzilaHatim/Apache_CVE-2021-41773](https://github.com/SyedHanzilaHatim/Apache_CVE-2021-41773)
 - [buonguquaaa/soc-home-lab](https://github.com/buonguquaaa/soc-home-lab)
 - [oubellaismail/CVE-2021-41773-Lab](https://github.com/oubellaismail/CVE-2021-41773-Lab)
+- [mkyUt321/cve-2021-41773-docker-demo](https://github.com/mkyUt321/cve-2021-41773-docker-demo)
 - [Bl00dr4yne/cve-2021-41773-lab](https://github.com/Bl00dr4yne/cve-2021-41773-lab)
 
 ### CVE-2021-41784 (2022-08-29)
@@ -86820,7 +86857,7 @@
 <code>An issue was discovered in Docker Engine before 19.03.11. An attacker in a container, with the CAP_NET_RAW capability, can craft IPv6 router advertisements, and consequently spoof external IPv6 hosts, obtain sensitive information, or cause a denial of service.
 </code>
 
-- [arax-zaeimi/Docker-Container-CVE-2020-13401](https://github.com/arax-zaeimi/Docker-Container-CVE-2020-13401)
+- [ArminCod3r/Docker-Container-CVE-2020-13401](https://github.com/ArminCod3r/Docker-Container-CVE-2020-13401)
 
 ### CVE-2020-13405 (2020-07-16)
 
