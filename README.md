@@ -9017,7 +9017,7 @@
 - [rifkyards/Copy-Fail-CVE-2026-31431-Kubernetes-PoC](https://github.com/rifkyards/Copy-Fail-CVE-2026-31431-Kubernetes-PoC)
 - [ledlight33/copyfail-check-skill](https://github.com/ledlight33/copyfail-check-skill)
 - [Industri4l-H3ll-Xpl0it3rs/CVE-2026-31431-Copy-Fail](https://github.com/Industri4l-H3ll-Xpl0it3rs/CVE-2026-31431-Copy-Fail)
-- [StackOverflowExcept1on/CVE-2026-31431](https://github.com/StackOverflowExcept1on/CVE-2026-31431)
+- [timvmaudit-rgb/cve-2026-31431](https://github.com/timvmaudit-rgb/cve-2026-31431)
 - [abiyeenzo/CVE-2026-31431](https://github.com/abiyeenzo/CVE-2026-31431)
 - [Stlwtrs/CopyFix](https://github.com/Stlwtrs/CopyFix)
 - [ssm-shell/copy-fail-ctypes](https://github.com/ssm-shell/copy-fail-ctypes)
@@ -16290,7 +16290,6 @@
 
 - [aramosf/CVE-2026-61500](https://github.com/aramosf/CVE-2026-61500)
 - [foxcornlab/hfs-scanner](https://github.com/foxcornlab/hfs-scanner)
-- [Nostraxiten/CVE-2026-61500](https://github.com/Nostraxiten/CVE-2026-61500)
 
 ### CVE-2026-61511 (2026-07-27)
 
@@ -23275,6 +23274,13 @@
 
 - [overgrowncarrot1/Instatic-Stored-XSS-CVE-2026-103931](https://github.com/overgrowncarrot1/Instatic-Stored-XSS-CVE-2026-103931)
 
+### CVE-2026-103934 (2026-12-08)
+
+<code>Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.1, two weaknesses in the sandbox could be combined to escape it. Property names computed at runtime, such as a constructor string built with String.fromCharCode, were not checked by the static property access rules, and the secure proxy that wraps host values returned the raw underlying object once its recursion depth exceeded 10. Starting from the then property of the promise returned by callTool, a script could read Function.prototype.bind repeatedly to exceed that depth, obtain an unwrapped host function, and read its constructor to reach the host Function constructor. This allows untrusted code to execute arbitrary code outside the sandbox, for example to read the environment of the host process. This issue is fixed in version 2.15.1.
+</code>
+
+- [xuange-hu/protoworm](https://github.com/xuange-hu/protoworm)
+
 ### CVE-2026-103956 (2026-10-02)
 
 <code>Missing authentication for critical function in the authentication dependency in Loom for AWS before 1.6.1 allowed remote actors to obtain super-admin authority over the agent control plane, including registering tool servers, reading stored integration credentials, and rewriting the IAM role policies attached to managed agent roles, via any request to the application API in a deployment where no identity provider is configured.\n\n\n\nTo remediate this issue, users should upgrade to version 1.6.1 or later.
@@ -26343,7 +26349,6 @@
 - [nu1170r007/java4shell](https://github.com/nu1170r007/java4shell)
 - [victorlarrubia/Java4Shell](https://github.com/victorlarrubia/Java4Shell)
 - [Oviainc/java4shell-check-ovia-inc](https://github.com/Oviainc/java4shell-check-ovia-inc)
-- [grgnes/PoC-CVE-2026-114938](https://github.com/grgnes/PoC-CVE-2026-114938)
 
 ### CVE-2026-114952 (2026-11-17)
 
@@ -27565,6 +27570,7 @@
 </code>
 
 - [hashgraph-online/cve-2026-120972-samba-session-reauthentication](https://github.com/hashgraph-online/cve-2026-120972-samba-session-reauthentication)
+- [piratemoo/CVE-2026-120972-nday-smbmoo](https://github.com/piratemoo/CVE-2026-120972-nday-smbmoo)
 
 ### CVE-2026-120984 (2026-11-07)
 
@@ -32249,9 +32255,10 @@
 
 ### CVE-2026-142383 (2026-12-09)
 
-<code>An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.
+<code>An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.
 </code>
 
+- [I3IT/CVE-2026-142383_FG-IR-26-280](https://github.com/I3IT/CVE-2026-142383_FG-IR-26-280)
 - [hashgraph-online/cve-2026-142383-fortiweb-auth-bypass](https://github.com/hashgraph-online/cve-2026-142383-fortiweb-auth-bypass)
 - [pouyadarabi/CVE-2026-142383](https://github.com/pouyadarabi/CVE-2026-142383)
 
@@ -32507,7 +32514,7 @@
 - [0xgh057r3c0n/CVE-2026-142748](https://github.com/0xgh057r3c0n/CVE-2026-142748)
 - [Lulztigre/nemesiis-CVE-2026-142748](https://github.com/Lulztigre/nemesiis-CVE-2026-142748)
 - [R2600G/iis-dotnet-patch-verify](https://github.com/R2600G/iis-dotnet-patch-verify)
-- [hazartaspinar/NemesIIS-CVE-2026-142748-PoC](https://github.com/hazartaspinar/NemesIIS-CVE-2026-142748-PoC)
+- [hazartaspinar/IIS-Exploit-Pack](https://github.com/hazartaspinar/IIS-Exploit-Pack)
 - [benyoungnz/nemesiis-iis2bleed-detection](https://github.com/benyoungnz/nemesiis-iis2bleed-detection)
 - [Ramikan/Nemesiis-exploit-code](https://github.com/Ramikan/Nemesiis-exploit-code)
 - [Jacked-cpu/NemesIIS](https://github.com/Jacked-cpu/NemesIIS)
@@ -32571,6 +32578,12 @@
 - [BanroxArt/machinekey-audit](https://github.com/BanroxArt/machinekey-audit)
 - [shipbrew/nemesiis-triage](https://github.com/shipbrew/nemesiis-triage)
 - [tylorie1337/IISKing_CVE-2026-142748](https://github.com/tylorie1337/IISKing_CVE-2026-142748)
+- [nemo1991/CVE-2026-142748](https://github.com/nemo1991/CVE-2026-142748)
+- [lidrissiwalid/NemesIIS-CVE-2026-142748](https://github.com/lidrissiwalid/NemesIIS-CVE-2026-142748)
+- [Nancy521926/IISHotFixer](https://github.com/Nancy521926/IISHotFixer)
+- [xilzsec/NemesllS_CVE-2026-142748-POC](https://github.com/xilzsec/NemesllS_CVE-2026-142748-POC)
+- [jakewarren/nemesiis-tracker](https://github.com/jakewarren/nemesiis-tracker)
+- [L33t33L/NemesIIS-CVE-2026-142748-Honeypot](https://github.com/L33t33L/NemesIIS-CVE-2026-142748-Honeypot)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32770,6 +32783,7 @@
 - [valystrum/Valystrum-IIS2Bleed-Hunt](https://github.com/valystrum/Valystrum-IIS2Bleed-Hunt)
 - [seifallahhomrani1/CVE-2026-145705](https://github.com/seifallahhomrani1/CVE-2026-145705)
 - [dexteon/cve-2026-145705-iis2bleed-poc](https://github.com/dexteon/cve-2026-145705-iis2bleed-poc)
+- [hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak](https://github.com/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak)
 
 ### CVE-2026-145717 (2026-12-09)
 
@@ -32895,6 +32909,13 @@
 </code>
 
 - [hashgraph-online/cve-2026-148141-pydantic-ai-harness-browser-ssrf](https://github.com/hashgraph-online/cve-2026-148141-pydantic-ai-harness-browser-ssrf)
+
+### CVE-2026-148833 (2026-12-09)
+
+<code>Many Notes before 0.19.0 contains an improper authorization vulnerability in the vault rename functionality that allows an accepted collaborator to rename a shared vault to match the name of a victim's private vault due to a uniqueness check validated against the requester's vaults instead of the vault owner's vaults. Attackers can exploit the resulting database and filesystem desynchronization caused by a swallowed file move error to read the private vault's attachments, and subsequent deletion by the victim can destroy their private files on disk while leaving orphaned database records.
+</code>
+
+- [mansurmavlankulov/CVE-2026-148833](https://github.com/mansurmavlankulov/CVE-2026-148833)
 
 ### CVE-2026-148857 (2026-12-09)
 
@@ -33064,7 +33085,11 @@
 
 - [1337Skid/CVE-2026-150704](https://github.com/1337Skid/CVE-2026-150704)
 
-### CVE-2026-151114
+### CVE-2026-151114 (2026-12-14)
+
+<code>A security vulnerability has been detected in BeikeShop up to 2.0.0.32. This impacts the function verifyAndChangePassword of the file beike/Shop/Services/AccountService.php of the component Password Recovery. Such manipulation of the argument code leads to incorrect comparison. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. The name of the patch is 1d0d946e992522b748d44818335d8a7af21708a3. Upgrading the affected component is advised.
+</code>
+
 - [Usama-Hanif131/CVE-2026-151114](https://github.com/Usama-Hanif131/CVE-2026-151114)
 
 ### CVE-2026-151154 (2026-12-14)
@@ -33073,6 +33098,7 @@
 </code>
 
 - [googlesky/CVE-2026-151154](https://github.com/googlesky/CVE-2026-151154)
+- [hashgraph-online/fusionpbx-151154-caller-id-injection](https://github.com/hashgraph-online/fusionpbx-151154-caller-id-injection)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -45365,6 +45391,13 @@
 </code>
 
 - [Rivek619/CVE-2025-65681](https://github.com/Rivek619/CVE-2025-65681)
+
+### CVE-2025-65715 (2026-02-16)
+
+<code>An issue in the code-runner.executorMap setting of Visual Studio Code Extensions Code Runner v0.12.2 allows attackers to execute arbitrary code when opening a crafted workspace.
+</code>
+
+- [ArvtekEarn/code-runner-maintained](https://github.com/ArvtekEarn/code-runner-maintained)
 
 ### CVE-2025-65717 (2026-02-16)
 
@@ -63014,7 +63047,7 @@
 <code>RPA Technology Mobile Mouse 3.6.0.4 is vulnerable to Remote Code Execution (RCE).
 </code>
 
-- [xl337x/CVE-2023-31902](https://github.com/xl337x/CVE-2023-31902)
+- [mahdiesta/CVE-2023-31902](https://github.com/mahdiesta/CVE-2023-31902)
 - [lypd0/mouseserver-exploit](https://github.com/lypd0/mouseserver-exploit)
 
 ### CVE-2023-32031 (2023-06-14)
@@ -76616,7 +76649,7 @@
 - [barebackbandit/CVE-2021-3156](https://github.com/barebackbandit/CVE-2021-3156)
 - [RodricBr/CVE-2021-3156](https://github.com/RodricBr/CVE-2021-3156)
 - [ypl6/heaplens](https://github.com/ypl6/heaplens)
-- [wangqian06/CVE-2021-3156](https://github.com/wangqian06/CVE-2021-3156)
+- [xingyuan06/CVE-2021-3156](https://github.com/xingyuan06/CVE-2021-3156)
 - [arvindshima/CVE-2021-3156](https://github.com/arvindshima/CVE-2021-3156)
 - [Mhackiori/CVE-2021-3156](https://github.com/Mhackiori/CVE-2021-3156)
 - [PhuketIsland/CVE-2021-3156-centos7](https://github.com/PhuketIsland/CVE-2021-3156-centos7)
