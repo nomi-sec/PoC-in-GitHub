@@ -1946,6 +1946,13 @@
 - [87achrafg-stack/CVE-2026-6279](https://github.com/87achrafg-stack/CVE-2026-6279)
 - [katranSefa/CVE-2026-6279](https://github.com/katranSefa/CVE-2026-6279)
 
+### CVE-2026-6290 (2026-04-15)
+
+<code>Velociraptor versions prior to 0.76.3 contain a vulnerability in the query() plugin which allows access to all orgs with the user's current ACL token. This allows an authenticated GUI user with access in one org, to use the query() plugin, in a notebook cell, to run VQL queries on other orgs which they may not have access to. The user's permissions in the other org are\nthe same as the permissions they have in the org containing the notebook.
+</code>
+
+- [FAlhumaid/CVE-2026-6290](https://github.com/FAlhumaid/CVE-2026-6290)
+
 ### CVE-2026-6300 (2026-04-15)
 
 <code>Use after free in CSS in Google Chrome prior to 147.0.7727.101 allowed a remote attacker to execute arbitrary code inside a sandbox via a crafted HTML page. (Chromium security severity: High)
@@ -2122,6 +2129,13 @@
 
 - [HORKimhab/CVE-2026-6857](https://github.com/HORKimhab/CVE-2026-6857)
 
+### CVE-2026-6863 (2026-05-06)
+
+<code>Velociraptor versions prior to 0.76.4 contain a cross organization authorization bypass in the HTTP API. A user with only the reader role in the root organization (the lowest authenticated role, holding only READ_RESULTS permission ) can issue a single authenticated HTTP GET that can read any files from other orgs - even if they have no explicit permissions in the target org.\n\n\n\nHowever, the problem does not occur in reverse - a user with read access to a sub org is unable to read from other org or the root org.
+</code>
+
+- [FAlhumaid/CVE-2026-6863](https://github.com/FAlhumaid/CVE-2026-6863)
+
 ### CVE-2026-6875 (2026-07-13)
 
 <code>ServiceNow has addressed a remote code execution vulnerability that was identified in the ServiceNow AI platform. This vulnerability could enable an unauthenticated user, in certain circumstances, to execute code within the ServiceNow platform.\n\n\nServiceNow addressed this vulnerability by deploying a security update to hosted instances. Relevant security updates have also been provided to ServiceNow self-hosted customers and partners.\n\n\n\n\nFurther, the vulnerability is addressed in the listed patches and family releases, which have been made available to hosted and self-hosted customers, as well as partners. We are not currently aware of exploitation against ServiceNow instances.\n\n\n\n\nWe recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.
@@ -2129,6 +2143,13 @@
 
 - [HORKimhab/CVE-2026-6875](https://github.com/HORKimhab/CVE-2026-6875)
 - [tc4dy/CVE-2026-6875-PoC-Exploit](https://github.com/tc4dy/CVE-2026-6875-PoC-Exploit)
+
+### CVE-2026-6948 (2026-05-03)
+
+<code>Velociraptor versions prior to 0.76.4 contain a resource exhaustion vulnerability in the server's agent control channel.\n\n\n\nThis allows a compromised or rogue Velociraptor client to crash the server via out-of-memory (OOM) by sending crafted messages through the normal client communication channel.
+</code>
+
+- [FAlhumaid/CVE-2026-6948](https://github.com/FAlhumaid/CVE-2026-6948)
 
 ### CVE-2026-6951 (2026-04-25)
 
@@ -12933,6 +12954,7 @@
 
 - [HORKimhab/CVE-2026-44963](https://github.com/HORKimhab/CVE-2026-44963)
 - [jockerjml/CVE-2026-44963-veeam-checker](https://github.com/jockerjml/CVE-2026-44963-veeam-checker)
+- [suce0155/CVE-2026-44963](https://github.com/suce0155/CVE-2026-44963)
 
 ### CVE-2026-45033 (2026-05-13)
 
@@ -20126,6 +20148,13 @@
 
 - [rrr10n/CVE-2026-84770](https://github.com/rrr10n/CVE-2026-84770)
 
+### CVE-2026-84976 (2026-12-11)
+
+<code>Hestia Control Panel is a lightweight and powerful control panel for the modern web. From 1.9.0 until 1.9.6, when the web terminal is enabled, an unauthenticated attacker can place a user|s: serialized field marker in an HTTP header that web/inc/main.php stores in the user_combined_ip value under /usr/local/hestia/data/sessions/. src/deb/web-terminal/server.js parses the same session file with plain string splitting rather than PHP serialization semantics and does not require an authenticated user field, so the injected marker can be interpreted as the root username and the root-running terminal service can spawn a root shell. This issue is fixed in version 1.9.6.
+</code>
+
+- [foxcornlab/hestiacp-scanner](https://github.com/foxcornlab/hestiacp-scanner)
+
 ### CVE-2026-85045 (2026-09-03)
 
 <code>Race condition in V8 in Google Chrome prior to 152.0.7977.82 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)
@@ -22525,6 +22554,7 @@
 - [imeiplus/s948_poc_draft-2026-99491](https://github.com/imeiplus/s948_poc_draft-2026-99491)
 - [Dounx/pico-box](https://github.com/Dounx/pico-box)
 - [KrisTHL181/diting-temp-root](https://github.com/KrisTHL181/diting-temp-root)
+- [antisuck/KSU_installer](https://github.com/antisuck/KSU_installer)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -23097,6 +23127,20 @@
 
 - [googlesky/CVE-2026-103383](https://github.com/googlesky/CVE-2026-103383)
 
+### CVE-2026-103397 (2026-09-30)
+
+<code>OpenSave before 2.4.0-beta.1 fails to validate sender identity in WAN relay requests, allowing unpaired room members to impersonate paired devices by spoofing the RelayMessage From field. Attackers who know the room code can join, read paired peer identifiers from announcements, and send forged requests to access protected sync routes including save data, snapshots, and file operations.
+</code>
+
+- [mansurmavlankulov/CVE-2026-103397](https://github.com/mansurmavlankulov/CVE-2026-103397)
+
+### CVE-2026-103398 (2026-09-30)
+
+<code>OpenSave through 2.4.0 fails to properly validate save paths supplied by paired peers in the manifest request handler. Attackers can specify arbitrary directories outside configured save locations to read and write files through manifest and sync routes.
+</code>
+
+- [mansurmavlankulov/CVE-2026-103398](https://github.com/mansurmavlankulov/CVE-2026-103398)
+
 ### CVE-2026-103406 (2026-10-28)
 
 <code>An Improper Neutralization of Special Elements used in an OS Command vulnerability in the AutomatedProvisioner in Juniper Networks Session Smart Conductor allows a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.
@@ -23254,6 +23298,27 @@
 </code>
 
 - [wvllxe/CVE-2026-104051-pictshare-info-disclosure](https://github.com/wvllxe/CVE-2026-104051-pictshare-info-disclosure)
+
+### CVE-2026-104057 (2026-10-01)
+
+<code>Podgrab contains an unauthenticated denial-of-service vulnerability caused by unsynchronized concurrent access to shared maps (activePlayers and allConnections) in its WebSocket handler, where Wshandler and HandleWebsocketMessages goroutines read and write these maps without a mutex. A remote attacker can open multiple WebSocket connections to the /ws endpoint and send messages in a loop to trigger a Go runtime data race that crashes the process, causing a denial of service that requires operator intervention to restore service.
+</code>
+
+- [mansurmavlankulov/CVE-2026-104057](https://github.com/mansurmavlankulov/CVE-2026-104057)
+
+### CVE-2026-104058 (2026-10-01)
+
+<code>Podgrab contains a missing authentication vulnerability in which the /ws WebSocket route is registered on the root gin engine instead of the BasicAuth-protected router group, allowing unauthenticated network clients to connect even when PASSWORD is configured. Attackers can join the allConnections set, capture PlayerExists broadcasts containing client-supplied player identifiers, and replay them in a RegisterPlayer message to hijack queue payloads intended for authenticated users, exposing episode IDs, titles, and server-side file paths while potentially disrupting legitimate playback.
+</code>
+
+- [mansurmavlankulov/CVE-2026-104058](https://github.com/mansurmavlankulov/CVE-2026-104058)
+
+### CVE-2026-104059 (2026-10-01)
+
+<code>Lektor 3.3.14 and 3.4.0b15 contains a cross-site request forgery vulnerability in the admin API blueprint that allows unauthenticated attackers to perform state-changing actions by sending cross-origin requests without CSRF tokens, Origin/Referer validation, CORS configuration, or Host allowlisting. Attackers can exploit the newattachment, deleterecord, build, clean, and publish endpoints from a malicious web page to write arbitrary files, delete pages, wipe build output, trigger deployment publication, and via DNS rebinding reach read endpoints to disclose data.
+</code>
+
+- [mansurmavlankulov/CVE-2026-104059](https://github.com/mansurmavlankulov/CVE-2026-104059)
 
 ### CVE-2026-104068 (2026-10-22)
 
@@ -24277,6 +24342,20 @@
 
 - [noxcrypt-x/CVE-2026-109384](https://github.com/noxcrypt-x/CVE-2026-109384)
 
+### CVE-2026-109426 (2026-10-12)
+
+<code>Telegram-Stremio through 5.1.0 contains an insecure storage vulnerability that allows attackers with access to the MongoDB database, backups, or logs to recover the operator's authenticated Telegram session string, which is protected only by a keyless, reversible encoding transform rather than actual encryption. Attackers can round-trip the stored value through the repository's own decode_string function with no secret key to obtain a fully authenticated Telegram session, granting complete control of the operator's Telegram account even when two-step verification is enabled.
+</code>
+
+- [mansurmavlankulov/CVE-2026-109426](https://github.com/mansurmavlankulov/CVE-2026-109426)
+
+### CVE-2026-109427 (2026-10-12)
+
+<code>Telegram-Stremio through 5.1.0 contains a broken object-level authorization vulnerability that allows authenticated token holders to access arbitrary chat messages by forging unsigned, unauthenticated stream IDs decoded via encode_string/decode_string functions. Attackers can craft or enumerate sequential msg_id values and set a global flag in the stream_handler endpoint to route requests through the operator's personal Userbot account, exposing private channels, groups, and Saved Messages, while the unauthenticated thumb_handler endpoint further discloses thumbnails from those same chats without any token validation.
+</code>
+
+- [mansurmavlankulov/CVE-2026-109427](https://github.com/mansurmavlankulov/CVE-2026-109427)
+
 ### CVE-2026-109480 (2026-11-23)
 
 <code>Server-side request forgery in Profile Data Roaming Service (PDRS) allows an authorized attacker to elevate privileges over a network.
@@ -24312,6 +24391,13 @@
 </code>
 
 - [0xgh0stri13y/CVE-2026-109519](https://github.com/0xgh0stri13y/CVE-2026-109519)
+
+### CVE-2026-109564 (2026-10-12)
+
+<code>LearnHouse before 1.4.0 contains a missing authorization vulnerability in POST /api/v1/playgrounds/{uuid}/duplicate that skips the read-access and draft checks enforced by get_playground. Authenticated users with playground creation rights, such as Instructors, who know a RESTRICTED or unpublished playground UUID can copy its html_content and republish it publicly.
+</code>
+
+- [mansurmavlankulov/CVE-2026-109564](https://github.com/mansurmavlankulov/CVE-2026-109564)
 
 ### CVE-2026-109566 (2026-10-12)
 
@@ -25162,6 +25248,7 @@
 - [Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI](https://github.com/Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI)
 - [luckythandel/archivist-vm](https://github.com/luckythandel/archivist-vm)
 - [NewbieMt/php2shell-header-amplification-poc](https://github.com/NewbieMt/php2shell-header-amplification-poc)
+- [iosif2/CVE-2026-109619-Cross-Request-UAF-Reproduction](https://github.com/iosif2/CVE-2026-109619-Cross-Request-UAF-Reproduction)
 
 ### CVE-2026-109652 (2026-10-12)
 
@@ -25324,6 +25411,13 @@
 
 - [googlesky/CVE-2026-110644](https://github.com/googlesky/CVE-2026-110644)
 
+### CVE-2026-110690 (2026-10-14)
+
+<code>Cloud Commander (cloudcmd) versions 19.20.2 through 19.21.1 contains a path traversal vulnerability in the GET /api/v1/pack endpoint where the onGET handler at server/rest/index.js:130 calls the unguarded root() function instead of the root.resolve() validation wrapper used elsewhere. Attackers can send percent-encoded directory traversal sequences in the pack request path to read arbitrary files outside the configured --root directory, such as /etc/passwd or SSH private keys, which are archived and streamed back as a downloadable tar.gz file.
+</code>
+
+- [mansurmavlankulov/CVE-2026-110690](https://github.com/mansurmavlankulov/CVE-2026-110690)
+
 ### CVE-2026-110697 (2026-11-11)
 
 <code>A flaw was found in Quay where the robot account listing function constructs a SQL LIKE pattern from user-controlled namespace names without escaping wildcard metacharacters. An attacker who creates a namespace containing an underscore character can match and retrieve robot accounts and their decrypted authentication tokens from other tenants' namespaces, leading to cross-tenant credential theft and unauthorized image operations.
@@ -25408,6 +25502,13 @@
 </code>
 
 - [ExDev994/CVE-2026-111058-CVE-2026-111057-mercury-rce](https://github.com/ExDev994/CVE-2026-111058-CVE-2026-111057-mercury-rce)
+
+### CVE-2026-111169 (2026-10-15)
+
+<code>La Suite Docs through 6.0.1 contains an authorization bypass vulnerability that allows authenticated users to write comments into threads of documents they cannot access. Attackers who know a thread UUID can route a POST comment request through their own document's resource_id, inserting comments into another document's thread without access.
+</code>
+
+- [mansurmavlankulov/CVE-2026-111169](https://github.com/mansurmavlankulov/CVE-2026-111169)
 
 ### CVE-2026-111182 (2026-12-10)
 
@@ -25572,6 +25673,7 @@
 - [eduxcode/node2shell-lab](https://github.com/eduxcode/node2shell-lab)
 - [jianghang8421/fix-cve-2026-111497](https://github.com/jianghang8421/fix-cve-2026-111497)
 - [Tenrion618/brscan](https://github.com/Tenrion618/brscan)
+- [basesixtythree/B63-POC-CVE-2026-111497](https://github.com/basesixtythree/B63-POC-CVE-2026-111497)
 
 ### CVE-2026-111556 (2026-12-03)
 
@@ -26286,6 +26388,20 @@
 
 - [googlesky/CVE-2026-115375](https://github.com/googlesky/CVE-2026-115375)
 
+### CVE-2026-115400 (2026-10-22)
+
+<code>crawlseo before version 0.2.5 contains a cleartext storage vulnerability that allows attackers with database read access to obtain Google OAuth access and refresh tokens stored unencrypted in the User.googleTokens column. Attackers can read the plaintext long-lived refresh tokens from a compromised or exposed Postgres database to gain indefinite, unauthenticated access to all registered users' Google Search Console data.
+</code>
+
+- [mansurmavlankulov/CVE-2026-115400](https://github.com/mansurmavlankulov/CVE-2026-115400)
+
+### CVE-2026-115411 (2026-10-22)
+
+<code>crawlseo before version 0.2.4 contains a server-side request forgery vulnerability in its crawler engine where isPrivateIp() fails to block reserved IP ranges such as RFC 6598 Carrier-Grade NAT, RFC 6890, TEST-NET ranges and certain IPv6 addresses, and additionally fails to pin the validated address for the actual outbound connection, allowing a TOCTOU DNS rebinding bypass. An authenticated attacker can add a malicious domain that resolves to an internal or restricted address, trigger a crawl to reach internal services or cloud metadata endpoints like 169.254.169.254, and retrieve the fetched page's title, description, headings, status code and links through the crawl results API, enabling internal network reconnaissance.
+</code>
+
+- [mansurmavlankulov/CVE-2026-115411](https://github.com/mansurmavlankulov/CVE-2026-115411)
+
 ### CVE-2026-115463 (2026-11-19)
 
 <code>Poweradmin is a web-based DNS administration tool for PowerDNS server. From 4.0.0 until 4.2.6, 4.3.5, and 4.4.1, lib/Domain/Service/MfaService.php verifies email second-factor codes through MfaService::verifyCode() without limiting failed attempts, and lib/Application/Controller/MfaVerifyController.php logs failures without throttling them. An attacker who knows the user's password can repeatedly guess the six-digit code during its ten-minute validity period when email MFA is enabled, potentially bypassing the second factor; the advisory notes MFA is disabled by default and that the practical request rate was not measured. This issue is fixed in versions 4.2.6, 4.3.5, and 4.4.1.
@@ -26354,6 +26470,20 @@
 </code>
 
 - [oscerd/CVE-2026-115689](https://github.com/oscerd/CVE-2026-115689)
+
+### CVE-2026-115717 (2026-10-26)
+
+<code>Frappe Builder versions before 1.36.1 contain a server-side request forgery vulnerability in the convert_to_webp API endpoint, which lacks the has_page_write access control applied to similar asset-ingest handlers and performs an unprotected requests.get call that follows redirects without re-validating resolved IP addresses. A low-privilege authenticated user can supply an image_url pointing to an internal address or use DNS rebinding and open redirects to make the server fetch internal network resources or cloud metadata endpoints, with successful image responses saved to a world-readable /files/ URL enabling data exfiltration or blind probing of internal hosts.
+</code>
+
+- [mansurmavlankulov/CVE-2026-115717](https://github.com/mansurmavlankulov/CVE-2026-115717)
+
+### CVE-2026-115718 (2026-10-26)
+
+<code>Frappe Builder versions 1.33.0 before 1.36.0 contain a missing authorization vulnerability in the improve_prompt endpoint that allows any authenticated non-Guest session to invoke LLM completions without proper permission checks. Attackers can call the improve_prompt API to leverage the site owner's stored OpenRouter API key via resolve_api_key, consuming paid LLM credits and effectively turning the site into a free LLM proxy.
+</code>
+
+- [mansurmavlankulov/CVE-2026-115718](https://github.com/mansurmavlankulov/CVE-2026-115718)
 
 ### CVE-2026-115731 (2026-11-03)
 
@@ -26727,6 +26857,13 @@
 - [mehmet-emir-eroglu/CVE-2026-116779](https://github.com/mehmet-emir-eroglu/CVE-2026-116779)
 - [pentestershell/CVE-2026-116779](https://github.com/pentestershell/CVE-2026-116779)
 - [achrafzaryouh/CVE-2026-116779](https://github.com/achrafzaryouh/CVE-2026-116779)
+
+### CVE-2026-116845 (2026-11-03)
+
+<code>NetBox from 2.9.0 before 4.7.4 contains a broken access control vulnerability in BulkComponentCreateView that allows authenticated users to bypass view permissions on parent devices and virtual machines. Attackers with add-component permission can submit arbitrary device or VM IDs, or _all with filters, to view out-of-scope device details and create components on them.
+</code>
+
+- [mansurmavlankulov/CVE-2026-116845](https://github.com/mansurmavlankulov/CVE-2026-116845)
 
 ### CVE-2026-116991
 - [M8seven/cve-2026-116991-meshcentral-upload-path-traversal](https://github.com/M8seven/cve-2026-116991-meshcentral-upload-path-traversal)
@@ -27534,6 +27671,20 @@
 
 - [refiaa/CVE-2026-121720](https://github.com/refiaa/CVE-2026-121720)
 
+### CVE-2026-121729 (2026-11-03)
+
+<code>emailflare before commit cf31f33 contains a missing authorization vulnerability in the inbox service /api/keys routes that allows any authenticated member to list, create and revoke API keys. Attackers can mint a global live API key accepted by /v1/send to send mail from any domain, or revoke existing keys to disable integrations.
+</code>
+
+- [mansurmavlankulov/CVE-2026-121729](https://github.com/mansurmavlankulov/CVE-2026-121729)
+
+### CVE-2026-121730 (2026-11-03)
+
+<code>emailflare before commit cf31f33 contains a missing authorization vulnerability in POST /api/inbox/compose that allows authenticated members to send mail as any sender address. Attackers can supply an arbitrary from field, which is passed unchecked to the Cloudflare send call, to impersonate other users or the organization to external recipients.
+</code>
+
+- [mansurmavlankulov/CVE-2026-121730](https://github.com/mansurmavlankulov/CVE-2026-121730)
+
 ### CVE-2026-121810 (2026-11-18)
 
 <code>Description:\nThis issue affects NGINX Plus and NGINX Open Source configurations that use HTTP/3. A remote, unauthenticated attacker can cause a use-after-free condition in the NGINX worker process, leading to a restart. Exploitation also depends on conditions beyond the attacker’s control. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.\n\nImpact:\nThis vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system or to possibly trigger a code execution. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
@@ -27573,6 +27724,20 @@
 </code>
 
 - [charlie-goldenowl/cve-2026-122006-check](https://github.com/charlie-goldenowl/cve-2026-122006-check)
+
+### CVE-2026-122007 (2026-11-04)
+
+<code>Oqtane Framework before 10.3.0 contains a broken access control vulnerability in SettingController.cs that allows an authenticated site administrator to read and modify settings belonging to other sites within the same tenant database by supplying an arbitrary entityId for Site or Role type settings, since IsAuthorized and FilterPrivate fail to verify the requested site matches the current alias SiteId. Attackers can exploit the /api/setting endpoints to disclose private values such as SMTPPassword, SMTPClientSecret, and ExternalLogin ClientSecret, and to alter another site's OIDC/OAuth2 authentication configuration without requiring host privileges.
+</code>
+
+- [mansurmavlankulov/CVE-2026-122007](https://github.com/mansurmavlankulov/CVE-2026-122007)
+
+### CVE-2026-122008 (2026-11-04)
+
+<code>Oqtane Framework before 10.3.0 contains a server-side request forgery vulnerability in the UploadFile endpoint of FileController.cs that allows authenticated registered users to make the server fetch arbitrary URLs by supplying a caller-controlled url parameter to HttpClient.GetStreamAsync without validating the scheme, host, or IP address. Attackers can request internal resources such as cloud instance metadata services or localhost-bound management interfaces, save the fetched response as a file in their own user folder, and retrieve it via the download endpoint to exfiltrate sensitive internal data or enumerate internal network hosts and ports.
+</code>
+
+- [mansurmavlankulov/CVE-2026-122008](https://github.com/mansurmavlankulov/CVE-2026-122008)
 
 ### CVE-2026-122029 (2026-12-03)
 
@@ -31409,6 +31574,13 @@
 
 - [googlesky/CVE-2026-136139](https://github.com/googlesky/CVE-2026-136139)
 
+### CVE-2026-136177 (2026-11-24)
+
+<code>RayLabsHQ gitea-mirror before 3.38.1 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server send HTTP requests by supplying a url to /api/gitea/test-connection or /api/github/test-connection. Attackers can target internal network services and cloud instance metadata endpoints, reading response content leaked through upstream error messages returned by httpGet.
+</code>
+
+- [mansurmavlankulov/CVE-2026-136177](https://github.com/mansurmavlankulov/CVE-2026-136177)
+
 ### CVE-2026-136270 (2026-12-08)
 
 <code>The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.
@@ -31703,6 +31875,7 @@
 - [suominen/CVE-2026-137827](https://github.com/suominen/CVE-2026-137827)
 - [dexteon/CVE-2026-137827-poc](https://github.com/dexteon/CVE-2026-137827-poc)
 - [dexteon/cve-2026-137827-apache-http2-poc](https://github.com/dexteon/cve-2026-137827-apache-http2-poc)
+- [basesixtythree/B63-POC-CVE-2026-137827](https://github.com/basesixtythree/B63-POC-CVE-2026-137827)
 
 ### CVE-2026-137907 (2026-11-27)
 
@@ -32391,10 +32564,13 @@
 - [DustyStudy/cs-iis-bouncer](https://github.com/DustyStudy/cs-iis-bouncer)
 - [c4bbage/nemesiis-waf](https://github.com/c4bbage/nemesiis-waf)
 - [GitJump/NemesIIS-Triage](https://github.com/GitJump/NemesIIS-Triage)
+- [1m1ssher/NemesIIS-CVE-2026-142748](https://github.com/1m1ssher/NemesIIS-CVE-2026-142748)
 - [TSVgroup1/nemesiis-iis-check](https://github.com/TSVgroup1/nemesiis-iis-check)
 - [NCBrady/NemesIIS](https://github.com/NCBrady/NemesIIS)
 - [saiedatef/CVE-2026-142748-NemesIIS-Detections](https://github.com/saiedatef/CVE-2026-142748-NemesIIS-Detections)
 - [BanroxArt/machinekey-audit](https://github.com/BanroxArt/machinekey-audit)
+- [shipbrew/nemesiis-triage](https://github.com/shipbrew/nemesiis-triage)
+- [tylorie1337/IISKing_CVE-2026-142748](https://github.com/tylorie1337/IISKing_CVE-2026-142748)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32651,6 +32827,13 @@
 
 - [D7EAD/CVE-2026-145824](https://github.com/D7EAD/CVE-2026-145824)
 
+### CVE-2026-146431 (2026-12-09)
+
+<code>Dropbear SSH before 2026.95 allows rapid extraction of private keys over a network, in part because ECDSA signing in libtomcrypt leaks information through timing. This can allow extracting host private keys or user authentication keys, by making a number of connections and observing timing differences. On 32-bit systems about 1500 connections are required, and on 64-bit systems about 1.5 million, for nistp256. The timing difference is feasible to observe over a network. (If Dropbear SSH is linked against libtomcrypt from an OS, then a patched libtomcrypt is required to address this issue.)
+</code>
+
+- [pppkz/cve-2026-146431-dropbear](https://github.com/pppkz/cve-2026-146431-dropbear)
+
 ### CVE-2026-146593 (2026-12-07)
 
 <code>FreeRDP before 3.34.0 contains a heap out-of-bounds read vulnerability in smartcard_Transmit_Call that allows malicious RDP servers to read client heap memory when smartcard redirection is enabled. Attackers can send ESTABLISHCONTEXT, CONNECT and a TRANSMIT with a small cbRecvLength, causing the unchecked full answer length to serialize heap bytes back to the server.
@@ -32883,6 +33066,13 @@
 
 ### CVE-2026-151114
 - [Usama-Hanif131/CVE-2026-151114](https://github.com/Usama-Hanif131/CVE-2026-151114)
+
+### CVE-2026-151154 (2026-12-14)
+
+<code>FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. Attackers can call an inbound fax destination with a whitespace-free shell payload that bypasses quote() and shell_esc() escaping, so os.execute() runs it as the FreeSWITCH service account.
+</code>
+
+- [googlesky/CVE-2026-151154](https://github.com/googlesky/CVE-2026-151154)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -52069,7 +52259,7 @@
 - [ArtemCyberLab/Project-Exploiting-CVE-2024-27198-RCE-Vulnerability](https://github.com/ArtemCyberLab/Project-Exploiting-CVE-2024-27198-RCE-Vulnerability)
 - [EynaExp/CVE-2024-27198-POC](https://github.com/EynaExp/CVE-2024-27198-POC)
 - [Ne0zer01/CVE-2024-27198_LAB](https://github.com/Ne0zer01/CVE-2024-27198_LAB)
-- [ptd200110/CVE-2024-27198-SOC-Lab](https://github.com/ptd200110/CVE-2024-27198-SOC-Lab)
+- [ptd200110/SOC](https://github.com/ptd200110/SOC)
 - [kxom9ks/CVE-2024-27198-TeamCity](https://github.com/kxom9ks/CVE-2024-27198-TeamCity)
 - [wonnnggge/CVE-2024-27198_CTF](https://github.com/wonnnggge/CVE-2024-27198_CTF)
 - [GREATKID05/CVE-2024-27198-Assignment](https://github.com/GREATKID05/CVE-2024-27198-Assignment)
@@ -68174,7 +68364,6 @@
 - [cypherlobo/DirtyPipe-BSI](https://github.com/cypherlobo/DirtyPipe-BSI)
 - [byteReaper77/Dirty-Pipe](https://github.com/byteReaper77/Dirty-Pipe)
 - [morgenm/dirtypipe](https://github.com/morgenm/dirtypipe)
-- [MingqiZhang7710/cve-2022-0847-poc-dockerimage](https://github.com/MingqiZhang7710/cve-2022-0847-poc-dockerimage)
 - [Shadow-Spinner/CVE-2022-0847](https://github.com/Shadow-Spinner/CVE-2022-0847)
 - [xiaoLvChen/CVE-2022-0847](https://github.com/xiaoLvChen/CVE-2022-0847)
 - [stfnw/reproducer-poc-CVE-2022-0847](https://github.com/stfnw/reproducer-poc-CVE-2022-0847)
