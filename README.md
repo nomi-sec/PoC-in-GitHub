@@ -7914,6 +7914,13 @@
 
 - [RandomRobbieBF/CVE-2026-28134](https://github.com/RandomRobbieBF/CVE-2026-28134)
 
+### CVE-2026-28226 (2026-02-26)
+
+<code>Phishing Club is a phishing simulation and man-in-the-middle framework. Prior to version 1.30.2, an authenticated SQL injection vulnerability exists in the GetOrphaned recipient listing endpoint in versions prior to v1.30.2. The endpoint constructs a raw SQL query and concatenates the user-controlled sortBy value directly into the ORDER BY clause without allowlist validation. Because unknown values are silently passed through `RemapOrderBy()`, an authenticated attacker can inject SQL expressions into the `ORDER BY` clause. This issue was patched in v1.30.2 by validating the order-by column against an allowlist and clearing unknown mappings.
+</code>
+
+- [RaynLight/CVE-2026-28226](https://github.com/RaynLight/CVE-2026-28226)
+
 ### CVE-2026-28286 (2026-03-02)
 
 <code>ZimaOS is a fork of CasaOS, an operating system for Zima devices and x86-64 systems with UEFI. In version 1.5.2-beta3, the application enforces restrictions in the frontend/UI to prevent users from creating files or folders in internal OS paths. However, when interacting directly with the API, the restrictions are bypass-able. By sending a crafted request targeting paths like /etc, /usr, or other sensitive system directories, the API successfully creates files or directories in locations where normal users should have no write access. This indicates that the API does not properly validate the target path, allowing unauthorized operations on critical system directories. No known patch is publicly available.
@@ -11814,6 +11821,7 @@
 </code>
 
 - [ddrvahandzo90-hue/CVE-2026-42031-SQL-Injection-Scanner](https://github.com/ddrvahandzo90-hue/CVE-2026-42031-SQL-Injection-Scanner)
+- [atoz-chevara/atoz-nuclei-templates](https://github.com/atoz-chevara/atoz-nuclei-templates)
 
 ### CVE-2026-42048 (2026-05-12)
 
@@ -18830,6 +18838,7 @@
 - [wa6n3r/cve-2026-76466](https://github.com/wa6n3r/cve-2026-76466)
 - [foxcornlab/cisco-expressway-scanner](https://github.com/foxcornlab/cisco-expressway-scanner)
 - [cveForge/CVE-2026-76466](https://github.com/cveForge/CVE-2026-76466)
+- [muw1hid/CS50-CyberSecurity-Final_Project](https://github.com/muw1hid/CS50-CyberSecurity-Final_Project)
 
 ### CVE-2026-76504 (2026-09-30)
 
@@ -22254,7 +22263,6 @@
 - [kirito787-neet/k90-temp-root](https://github.com/kirito787-neet/k90-temp-root)
 - [RMDycz/IQOO11S-PD2304-CVE-2026-98260](https://github.com/RMDycz/IQOO11S-PD2304-CVE-2026-98260)
 - [whz52skw/LkyRT](https://github.com/whz52skw/LkyRT)
-- [GSvegetable/TimerRoot-vivo](https://github.com/GSvegetable/TimerRoot-vivo)
 - [Krittzer/rmg-payloads-e1s-dzf2](https://github.com/Krittzer/rmg-payloads-e1s-dzf2)
 - [brinand/v2339fa-unlock-and-root](https://github.com/brinand/v2339fa-unlock-and-root)
 - [liangliangwenxian8-tech/cve-2026-98260-annibale](https://github.com/liangliangwenxian8-tech/cve-2026-98260-annibale)
@@ -22264,13 +22272,6 @@
 - [AlingQ/Meizu-Note16Pro-TempRoot](https://github.com/AlingQ/Meizu-Note16Pro-TempRoot)
 - [Type010/timer](https://github.com/Type010/timer)
 - [Sehan64/TimerRoot-EN](https://github.com/Sehan64/TimerRoot-EN)
-
-### CVE-2026-98276 (2026-10-06)
-
-<code>In the Linux kernel, the following vulnerability has been resolved:\n\nnet: lock the socket in sock_gettstamp()\n\nsk-&gt;sk_flags must only be changed while holding the socket lock,\nbecause sock_set_flag() and sock_reset_flag() use non atomic\noperations (__set_bit() and __clear_bit()).\n\nsock_gettstamp() is one of the last places where a bit of sk-&gt;sk_flags\nis changed from a syscall without owning the socket lock, through\nsock_enable_timestamp(sk, SOCK_TIMESTAMP).\n\nsk_set_memalloc() and sk_clear_memalloc() also change sk-&gt;sk_flags\nwithout the socket lock, but their callers (nbd, iscsi_tcp, nvme-tcp,\nsunrpc, wireguard) need a careful audit, this will be addressed in a\nseparate patch.\n\nJungwoo Lee and Wongi Lee reported an UDP socket use-after-free\ncaused by this bug: a SIOCGSTAMPNS_NEW ioctl racing with bind()\ncan cancel the SOCK_RCU_FREE bit that udp_lib_get_port() just set,\nbecause both threads perform a read-modify-write on the same word.\n\n  CPU 0 (bind)                        CPU 1 (SIOCGSTAMPNS_NEW)\n  --------------------------------    ----------------------------\n  read sk_flags = F                   read sk_flags = F\n  compute F | BIT(SOCK_RCU_FREE)      compute F | BIT(SOCK_TIMESTAMP)\n  store F | BIT(SOCK_RCU_FREE)\n  sk_add_node_rcu(sk, ...)\n                                      store F | BIT(SOCK_TIMESTAMP)\n\nAfter the lost update, SOCK_RCU_FREE is clear while the socket is\nvisible to lockless UDP receive lookups. sk_destruct() then frees\nthe socket immediately instead of waiting for a RCU grace period,\nwhile the receive path still holds a reference-less pointer to it:\n\n BUG: KASAN: slab-use-after-free in ipv4_pktinfo_prepare+0x30/0x410\n Read of size 8 at addr ffff888008806610 by task exploit/207\n CPU: 0 UID: 1000 PID: 207 Comm: exploit Not tainted 6.12.95+ #1\n  ipv4_pktinfo_prepare+0x30/0x410\n  udp_queue_rcv_one_skb+0x51c/0x1180\n  udp_unicast_rcv_skb+0x109/0x350\n  ip_protocol_deliver_rcu+0x14b/0x310\n  ip_local_deliver_finish+0x29d/0x390\n  ip_local_deliver+0x24d/0x2a0\n\nOnly grab the socket lock when SOCK_TIMESTAMP has to be set,\nto keep the common case lockless.
-</code>
-
-- [SonaCreator216/mochi](https://github.com/SonaCreator216/mochi)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -22368,7 +22369,6 @@
 - [Agency-Tool-Company/jetson-cve-2026-98432](https://github.com/Agency-Tool-Company/jetson-cve-2026-98432)
 - [cveForge/CVE-2026-98432](https://github.com/cveForge/CVE-2026-98432)
 - [CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432](https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432)
-- [SonaCreator216/Rootbeer-Mochi](https://github.com/SonaCreator216/Rootbeer-Mochi)
 - [wzjwzjsd/cve-2026-98432-tcp-uaf](https://github.com/wzjwzjsd/cve-2026-98432-tcp-uaf)
 
 ### CVE-2026-98499 (2026-10-18)
@@ -31898,6 +31898,7 @@
 - [foxcornlab/vite-scanner](https://github.com/foxcornlab/vite-scanner)
 - [hashgraph-online/cve-2026-140097-vite-dev-server-rce](https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce)
 - [radvansec/CVE-2026-140097](https://github.com/radvansec/CVE-2026-140097)
+- [achrafzaryouh/CVE-2026-140097](https://github.com/achrafzaryouh/CVE-2026-140097)
 
 ### CVE-2026-140102 (2026-11-30)
 
@@ -32387,8 +32388,13 @@
 - [jbr1337/cve-2026-142748-Reverse-Shell](https://github.com/jbr1337/cve-2026-142748-Reverse-Shell)
 - [lasitha-b/windows-iis-lab](https://github.com/lasitha-b/windows-iis-lab)
 - [Khatim-Aly/nemesIIS-poc](https://github.com/Khatim-Aly/nemesIIS-poc)
+- [DustyStudy/cs-iis-bouncer](https://github.com/DustyStudy/cs-iis-bouncer)
 - [c4bbage/nemesiis-waf](https://github.com/c4bbage/nemesiis-waf)
 - [GitJump/NemesIIS-Triage](https://github.com/GitJump/NemesIIS-Triage)
+- [TSVgroup1/nemesiis-iis-check](https://github.com/TSVgroup1/nemesiis-iis-check)
+- [NCBrady/NemesIIS](https://github.com/NCBrady/NemesIIS)
+- [saiedatef/CVE-2026-142748-NemesIIS-Detections](https://github.com/saiedatef/CVE-2026-142748-NemesIIS-Detections)
+- [BanroxArt/machinekey-audit](https://github.com/BanroxArt/machinekey-audit)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32403,6 +32409,7 @@
 
 - [ylh440104/UAR-Android-CVE-2026-143204](https://github.com/ylh440104/UAR-Android-CVE-2026-143204)
 - [hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth](https://github.com/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth)
+- [dexteon/cve-2026-143204-linux-socket-uaf-poc](https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc)
 
 ### CVE-2026-143466 (2026-12-07)
 
@@ -32420,6 +32427,7 @@
 
 - [suominen/CVE-2026-143532](https://github.com/suominen/CVE-2026-143532)
 - [ilnarildarovuch2/CVE-2026-143532-PoC](https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC)
+- [dexteon/CVE-2026-143532-poc](https://github.com/dexteon/CVE-2026-143532-poc)
 
 ### CVE-2026-143951 (2026-12-09)
 
@@ -32865,6 +32873,16 @@
 </code>
 
 - [googlesky/CVE-2026-150683](https://github.com/googlesky/CVE-2026-150683)
+
+### CVE-2026-150704 (2026-12-12)
+
+<code>Gin through 1.12.0 contains an improper input validation vulnerability that allows unauthenticated remote attackers to bypass struct-tag validation because bsonBinding.BindBody in binding/bson.go skips validate(obj). Attackers can send request bodies with Content-Type application/bson to handlers using ShouldBind or Bind so the application accepts values violating binding tags like required or max.
+</code>
+
+- [1337Skid/CVE-2026-150704](https://github.com/1337Skid/CVE-2026-150704)
+
+### CVE-2026-151114
+- [Usama-Hanif131/CVE-2026-151114](https://github.com/Usama-Hanif131/CVE-2026-151114)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -55753,6 +55771,13 @@
 
 - [ooooooo-q/puma_header_normalization-CVE-2024-45614](https://github.com/ooooooo-q/puma_header_normalization-CVE-2024-45614)
 
+### CVE-2024-45622 (2024-09-02)
+
+<code>ASIS (aka Aplikasi Sistem Sekolah using CodeIgniter 3) 3.0.0 through 3.2.0 allows index.php username SQL injection for Authentication Bypass.
+</code>
+
+- [atoz-chevara/atoz-nuclei-templates](https://github.com/atoz-chevara/atoz-nuclei-templates)
+
 ### CVE-2024-45712 (2025-04-15)
 
 <code>SolarWinds Serv-U is vulnerable to a client-side cross-site scripting (XSS) vulnerability. The vulnerability can only be performed by an authenticated account, on the local machine, from the local browser session. Therefore the risk is very low.
@@ -63058,6 +63083,7 @@
 - [Amperclock/CVE-2023-32784-kdbxpassdmp](https://github.com/Amperclock/CVE-2023-32784-kdbxpassdmp)
 - [areebashoaib42/KeePass-CVE-2023-32784-Exploitation-and-Defense](https://github.com/areebashoaib42/KeePass-CVE-2023-32784-Exploitation-and-Defense)
 - [Pugazhendii22/keepass-exfil-forensics](https://github.com/Pugazhendii22/keepass-exfil-forensics)
+- [exploitcartel/network-memory-forensics-keepass-writeup](https://github.com/exploitcartel/network-memory-forensics-keepass-writeup)
 
 ### CVE-2023-32961 (2023-06-12)
 
