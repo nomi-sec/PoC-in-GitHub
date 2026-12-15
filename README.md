@@ -12278,6 +12278,7 @@
 - [SameerAlSahab/twentysixify](https://github.com/SameerAlSahab/twentysixify)
 - [fakehec/plex2shell-to-root](https://github.com/fakehec/plex2shell-to-root)
 - [nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup)
+- [lyu323/v2301a-one-tap-root](https://github.com/lyu323/v2301a-one-tap-root)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -12416,7 +12417,6 @@
 - [dorlow/hazel-cve-2026-43499](https://github.com/dorlow/hazel-cve-2026-43499)
 - [imeiplus/galaxy-a37-root](https://github.com/imeiplus/galaxy-a37-root)
 - [cyberbalsa/GhostLock-NVIDIA-Shield-9.2.4](https://github.com/cyberbalsa/GhostLock-NVIDIA-Shield-9.2.4)
-- [iamcuteclaw/cve-2026-43499](https://github.com/iamcuteclaw/cve-2026-43499)
 - [zenyxx-xd/RootMyVivo-Exploit](https://github.com/zenyxx-xd/RootMyVivo-Exploit)
 - [cxlfhx/ghostlock-pfem10](https://github.com/cxlfhx/ghostlock-pfem10)
 - [hui191/cve-2026-43499-aak-an00](https://github.com/hui191/cve-2026-43499-aak-an00)
@@ -12531,6 +12531,7 @@
 - [BaicaiD/Sharp_R3_SH_04L-Root](https://github.com/BaicaiD/Sharp_R3_SH_04L-Root)
 - [A8Cl233395/smartisan-r2-ghostlock-root](https://github.com/A8Cl233395/smartisan-r2-ghostlock-root)
 - [caodaxian007/zybaibangos-ghostlock](https://github.com/caodaxian007/zybaibangos-ghostlock)
+- [threegod3/ALN-AL00-43499](https://github.com/threegod3/ALN-AL00-43499)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -18109,6 +18110,9 @@
 - [LLCForge/CVE-2026-71481](https://github.com/LLCForge/CVE-2026-71481)
 - [cveForge/CVE-2026-71481](https://github.com/cveForge/CVE-2026-71481)
 
+### CVE-2026-71515
+- [Fazliddin2105/CVE-2026-71515](https://github.com/Fazliddin2105/CVE-2026-71515)
+
 ### CVE-2026-71518 (2026-08-17)
 
 <code>Typemill before 2.26.0 contains an authorization bypass vulnerability in the media file download route that allows unauthenticated attackers to access restricted files by submitting path-equivalent URL variants. Attackers can substitute normalized path forms such as dot-slash prefixes, double slashes, or percent-encoded sequences to pass role-based restriction checks while the filesystem resolves the request to the protected file, enabling unauthorized file download without credentials.
@@ -22588,6 +22592,7 @@
 - [KrisTHL181/diting-temp-root](https://github.com/KrisTHL181/diting-temp-root)
 - [antisuck/KSU_installer](https://github.com/antisuck/KSU_installer)
 - [dimashkrutoi88-lab/KSU_installer](https://github.com/dimashkrutoi88-lab/KSU_installer)
+- [touchscale/Oplus-Multi-Root](https://github.com/touchscale/Oplus-Multi-Root)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -25565,6 +25570,7 @@
 - [hashgraph-online/orjson-unpatched-rce](https://github.com/hashgraph-online/orjson-unpatched-rce)
 - [dexteon/CVE-2026-111182-poc](https://github.com/dexteon/CVE-2026-111182-poc)
 - [dexteon/cve-2026-111182-orjson-poc](https://github.com/dexteon/cve-2026-111182-orjson-poc)
+- [elmatador27/cve-2026-111182-orjson-check](https://github.com/elmatador27/cve-2026-111182-orjson-check)
 
 ### CVE-2026-111183 (2026-10-21)
 
@@ -26397,6 +26403,7 @@
 - [nu1170r007/java4shell](https://github.com/nu1170r007/java4shell)
 - [victorlarrubia/Java4Shell](https://github.com/victorlarrubia/Java4Shell)
 - [Oviainc/java4shell-check-ovia-inc](https://github.com/Oviainc/java4shell-check-ovia-inc)
+- [sg-demo/java4shell-advisory](https://github.com/sg-demo/java4shell-advisory)
 
 ### CVE-2026-114952 (2026-11-17)
 
@@ -28467,7 +28474,7 @@
 
 ### CVE-2026-125690 (2026-12-07)
 
-<code>A chain of vulnerabilities in TeamViewer Remote,\nTensor and ONE clients could allow an unauthenticated attacker to achieve\nremote code execution (RCE). Fixed versions are available for all affected\nproducts and platforms. Users are strongly advised to update immediately.\nFurther technical details are withheld temporarily to reduce the risk of\nexploitation.
+<code>Multiple\nsecurity weaknesses in affected TeamViewer Clients, including improper\nauthentication validation and memory corruption vulnerabilities, could be\nexploited in combination by an unauthenticated remote attacker. An attacker\nwith knowledge of a target device's TeamViewer ID could exploit the\nvulnerability chain to bypass authentication checks and achieve remote code\nexecution without requiring user interaction or approval of a remote session. On\naffected systems, successful exploitation could result in arbitrary code\nexecution with SYSTEM/root privileges.
 </code>
 
 - [CoreUpdate-com/CVE-2026-125690-selfassessment](https://github.com/CoreUpdate-com/CVE-2026-125690-selfassessment)
@@ -28513,6 +28520,7 @@
 - [kurumisanz/CVE-2026-125812](https://github.com/kurumisanz/CVE-2026-125812)
 - [3tternp/wp-rocket-cve-2026-125812-check](https://github.com/3tternp/wp-rocket-cve-2026-125812-check)
 - [hashgraph-online/cve-2026-125812-wp-rocket-rce](https://github.com/hashgraph-online/cve-2026-125812-wp-rocket-rce)
+- [h0tak88r/rmit-marker](https://github.com/h0tak88r/rmit-marker)
 
 ### CVE-2026-125855 (2026-11-13)
 
@@ -29732,6 +29740,7 @@
 </code>
 
 - [ecc521/CVE-2026-132412](https://github.com/ecc521/CVE-2026-132412)
+- [liyansum/probe10](https://github.com/liyansum/probe10)
 
 ### CVE-2026-132658 (2026-11-20)
 
@@ -31184,6 +31193,9 @@
 
 - [5ilver-bullet/cve-2026-135626-lab](https://github.com/5ilver-bullet/cve-2026-135626-lab)
 
+### CVE-2026-135648
+- [Nxploited/CVE-2026-135648](https://github.com/Nxploited/CVE-2026-135648)
+
 ### CVE-2026-135686 (2026-11-24)
 
 <code>Trilium through 0.107.0 contains an sql injection vulnerability in updateNormalEntity() that allows malicious sync partners to inject SQL by supplying crafted entity names and column keys. Attackers can abuse /api/sync/changed or PUT /api/sync/update data to copy sessions, etapi_tokens and user_data into synced rows and write arbitrary database rows.
@@ -32149,6 +32161,7 @@
 - [radvansec/CVE-2026-140097](https://github.com/radvansec/CVE-2026-140097)
 - [achrafzaryouh/CVE-2026-140097](https://github.com/achrafzaryouh/CVE-2026-140097)
 - [lazywack/vite-CVE-2026-140097-POC](https://github.com/lazywack/vite-CVE-2026-140097-POC)
+- [elmatador27/cve-2026-140097-vite-check](https://github.com/elmatador27/cve-2026-140097-vite-check)
 
 ### CVE-2026-140102 (2026-11-30)
 
@@ -32648,6 +32661,7 @@
 - [realarna/checkmk-iis-cve](https://github.com/realarna/checkmk-iis-cve)
 - [fahimalshihab/NemesIIS-CVE-2026-142748-](https://github.com/fahimalshihab/NemesIIS-CVE-2026-142748-)
 - [jbr1337/cve-2026-142748-Reverse-Shell](https://github.com/jbr1337/cve-2026-142748-Reverse-Shell)
+- [Cyber-Ninja-29/nemesiis-detections](https://github.com/Cyber-Ninja-29/nemesiis-detections)
 - [lasitha-b/windows-iis-lab](https://github.com/lasitha-b/windows-iis-lab)
 - [Khatim-Aly/nemesIIS-poc](https://github.com/Khatim-Aly/nemesIIS-poc)
 - [DustyStudy/cs-iis-bouncer](https://github.com/DustyStudy/cs-iis-bouncer)
@@ -32686,6 +32700,10 @@
 - [ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-](https://github.com/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-)
 - [mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker](https://github.com/mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker)
 - [DDITTech/Writeup-CVE-2026-142748](https://github.com/DDITTech/Writeup-CVE-2026-142748)
+- [aydinmesut1923/nemesiis-response-kit](https://github.com/aydinmesut1923/nemesiis-response-kit)
+- [elmatador27/cve-2026-142748-nemesiis-check](https://github.com/elmatador27/cve-2026-142748-nemesiis-check)
+- [Sable-Research/CVE-2026-142748-Analysis](https://github.com/Sable-Research/CVE-2026-142748-Analysis)
+- [emnsec/emn-iis-threat-scanner](https://github.com/emnsec/emn-iis-threat-scanner)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32832,6 +32850,13 @@
 
 - [googlesky/CVE-2026-145366](https://github.com/googlesky/CVE-2026-145366)
 
+### CVE-2026-145441 (2026-12-14)
+
+<code>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to memory corruption.
+</code>
+
+- [spencerzach70-sketch/cve-2026-145441-appleavd](https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd)
+
 ### CVE-2026-145535 (2026-12-08)
 
 <code>A heap-based buffer overflow exists in the ElGamal encryption of RNP when it is built with the OpenSSL backend. The function that builds the PKCS#1 v1.5 padding in `src/lib/crypto/elgamal_ossl.cpp` writes the key material into a buffer sized from the prime of the recipient key, without checking that the prime is long enough to hold the material and the padding overhead of at least 11 bytes. Encrypting to a recipient key whose prime is shorter therefore writes past the end of the buffer. With OpenSSL 1.1.1 the random-number generator writes up to 64 KiB over a small buffer, which corrupts the heap of the encrypting process; OpenSSL 3 fails without the overflow. The Botan backend is not affected. The defect comes from a check that a change in December 2024 turned into an assertion, so 0.18.0 and 0.18.1 are affected and 0.17.x is not.
@@ -32949,6 +32974,7 @@
 </code>
 
 - [pppkz/cve-2026-146431-dropbear](https://github.com/pppkz/cve-2026-146431-dropbear)
+- [dinosn/CVE-2026-146431-timing-validation](https://github.com/dinosn/CVE-2026-146431-timing-validation)
 
 ### CVE-2026-146593 (2026-12-07)
 
@@ -33251,6 +33277,13 @@
 </code>
 
 - [googlesky/CVE-2026-151973](https://github.com/googlesky/CVE-2026-151973)
+
+### CVE-2026-152809 (2026-12-15)
+
+<code>Neovim 0.10.0 before 0.13.0 contains a stack-based buffer overflow in the TUI client that allows a malicious server to overwrite the client stack by sending oversized grid_line cell text. Attackers controlling a server attached via --remote-ui, :connect or remote ssh can send one redraw notification so print_cell_at_pos() overflows a 32-byte buffer, overwriting the saved return address and crashing the client.
+</code>
+
+- [D7EAD/CVE-2026-152809](https://github.com/D7EAD/CVE-2026-152809)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -35853,6 +35886,7 @@
 - [yuuouu/ColorOS-CVE-2025-10184](https://github.com/yuuouu/ColorOS-CVE-2025-10184)
 - [Webpage-gh/CVE-2025-10184-PoC](https://github.com/Webpage-gh/CVE-2025-10184-PoC)
 - [LimLLL/coloros-sms-guard](https://github.com/LimLLL/coloros-sms-guard)
+- [anymine94/ColorOS-Helper](https://github.com/anymine94/ColorOS-Helper)
 
 ### CVE-2025-10200 (2025-09-10)
 
@@ -39003,7 +39037,6 @@
 - [Checkmarx/Checkmarx-CVE-2025-30066-Detection-Tool](https://github.com/Checkmarx/Checkmarx-CVE-2025-30066-Detection-Tool)
 - [Super-Vulnerable-Org/compromised-action](https://github.com/Super-Vulnerable-Org/compromised-action)
 - [Seif-Abdelhamid/actions-compromise-scoper](https://github.com/Seif-Abdelhamid/actions-compromise-scoper)
-- [oriancy/runnerproof](https://github.com/oriancy/runnerproof)
 
 ### CVE-2025-30144 (2025-03-19)
 
@@ -65762,6 +65795,13 @@
 - [J3Ss0u/CVE-2023-41993](https://github.com/J3Ss0u/CVE-2023-41993)
 - [jamezx32/CVE-2023-41993](https://github.com/jamezx32/CVE-2023-41993)
 
+### CVE-2023-42114 (2024-05-03)
+
+<code>Exim NTLM Challenge Out-Of-Bounds Read Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of Exim. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of NTLM challenge requests. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated data structure. An attacker can leverage this vulnerability to disclose information in the context of the service account.\n. Was ZDI-CAN-17433.
+</code>
+
+- [drankwater1337/CVE-2023-42114-5-6-7-9](https://github.com/drankwater1337/CVE-2023-42114-5-6-7-9)
+
 ### CVE-2023-42115 (2024-05-03)
 
 <code>Exim AUTH Out-Of-Bounds Write Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Exim. Authentication is not required to exploit this vulnerability. \n\nThe specific flaw exists within the smtp service, which listens on TCP port 25 by default. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of a buffer. An attacker can leverage this vulnerability to execute code in the context of the service account.\n. Was ZDI-CAN-17434.
@@ -70344,6 +70384,7 @@
 - [808rsec/CVE-2022-22963](https://github.com/808rsec/CVE-2022-22963)
 - [r4y-br/CVE-2022-22963](https://github.com/r4y-br/CVE-2022-22963)
 - [CyberCTF/vulhub-spring-cve-2022-22963](https://github.com/CyberCTF/vulhub-spring-cve-2022-22963)
+- [K3ysTr0K3R/CVE-2022-22963](https://github.com/K3ysTr0K3R/CVE-2022-22963)
 
 ### CVE-2022-22965 (2022-04-01)
 
