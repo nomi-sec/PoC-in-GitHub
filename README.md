@@ -9024,6 +9024,7 @@
 - [momokii/shirudo-poc](https://github.com/momokii/shirudo-poc)
 - [Skynoxk/Copy-Fail-CVE-2026-31431](https://github.com/Skynoxk/Copy-Fail-CVE-2026-31431)
 - [OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE](https://github.com/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE)
+- [KazekageSqueeze7/cve-2026-31431-vulnerability-scanner](https://github.com/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner)
 
 ### CVE-2026-31525 (2026-04-22)
 
@@ -25881,8 +25882,13 @@
 
 - [al4n4n/CVE-2026-112403](https://github.com/al4n4n/CVE-2026-112403)
 
-### CVE-2026-112445
+### CVE-2026-112445 (2026-12-14)
+
+<code>A permissions issue was addressed with additional restrictions. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.
+</code>
+
 - [Mas0nShi/CVE-2026-112445](https://github.com/Mas0nShi/CVE-2026-112445)
+- [therealcoiffeur/uscwoaPWN](https://github.com/therealcoiffeur/uscwoaPWN)
 
 ### CVE-2026-112477 (2026-10-26)
 
@@ -25899,6 +25905,9 @@
 </code>
 
 - [Lyutoon/CVE-2026-112487](https://github.com/Lyutoon/CVE-2026-112487)
+
+### CVE-2026-112520
+- [ecc521/CVE-2026-112520](https://github.com/ecc521/CVE-2026-112520)
 
 ### CVE-2026-112522 (2026-10-26)
 
@@ -27487,13 +27496,6 @@
 </code>
 
 - [3jee/CVE-2026-120491](https://github.com/3jee/CVE-2026-120491)
-
-### CVE-2026-120506 (2026-12-08)
-
-<code>Out-of-bounds write in the compact serializer of orjson. In affected releases through 3.11.9 the flaw is in Formatter::end_array; in versions 3.12.0 and 3.13.0 it is in CompactFormatter::array_close. Affected versions include orjson 3.10.6 through 3.13.0 on all platforms, together with certain 3.8.x wheels published on PyPI: 3.8.4 through 3.8.9 on macOS and glibc-based Linux (manylinux), 3.8.4 through 3.8.6 on musl-based Linux (musllinux), and 3.8.4 and 3.8.6 on Windows. In versions 3.10.6 through 3.13.0 the buffer-capacity checks performed before writing each closing ] are implemented as debug_assert! calls, which are compiled out in release builds and provide no protection; the affected 3.8.x wheels omit the capacity check entirely. When nested JSON arrays are serialized, they can consume the pre-reserved buffer space, causing closing brackets to be written beyond the allocated buffer boundary and producing a heap buffer overflow.
-</code>
-
-- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 
 ### CVE-2026-120539 (2026-11-21)
 
@@ -29684,6 +29686,13 @@
 </code>
 
 - [googlesky/CVE-2026-132277](https://github.com/googlesky/CVE-2026-132277)
+
+### CVE-2026-132412 (2026-12-14)
+
+<code>A memory initialization issue was addressed with improved memory handling. This issue is fixed in iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2. An app may be able to disclose kernel memory.
+</code>
+
+- [ecc521/CVE-2026-132412](https://github.com/ecc521/CVE-2026-132412)
 
 ### CVE-2026-132658 (2026-11-20)
 
@@ -32080,6 +32089,7 @@
 <code>Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:&lt;suffix&gt; and __vite-optional-peer-dep:&lt;suffix&gt; virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1.
 </code>
 
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [foxcornlab/vite-scanner](https://github.com/foxcornlab/vite-scanner)
 - [hashgraph-online/cve-2026-140097-vite-dev-server-rce](https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce)
 - [radvansec/CVE-2026-140097](https://github.com/radvansec/CVE-2026-140097)
@@ -32268,6 +32278,7 @@
 - [hashgraph-online/cve-2026-142383-fortiweb-auth-bypass](https://github.com/hashgraph-online/cve-2026-142383-fortiweb-auth-bypass)
 - [pouyadarabi/CVE-2026-142383](https://github.com/pouyadarabi/CVE-2026-142383)
 - [Hika-sec/Forti-Kill](https://github.com/Hika-sec/Forti-Kill)
+- [achrafzaryouh/CVE-2026-142383](https://github.com/achrafzaryouh/CVE-2026-142383)
 
 ### CVE-2026-142505 (2026-12-02)
 
@@ -32565,6 +32576,7 @@
 - [davisdre/cve-2026-142748-az-checker](https://github.com/davisdre/cve-2026-142748-az-checker)
 - [kediadz/IIS-Shield](https://github.com/kediadz/IIS-Shield)
 - [m4nbat/iis-exploit-checker-cve-2026-142748-](https://github.com/m4nbat/iis-exploit-checker-cve-2026-142748-)
+- [renmizo/msf_nemesiis](https://github.com/renmizo/msf_nemesiis)
 - [SAMsploit1/nemesiis-wazuh](https://github.com/SAMsploit1/nemesiis-wazuh)
 - [fism/nemesiis-host-mitigation](https://github.com/fism/nemesiis-host-mitigation)
 - [cuiwenyuan/DotNet.NemesIIS.Hot.Fix](https://github.com/cuiwenyuan/DotNet.NemesIIS.Hot.Fix)
@@ -32598,6 +32610,10 @@
 - [trueTKactual/nemesiis-mitigation-kit](https://github.com/trueTKactual/nemesiis-mitigation-kit)
 - [BanroxArt/nemesiis-sweep](https://github.com/BanroxArt/nemesiis-sweep)
 - [AhmetHan/NemesIIS-Exposure-Assessment-Compromise-Triage](https://github.com/AhmetHan/NemesIIS-Exposure-Assessment-Compromise-Triage)
+- [aymenoppa/CVE-2026-142748](https://github.com/aymenoppa/CVE-2026-142748)
+- [SamsonCyber/nemesiis-ir-suite](https://github.com/SamsonCyber/nemesiis-ir-suite)
+- [chandrapati/csw-iis-workloads](https://github.com/chandrapati/csw-iis-workloads)
+- [World-Zone-Tecnologia/nemesiis-weaxor](https://github.com/World-Zone-Tecnologia/nemesiis-weaxor)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32890,6 +32906,13 @@
 
 - [mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed](https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed)
 
+### CVE-2026-147453 (2026-12-14)
+
+<code>In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the Facelets `c:set` tag evaluates the expressions in its body and then evaluates the resulting text a second time as an Expression Language expression. When the body of a `c:set` tag refers to data which a client can influence, such as a request parameter or a stored value, a client can supply an expression which the server evaluates, with access to the objects and methods reachable from the Expression Language context of the application.
+</code>
+
+- [googlesky/CVE-2026-147453](https://github.com/googlesky/CVE-2026-147453)
+
 ### CVE-2026-147536
 - [mda1r/CVE-2026-147536](https://github.com/mda1r/CVE-2026-147536)
 
@@ -33003,6 +33026,13 @@
 </code>
 
 - [begzaad/CVE-2026-149765-poc](https://github.com/begzaad/CVE-2026-149765-poc)
+
+### CVE-2026-149771 (2026-12-10)
+
+<code>An authentication bypass vulnerability exists in the bundled Hawtio management console of OpenNMS Meridian and Horizon. The vulnerability affects only installations that have the Hawtio console (the opennms-webapp-hawtio package) installed. The default opennms/horizon open-source container image installs and exposes the Hawtio console. Meridian and other package-based installations include the console only through the optional opennms-webapp-hawtio package, which is not installed by default.\n\n\n\nThe Hawtio web application runs in a separate /hawtio context that the Spring Security filter chain does not cover. Hawtio detects Spring Security on the class path, assumes an external filter protects it, and disables its own login. An unauthenticated remote attacker reaches the Hawtio proxy, obtains a session with any Authorization header value, and gets full JMX access through Jolokia. The attacker installs an OSGi bundle and runs arbitrary code as the OpenNMS service account. The open proxy also reaches services that listen only on the loopback interface, which allows server-side request forgery, for example event injection. The fix adds a Hawtio web descriptor that hides the Spring Security classes from the Hawtio context, so Hawtio enforces its own login.\n\n\n\nThe solution is to upgrade to Meridian 2024.3.16, 2025.0.13, 2026.0.3 and Horizon 37.0.0 or newer. Meridian and Horizon installation instructions state that they are intended for installation within an organization's private networks and should not be directly accessible from the Internet.
+</code>
+
+- [msoneri/CVE-2026-149771](https://github.com/msoneri/CVE-2026-149771)
 
 ### CVE-2026-149781 (2026-12-11)
 
@@ -33917,6 +33947,7 @@
 - [zoly-zoly/CVE-2025-3248](https://github.com/zoly-zoly/CVE-2025-3248)
 - [cpwjdgh/CVE-2025-3248-CTF-Lab](https://github.com/cpwjdgh/CVE-2025-3248-CTF-Lab)
 - [Yasinnozbek/langflow-cve-2025-3248-detector](https://github.com/Yasinnozbek/langflow-cve-2025-3248-detector)
+- [LoesssLR/FP_CVE-2025-3248](https://github.com/LoesssLR/FP_CVE-2025-3248)
 
 ### CVE-2025-3419 (2025-05-08)
 
@@ -50864,6 +50895,7 @@
 - [Vampsecure-Labs/vamp-forticheck](https://github.com/Vampsecure-Labs/vamp-forticheck)
 - [abraxas/Fortigate-SSL-VPN-Exploit-Kit](https://github.com/abraxas/Fortigate-SSL-VPN-Exploit-Kit)
 - [Deekshitha2203/security-triage-agent-cybersec590](https://github.com/Deekshitha2203/security-triage-agent-cybersec590)
+- [rightclickhack/CVE-2024-21762](https://github.com/rightclickhack/CVE-2024-21762)
 
 ### CVE-2024-21793 (2024-05-08)
 
@@ -74589,6 +74621,13 @@
 </code>
 
 - [fdjy1234/CVE-2022-41404-DoS-Protection](https://github.com/fdjy1234/CVE-2022-41404-DoS-Protection)
+
+### CVE-2022-41412 (2022-11-30)
+
+<code>An issue in the graphData.cgi component of perfSONAR v4.4.5 and prior allows attackers to access sensitive data and execute Server-Side Request Forgery (SSRF) attacks.
+</code>
+
+- [renmizo/CVE-2022-41412](https://github.com/renmizo/CVE-2022-41412)
 
 ### CVE-2022-41445 (2022-11-22)
 
@@ -98482,7 +98521,6 @@
 - [MlSebrell/amthoneypot](https://github.com/MlSebrell/amthoneypot)
 - [embedi/amt_auth_bypass_poc](https://github.com/embedi/amt_auth_bypass_poc)
 - [TheWay-hue/CVE-2017-5689-Checker](https://github.com/TheWay-hue/CVE-2017-5689-Checker)
-- [aix567/C-A-S](https://github.com/aix567/C-A-S)
 - [unitnikolai/intel-me-remote-exploit](https://github.com/unitnikolai/intel-me-remote-exploit)
 
 ### CVE-2017-5693 (2018-07-31)
@@ -106098,6 +106136,13 @@
 </code>
 
 - [tagatac/libsafe-CVE-2005-1125](https://github.com/tagatac/libsafe-CVE-2005-1125)
+
+### CVE-2005-1513 (2005-05-11)
+
+<code>Integer overflow in the stralloc_readyplus function in qmail, when running on 64 bit platforms with a large amount of virtual memory, allows remote attackers to cause a denial of service and possibly execute arbitrary code via a large SMTP request.
+</code>
+
+- [panopticdotcom/qmail](https://github.com/panopticdotcom/qmail)
 
 ### CVE-2005-1794 (2005-06-01)
 
