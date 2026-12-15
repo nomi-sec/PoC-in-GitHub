@@ -12530,6 +12530,7 @@
 - [ZhengWill/GhostLock-HonorFne](https://github.com/ZhengWill/GhostLock-HonorFne)
 - [BaicaiD/Sharp_R3_SH_04L-Root](https://github.com/BaicaiD/Sharp_R3_SH_04L-Root)
 - [A8Cl233395/smartisan-r2-ghostlock-root](https://github.com/A8Cl233395/smartisan-r2-ghostlock-root)
+- [caodaxian007/zybaibangos-ghostlock](https://github.com/caodaxian007/zybaibangos-ghostlock)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -14842,7 +14843,7 @@
 
 - [sgkdev/bad_garbage](https://github.com/sgkdev/bad_garbage)
 - [Subtle-profound/ExtractKit-53361](https://github.com/Subtle-profound/ExtractKit-53361)
-- [Aoki-Shinshi/CVE-2026-53361](https://github.com/Aoki-Shinshi/CVE-2026-53361)
+- [AwesomeHyper/CVE-2026-53361](https://github.com/AwesomeHyper/CVE-2026-53361)
 - [woshigenm/CVE-2026-53361](https://github.com/woshigenm/CVE-2026-53361)
 
 ### CVE-2026-53362 (2026-07-04)
@@ -15846,7 +15847,11 @@
 
 - [googlesky/CVE-2026-58210](https://github.com/googlesky/CVE-2026-58210)
 
-### CVE-2026-58221
+### CVE-2026-58221 (2026-12-15)
+
+<code>A flaw was found in Samba Active Directory Domain Controller (AD DC). Improper authorization checks allow an authenticated low-privilege domain user to modify internal LDB special records through LDAP. By altering the DSDB module configuration, an attacker can bypass directory ACL enforcement on new LDAP connections and elevate privileges, potentially leading to complete domain compromise.
+</code>
+
 - [DevAli00/CVE-2026-58221](https://github.com/DevAli00/CVE-2026-58221)
 
 ### CVE-2026-58222 (2026-07-30)
@@ -21633,6 +21638,13 @@
 - [hashgraph-online/cve-2026-94182-papercut-release-station-token](https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token)
 - [safebyte-sbc/papercut-cve-2026-94182](https://github.com/safebyte-sbc/papercut-cve-2026-94182)
 
+### CVE-2026-94266 (2026-10-20)
+
+<code>libcurl could accidentally return a URL for `curl_easy_getinfo()`'s\n`CURLINFO_EFFECTIVE_URL` option containing credentials, even though neither\nthe URL provided to libcurl nor the redirected URL did.
+</code>
+
+- [payloads-cc/CVE-2026-94266](https://github.com/payloads-cc/CVE-2026-94266)
+
 ### CVE-2026-94300 (2026-10-21)
 
 <code>Replaying GSS-TSIG signed UDP messages can result in memory corruption in &quot;`named`&quot;.  An attacker who can capture a previously signed UDP message can replay it while the negotiated TSIG key is still valid. By also sending crafted queries to a zone the attacker controls, the attacker may potentially achieve remote code execution.\nThis issue affects BIND 9 versions 9.11.0 through 9.18.50, 9.20.0 through 9.20.29, 9.21.0 through 9.21.26, 9.11.3-S1 through 9.18.50-S1, and 9.20.9-S1 through 9.20.29-S1.
@@ -22438,7 +22450,7 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\ntracing/histograms: Reject non-stacktrace fields for synthetic stacktrace fields\n\nIn check_synth_field(), when a synthetic event field is a stacktrace\n(field-&gt;is_stack) and the histogram field is not a &quot;long[&quot; stacktrace\narray, validation falls through to the generic size and signedness\ncomparison.\n\nBecause parse_synth_field() sets a stacktrace field's type to\n&quot;__data_loc unsigned long[]&quot;, its size is sizeof(u64) and\nsynth_field_signed() marks it as signed.  Consequently, any 8-byte\nsigned scalar histogram field passes the fallback check, and its scalar\nvalue is subsequently dereferenced as a kernel stacktrace pointer in\nget_field_size() and trace_stack().\n\nFurthermore, checking strstr(hist_field-&gt;type, &quot;long[&quot;) is insufficient\nbecause tracepoint fields defined with __bitmask() or __rel_bitmask()\nalso have type &quot;__data_loc unsigned long[]&quot; or &quot;__rel_loc unsigned\nlong[]&quot;, whilst create_hist_field() treats them as 4-byte scalar values\nwithout HIST_FIELD_FL_STACKTRACE.\n\nPropagate HIST_FIELD_FL_STACKTRACE to variable references and field\nvariables (whilst excluding variable aliases from per-element\nstacktrace capture), and reject any mismatch between\nHIST_FIELD_FL_STACKTRACE and field-&gt;is_stack in check_synth_field().
 </code>
 
-- [Aoki-Shinshi/CVE-2026-99163](https://github.com/Aoki-Shinshi/CVE-2026-99163)
+- [AwesomeHyper/CVE-2026-99163](https://github.com/AwesomeHyper/CVE-2026-99163)
 
 ### CVE-2026-99223 (2026-11-02)
 
@@ -22453,14 +22465,14 @@
 </code>
 
 - [gsymasd/CVE-2026-99233](https://github.com/gsymasd/CVE-2026-99233)
-- [Aoki-Shinshi/CVE-2026-99233](https://github.com/Aoki-Shinshi/CVE-2026-99233)
+- [AwesomeHyper/CVE-2026-99233](https://github.com/AwesomeHyper/CVE-2026-99233)
 
 ### CVE-2026-99235 (2026-11-02)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\ntracing: Save the event file instead of the compatible histogram\n\ncreate_field_var_hist() creates a histogram on the matched event to\nsupply a field variable, and records it on the target so it can be torn\ndown later:\n\n</code>
 
 - [Yunnijian/CVE-2026-99235](https://github.com/Yunnijian/CVE-2026-99235)
-- [Aoki-Shinshi/CVE-2026-99235](https://github.com/Aoki-Shinshi/CVE-2026-99235)
+- [AwesomeHyper/CVE-2026-99235](https://github.com/AwesomeHyper/CVE-2026-99235)
 - [FatBrother1/CVE-2026-99235-f171](https://github.com/FatBrother1/CVE-2026-99235-f171)
 - [Subtle-profound/CVE-2026-99235](https://github.com/Subtle-profound/CVE-2026-99235)
 
@@ -22535,7 +22547,7 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nHID: wacom: Redesign shared sibling data lifecycle\n\nThe Wacom driver coordinates state between sibling interfaces of\nthe same physical device using a shared structure 'wacom_shared'\ninside 'wacom_hdev_data'.  The driver kept a volatile representative\npointer 'data-&gt;dev' pointing to a sibling 'hid_device' for physical\npath comparisons during sibling matching.\n\nThis pointer management is fragile.  When the representative device\nis disconnected, wacom_remove_shared_data() failed to clear/update\n'data-&gt;dev', leading to a Use-After-Free vulnerability when\nsubsequent sibling probes dereference the dangling 'data-&gt;dev'\npointer.\n\nResolve this issue by redesigning the sibling data lifecycle:\n\n - Eliminate the volatile 'data-&gt;dev' representative pointer\n   completely\n - Redesign 'wacom_hdev_data' to store stable static copies of the\n   required attributes upon first allocation: 'phys' path string,\n   'vendor', 'product' IDs and the sibling's 'device_type'\n - Use these static attributes for stable sibling matching in\n   wacom_are_sibling() and wacom_get_hdev_data()\n\nThis ensures sibling matching remains safe and stable even if\nindividual siblings are dynamically added or removed.\n\nTo secure the lifecycle against concurrent probe/disconnect races:\n\n - Switch kref_put() to kref_put_mutex() in\n   wacom_remove_shared_data() to serialize refcount drops with list\n   traversal and lookup\n - Modify wacom_release_shared_data() to assume the list lock is\n   already held\n\nAlso, do not accumulate the 'device_type' capability flag during\nsubsequent sibling probes.  Keeping only the first probed sibling's\ndevice_type exactly preserves the original sibling matching behavior\nwithout introducing side effects.
 </code>
 
-- [Aoki-Shinshi/CVE-2026-99489](https://github.com/Aoki-Shinshi/CVE-2026-99489)
+- [AwesomeHyper/CVE-2026-99489](https://github.com/AwesomeHyper/CVE-2026-99489)
 
 ### CVE-2026-99490 (2026-11-19)
 
@@ -22543,7 +22555,7 @@
 </code>
 
 - [Yunnijian/CVE-2026-99490](https://github.com/Yunnijian/CVE-2026-99490)
-- [Aoki-Shinshi/CVE-2026-99490](https://github.com/Aoki-Shinshi/CVE-2026-99490)
+- [AwesomeHyper/CVE-2026-99490](https://github.com/AwesomeHyper/CVE-2026-99490)
 - [mlc727/CVE-2026-99490](https://github.com/mlc727/CVE-2026-99490)
 - [fvhfn-ai/CVE-2026-99490-credload-route](https://github.com/fvhfn-ai/CVE-2026-99490-credload-route)
 
@@ -22860,6 +22872,13 @@
 </code>
 
 - [cveForge/CVE-2026-101870](https://github.com/cveForge/CVE-2026-101870)
+
+### CVE-2026-101892 (2026-11-16)
+
+<code>LibreOffice documents in ODF format can contain form controls, such as buttons and text fields, and each control names the component that implements it. The component a control named was created even when it was not a form control, and the settings stored with the control were applied to it, so a crafted document could change the configuration of LibreOffice in a way that led to code being run. In fixed versions a control whose component is not a form control is ignored.
+</code>
+
+- [sickwell/CVE-2026-101892](https://github.com/sickwell/CVE-2026-101892)
 
 ### CVE-2026-101894 (2026-09-28)
 
@@ -23790,6 +23809,7 @@
 - [tc4dy/CVE-2026-105519-PoC-Exploit](https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit)
 - [basesixtythree/B63-POC-CVE-2026-105519](https://github.com/basesixtythree/B63-POC-CVE-2026-105519)
 - [funwithscience-org/iis-dec2026-checks](https://github.com/funwithscience-org/iis-dec2026-checks)
+- [lrash/iis-nemesiis-sweep](https://github.com/lrash/iis-nemesiis-sweep)
 
 ### CVE-2026-105642 (2026-10-05)
 
@@ -26809,7 +26829,11 @@
 
 - [Mushr00w/CVE-2026-116512](https://github.com/Mushr00w/CVE-2026-116512)
 
-### CVE-2026-116521
+### CVE-2026-116521 (2026-12-15)
+
+<code>The Shutter Reloaded plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'comment (title attribute within link in comment body)' parameter in all versions up to, and including, 2.6 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires a classic theme or the plugin's headload option to be active, as pure block themes do not trigger the plugin script; additionally, first-time commenter moderation delays but does not prevent the attack, as the comment body appears innocuous and is routinely approved.
+</code>
+
 - [4m3rr0r/CVE-2026-116521-poc](https://github.com/4m3rr0r/CVE-2026-116521-poc)
 
 ### CVE-2026-116561 (2026-11-19)
@@ -29569,6 +29593,7 @@
 </code>
 
 - [slabbdev/cisco-esa-cve-2026-131530](https://github.com/slabbdev/cisco-esa-cve-2026-131530)
+- [maxprog-svg/CVE-2026-131530](https://github.com/maxprog-svg/CVE-2026-131530)
 
 ### CVE-2026-131827 (2026-11-25)
 
@@ -31202,6 +31227,13 @@
 
 - [cveForge/CVE-2026-135695](https://github.com/cveForge/CVE-2026-135695)
 
+### CVE-2026-135702 (2026-12-15)
+
+<code>Use of Less Trusted Source vulnerability in Ueberauth.Strategy.Apple in ueberauth ueberauth_apple allows an attacker with any Apple account to sign in under another user's email address via a forged user callback parameter.\n\nhandle_callback!/1 in lib/ueberauth/strategy/apple.ex merges the user JSON parameter, which the browser sends unsigned, with the claims of the verified id_token. When the id_token has no email claim, the strategy keeps the email from the user parameter and returns it as auth.info.email, next to the attacker's own uid. The attacker gets such a token by signing in without the email scope. This is the default configuration, and the scope request parameter forces it otherwise. Applications that find or link accounts by auth.info.email sign the attacker in as the victim.\n\nThis issue affects ueberauth_apple: from 0.4.0 before 0.6.0 and from 0.6.1 before 0.8.0.
+</code>
+
+- [googlesky/CVE-2026-135702](https://github.com/googlesky/CVE-2026-135702)
+
 ### CVE-2026-135703 (2026-11-24)
 
 <code>FFmpeg before 9.1 contains an uninitialized memory use vulnerability in asfrtp_parse_packet() in libavformat/rtpdec_asf.c that allows malicious RTP sources to leak heap contents by supplying an oversized ASF packet length. Attackers controlling an RTSP server with an x-asf-pf payload can set len_off beyond the RTP payload so the ASF demuxer returns stale heap memory as demuxed media data.
@@ -32116,6 +32148,7 @@
 - [hashgraph-online/cve-2026-140097-vite-dev-server-rce](https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce)
 - [radvansec/CVE-2026-140097](https://github.com/radvansec/CVE-2026-140097)
 - [achrafzaryouh/CVE-2026-140097](https://github.com/achrafzaryouh/CVE-2026-140097)
+- [lazywack/vite-CVE-2026-140097-POC](https://github.com/lazywack/vite-CVE-2026-140097-POC)
 
 ### CVE-2026-140102 (2026-11-30)
 
@@ -32647,6 +32680,12 @@
 - [SecuritahGuy/IIS-Sentinel-CVE-2026-142748](https://github.com/SecuritahGuy/IIS-Sentinel-CVE-2026-142748)
 - [Cubiaa/nemesiis-cve-2026-142748](https://github.com/Cubiaa/nemesiis-cve-2026-142748)
 - [Luscious8/IISdead](https://github.com/Luscious8/IISdead)
+- [hound-from-the-underground/nemesiis-from-the-decoy-side](https://github.com/hound-from-the-underground/nemesiis-from-the-decoy-side)
+- [cumakurt/nemesscan](https://github.com/cumakurt/nemesscan)
+- [L33t33L/nemesiis-autohunt](https://github.com/L33t33L/nemesiis-autohunt)
+- [ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-](https://github.com/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-)
+- [mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker](https://github.com/mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker)
+- [DDITTech/Writeup-CVE-2026-142748](https://github.com/DDITTech/Writeup-CVE-2026-142748)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -97850,6 +97889,7 @@
 </code>
 
 - [shoucheng3/codehaus-plexus__plexus-archiver_CVE-2018-1002200_3-5](https://github.com/shoucheng3/codehaus-plexus__plexus-archiver_CVE-2018-1002200_3-5)
+- [johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study](https://github.com/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study)
 
 ### CVE-2018-1002201 (2018-07-25)
 
