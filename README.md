@@ -8974,6 +8974,7 @@
 - [polyakovavv/copyfail](https://github.com/polyakovavv/copyfail)
 - [gbonacini/CVE-2026-31431](https://github.com/gbonacini/CVE-2026-31431)
 - [studiogangster/CVE-2026-31431](https://github.com/studiogangster/CVE-2026-31431)
+- [paulorlima9/copyfail-fix](https://github.com/paulorlima9/copyfail-fix)
 - [sh4den/CVE-2026-31431-copyfail-aarch64](https://github.com/sh4den/CVE-2026-31431-copyfail-aarch64)
 - [DroPZsec/SplicePrivillegeEscalationFIX](https://github.com/DroPZsec/SplicePrivillegeEscalationFIX)
 - [kuniyal08/Copy-Fail-CVE-2026-31431-Lab](https://github.com/kuniyal08/Copy-Fail-CVE-2026-31431-Lab)
@@ -22593,6 +22594,8 @@
 - [antisuck/KSU_installer](https://github.com/antisuck/KSU_installer)
 - [dimashkrutoi88-lab/KSU_installer](https://github.com/dimashkrutoi88-lab/KSU_installer)
 - [touchscale/Oplus-Multi-Root](https://github.com/touchscale/Oplus-Multi-Root)
+- [jonrazta89/1Root-S26](https://github.com/jonrazta89/1Root-S26)
+- [LJ6776/HonorTempRoot](https://github.com/LJ6776/HonorTempRoot)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -27964,6 +27967,7 @@
 - [rogersouzak8s/nginx-http2-check](https://github.com/rogersouzak8s/nginx-http2-check)
 - [arkrwn/NGINX2Root-CVE-2026-123007](https://github.com/arkrwn/NGINX2Root-CVE-2026-123007)
 - [achrafzaryouh/CVE-2026-123007](https://github.com/achrafzaryouh/CVE-2026-123007)
+- [Vajhra/npm-patcher](https://github.com/Vajhra/npm-patcher)
 - [TimTheBeastNL/nginx2root](https://github.com/TimTheBeastNL/nginx2root)
 - [akarkode/nginx-http2-cve-2026-123007-lab](https://github.com/akarkode/nginx-http2-cve-2026-123007-lab)
 - [maizarrahman/nginx_cve_2026_audit](https://github.com/maizarrahman/nginx_cve_2026_audit)
@@ -28597,6 +28601,9 @@
 
 - [googlesky/CVE-2026-126274](https://github.com/googlesky/CVE-2026-126274)
 
+### CVE-2026-126341
+- [12ahmed32/CVE-2026-126341](https://github.com/12ahmed32/CVE-2026-126341)
+
 ### CVE-2026-126473 (2026-11-13)
 
 <code>OpenEMR before 8.4.0 contains OAuth scope canonicalization and containment flaws that allow unauthenticated attackers to obtain unapproved system-level FHIR access. Attackers can register a colon-form system:Patient.read client that bypasses approval, then request unregistered system/Patient.write scope to read, modify, and create Patient records.
@@ -28920,6 +28927,13 @@
 </code>
 
 - [cveForge/CVE-2026-127224](https://github.com/cveForge/CVE-2026-127224)
+
+### CVE-2026-127227 (2026-12-15)
+
+<code>A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim's password or multi-factor authentication (MFA).
+</code>
+
+- [Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide)
 
 ### CVE-2026-127750
 - [protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750)
@@ -32704,6 +32718,9 @@
 - [elmatador27/cve-2026-142748-nemesiis-check](https://github.com/elmatador27/cve-2026-142748-nemesiis-check)
 - [Sable-Research/CVE-2026-142748-Analysis](https://github.com/Sable-Research/CVE-2026-142748-Analysis)
 - [emnsec/emn-iis-threat-scanner](https://github.com/emnsec/emn-iis-threat-scanner)
+- [navid-alizadeh-v/Velociraptor-NemesIIS-Inventory](https://github.com/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory)
+- [0xahmetcan/nemesiis-wazuh-detection-lab](https://github.com/0xahmetcan/nemesiis-wazuh-detection-lab)
+- [amuting/f-2026121011204945898](https://github.com/amuting/f-2026121011204945898)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32914,7 +32931,7 @@
 
 ### CVE-2026-145717 (2026-12-09)
 
-<code>When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
+<code>When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
 </code>
 
 - [Sable-Research/CVE-2026-145717](https://github.com/Sable-Research/CVE-2026-145717)
@@ -33277,6 +33294,13 @@
 </code>
 
 - [googlesky/CVE-2026-151973](https://github.com/googlesky/CVE-2026-151973)
+
+### CVE-2026-152762 (2026-12-15)
+
+<code>XWiki Platform is a generic wiki platform. A vulnerability present in the root parameter of the Children macro allows a guest user to perform remote code execution. The vulnerability impacts XWiki since 17.3.0, and since 16.10.6 on the 16.10 branch.\n\n\n\nThe vulnerability has been patched in XWiki 18.4.1, 17.10.9 and 16.10.18.\n\n\n\nA vulnerable instance can be patched without upgrading by applying the changes performed in commit  bde0c96af4613b29d8607c7f4b14835c60605f1b https://github.com/xwiki/xwiki-platform/commit/bde0c96af4613b29d8607c7f4b14835c60605f1b  to the XWiki.ChildrenMacro page.
+</code>
+
+- [googlesky/CVE-2026-152762](https://github.com/googlesky/CVE-2026-152762)
 
 ### CVE-2026-152809 (2026-12-15)
 
@@ -38993,6 +39017,7 @@
 - [bruno-soares-meerkat/shield-canary](https://github.com/bruno-soares-meerkat/shield-canary)
 - [dante2798/nextjs-cve-2025-29927-lab](https://github.com/dante2798/nextjs-cve-2025-29927-lab)
 - [Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab)
+- [Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927](https://github.com/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927)
 
 ### CVE-2025-29943 (2026-01-16)
 
@@ -41633,6 +41658,13 @@
 - [cc3305/CVE-2025-49844](https://github.com/cc3305/CVE-2025-49844)
 - [Ssss4562/redis-strike](https://github.com/Ssss4562/redis-strike)
 
+### CVE-2025-49866 (2025-07-04)
+
+<code>Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Nikel Beautiful Cookie Consent Banner beautiful-and-responsive-cookie-consent allows Reflected XSS.This issue affects Beautiful Cookie Consent Banner: from n/a through &lt;= 4.6.1.
+</code>
+
+- [CaioFelipel/kotas-poc](https://github.com/CaioFelipel/kotas-poc)
+
 ### CVE-2025-49901 (2025-10-22)
 
 <code>Authentication Bypass Using an Alternate Path or Channel vulnerability in quantumcloud Simple Link Directory qc-simple-link-directory allows Authentication Abuse.This issue affects Simple Link Directory: from n/a through &lt; 14.8.1.
@@ -43346,6 +43378,7 @@
 - [zuwasi/rsc-demo-storefront](https://github.com/zuwasi/rsc-demo-storefront)
 - [zuwasi/rsc-demo-dashboard](https://github.com/zuwasi/rsc-demo-dashboard)
 - [zuwasi/rsc-demo-admin](https://github.com/zuwasi/rsc-demo-admin)
+- [thiamyatma/CTF-Lab-ReactToShell](https://github.com/thiamyatma/CTF-Lab-ReactToShell)
 
 ### CVE-2025-55183 (2025-12-11)
 
@@ -44975,6 +45008,13 @@
 </code>
 
 - [SpacePlant/FortiLPE](https://github.com/SpacePlant/FortiLPE)
+
+### CVE-2025-62725 (2025-10-27)
+
+<code>Docker Compose trusts the path information embedded in remote OCI compose artifacts. When a layer includes the annotations com.docker.compose.extends or com.docker.compose.envfile, Compose joins the attacker‑supplied value from com.docker.compose.file/com.docker.compose.envfile with its local cache directory and writes the file there. This affects any platform or workflow that resolves remote OCI compose artifacts, Docker Desktop, standalone Compose binaries on Linux, CI/CD runners, cloud dev environments is affected. An attacker can escape the cache directory and overwrite arbitrary files on the machine running docker compose, even if the user only runs read‑only commands such as docker compose config or docker compose ps. This issue is fixed in v2.40.2.
+</code>
+
+- [Pierf22/docker-security-report](https://github.com/Pierf22/docker-security-report)
 
 ### CVE-2025-62726 (2025-10-30)
 
@@ -60669,6 +60709,7 @@
 - [jaf0rk/CVE-2023-20938](https://github.com/jaf0rk/CVE-2023-20938)
 - [0xAtharv/CVE-2023-20938-Public](https://github.com/0xAtharv/CVE-2023-20938-Public)
 - [byt3quester/CVE-2023-20938-poc](https://github.com/byt3quester/CVE-2023-20938-poc)
+- [matesz44/CVE-2023-20938](https://github.com/matesz44/CVE-2023-20938)
 
 ### CVE-2023-20943 (2023-02-28)
 
@@ -82117,6 +82158,7 @@
 - [mehul82099/trojan-source-check](https://github.com/mehul82099/trojan-source-check)
 - [Unskilled0ne/reveal](https://github.com/Unskilled0ne/reveal)
 - [hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine](https://github.com/hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine)
+- [zoupeng-ai/gitguard](https://github.com/zoupeng-ai/gitguard)
 
 ### CVE-2021-42662 (2021-11-05)
 
