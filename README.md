@@ -4340,7 +4340,11 @@
 
 - [HORKimhab/CVE-2026-17583](https://github.com/HORKimhab/CVE-2026-17583)
 
-### CVE-2026-17588
+### CVE-2026-17588 (2026-12-16)
+
+<code>A use-after-free vulnerability was found in QEMU's xHCI USB controller emulation. The timer callback functions process USB events without engaging the device's memory reentrancy guard, allowing a malicious guest to trigger DMA reentrancy by pointing the event ring at the xHCI doorbell MMIO region.
+</code>
+
 - [abraxas/qemu-xhci-complete-uaf](https://github.com/abraxas/qemu-xhci-complete-uaf)
 
 ### CVE-2026-17633 (2026-08-05)
@@ -12519,7 +12523,6 @@
 - [ak47king/ghostlock](https://github.com/ak47king/ghostlock)
 - [felix021/ghostlock](https://github.com/felix021/ghostlock)
 - [Misaka-Zhao/CVE-2026-43499-NOP](https://github.com/Misaka-Zhao/CVE-2026-43499-NOP)
-- [Dytchem/honor-pad-v8pro-gms](https://github.com/Dytchem/honor-pad-v8pro-gms)
 - [color88/CVE-2022-22706-CVE-2026-43499-y70t-app](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app)
 - [LeslieChou7/GhostLock-umi-mi10](https://github.com/LeslieChou7/GhostLock-umi-mi10)
 - [mouyase/ghostlock-cve-2026-43499-4.19-alioth](https://github.com/mouyase/ghostlock-cve-2026-43499-4.19-alioth)
@@ -12533,6 +12536,7 @@
 - [A8Cl233395/smartisan-r2-ghostlock-root](https://github.com/A8Cl233395/smartisan-r2-ghostlock-root)
 - [caodaxian007/zybaibangos-ghostlock](https://github.com/caodaxian007/zybaibangos-ghostlock)
 - [threegod3/ALN-AL00-43499](https://github.com/threegod3/ALN-AL00-43499)
+- [saberafk/CarRoot-IMX8QM](https://github.com/saberafk/CarRoot-IMX8QM)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -19938,6 +19942,7 @@
 </code>
 
 - [im0xfay/CVE-2026-83529-FEU](https://github.com/im0xfay/CVE-2026-83529-FEU)
+- [theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit](https://github.com/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit)
 
 ### CVE-2026-83531 (2026-10-19)
 
@@ -20105,6 +20110,13 @@
 </code>
 
 - [KOBUKOVUI/CVE-2026-84473](https://github.com/KOBUKOVUI/CVE-2026-84473)
+
+### CVE-2026-84494 (2026-10-26)
+
+<code>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. An app may be able to cause unexpected system termination or write kernel memory.
+</code>
+
+- [Rust505/CVE-2026-84494](https://github.com/Rust505/CVE-2026-84494)
 
 ### CVE-2026-84520 (2026-09-14)
 
@@ -22305,7 +22317,6 @@
 - [jonrazta89/timertest](https://github.com/jonrazta89/timertest)
 - [Subtle-profound/ExtractKit](https://github.com/Subtle-profound/ExtractKit)
 - [CYB3R0ID694/Shark-Moto](https://github.com/CYB3R0ID694/Shark-Moto)
-- [jonrazta89/SamGhostKey](https://github.com/jonrazta89/SamGhostKey)
 - [skyrocketingHong/CVE-2026-98260_nezha](https://github.com/skyrocketingHong/CVE-2026-98260_nezha)
 - [jonrazta89/OneSamAKAGhostKey](https://github.com/jonrazta89/OneSamAKAGhostKey)
 - [linux-tools/Shark-Root-Folk_for_VIVO_Y500i](https://github.com/linux-tools/Shark-Root-Folk_for_VIVO_Y500i)
@@ -27547,6 +27558,13 @@
 
 - [3jee/CVE-2026-120491](https://github.com/3jee/CVE-2026-120491)
 
+### CVE-2026-120523 (2026-12-15)
+
+<code>The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action. This is due to missing allow-list validation of the attacker-supplied `form_role` value in the `default_role()` function, where the only restriction is a single case-sensitive exact-match deny of the literal string `administrator`, allowing all other values — including capability-shaped strings — to be forwarded verbatim to `WP_User::set_role()`. This makes it possible for unauthenticated attackers to register a new WordPress account granted an arbitrary capability such as `create_users`, then leverage that capability via the WordPress REST API to create a full administrator account. The Facebook Connect fresh-user registration branch passes the raw `$_POST` array directly to `new_user()` without invoking the configured allow-list check, and the publicly emitted `user_pro_nonce` nonce provides no meaningful authentication barrier, making this exploitable by any attacker in possession of a valid Facebook Graph access token.
+</code>
+
+- [im0xfay/CVE-2026-120523](https://github.com/im0xfay/CVE-2026-120523)
+
 ### CVE-2026-120539 (2026-11-21)
 
 <code>The Restrictions for BuddyPress plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.5.4 This is due to the plugin splicing the attacker-controlled request URI into a PHP expression inside a double-quoted string and evaluating it with eval(). Because PHP interpolates double-quoted strings, a payload of the form {${...}} in the URL path is executed during interpolation, so no quote breakout is required and WordPress' slashing does not mitigate it. This makes it possible for unauthenticated attackers to execute arbitrary code on the server with a single GET request. The affected conditions ship enabled by default and are evaluated before any logged-in check, so no plugin configuration is needed; the site must have BuddyPress and Paid Memberships Pro active alongside this plugin.
@@ -28936,6 +28954,7 @@
 </code>
 
 - [Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide)
+- [dinosn/CVE-2026-127227](https://github.com/dinosn/CVE-2026-127227)
 
 ### CVE-2026-127507 (2026-12-15)
 
@@ -28943,6 +28962,12 @@
 </code>
 
 - [Masriyan/CVE-2026-127507](https://github.com/Masriyan/CVE-2026-127507)
+- [ProbiusOfficial/CVE-2026-127507](https://github.com/ProbiusOfficial/CVE-2026-127507)
+- [dinosn/CVE-2026-127507](https://github.com/dinosn/CVE-2026-127507)
+- [bdziyi/CVE-2026-127507](https://github.com/bdziyi/CVE-2026-127507)
+- [Quaerendir/cve-2026-127507-oracle24shell-audit](https://github.com/Quaerendir/cve-2026-127507-oracle24shell-audit)
+- [funwithscience-org/oracle24shell-checks](https://github.com/funwithscience-org/oracle24shell-checks)
+- [achrafzaryouh/CVE-2026-127507](https://github.com/achrafzaryouh/CVE-2026-127507)
 
 ### CVE-2026-127750
 - [protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750)
@@ -32668,6 +32693,7 @@
 - [Tokami05/NemesIIS-CVE-2026-142748](https://github.com/Tokami05/NemesIIS-CVE-2026-142748)
 - [Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper](https://github.com/Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper)
 - [araizcorp/CVE-2026-142748-ORPHEUS-IIS](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS)
+- [ParsaSmahmoudi/BAHMAN](https://github.com/ParsaSmahmoudi/BAHMAN)
 - [owais2003/iishell-CVE-2026-142748](https://github.com/owais2003/iishell-CVE-2026-142748)
 - [ZafranYusof/nemes-iis-toolkit](https://github.com/ZafranYusof/nemes-iis-toolkit)
 - [secdev02/IISniper](https://github.com/secdev02/IISniper)
@@ -32706,6 +32732,7 @@
 - [Nancy521926/IISHotFixer](https://github.com/Nancy521926/IISHotFixer)
 - [xilzsec/NemesllS_CVE-2026-142748-POC](https://github.com/xilzsec/NemesllS_CVE-2026-142748-POC)
 - [jakewarren/nemesiis-tracker](https://github.com/jakewarren/nemesiis-tracker)
+- [tangxiaofeng7/CVE-2026-142748-NemesIIS](https://github.com/tangxiaofeng7/CVE-2026-142748-NemesIIS)
 - [L33t33L/NemesIIS-CVE-2026-142748-Honeypot](https://github.com/L33t33L/NemesIIS-CVE-2026-142748-Honeypot)
 - [SomeTech01/NemesIIS-CVE-2026-142748-parser](https://github.com/SomeTech01/NemesIIS-CVE-2026-142748-parser)
 - [BDSuspiciouS/IIS-Check](https://github.com/BDSuspiciouS/IIS-Check)
@@ -32728,12 +32755,14 @@
 - [mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker](https://github.com/mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker)
 - [DDITTech/Writeup-CVE-2026-142748](https://github.com/DDITTech/Writeup-CVE-2026-142748)
 - [aydinmesut1923/nemesiis-response-kit](https://github.com/aydinmesut1923/nemesiis-response-kit)
+- [IAmLegionVaal/NemesIIS-CVE-2026-142748](https://github.com/IAmLegionVaal/NemesIIS-CVE-2026-142748)
 - [elmatador27/cve-2026-142748-nemesiis-check](https://github.com/elmatador27/cve-2026-142748-nemesiis-check)
 - [Sable-Research/CVE-2026-142748-Analysis](https://github.com/Sable-Research/CVE-2026-142748-Analysis)
 - [emnsec/emn-iis-threat-scanner](https://github.com/emnsec/emn-iis-threat-scanner)
 - [navid-alizadeh-v/Velociraptor-NemesIIS-Inventory](https://github.com/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory)
 - [0xahmetcan/nemesiis-wazuh-detection-lab](https://github.com/0xahmetcan/nemesiis-wazuh-detection-lab)
 - [amuting/f-2026121011204945898](https://github.com/amuting/f-2026121011204945898)
+- [VeeamCoder/iis-dec2026-cve-hunting](https://github.com/VeeamCoder/iis-dec2026-cve-hunting)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -50854,6 +50883,7 @@
 </code>
 
 - [lsr00ter/CVE-2024-21412_Water-Hydra](https://github.com/lsr00ter/CVE-2024-21412_Water-Hydra)
+- [403F2E/CVE-2024-21412_Water-Hydra](https://github.com/403F2E/CVE-2024-21412_Water-Hydra)
 
 ### CVE-2024-21413 (2024-02-13)
 
@@ -54809,6 +54839,13 @@
 
 - [Abdurahmon3236/CVE-2024-38473](https://github.com/Abdurahmon3236/CVE-2024-38473)
 - [juanschallibaum/CVE-2024-38473-Nuclei-Template](https://github.com/juanschallibaum/CVE-2024-38473-Nuclei-Template)
+
+### CVE-2024-38474 (2024-07-01)
+
+<code>Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in\ndirectories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI.\n\nUsers are recommended to upgrade to version 2.4.60, which fixes this issue.\n\nSome RewriteRules that capture and substitute unsafely will now fail unless rewrite flag &quot;UnsafeAllow3F&quot; is specified.
+</code>
+
+- [d13-l1t3/cve-2024-38474](https://github.com/d13-l1t3/cve-2024-38474)
 
 ### CVE-2024-38475 (2024-07-01)
 
@@ -61615,6 +61652,7 @@
 - [jithinodattu/CVE-2023-24329-lab](https://github.com/jithinodattu/CVE-2023-24329-lab)
 - [UpWguyy/CVE-2023-24329-PoC](https://github.com/UpWguyy/CVE-2023-24329-PoC)
 - [GotUrBack-Public/CVE-2023-24329](https://github.com/GotUrBack-Public/CVE-2023-24329)
+- [aerbeleite/CVE-2023-24329-Project](https://github.com/aerbeleite/CVE-2023-24329-Project)
 
 ### CVE-2023-24422 (2023-01-24)
 
@@ -81877,8 +81915,8 @@
 - [SyedHanzilaHatim/Apache_CVE-2021-41773](https://github.com/SyedHanzilaHatim/Apache_CVE-2021-41773)
 - [buonguquaaa/soc-home-lab](https://github.com/buonguquaaa/soc-home-lab)
 - [oubellaismail/CVE-2021-41773-Lab](https://github.com/oubellaismail/CVE-2021-41773-Lab)
-- [mkyUt321/cve-2021-41773-docker-demo](https://github.com/mkyUt321/cve-2021-41773-docker-demo)
 - [Bl00dr4yne/cve-2021-41773-lab](https://github.com/Bl00dr4yne/cve-2021-41773-lab)
+- [mkyUt321/cve-2021-41773-docker-demo](https://github.com/mkyUt321/cve-2021-41773-docker-demo)
 
 ### CVE-2021-41784 (2022-08-29)
 
@@ -84677,8 +84715,8 @@
 - [Divineokoduwa/CVE-2020-1472-Zerologon-Vulnerability-Assessment](https://github.com/Divineokoduwa/CVE-2020-1472-Zerologon-Vulnerability-Assessment)
 - [mynga17/zerologon-security-lab](https://github.com/mynga17/zerologon-security-lab)
 - [googlesky/CVE-2020-1472](https://github.com/googlesky/CVE-2020-1472)
-- [BegdeBekir/ZeroLogonCheck](https://github.com/BegdeBekir/ZeroLogonCheck)
 - [F1cus2/-11.-Python-10-Fakhretdinov-D-HW10](https://github.com/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10)
+- [BegdeBekir/ZeroLogonCheck](https://github.com/BegdeBekir/ZeroLogonCheck)
 
 ### CVE-2020-1493 (2020-08-17)
 
