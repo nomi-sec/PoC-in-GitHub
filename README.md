@@ -21523,6 +21523,7 @@
 </code>
 
 - [rmhowe425/POC-CVE-2026-93680](https://github.com/rmhowe425/POC-CVE-2026-93680)
+- [foxcornlab/langflow-scanner](https://github.com/foxcornlab/langflow-scanner)
 
 ### CVE-2026-93687 (2026-09-18)
 
@@ -22480,6 +22481,7 @@
 - [AwesomeHyper/CVE-2026-99235](https://github.com/AwesomeHyper/CVE-2026-99235)
 - [FatBrother1/CVE-2026-99235-f171](https://github.com/FatBrother1/CVE-2026-99235-f171)
 - [Subtle-profound/CVE-2026-99235](https://github.com/Subtle-profound/CVE-2026-99235)
+- [wmdhs12138/CVE-2026-99235-vivo-5.15.197](https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197)
 
 ### CVE-2026-99273 (2026-11-07)
 
@@ -28935,6 +28937,13 @@
 
 - [Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide)
 
+### CVE-2026-127507 (2026-12-15)
+
+<code>Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database.  Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).
+</code>
+
+- [Masriyan/CVE-2026-127507](https://github.com/Masriyan/CVE-2026-127507)
+
 ### CVE-2026-127750
 - [protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750)
 
@@ -31207,7 +31216,11 @@
 
 - [5ilver-bullet/cve-2026-135626-lab](https://github.com/5ilver-bullet/cve-2026-135626-lab)
 
-### CVE-2026-135648
+### CVE-2026-135648 (2026-12-16)
+
+<code>The User Frontend – Membership, User Registration, User Profile, User Directory &amp; Content Restriction with Frontend Post Submission plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 4.3.15 This is due to an asymmetry between the protected-shortcode guard in the `submit_post` function — which uses `wpuf_normalize_for_shortcode_check()` to perform a literal `stripos()` search for `[wpuf-registration` — and the save path, which additionally calls `strip_shortcodes()` before persisting content via `wp_insert_post()`; a nested `post_content` payload such as `[wpuf-reg[caption]istration role=&quot;editor&quot;]` bypasses the guard's literal match, whereupon `strip_shortcodes()` collapses it into a live `[wpuf-registration role=&quot;editor&quot;]` shortcode that is stored and rendered unimpeded because the render-time safety net `wpuf_modify_shortcodes()` is never triggered (the frontend submission path does not write the `_edit_last` post meta it requires), and `is_role_allowed_for_registration()` accepts the Editor role by design since its forbidden-capability list omits `unfiltered_html`, `edit_others_posts`, `publish_pages`, `moderate_comments`, and other editor-level capabilities. This makes it possible for unauthenticated attackers to create a publicly accessible registration form that grants any registrant a full Editor account — with capabilities including `unfiltered_html`, `edit_others_posts`, `delete_others_posts`, `publish_pages`, and `moderate_comments` — by publishing a post that renders the attacker-controlled shortcode and completing the resulting registration. Authentication of Subscriber-level or above is required only when the targeted WPUF form does not have guest posting enabled. Successful exploitation gives the attacker control of a distinct, already-privileged editor account; it does not promote the attacker's original account. Exploitation by unauthenticated attackers requires that a WPUF submission form is configured with post_permission='guest_post' (non-default). On a default installation, where that is not configured, the vulnerability requires attackers with subscriber-level access and above.
+</code>
+
 - [Nxploited/CVE-2026-135648](https://github.com/Nxploited/CVE-2026-135648)
 
 ### CVE-2026-135686 (2026-11-24)
@@ -39018,6 +39031,7 @@
 - [dante2798/nextjs-cve-2025-29927-lab](https://github.com/dante2798/nextjs-cve-2025-29927-lab)
 - [Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab)
 - [Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927](https://github.com/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927)
+- [Renzo2812/ethical-hacking-grupo6](https://github.com/Renzo2812/ethical-hacking-grupo6)
 
 ### CVE-2025-29943 (2026-01-16)
 
