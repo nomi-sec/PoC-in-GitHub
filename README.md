@@ -12284,6 +12284,7 @@
 - [fakehec/plex2shell-to-root](https://github.com/fakehec/plex2shell-to-root)
 - [nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup)
 - [lyu323/v2301a-one-tap-root](https://github.com/lyu323/v2301a-one-tap-root)
+- [BluefishAIroot/BluefishLep](https://github.com/BluefishAIroot/BluefishLep)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -12566,6 +12567,7 @@
 - [entra1337/DirtyClone](https://github.com/entra1337/DirtyClone)
 - [SecureWithUmer/CVE-2026-43503](https://github.com/SecureWithUmer/CVE-2026-43503)
 - [lieehrdiansyah12/CVE-2026-43503](https://github.com/lieehrdiansyah12/CVE-2026-43503)
+- [bluekachina2/Shark-CVE-2026-43503](https://github.com/bluekachina2/Shark-CVE-2026-43503)
 
 ### CVE-2026-43512 (2026-05-12)
 
@@ -21384,6 +21386,13 @@
 
 - [grepstrength/CVE-2026-92680](https://github.com/grepstrength/CVE-2026-92680)
 
+### CVE-2026-92728 (2026-12-04)
+
+<code>A heap out-of-bounds write flaw was found in GRUB2's DNS response parser. In recv_hook() (grub-core/net/dns.c), the address array is allocated from the DNS answer count (ancount), but A/AAAA appends across CNAME-triggered reparses do not check that capacity. The power-of-two CNAME cycle detector can lag for non-power-of-two cycle periods, allowing naddresses to exceed ancount and write past the allocated heap buffer when GRUB performs DNS resolution during boot.
+</code>
+
+- [aniziki/grub2boot](https://github.com/aniziki/grub2boot)
+
 ### CVE-2026-92744 (2026-10-29)
 
 <code>Under certain conditions, privilege manager agent allows a remote unauthenticated attacker to execute\narbitrary code as LocalSystem.
@@ -25954,6 +25963,7 @@
 - [Sparticle62ops/israce-probe](https://github.com/Sparticle62ops/israce-probe)
 - [Rust505/CVE-2026-112477](https://github.com/Rust505/CVE-2026-112477)
 - [lixue1228321-cmyk/iOS-Exploitation](https://github.com/lixue1228321-cmyk/iOS-Exploitation)
+- [Szymon120000/ISRace](https://github.com/Szymon120000/ISRace)
 
 ### CVE-2026-112487 (2026-10-26)
 
@@ -28621,7 +28631,11 @@
 
 - [googlesky/CVE-2026-126274](https://github.com/googlesky/CVE-2026-126274)
 
-### CVE-2026-126341
+### CVE-2026-126341 (2026-12-16)
+
+<code>A potential vulnerability was reported in the Lenovo Smart Paper Android application that could allow a third-party application to corrupt application data or cause denial of service.
+</code>
+
 - [12ahmed32/CVE-2026-126341](https://github.com/12ahmed32/CVE-2026-126341)
 
 ### CVE-2026-126473 (2026-11-13)
@@ -29642,6 +29656,13 @@
 </code>
 
 - [Zer0Breach/CVE-2026-130848](https://github.com/Zer0Breach/CVE-2026-130848)
+
+### CVE-2026-131524 (2026-12-16)
+
+<code>A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.
+</code>
+
+- [Sable-Research/CVE-2026-131524-Private-Module](https://github.com/Sable-Research/CVE-2026-131524-Private-Module)
 
 ### CVE-2026-131530 (2026-12-09)
 
@@ -32678,7 +32699,6 @@
 - [EynaExp/CVE-2026-142748-Nuclei-Template](https://github.com/EynaExp/CVE-2026-142748-Nuclei-Template)
 - [ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics](https://github.com/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics)
 - [0xMadhusankha/nemesiis-poc-CVE-2026-142748](https://github.com/0xMadhusankha/nemesiis-poc-CVE-2026-142748)
-- [CPS-GAMES/CVE-2026-142748-NemesIIS-Scanner](https://github.com/CPS-GAMES/CVE-2026-142748-NemesIIS-Scanner)
 - [romit-on/NemesIIS-CVE-2026-142748-Blue-Team-Threat-Hunting-Lab](https://github.com/romit-on/NemesIIS-CVE-2026-142748-Blue-Team-Threat-Hunting-Lab)
 - [BlackArrowsDev/Security-Nemesiis-remediate](https://github.com/BlackArrowsDev/Security-Nemesiis-remediate)
 - [mattm225/IIS_Security_Check](https://github.com/mattm225/IIS_Security_Check)
@@ -32763,6 +32783,8 @@
 - [0xahmetcan/nemesiis-wazuh-detection-lab](https://github.com/0xahmetcan/nemesiis-wazuh-detection-lab)
 - [amuting/f-2026121011204945898](https://github.com/amuting/f-2026121011204945898)
 - [VeeamCoder/iis-dec2026-cve-hunting](https://github.com/VeeamCoder/iis-dec2026-cve-hunting)
+- [LogBw/SOC_AI_Pro](https://github.com/LogBw/SOC_AI_Pro)
+- [numoru-ia/nemesiis-iis-check](https://github.com/numoru-ia/nemesiis-iis-check)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32778,6 +32800,7 @@
 - [ylh440104/UAR-Android-CVE-2026-143204](https://github.com/ylh440104/UAR-Android-CVE-2026-143204)
 - [hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth](https://github.com/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth)
 - [dexteon/cve-2026-143204-linux-socket-uaf-poc](https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc)
+- [xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot)
 
 ### CVE-2026-143466 (2026-12-07)
 
@@ -33079,7 +33102,7 @@
 </code>
 
 - [ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste)
-- [Sable-Research/CVE-2026-147577-Private-Module](https://github.com/Sable-Research/CVE-2026-147577-Private-Module)
+- [Sable-Research/CVE-2026-147577](https://github.com/Sable-Research/CVE-2026-147577)
 - [hashgraph-online/cve-2026-147577-fortimanager-auth-bypass](https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass)
 - [dexteon/CVE-2026-147577-poc](https://github.com/dexteon/CVE-2026-147577-poc)
 
@@ -33168,6 +33191,13 @@
 </code>
 
 - [dark-argus/CVE-2026-149254](https://github.com/dark-argus/CVE-2026-149254)
+
+### CVE-2026-149431 (2026-12-10)
+
+<code>SiYuan before 3.9.0 contains a code execution vulnerability that allows web-based attackers to run JavaScript by forging clipboard content containing a JavaScript query embed. When a victim pastes the forged embed into a document, its code executes in the Node-enabled desktop renderer without any separate action to run it.
+</code>
+
+- [Fland0ru/CVE-2026-149431-Exploit](https://github.com/Fland0ru/CVE-2026-149431-Exploit)
 
 ### CVE-2026-149483 (2026-12-10)
 
@@ -33350,6 +33380,13 @@
 </code>
 
 - [D7EAD/CVE-2026-152809](https://github.com/D7EAD/CVE-2026-152809)
+
+### CVE-2026-154161 (2026-12-16)
+
+<code>Valve Source SDK 2013 before commit f7095e3 contains an incorrect authorization vulnerability in the CC_Ent_Create handler that lets unprivileged players apply arbitrary keyvalues to spawned entities. On servers with sv_cheats 1, attackers can create a logic_auto entity whose OnMapSpawn output runs VScript to spawn point_servercommand, set rcon_password, and take over the server console.
+</code>
+
+- [googlesky/CVE-2026-154161](https://github.com/googlesky/CVE-2026-154161)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -37823,6 +37860,7 @@
 - [ryhnmhrdka/CVE-2025-24799](https://github.com/ryhnmhrdka/CVE-2025-24799)
 - [airbus-cert/CVE-2025-24799-scanner](https://github.com/airbus-cert/CVE-2025-24799-scanner)
 - [galisko/CVE-2025-24799](https://github.com/galisko/CVE-2025-24799)
+- [Ryuk0x01/GLPI-10.0.17-To-RCE](https://github.com/Ryuk0x01/GLPI-10.0.17-To-RCE)
 
 ### CVE-2025-24801 (2025-03-18)
 
@@ -60759,8 +60797,10 @@
 
 - [jaf0rk/CVE-2023-20938](https://github.com/jaf0rk/CVE-2023-20938)
 - [0xAtharv/CVE-2023-20938-Public](https://github.com/0xAtharv/CVE-2023-20938-Public)
+- [Cyb3rCr0wCC/cve-2023-20938](https://github.com/Cyb3rCr0wCC/cve-2023-20938)
 - [byt3quester/CVE-2023-20938-poc](https://github.com/byt3quester/CVE-2023-20938-poc)
 - [matesz44/CVE-2023-20938](https://github.com/matesz44/CVE-2023-20938)
+- [Cyb3rCr0wCC/cve-2023-20938-cleaner](https://github.com/Cyb3rCr0wCC/cve-2023-20938-cleaner)
 
 ### CVE-2023-20943 (2023-02-28)
 
@@ -83154,6 +83194,7 @@
 - [moften/Log4Shell](https://github.com/moften/Log4Shell)
 - [KamalideenAK/Microsoft-Defender-for-Endpoint-Deployment-on-Windows-10-11-device](https://github.com/KamalideenAK/Microsoft-Defender-for-Endpoint-Deployment-on-Windows-10-11-device)
 - [arabindadora/log4shell](https://github.com/arabindadora/log4shell)
+- [s-papanya/Log4j-Demo](https://github.com/s-papanya/Log4j-Demo)
 - [Mintimate/log4j2-bugmaker](https://github.com/Mintimate/log4j2-bugmaker)
 - [mgueye3/Log4Shell](https://github.com/mgueye3/Log4Shell)
 - [PCMKUIT/CVE-2021-44228---Log4Shell-Analysis](https://github.com/PCMKUIT/CVE-2021-44228---Log4Shell-Analysis)
@@ -103458,6 +103499,13 @@
 </code>
 
 - [christasa/CVE-2014-0472](https://github.com/christasa/CVE-2014-0472)
+
+### CVE-2014-0476 (2014-10-25)
+
+<code>The slapper function in chkrootkit before 0.50 does not properly quote file paths, which allows local users to execute arbitrary code via a Trojan horse executable.  NOTE: this is only a vulnerability when /tmp is not mounted with the noexec option.
+</code>
+
+- [sabbihossen/sedna-boot2root-kernel-cve-analysis](https://github.com/sabbihossen/sedna-boot2root-kernel-cve-analysis)
 
 ### CVE-2014-0521 (2014-05-14)
 
