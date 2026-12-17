@@ -3901,6 +3901,9 @@
 
 - [googlesky/CVE-2026-14535](https://github.com/googlesky/CVE-2026-14535)
 
+### CVE-2026-14593
+- [psauxwwf/CVE-2026-14593-DirtyWrap](https://github.com/psauxwwf/CVE-2026-14593-DirtyWrap)
+
 ### CVE-2026-14628 (2026-07-04)
 
 <code>A vulnerability was detected in NousResearch hermes-agent up to 2026.5.16. This impacts the function extract_media of the file gateway/platforms/base.py of the component Live Webhook Endpoint. Performing a manipulation results in path traversal. The attack may be initiated remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.
@@ -4150,13 +4153,6 @@
 </code>
 
 - [Instructor-Admin/CVE-2026-15964-PoC](https://github.com/Instructor-Admin/CVE-2026-15964-PoC)
-
-### CVE-2026-15976 (2026-07-30)
-
-<code>SGLang contains a RCE vulnerability when attempting to load model weights from a HuggingFace repository, specifically within the /update_weights_from_disk, where torch.load(..., weights_only=False) fallback enables pickle deserialization of .bin files.
-</code>
-
-- [elmatador27/cve-2026-15976-sglang-check](https://github.com/elmatador27/cve-2026-15976-sglang-check)
 
 ### CVE-2026-15981 (2026-07-23)
 
@@ -5582,6 +5578,7 @@
 - [qianlijaingshan/n8n-cve-2026-21858](https://github.com/qianlijaingshan/n8n-cve-2026-21858)
 - [Giangdurian/CVE-2026-21858-and-CVE-2025-68613](https://github.com/Giangdurian/CVE-2026-21858-and-CVE-2025-68613)
 - [yym8538/CVE-2026-21858](https://github.com/yym8538/CVE-2026-21858)
+- [LucasThTrT/react2shell-n8n](https://github.com/LucasThTrT/react2shell-n8n)
 
 ### CVE-2026-21876 (2026-01-08)
 
@@ -12549,6 +12546,7 @@
 - [caodaxian007/zybaibangos-ghostlock](https://github.com/caodaxian007/zybaibangos-ghostlock)
 - [threegod3/ALN-AL00-43499](https://github.com/threegod3/ALN-AL00-43499)
 - [saberafk/CarRoot-IMX8QM](https://github.com/saberafk/CarRoot-IMX8QM)
+- [xccb666/tb322fc-kernel](https://github.com/xccb666/tb322fc-kernel)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -14872,6 +14870,7 @@
 - [suominen/ipv6_frag_escape](https://github.com/suominen/ipv6_frag_escape)
 - [sol4ce503/cve-2026-53362-ipv6-frag-escape](https://github.com/sol4ce503/cve-2026-53362-ipv6-frag-escape)
 - [fax77829yz/CVE-2026-53362_ipv6_frag_escape](https://github.com/fax77829yz/CVE-2026-53362_ipv6_frag_escape)
+- [matesz44/CVE-2026-53362](https://github.com/matesz44/CVE-2026-53362)
 
 ### CVE-2026-53365 (2026-07-13)
 
@@ -16273,6 +16272,7 @@
 - [AdarshThakur14777-cyber/CVE-2026-60137](https://github.com/AdarshThakur14777-cyber/CVE-2026-60137)
 - [AbdullahMaqbool22/CVE-2026-60137-WordPress-Core-SQL-Injection-PoC](https://github.com/AbdullahMaqbool22/CVE-2026-60137-WordPress-Core-SQL-Injection-PoC)
 - [ivanesk315/CVE-2026-60137-and-CVE-2026-63030](https://github.com/ivanesk315/CVE-2026-60137-and-CVE-2026-63030)
+- [sweetpotatohack/CVE-2026-60137](https://github.com/sweetpotatohack/CVE-2026-60137)
 
 ### CVE-2026-60206 (2026-07-21)
 
@@ -16642,6 +16642,7 @@
 - [l-i-uqing/CVE-2026-63030-wp2shell-repro](https://github.com/l-i-uqing/CVE-2026-63030-wp2shell-repro)
 - [noxcrypt-x/CVE-2026-63030](https://github.com/noxcrypt-x/CVE-2026-63030)
 - [SanWRoot/wp2shell-LAB-POC](https://github.com/SanWRoot/wp2shell-LAB-POC)
+- [sweetpotatohack/CVE-2026-63030](https://github.com/sweetpotatohack/CVE-2026-63030)
 
 ### CVE-2026-63039 (2026-08-20)
 
@@ -17006,6 +17007,7 @@
 - [OFRPurpose/poc-cve-2026-64638](https://github.com/OFRPurpose/poc-cve-2026-64638)
 - [alisalive/xss2shell](https://github.com/alisalive/xss2shell)
 - [secplayground/CVE-2026-64638-scanner-and-exploit](https://github.com/secplayground/CVE-2026-64638-scanner-and-exploit)
+- [sweetpotatohack/CVE-2026-64638](https://github.com/sweetpotatohack/CVE-2026-64638)
 
 ### CVE-2026-64640 (2026-08-06)
 
@@ -17113,7 +17115,7 @@
 
 ### CVE-2026-65320 (2026-11-24)
 
-<code>fastcore through 2.2.44 contains a path traversal vulnerability in the fastcore.xtras.untar_dir() archive extraction helper that allows attackers who supply a crafted tar archive to write files outside the intended extraction directory. The internal _unpack() function passes the archive to shutil.unpack_archive() without a tar extraction filter, member path validation, or a containment check, so archive members with absolute paths or ../ traversal sequences are written to arbitrary locations writable by the application process when running on Python versions before 3.14. Applications that extract untrusted archives with untar_dir() can have application files, configuration, or importable code overwritten, which can lead to code execution, data modification, or denial of service.
+<code>fastcore through 2.3.20 contains a path traversal vulnerability in the fastcore.xtras.untar_dir() archive extraction helper that allows attackers who supply a crafted tar archive to write files outside the intended extraction directory. The internal _unpack() function passes the archive to shutil.unpack_archive() without a tar extraction filter, member path validation, or a containment check, so archive members with absolute paths or ../ traversal sequences are written to arbitrary locations writable by the application process when running on Python versions before 3.14. Applications that extract untrusted archives with untar_dir() can have application files, configuration, or importable code overwritten, which can lead to code execution, data modification, or denial of service.
 </code>
 
 - [rahulreddykarne/CVE-2026-65320-fastcore](https://github.com/rahulreddykarne/CVE-2026-65320-fastcore)
@@ -17203,6 +17205,13 @@
 
 - [alixiacf/rep-openai-artifactory](https://github.com/alixiacf/rep-openai-artifactory)
 - [alixiacf/hpim-training-lab](https://github.com/alixiacf/hpim-training-lab)
+
+### CVE-2026-65640 (2026-08-17)
+
+<code>WordPress is vulnerable to a remote code execution vulnerability via malicious Postscript file upload by an Author level user or higher.\n\nPrerequisites:\n* Imagick and Ghostscript in use on the server\n* A malicious user with the `upload_files` capability\n\nThis issue affects all versions of WordPress. Version 7.0.4 has been released, containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.
+</code>
+
+- [sweetpotatohack/CVE-2026-65640](https://github.com/sweetpotatohack/CVE-2026-65640)
 
 ### CVE-2026-65643 (2026-09-01)
 
@@ -17310,6 +17319,7 @@
 - [HackSpeak/CVE-2026-66066](https://github.com/HackSpeak/CVE-2026-66066)
 - [shinthink/CVE-2026-66066](https://github.com/shinthink/CVE-2026-66066)
 - [ivanesk315/CVE-2026-66066](https://github.com/ivanesk315/CVE-2026-66066)
+- [sweetpotatohack/CVE-2026-66066](https://github.com/sweetpotatohack/CVE-2026-66066)
 
 ### CVE-2026-66373 (2026-07-25)
 
@@ -18514,6 +18524,7 @@
 - [juanpoch/CVE-2026-73570](https://github.com/juanpoch/CVE-2026-73570)
 - [hainhc/CVE-2026-73570](https://github.com/hainhc/CVE-2026-73570)
 - [achrafzaryouh/CVE-2026-73570](https://github.com/achrafzaryouh/CVE-2026-73570)
+- [Vidmah/Unauthenticated-OS-command-injection-in-Zimbra-Collaboration-Suite](https://github.com/Vidmah/Unauthenticated-OS-command-injection-in-Zimbra-Collaboration-Suite)
 
 ### CVE-2026-73574 (2026-08-13)
 
@@ -21125,6 +21136,7 @@
 - [evenomn/CVE-2026-90436](https://github.com/evenomn/CVE-2026-90436)
 - [cveForge/CVE-2026-90436](https://github.com/cveForge/CVE-2026-90436)
 - [mprunet/axis1.4-cve-2026-90436-backport](https://github.com/mprunet/axis1.4-cve-2026-90436-backport)
+- [sweetpotatohack/CVE-2026-90436](https://github.com/sweetpotatohack/CVE-2026-90436)
 
 ### CVE-2026-90817 (2026-09-20)
 
@@ -21188,6 +21200,13 @@
 </code>
 
 - [techupdate24/gitlab-ai-gateway-cve-2026-90970](https://github.com/techupdate24/gitlab-ai-gateway-cve-2026-90970)
+
+### CVE-2026-91000 (2026-11-10)
+
+<code>Missing authentication for critical function vulnerability in N-able N-central allows Privilege Escalation.\n\nThis issue affects N-central: before 2026.4.1.
+</code>
+
+- [sweetpotatohack/CVE-2026-91000](https://github.com/sweetpotatohack/CVE-2026-91000)
 
 ### CVE-2026-91097 (2026-09-16)
 
@@ -21506,6 +21525,7 @@
 - [achrafzaryouh/CVE-2026-93485](https://github.com/achrafzaryouh/CVE-2026-93485)
 - [DeathShotXD/Comment2Shell](https://github.com/DeathShotXD/Comment2Shell)
 - [686f6c61/POC-WP-CORE-CVE-2026-93485](https://github.com/686f6c61/POC-WP-CORE-CVE-2026-93485)
+- [sweetpotatohack/CVE-2026-93485](https://github.com/sweetpotatohack/CVE-2026-93485)
 
 ### CVE-2026-93489 (2026-10-23)
 
@@ -21977,6 +21997,21 @@
 - [TheGlitchFixer/plex2shell-check](https://github.com/TheGlitchFixer/plex2shell-check)
 - [akaihigurashi/plex2scan](https://github.com/akaihigurashi/plex2scan)
 - [SHIFox8/plex2shell-audit](https://github.com/SHIFox8/plex2shell-audit)
+- [sweetpotatohack/CVE-2026-96652](https://github.com/sweetpotatohack/CVE-2026-96652)
+
+### CVE-2026-96654 (2026-09-23)
+
+<code>Plex Media Server before 1.43.3.10861 does not correctly neutralize URL values included in 'searchOne,' allowing an attacker to call other plugins' functions and supply their own parameters.
+</code>
+
+- [sweetpotatohack/CVE-2026-96654](https://github.com/sweetpotatohack/CVE-2026-96654)
+
+### CVE-2026-96655 (2026-09-23)
+
+<code>Plex Media Server before 1.43.3.10861 allows an authenticated user to request arbitrary internal or external addresses via the '/video/:/transcode/universal' path parameter.
+</code>
+
+- [sweetpotatohack/CVE-2026-96655](https://github.com/sweetpotatohack/CVE-2026-96655)
 
 ### CVE-2026-96656 (2026-09-23)
 
@@ -21984,6 +22019,7 @@
 </code>
 
 - [a3igner/plex-codec-cache-implant](https://github.com/a3igner/plex-codec-cache-implant)
+- [sweetpotatohack/CVE-2026-96656](https://github.com/sweetpotatohack/CVE-2026-96656)
 
 ### CVE-2026-96760 (2026-09-28)
 
@@ -22280,6 +22316,7 @@
 - [3tternp/usb2shell-cve-2026-98232-check](https://github.com/3tternp/usb2shell-cve-2026-98232-check)
 - [SanWRoot/USB2Shell-POC](https://github.com/SanWRoot/USB2Shell-POC)
 - [Quaerendir/cve-2026-98232-usb2shell-audit](https://github.com/Quaerendir/cve-2026-98232-usb2shell-audit)
+- [sweetpotatohack/CVE-2026-98232](https://github.com/sweetpotatohack/CVE-2026-98232)
 
 ### CVE-2026-98256 (2026-10-06)
 
@@ -25626,7 +25663,6 @@
 - [hashgraph-online/orjson-unpatched-rce](https://github.com/hashgraph-online/orjson-unpatched-rce)
 - [dexteon/CVE-2026-111182-poc](https://github.com/dexteon/CVE-2026-111182-poc)
 - [dexteon/cve-2026-111182-orjson-poc](https://github.com/dexteon/cve-2026-111182-orjson-poc)
-- [elmatador27/cve-2026-111182-orjson-check](https://github.com/elmatador27/cve-2026-111182-orjson-check)
 
 ### CVE-2026-111183 (2026-10-21)
 
@@ -25782,6 +25818,7 @@
 - [jianghang8421/fix-cve-2026-111497](https://github.com/jianghang8421/fix-cve-2026-111497)
 - [Tenrion618/brscan](https://github.com/Tenrion618/brscan)
 - [basesixtythree/B63-POC-CVE-2026-111497](https://github.com/basesixtythree/B63-POC-CVE-2026-111497)
+- [matt-masl/node2shell-cve-2026-111497-lab](https://github.com/matt-masl/node2shell-cve-2026-111497-lab)
 - [sweetpotatohack/CVE-2026-111497](https://github.com/sweetpotatohack/CVE-2026-111497)
 
 ### CVE-2026-111556 (2026-12-03)
@@ -26542,13 +26579,6 @@
 </code>
 
 - [foxcornlab/mcp-toolbox-scanner](https://github.com/foxcornlab/mcp-toolbox-scanner)
-
-### CVE-2026-115499 (2026-12-16)
-
-<code>An Argument Injection and Server-Side Request Forgery (SSRF) vulnerability in the command execution tools in Google Cloud Google Cloud CLI remote MCP server versions prior to 2026-10-09 on Google Cloud Platform allows an authenticated remote attacker to access internal endpoints and execute arbitrary code inside the execution sandbox using disallowed command-line flags.\n\n\nThis vulnerability was patched on 09 October 2026, and no customer action is needed.
-</code>
-
-- [elmatador27/cve-2026-115499-gcloud-mcp-check](https://github.com/elmatador27/cve-2026-115499-gcloud-mcp-check)
 
 ### CVE-2026-115560 (2026-11-19)
 
@@ -28570,6 +28600,13 @@
 
 - [yozturk0/CVE-2026-125440](https://github.com/yozturk0/CVE-2026-125440)
 
+### CVE-2026-125526 (2026-12-08)
+
+<code>Improper link resolution before file access ('link following') in Windows Shell allows an authorized attacker to elevate privileges locally.
+</code>
+
+- [mallo-m/Lock2Win_CVE-2026-125526](https://github.com/mallo-m/Lock2Win_CVE-2026-125526)
+
 ### CVE-2026-125615 (2026-12-01)
 
 <code>Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.
@@ -28676,6 +28713,13 @@
 </code>
 
 - [sweetpotatohack/CVE-2026-125882](https://github.com/sweetpotatohack/CVE-2026-125882)
+
+### CVE-2026-125883 (2026-11-10)
+
+<code>Improper restriction of XML external entity reference vulnerability in N-able N-central allows XML Schema Poisoning.\n\nThis issue affects N-central: before 26.4.1.
+</code>
+
+- [sweetpotatohack/CVE-2026-125883](https://github.com/sweetpotatohack/CVE-2026-125883)
 
 ### CVE-2026-126054 (2026-11-20)
 
@@ -29053,6 +29097,20 @@
 
 - [oscerd/CVE-2026-127042](https://github.com/oscerd/CVE-2026-127042)
 
+### CVE-2026-127146 (2026-11-30)
+
+<code>The CmpAppBP component of the CODESYS Control runtime system does not sufficiently verify authorization for some debug operations. An authenticated, low-privileged remote attacker can exploit this vulnerability to modify the persistence of debug breakpoints set by a legitimate user, resulting in a limited loss of integrity in the affected CODESYS Control runtime system based PLCs.
+</code>
+
+- [sweetpotatohack/CVE-2026-127146](https://github.com/sweetpotatohack/CVE-2026-127146)
+
+### CVE-2026-127147 (2026-11-30)
+
+<code>The CmpSettings component of the CODESYS Control runtime system performs improper length checking when handling online service requests, resulting in an integer underflow. An authenticated, low-privileged remote attacker can exploit this vulnerability by sending a specially crafted request, causing a denial-of-service condition in the affected products.
+</code>
+
+- [sweetpotatohack/CVE-2026-127147](https://github.com/sweetpotatohack/CVE-2026-127147)
+
 ### CVE-2026-127148 (2026-11-30)
 
 <code>The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product.
@@ -29061,6 +29119,35 @@
 - [dinosn/cve-2026-127148-poc](https://github.com/dinosn/cve-2026-127148-poc)
 - [Christbowel/CVE-2026-127148-POC](https://github.com/Christbowel/CVE-2026-127148-POC)
 - [achrafzaryouh/CVE-2026-127148](https://github.com/achrafzaryouh/CVE-2026-127148)
+- [sweetpotatohack/CVE-2026-127148](https://github.com/sweetpotatohack/CVE-2026-127148)
+
+### CVE-2026-127149 (2026-11-30)
+
+<code>The CmpRedundancy component of the CODESYS Control runtime system does not sufficiently verify authorization for redundancy-related operations. An authenticated, low-privileged remote attacker can exploit this flaw to modify the redundancy-specific configuration or cause the affected CODESYS Control runtime system based PLCs to stop controlling the process.
+</code>
+
+- [sweetpotatohack/CVE-2026-127149](https://github.com/sweetpotatohack/CVE-2026-127149)
+
+### CVE-2026-127150 (2026-11-30)
+
+<code>The CmpOpenSSL component of the CODESYS Control runtime system does not sufficiently check file names for path traversal when processing component-specific online service requests. An authenticated, high-privileged remote attacker can exploit this vulnerability to trigger read access checks on arbitrary files outside the intended directory. Successful exploitation may disclose whether selected files exist on the system and result in a denial-of-service condition.
+</code>
+
+- [sweetpotatohack/CVE-2026-127150](https://github.com/sweetpotatohack/CVE-2026-127150)
+
+### CVE-2026-127167 (2026-11-30)
+
+<code>The CmpLinuxRTDiag component of the CODESYS Control runtime system for Linux performs improper length checking when handling PLC shell requests. By sending a specially crafted request, an authenticated, high-privileged remote attacker can exploit this flaw, which may result in arbitrary code execution on the affected Linux device.
+</code>
+
+- [sweetpotatohack/CVE-2026-127167](https://github.com/sweetpotatohack/CVE-2026-127167)
+
+### CVE-2026-127168 (2026-11-30)
+
+<code>The SysModule component of the CODESYS Control runtime system for Linux writes limited internal system information to a log file, allowing an authenticated, low-privileged remote attacker to read this information.
+</code>
+
+- [sweetpotatohack/CVE-2026-127168](https://github.com/sweetpotatohack/CVE-2026-127168)
 
 ### CVE-2026-127222 (2026-11-18)
 
@@ -29222,6 +29309,14 @@
 </code>
 
 - [oscerd/CVE-2026-128984](https://github.com/oscerd/CVE-2026-128984)
+
+### CVE-2026-128988 (2026-12-17)
+
+<code>Shell escaping bypass with legacy charsets can lead to command injection.\n\nescapeshellcmd(), escapeshellarg() and the escaping of the fifth argument of mail() copy the bytes of a multibyte character, as determined by the LC_CTYPE locale, without checking them for shell metacharacters, and assume that the shell uses the same charset. With a charset whose trail bytes include ASCII, such as GBK, GB18030, Big5 or Shift_JIS, selected with setlocale(), inherited by a locale-aware /bin/sh such as bash, or used as a double-byte Windows ANSI code page, a metacharacter or the closing quote can remain unescaped. An attacker who controls data escaped this way for a shell command can execute arbitrary commands with the privileges of the PHP process.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.
+</code>
+
+- [CyberTuz/CVE-2026-128988](https://github.com/CyberTuz/CVE-2026-128988)
+- [centillex-labs/phpdec2026scan](https://github.com/centillex-labs/phpdec2026scan)
 
 ### CVE-2026-129024 (2026-11-22)
 
@@ -29402,6 +29497,27 @@
 </code>
 
 - [Usama-Hanif131/CVE-2026-129254](https://github.com/Usama-Hanif131/CVE-2026-129254)
+
+### CVE-2026-129272 (2026-11-17)
+
+<code>N-able N-central before 2026.4.1 HF3 uses a predictable credential to authenticate appliances to an agent-facing API. A remote, unauthenticated attacker who knows or guesses an appliance identifier can obtain a valid appliance token and session and impersonate that appliance.
+</code>
+
+- [sweetpotatohack/CVE-2026-129272](https://github.com/sweetpotatohack/CVE-2026-129272)
+
+### CVE-2026-129280 (2026-11-17)
+
+<code>Multiple ServerUI and ServerUI2 SOAP operations in N-able N-central before 2026.4.1 HF3 do not verify the caller's session, permissions or customer scope. A remote attacker, in some cases without authentication, can read device and patch data, test passwords of user accounts, send messages to managed agents, and modify device and service settings belonging to other customers.
+</code>
+
+- [sweetpotatohack/CVE-2026-129280](https://github.com/sweetpotatohack/CVE-2026-129280)
+
+### CVE-2026-129286 (2026-11-17)
+
+<code>N-able N-central before 2026.4.1 HF3 does not validate version values and download locations in software update metadata. An attacker able to supply or modify the update metadata received by the server can write files outside the download directory and execute code as the N-central service account.
+</code>
+
+- [sweetpotatohack/CVE-2026-129286](https://github.com/sweetpotatohack/CVE-2026-129286)
 
 ### CVE-2026-129289 (2026-11-19)
 
@@ -30012,6 +30128,7 @@
 - [achrafzaryouh/CVE-2026-132825](https://github.com/achrafzaryouh/CVE-2026-132825)
 - [hackpatato/CVE-2026-132825-poc](https://github.com/hackpatato/CVE-2026-132825-poc)
 - [googlesky/CVE-2026-132825](https://github.com/googlesky/CVE-2026-132825)
+- [sweetpotatohack/CVE-2026-132825](https://github.com/sweetpotatohack/CVE-2026-132825)
 
 ### CVE-2026-132828 (2026-12-03)
 
@@ -31340,13 +31457,6 @@
 
 - [googlesky/CVE-2026-135392](https://github.com/googlesky/CVE-2026-135392)
 
-### CVE-2026-135413 (2026-12-15)
-
-<code>An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta System Log fields (such as the User-Agent header) to be processed by a connected Large Language Model (LLM) without demarcated content boundaries. When an administrator executes queries retrieving these log fields, the connected LLM or MCP client may process embedded text strings as instructions. This can lead to system transactions within the configured OAuth scopes and permissions of the MCP server. In versions prior to 1.1.9, state-modifying tools utilizing a default confirmation mechanism could execute without explicit user confirmation if the connected MCP client did not support protocol-level elicitation.
-</code>
-
-- [elmatador27/cve-2026-135413-okta-mcp-check](https://github.com/elmatador27/cve-2026-135413-okta-mcp-check)
-
 ### CVE-2026-135436 (2026-11-23)
 
 <code>KindleEar 3.0.0 through 3.5.3 contains a remote code execution vulnerability that allows authenticated non-admin users to run Python code by uploading malicious recipes. Attackers can submit crafted recipe source to the /recipe/upload action, which calibre compile_recipe executes via exec() without sandboxing, gaining root code execution in the Docker container and access to password hashes.
@@ -32137,6 +32247,14 @@
 </code>
 
 - [rxsklife/CVE-2026-137328](https://github.com/rxsklife/CVE-2026-137328)
+- [sweetpotatohack/CVE-2026-137328](https://github.com/sweetpotatohack/CVE-2026-137328)
+
+### CVE-2026-137329 (2026-12-02)
+
+<code>vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains an insecure direct object reference vulnerability in vB_Search_Core::getCache() that allows unauthenticated attackers to read other users' cached searches. Attackers can poll sequential searchlogid values through the search/getInfo and search/getMoreResults AJAX API methods to view search keywords, filters, and matching private messages.
+</code>
+
+- [sweetpotatohack/CVE-2026-137329](https://github.com/sweetpotatohack/CVE-2026-137329)
 
 ### CVE-2026-137330 (2026-12-02)
 
@@ -32147,6 +32265,7 @@
 - [zepilintraleet/CVE-2026-137330](https://github.com/zepilintraleet/CVE-2026-137330)
 - [evenomn/CVE-2026-137330](https://github.com/evenomn/CVE-2026-137330)
 - [JohnFelixx/CVE-2026-137330-MASS](https://github.com/JohnFelixx/CVE-2026-137330-MASS)
+- [sweetpotatohack/CVE-2026-137330](https://github.com/sweetpotatohack/CVE-2026-137330)
 
 ### CVE-2026-137389 (2026-11-26)
 
@@ -32282,7 +32401,7 @@
 
 ### CVE-2026-139978 (2026-12-01)
 
-<code>A vulnerability was determined in Statamic CMS up to 6.43.1. This issue affects the function Upload of the file src/Http/Controllers/CP/Fieldtypes/FilesFieldtypeController.php of the component Control Panel Files Fieldtype Handler. This manipulation causes missing authorization. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.
+<code>A vulnerability was determined in Statamic CMS up to 5.74.7/6.44.2. This issue affects the function Upload of the file src/Http/Controllers/CP/Fieldtypes/FilesFieldtypeController.php of the component Extension Handler. This manipulation causes unrestricted upload. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 5.74.8 and 6.44.3 is capable of addressing this issue. Patch name: caa9114f4ca3ed3e9437c26d6b2d0afe1acf221a. Upgrading the affected component is advised.
 </code>
 
 - [capivara-research/CVE-2026-139978](https://github.com/capivara-research/CVE-2026-139978)
@@ -32374,7 +32493,6 @@
 - [radvansec/CVE-2026-140097](https://github.com/radvansec/CVE-2026-140097)
 - [achrafzaryouh/CVE-2026-140097](https://github.com/achrafzaryouh/CVE-2026-140097)
 - [lazywack/vite-CVE-2026-140097-POC](https://github.com/lazywack/vite-CVE-2026-140097-POC)
-- [elmatador27/cve-2026-140097-vite-check](https://github.com/elmatador27/cve-2026-140097-vite-check)
 - [googlesky/CVE-2026-140097](https://github.com/googlesky/CVE-2026-140097)
 
 ### CVE-2026-140102 (2026-11-30)
@@ -32576,13 +32694,7 @@
 - [Hika-sec/Forti-Kill](https://github.com/Hika-sec/Forti-Kill)
 - [achrafzaryouh/CVE-2026-142383](https://github.com/achrafzaryouh/CVE-2026-142383)
 - [ansonhsu-ai/fortiweb-cve-2026-142383-ste](https://github.com/ansonhsu-ai/fortiweb-cve-2026-142383-ste)
-
-### CVE-2026-142487 (2026-12-02)
-
-<code>Joinly 0.3.2 before 0.5.4 contains an unsafe reflection vulnerability in the MCP server that allows unauthenticated network clients to execute code via the joinly-settings HTTP header. Attackers can supply dotted module.class paths such as subprocess.Popen with chosen *_args, which _resolve() imports and instantiates to run commands on the host.
-</code>
-
-- [elmatador27/cve-2026-142487-joinly-check](https://github.com/elmatador27/cve-2026-142487-joinly-check)
+- [gagaltotal/CVE-2026-142383-poc](https://github.com/gagaltotal/CVE-2026-142383-poc)
 
 ### CVE-2026-142505 (2026-12-02)
 
@@ -32931,7 +33043,6 @@
 - [DDITTech/Writeup-CVE-2026-142748](https://github.com/DDITTech/Writeup-CVE-2026-142748)
 - [aydinmesut1923/nemesiis-response-kit](https://github.com/aydinmesut1923/nemesiis-response-kit)
 - [IAmLegionVaal/NemesIIS-CVE-2026-142748](https://github.com/IAmLegionVaal/NemesIIS-CVE-2026-142748)
-- [elmatador27/cve-2026-142748-nemesiis-check](https://github.com/elmatador27/cve-2026-142748-nemesiis-check)
 - [Sable-Research/CVE-2026-142748-Analysis](https://github.com/Sable-Research/CVE-2026-142748-Analysis)
 - [emnsec/emn-iis-threat-scanner](https://github.com/emnsec/emn-iis-threat-scanner)
 - [navid-alizadeh-v/Velociraptor-NemesIIS-Inventory](https://github.com/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory)
@@ -32945,6 +33056,10 @@
 - [melillopietro/NemesIIS-Inspector-per-CVE-2026-142748](https://github.com/melillopietro/NemesIIS-Inspector-per-CVE-2026-142748)
 - [y0uls/Audit-NemesIIS](https://github.com/y0uls/Audit-NemesIIS)
 - [Mydxx/NemesIIS-Sentinel](https://github.com/Mydxx/NemesIIS-Sentinel)
+- [gabb96/iis-nemesiis-detection-mitigation](https://github.com/gabb96/iis-nemesiis-detection-mitigation)
+- [KonjikiNoYami1991/NemesIIS-Mitigation-Playbook](https://github.com/KonjikiNoYami1991/NemesIIS-Mitigation-Playbook)
+- [sweetpotatohack/CVE-2026-142748](https://github.com/sweetpotatohack/CVE-2026-142748)
+- [TCSI-Consulting/nemesiis-fleet-assessment](https://github.com/TCSI-Consulting/nemesiis-fleet-assessment)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -32963,6 +33078,14 @@
 - [xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot)
 - [xplicit-dev/CVE-2026-143204-UAR-Android](https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android)
 - [villager1314/CVE-2026-143204-Analysis](https://github.com/villager1314/CVE-2026-143204-Analysis)
+- [muling0721/CVE-2026-143204-kernel4.19](https://github.com/muling0721/CVE-2026-143204-kernel4.19)
+
+### CVE-2026-143382 (2026-12-03)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nseg6: fix transport header for inner IPv4 with IP options\n\nThe End.DT4, End.DT46 (its IPv4 path only) and End.DX4 behaviors set the\ntransport header of the decapsulated IPv4 packet at a fixed 20 bytes, the\nsize of an IPv4 header without options. They do not validate the header\nlength either. With options, the transport header points at the first\noption byte. The effects include:\n- ping -R sends an echo request with a 60-byte IPv4 header to a local\n  address through an End.DT4 or an End.DX4 SID. Since icmp_rcv()\n  computes the ICMP checksum from the first option byte, the request\n  fails the check and is counted in IcmpInCsumErrors.\n- A UDP datagram can reach a port that an iptables rule drops. The rule\n  checks the UDP header after the full IPv4 header, while the socket\n  lookup reads it at the fixed 20-byte offset.\n- With an inbound AH state, ah_input() reads the AH header at the fixed\n  20-byte offset, but copies the IPv4 header over it with the length in\n  the IHL field. A packet shorter than that length can make ah_input()\n  write past the end of the data, into skb_shared_info when the skb has\n  no tailroom.\n\nValidate the inner IPv4 header length with the new helper\nseg6_validate_iphdr_len() and set the transport header at that length. A\npacket that is not IPv4, whose header length field is below 5, or whose\nheader is truncated, is dropped with a drop reason. The fix is limited to\nthe header length, which the transport header relies on. Other checks done\non IPv4 input, such as the header checksum, the total length and the IP\noptions, are not addressed here.\n\nFound by code inspection while reviewing commit 44930446dde4 (&quot;ipv6: seg6:\nclear IPv4 control block on IPIP decapsulation&quot;), as a pre-existing issue\nthat Sashiko also reported on v2 of that patch. Without this patch, a\nbpftrace probe on ah_input() shows the reporter's reproducer packet\nwritten into skb_shared_info. With it, that packet is dropped before\nah_input(), ping -R no longer fails the ICMP checksum, the UDP datagram\nreaches its real port, and the SRv6 selftests still pass. These effects\nreproduce on an unmodified kernel, without error injection.
+</code>
+
+- [llgsjsm/CVE-2026-143382](https://github.com/llgsjsm/CVE-2026-143382)
 
 ### CVE-2026-143466 (2026-12-07)
 
@@ -33225,6 +33348,8 @@
 - [sweetpotatohack/CVE-2026-145930](https://github.com/sweetpotatohack/CVE-2026-145930)
 - [suominen/CVE-2026-145930](https://github.com/suominen/CVE-2026-145930)
 - [naeemarsalan/cve-2026-145930-dirtywrap-openshift](https://github.com/naeemarsalan/cve-2026-145930-dirtywrap-openshift)
+- [guanting112/ubuntu-dirty-wrap-fix](https://github.com/guanting112/ubuntu-dirty-wrap-fix)
+- [moritakaaz/CVE-2026-145930](https://github.com/moritakaaz/CVE-2026-145930)
 
 ### CVE-2026-146431 (2026-12-09)
 
@@ -33444,13 +33569,6 @@
 
 - [dotlinux26/pathway-disclosure](https://github.com/dotlinux26/pathway-disclosure)
 
-### CVE-2026-150232 (2026-12-15)
-
-<code>context-mode before 2.0.0 contains an incorrect authorization vulnerability in the command deny policy enforcement of its MCP server that allows untrusted input steering the AI agent to execute shell commands blocked by the user's permissions.deny rules. The ctx_execute, ctx_execute_file and ctx_batch_execute tools match deny rules with anchored regular expressions against the raw command text and run the command through a shell, so quoting, backslash escapes, line continuations, variable expansion, eval, brace groups, leading assignments or redirects, absolute paths and wrapper commands such as env, xargs or bash -c change what the shell executes without matching the deny pattern, and for non-shell languages the check only scrapes string literals from the source code.
-</code>
-
-- [elmatador27/cve-2026-150232-context-mode-check](https://github.com/elmatador27/cve-2026-150232-context-mode-check)
-
 ### CVE-2026-150359 (2026-12-11)
 
 <code>freeDiameter 1.1.0 before 2.0.1 contains a stack-based buffer over-read in the app_radgw auth_diam_ans() function when formatting the Error-Reporting-Host AVP. A Diameter server or agent can send an Error-Reporting-Host value of 233 bytes or more to leak stack memory into RADIUS Reply-Message attributes or crash the daemon.
@@ -33478,6 +33596,13 @@
 </code>
 
 - [hashgraph-online/cve-2026-150603-nvm-checksum-race](https://github.com/hashgraph-online/cve-2026-150603-nvm-checksum-race)
+
+### CVE-2026-150630 (2026-12-17)
+
+<code>PHP Apache module memory corruption after an included script is aborted.\n\nPHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-side include was aborted by a fatal error, an exceeded execution time limit or, unless ignore_user_abort is enabled, a closed client connection. The aborted include leaves shared variables and the VM stack in an invalid state, so the including script can access freed values or write out of bounds. A remote attacker who can abort such an include may crash the worker, disclose process memory or execute arbitrary code with the privileges of the Apache worker. PHP-FPM and PHP-CGI are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.
+</code>
+
+- [Attack-Phantom/php-cve-2026-150630-150691-repro](https://github.com/Attack-Phantom/php-cve-2026-150630-150691-repro)
 
 ### CVE-2026-150648 (2026-12-12)
 
@@ -33529,6 +33654,21 @@
 
 - [fuckth3w0r1d/nfdump-memory-leak](https://github.com/fuckth3w0r1d/nfdump-memory-leak)
 
+### CVE-2026-151070 (2026-12-17)
+
+<code>MySQL string escaping bypass with the gb18030 charset can lead to SQL injection.\n\nThe MySQL native driver (mysqlnd) does not escape a gb18030 lead byte that is not followed by a valid continuation, so the MySQL server can combine it with the backslash that PHP adds in front of a following quote. On a connection that uses the gb18030 character set, an attacker who controls a string that is escaped with mysqli_real_escape_string() or PDO::quote(), or bound to a PDO_MySQL emulated prepared statement (the default), can end the string literal and inject SQL, which can expose or modify data in the database. Statements prepared on the server and other connection character sets are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.
+</code>
+
+- [0xVyper/CVE-2026-151070-PoC](https://github.com/0xVyper/CVE-2026-151070-PoC)
+
+### CVE-2026-151113 (2026-12-17)
+
+<code>PHP Apache module use-after-free during internal redirects.\n\nPHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as a PHP-backed ErrorDocument 500, need a trigger in the application. PHP-FPM and PHP-CGI are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.
+</code>
+
+- [TheGoauld/php-errdoc-check](https://github.com/TheGoauld/php-errdoc-check)
+- [CyberTuz/CVE-2026-151113](https://github.com/CyberTuz/CVE-2026-151113)
+
 ### CVE-2026-151114 (2026-12-14)
 
 <code>A security vulnerability has been detected in BeikeShop up to 2.0.0.32. This impacts the function verifyAndChangePassword of the file beike/Shop/Services/AccountService.php of the component Password Recovery. Such manipulation of the argument code leads to incorrect comparison. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. The name of the patch is 1d0d946e992522b748d44818335d8a7af21708a3. Upgrading the affected component is advised.
@@ -33559,13 +33699,6 @@
 
 - [googlesky/CVE-2026-151973](https://github.com/googlesky/CVE-2026-151973)
 
-### CVE-2026-152634 (2026-12-15)
-
-<code>Schmitech ORBIT before 2.23.1 contains an authentication bypass vulnerability that allows remote unauthenticated attackers to reach the /mcp endpoint by spoofing the Host header. Attackers can send Host: localhost to bypass MCPHostValidationMiddleware and invoke /admin, /auth, /api/files and /v1/chat routes without credentials.
-</code>
-
-- [elmatador27/cve-2026-152634-orbit-mcp-check](https://github.com/elmatador27/cve-2026-152634-orbit-mcp-check)
-
 ### CVE-2026-152762 (2026-12-15)
 
 <code>XWiki Platform is a generic wiki platform. A vulnerability present in the root parameter of the Children macro allows a guest user to perform remote code execution. The vulnerability impacts XWiki since 17.3.0, and since 16.10.6 on the 16.10 branch.\n\n\n\nThe vulnerability has been patched in XWiki 18.4.1, 17.10.9 and 16.10.18.\n\n\n\nA vulnerable instance can be patched without upgrading by applying the changes performed in commit  bde0c96af4613b29d8607c7f4b14835c60605f1b https://github.com/xwiki/xwiki-platform/commit/bde0c96af4613b29d8607c7f4b14835c60605f1b  to the XWiki.ChildrenMacro page.
@@ -33579,13 +33712,6 @@
 </code>
 
 - [D7EAD/CVE-2026-152809](https://github.com/D7EAD/CVE-2026-152809)
-
-### CVE-2026-152932 (2026-12-15)
-
-<code>mcp-atlassian before 0.24.8 does not bind sse and streamable-http transport session IDs to the credential that opened them, allowing another authenticated caller who learns a session ID to end that session or inject messages into it. Unauthenticated attackers can send repeated /authorize requests to the built-in OAuth proxy, each storing about 5.6 MB of login state, and abandoned client registrations are never removed, eventually filling the disk.
-</code>
-
-- [elmatador27/cve-2026-152932-mcp-atlassian-check](https://github.com/elmatador27/cve-2026-152932-mcp-atlassian-check)
 
 ### CVE-2026-153343 (2026-12-16)
 
@@ -33605,7 +33731,18 @@
 - [dinosn/CVE-2026-154269](https://github.com/dinosn/CVE-2026-154269)
 - [tkocon95/CVE-2026-154269](https://github.com/tkocon95/CVE-2026-154269)
 
-### CVE-2026-154878
+### CVE-2026-154719 (2026-12-17)
+
+<code>@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. Unauthenticated attackers can send a crafted JSON request body that is interpolated into sql or passed to db.exec() to inject SQL and read, modify or delete database data.
+</code>
+
+- [googlesky/CVE-2026-154719](https://github.com/googlesky/CVE-2026-154719)
+
+### CVE-2026-154878 (2026-12-17)
+
+<code>A weakness has been identified in Dennis Bush UFTP up to 4.10.2/5.0.4. Affected by this issue is the function get_naks of the file client_transfer.c. Executing a manipulation of the argument section can lead to out-of-bounds write. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. Upgrading to version 4.10.3 and 5.0.5 can resolve this issue. Upgrading the affected component is recommended. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product.
+</code>
+
 - [fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc)
 
 ### CVE-2026-350234
@@ -35675,6 +35812,13 @@
 </code>
 
 - [LyesH4ck/CVE-2025-8081-Elementor](https://github.com/LyesH4ck/CVE-2025-8081-Elementor)
+
+### CVE-2025-8085 (2025-09-08)
+
+<code>The Ditty  WordPress plugin before 3.1.58 lacks authorization and authentication for requests to its displayItems endpoint, allowing unauthenticated visitors to make requests to arbitrary URLs.
+</code>
+
+- [TranVanDinh10072005/CVE-2025-8085](https://github.com/TranVanDinh10072005/CVE-2025-8085)
 
 ### CVE-2025-8088 (2025-08-08)
 
@@ -39320,7 +39464,6 @@
 - [Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab)
 - [Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927](https://github.com/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927)
 - [Renzo2812/ethical-hacking-grupo6](https://github.com/Renzo2812/ethical-hacking-grupo6)
-- [elmatador27/cve-2025-29927-nextjs-check](https://github.com/elmatador27/cve-2025-29927-nextjs-check)
 
 ### CVE-2025-29943 (2026-01-16)
 
@@ -43667,6 +43810,7 @@
 - [zuwasi/rsc-demo-dashboard](https://github.com/zuwasi/rsc-demo-dashboard)
 - [zuwasi/rsc-demo-admin](https://github.com/zuwasi/rsc-demo-admin)
 - [thiamyatma/CTF-Lab-ReactToShell](https://github.com/thiamyatma/CTF-Lab-ReactToShell)
+- [LucasThTrT/react2shell-n8n](https://github.com/LucasThTrT/react2shell-n8n)
 
 ### CVE-2025-55183 (2025-12-11)
 
@@ -44394,6 +44538,13 @@
 - [sw0rd1ight/CVE-2025-57833](https://github.com/sw0rd1ight/CVE-2025-57833)
 - [Gayang2902/CVE-2025-57833](https://github.com/Gayang2902/CVE-2025-57833)
 - [Renatata-H/demo-cve-2025-57833](https://github.com/Renatata-H/demo-cve-2025-57833)
+
+### CVE-2025-57870 (2025-10-22)
+
+<code>A SQL Injection vulnerability exists in Esri ArcGIS Server versions 11.3, 11.4 and 11.5 on Windows, Linux and Kubernetes. This vulnerability allows a remote, unauthenticated attacker to execute arbitrary SQL commands via a specific ArcGIS Feature Service operation. Successful exploitation can potentially result in unauthorized access, modification, or deletion of data from the underlying Enterprise Geodatabase.
+</code>
+
+- [ek1l/CVE-2025-57870-PoC](https://github.com/ek1l/CVE-2025-57870-PoC)
 
 ### CVE-2025-57926 (2025-09-22)
 
@@ -55233,6 +55384,13 @@
 
 - [ghostwirez/CVE-2024-39090-PoC](https://github.com/ghostwirez/CVE-2024-39090-PoC)
 
+### CVE-2024-39091 (2024-08-12)
+
+<code>An OS command injection vulnerability in the ccm_debug component of MIPC Camera firmware prior to v5.4.1.240424171021 allows attackers within the same network to execute arbitrary code via a crafted HTML request.
+</code>
+
+- [robot00f/MIPC-Camera-Audit](https://github.com/robot00f/MIPC-Camera-Audit)
+
 ### CVE-2024-39123 (2024-07-19)
 
 <code>In janeczku Calibre-Web 0.6.0 to 0.6.21, the edit_book_comments function is vulnerable to Cross Site Scripting (XSS) due to improper sanitization performed by the clean_string function. The vulnerability arises from the way the clean_string function handles HTML sanitization.
@@ -56676,6 +56834,13 @@
 </code>
 
 - [ColdFusionX/CVE-2024-46879-TikiCMS-XSS](https://github.com/ColdFusionX/CVE-2024-46879-TikiCMS-XSS)
+
+### CVE-2024-46886 (2024-10-08)
+
+<code>The web server of affected devices does not properly validate input that is used for a user redirection. This could allow an attacker to make the server redirect the legitimate user to an attacker-chosen URL. For a successful exploit, the legitimate user must actively click on an attacker-crafted link.
+</code>
+
+- [F13eldbus/Do_Reconhecimento-ao-impacto](https://github.com/F13eldbus/Do_Reconhecimento-ao-impacto)
 
 ### CVE-2024-46981 (2025-01-06)
 
