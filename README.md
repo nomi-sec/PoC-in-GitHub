@@ -4151,6 +4151,13 @@
 
 - [Instructor-Admin/CVE-2026-15964-PoC](https://github.com/Instructor-Admin/CVE-2026-15964-PoC)
 
+### CVE-2026-15976 (2026-07-30)
+
+<code>SGLang contains a RCE vulnerability when attempting to load model weights from a HuggingFace repository, specifically within the /update_weights_from_disk, where torch.load(..., weights_only=False) fallback enables pickle deserialization of .bin files.
+</code>
+
+- [elmatador27/cve-2026-15976-sglang-check](https://github.com/elmatador27/cve-2026-15976-sglang-check)
+
 ### CVE-2026-15981 (2026-07-23)
 
 <code>The SAML Single Sign On – SSO Login plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 5.4.4. This is due to the mo_saml_validate_signature() function performing a loose boolean check on the raw tri-state integer returned by PHP's openssl_verify(), causing an error return value of -1 to be evaluated as truthy and therefore treated as a successful signature verification. This makes it possible for unauthenticated attackers to log in as any existing WordPress user, including administrators, by submitting a crafted SAMLResponse containing an attacker-controlled NameID and a deliberately malformed signature value that triggers an OpenSSL processing error — bypassing verification entirely and resulting in wp_set_auth_cookie() being called for the targeted account.
@@ -12284,7 +12291,6 @@
 - [fakehec/plex2shell-to-root](https://github.com/fakehec/plex2shell-to-root)
 - [nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup)
 - [lyu323/v2301a-one-tap-root](https://github.com/lyu323/v2301a-one-tap-root)
-- [BluefishAIroot/BluefishLep](https://github.com/BluefishAIroot/BluefishLep)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -20944,6 +20950,13 @@
 
 - [R0gfall/CVE-2026-88804](https://github.com/R0gfall/CVE-2026-88804)
 
+### CVE-2026-88821 (2026-12-16)
+
+<code>In Eclipse Grizzly Memcached versions before 1.4.1, the client deserializes cache values whose flags mark them as Java objects using ObjectInputStream without any ObjectInputFilter. A party that can write to the memcached server, control a memcached node, or tamper with the plaintext memcached traffic can return a crafted value in response to a get request and trigger arbitrary Java deserialization in the application JVM, which can lead to remote code execution when a suitable gadget chain is on the classpath, or to denial of service.
+</code>
+
+- [googlesky/CVE-2026-88821](https://github.com/googlesky/CVE-2026-88821)
+
 ### CVE-2026-88854 (2026-09-20)
 
 <code>Joomla Extension - OrdaSoft.com - Unauthenticated SQL Injection in OrdaSoft Joomla Gallery extension for Joomla &lt; 6.2.7 - The extensions showSearchResult() and showSearchResultAjax() read the textsearch/searchText request parameter with $input-&gt;getVar(), which is not a real Joomla filter method and falls through to a filter that strips HTML tags but does not touch quotes or SQL syntax. The value is concatenated directly into a LIKE clause with no escaping. The endpoint requires no login of any kind: mod_osgallery_search is a public, commonly-published search box. Any anonymous site visitor can inject a UNION SELECT and read arbitrary database content.
@@ -22359,6 +22372,7 @@
 - [Type010/timer](https://github.com/Type010/timer)
 - [Sehan64/TimerRoot-EN](https://github.com/Sehan64/TimerRoot-EN)
 - [arpangl/CVE-2026-98260-poc-vivo-x300-pro](https://github.com/arpangl/CVE-2026-98260-poc-vivo-x300-pro)
+- [cailuoli520/o3root](https://github.com/cailuoli520/o3root)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -24677,7 +24691,6 @@
 - [waksboy/fixed-fpm-cve-2026-109618-and-109619-images](https://github.com/waksboy/fixed-fpm-cve-2026-109618-and-109619-images)
 - [tmespro/php-emergency-mitigations](https://github.com/tmespro/php-emergency-mitigations)
 - [bagsiz/el7-php70-security](https://github.com/bagsiz/el7-php70-security)
-- [joshuarosato/php2shell-poc](https://github.com/joshuarosato/php2shell-poc)
 - [x0xr00t/sl0ppy-php2shellscan](https://github.com/x0xr00t/sl0ppy-php2shellscan)
 - [NULL200OK/php2shell-detect](https://github.com/NULL200OK/php2shell-detect)
 - [hiramcoop/php2shellscan](https://github.com/hiramcoop/php2shellscan)
@@ -25285,6 +25298,7 @@
 - [idris0001/php2shell-ml-defense](https://github.com/idris0001/php2shell-ml-defense)
 - [AlbertoJAMA/php2shell-scanner](https://github.com/AlbertoJAMA/php2shell-scanner)
 - [fleajion/PHP2shell-Labs](https://github.com/fleajion/PHP2shell-Labs)
+- [marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit](https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit)
 
 ### CVE-2026-109619 (2026-10-21)
 
@@ -26494,6 +26508,13 @@
 </code>
 
 - [googlesky/CVE-2026-115463](https://github.com/googlesky/CVE-2026-115463)
+
+### CVE-2026-115499 (2026-12-16)
+
+<code>An Argument Injection and Server-Side Request Forgery (SSRF) vulnerability in the command execution tools in Google Cloud Google Cloud CLI remote MCP server versions prior to 2026-10-09 on Google Cloud Platform allows an authenticated remote attacker to access internal endpoints and execute arbitrary code inside the execution sandbox using disallowed command-line flags.\n\n\nThis vulnerability was patched on 09 October 2026, and no customer action is needed.
+</code>
+
+- [elmatador27/cve-2026-115499-gcloud-mcp-check](https://github.com/elmatador27/cve-2026-115499-gcloud-mcp-check)
 
 ### CVE-2026-115560 (2026-11-19)
 
@@ -28259,6 +28280,7 @@
 - [dinosn/CVE-2026-123890](https://github.com/dinosn/CVE-2026-123890)
 - [cveForge/CVE-2026-123890](https://github.com/cveForge/CVE-2026-123890)
 - [mehmet-emir-eroglu/CVE-2026-123890](https://github.com/mehmet-emir-eroglu/CVE-2026-123890)
+- [boryslavdeputat/vcenter-auth-bypass-cve-2026-123890](https://github.com/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890)
 
 ### CVE-2026-123903 (2026-11-26)
 
@@ -28982,6 +29004,7 @@
 - [Quaerendir/cve-2026-127507-oracle24shell-audit](https://github.com/Quaerendir/cve-2026-127507-oracle24shell-audit)
 - [funwithscience-org/oracle24shell-checks](https://github.com/funwithscience-org/oracle24shell-checks)
 - [achrafzaryouh/CVE-2026-127507](https://github.com/achrafzaryouh/CVE-2026-127507)
+- [duy-31/CVE-2026-127507](https://github.com/duy-31/CVE-2026-127507)
 
 ### CVE-2026-127750
 - [protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750)
@@ -29614,6 +29637,13 @@
 
 - [googlesky/CVE-2026-130453](https://github.com/googlesky/CVE-2026-130453)
 
+### CVE-2026-130526 (2026-12-08)
+
+<code>ColdFusion is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.
+</code>
+
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
+
 ### CVE-2026-130587 (2026-11-17)
 
 <code>OpenFunction through 1.2.0 contains a privilege escalation vulnerability that allows namespace tenants to create privileged host-access pods by supplying unrestricted PodSpec templates in Function and Serving resources. Attackers with only Function or Serving create permissions can set privileged, hostNetwork, hostPID, or hostPath fields to mount the worker node's root filesystem and escalate to node access.
@@ -29663,6 +29693,7 @@
 </code>
 
 - [Sable-Research/CVE-2026-131524-Private-Module](https://github.com/Sable-Research/CVE-2026-131524-Private-Module)
+- [pjcampbe11/asaftd-vpn-detection](https://github.com/pjcampbe11/asaftd-vpn-detection)
 
 ### CVE-2026-131530 (2026-12-09)
 
@@ -31206,6 +31237,13 @@
 
 - [googlesky/CVE-2026-135392](https://github.com/googlesky/CVE-2026-135392)
 
+### CVE-2026-135413 (2026-12-15)
+
+<code>An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta System Log fields (such as the User-Agent header) to be processed by a connected Large Language Model (LLM) without demarcated content boundaries. When an administrator executes queries retrieving these log fields, the connected LLM or MCP client may process embedded text strings as instructions. This can lead to system transactions within the configured OAuth scopes and permissions of the MCP server. In versions prior to 1.1.9, state-modifying tools utilizing a default confirmation mechanism could execute without explicit user confirmation if the connected MCP client did not support protocol-level elicitation.
+</code>
+
+- [elmatador27/cve-2026-135413-okta-mcp-check](https://github.com/elmatador27/cve-2026-135413-okta-mcp-check)
+
 ### CVE-2026-135436 (2026-11-23)
 
 <code>KindleEar 3.0.0 through 3.5.3 contains a remote code execution vulnerability that allows authenticated non-admin users to run Python code by uploading malicious recipes. Attackers can submit crafted recipe source to the /recipe/upload action, which calibre compile_recipe executes via exec() without sandboxing, gaining root code execution in the Docker container and access to password hashes.
@@ -32228,13 +32266,13 @@
 <code>Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:&lt;suffix&gt; and __vite-optional-peer-dep:&lt;suffix&gt; virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1.
 </code>
 
-- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [foxcornlab/vite-scanner](https://github.com/foxcornlab/vite-scanner)
 - [hashgraph-online/cve-2026-140097-vite-dev-server-rce](https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce)
 - [radvansec/CVE-2026-140097](https://github.com/radvansec/CVE-2026-140097)
 - [achrafzaryouh/CVE-2026-140097](https://github.com/achrafzaryouh/CVE-2026-140097)
 - [lazywack/vite-CVE-2026-140097-POC](https://github.com/lazywack/vite-CVE-2026-140097-POC)
 - [elmatador27/cve-2026-140097-vite-check](https://github.com/elmatador27/cve-2026-140097-vite-check)
+- [googlesky/CVE-2026-140097](https://github.com/googlesky/CVE-2026-140097)
 
 ### CVE-2026-140102 (2026-11-30)
 
@@ -32427,6 +32465,13 @@
 - [pouyadarabi/CVE-2026-142383](https://github.com/pouyadarabi/CVE-2026-142383)
 - [Hika-sec/Forti-Kill](https://github.com/Hika-sec/Forti-Kill)
 - [achrafzaryouh/CVE-2026-142383](https://github.com/achrafzaryouh/CVE-2026-142383)
+
+### CVE-2026-142487 (2026-12-02)
+
+<code>Joinly 0.3.2 before 0.5.4 contains an unsafe reflection vulnerability in the MCP server that allows unauthenticated network clients to execute code via the joinly-settings HTTP header. Attackers can supply dotted module.class paths such as subprocess.Popen with chosen *_args, which _resolve() imports and instantiates to run commands on the host.
+</code>
+
+- [elmatador27/cve-2026-142487-joinly-check](https://github.com/elmatador27/cve-2026-142487-joinly-check)
 
 ### CVE-2026-142505 (2026-12-02)
 
@@ -32785,6 +32830,8 @@
 - [VeeamCoder/iis-dec2026-cve-hunting](https://github.com/VeeamCoder/iis-dec2026-cve-hunting)
 - [LogBw/SOC_AI_Pro](https://github.com/LogBw/SOC_AI_Pro)
 - [numoru-ia/nemesiis-iis-check](https://github.com/numoru-ia/nemesiis-iis-check)
+- [K3ysTr0K3R/CVE-2026-142748](https://github.com/K3ysTr0K3R/CVE-2026-142748)
+- [marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit](https://github.com/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33266,6 +33313,13 @@
 
 - [dotlinux26/pathway-disclosure](https://github.com/dotlinux26/pathway-disclosure)
 
+### CVE-2026-150232 (2026-12-15)
+
+<code>context-mode before 2.0.0 contains an incorrect authorization vulnerability in the command deny policy enforcement of its MCP server that allows untrusted input steering the AI agent to execute shell commands blocked by the user's permissions.deny rules. The ctx_execute, ctx_execute_file and ctx_batch_execute tools match deny rules with anchored regular expressions against the raw command text and run the command through a shell, so quoting, backslash escapes, line continuations, variable expansion, eval, brace groups, leading assignments or redirects, absolute paths and wrapper commands such as env, xargs or bash -c change what the shell executes without matching the deny pattern, and for non-shell languages the check only scrapes string literals from the source code.
+</code>
+
+- [elmatador27/cve-2026-150232-context-mode-check](https://github.com/elmatador27/cve-2026-150232-context-mode-check)
+
 ### CVE-2026-150359 (2026-12-11)
 
 <code>freeDiameter 1.1.0 before 2.0.1 contains a stack-based buffer over-read in the app_radgw auth_diam_ans() function when formatting the Error-Reporting-Host AVP. A Diameter server or agent can send an Error-Reporting-Host value of 233 bytes or more to leak stack memory into RADIUS Reply-Message attributes or crash the daemon.
@@ -33367,6 +33421,13 @@
 
 - [googlesky/CVE-2026-151973](https://github.com/googlesky/CVE-2026-151973)
 
+### CVE-2026-152634 (2026-12-15)
+
+<code>Schmitech ORBIT before 2.23.1 contains an authentication bypass vulnerability that allows remote unauthenticated attackers to reach the /mcp endpoint by spoofing the Host header. Attackers can send Host: localhost to bypass MCPHostValidationMiddleware and invoke /admin, /auth, /api/files and /v1/chat routes without credentials.
+</code>
+
+- [elmatador27/cve-2026-152634-orbit-mcp-check](https://github.com/elmatador27/cve-2026-152634-orbit-mcp-check)
+
 ### CVE-2026-152762 (2026-12-15)
 
 <code>XWiki Platform is a generic wiki platform. A vulnerability present in the root parameter of the Children macro allows a guest user to perform remote code execution. The vulnerability impacts XWiki since 17.3.0, and since 16.10.6 on the 16.10 branch.\n\n\n\nThe vulnerability has been patched in XWiki 18.4.1, 17.10.9 and 16.10.18.\n\n\n\nA vulnerable instance can be patched without upgrading by applying the changes performed in commit  bde0c96af4613b29d8607c7f4b14835c60605f1b https://github.com/xwiki/xwiki-platform/commit/bde0c96af4613b29d8607c7f4b14835c60605f1b  to the XWiki.ChildrenMacro page.
@@ -33380,6 +33441,13 @@
 </code>
 
 - [D7EAD/CVE-2026-152809](https://github.com/D7EAD/CVE-2026-152809)
+
+### CVE-2026-152932 (2026-12-15)
+
+<code>mcp-atlassian before 0.24.8 does not bind sse and streamable-http transport session IDs to the credential that opened them, allowing another authenticated caller who learns a session ID to end that session or inject messages into it. Unauthenticated attackers can send repeated /authorize requests to the built-in OAuth proxy, each storing about 5.6 MB of login state, and abandoned client registrations are never removed, eventually filling the disk.
+</code>
+
+- [elmatador27/cve-2026-152932-mcp-atlassian-check](https://github.com/elmatador27/cve-2026-152932-mcp-atlassian-check)
 
 ### CVE-2026-154161 (2026-12-16)
 
@@ -39099,6 +39167,7 @@
 - [Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab)
 - [Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927](https://github.com/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927)
 - [Renzo2812/ethical-hacking-grupo6](https://github.com/Renzo2812/ethical-hacking-grupo6)
+- [elmatador27/cve-2025-29927-nextjs-check](https://github.com/elmatador27/cve-2025-29927-nextjs-check)
 
 ### CVE-2025-29943 (2026-01-16)
 
@@ -67175,6 +67244,7 @@
 - [basesixtythree/B63-POC-CVE-2023-46604](https://github.com/basesixtythree/B63-POC-CVE-2023-46604)
 - [krevetkqqq/cve-2023-46604-activemq-lab](https://github.com/krevetkqqq/cve-2023-46604-activemq-lab)
 - [Abdelhalim-Mostafa/CyberDefenders-OpenWire](https://github.com/Abdelhalim-Mostafa/CyberDefenders-OpenWire)
+- [Robzoly/alcad-activemq-cve-2023-46604-rce](https://github.com/Robzoly/alcad-activemq-cve-2023-46604-rce)
 
 ### CVE-2023-46615 (2024-02-12)
 
@@ -80253,7 +80323,7 @@
 <code>Libgcrypt before 1.8.8 and 1.9.x before 1.9.3 mishandles ElGamal encryption because it lacks exponent blinding to address a side-channel attack against mpi_powm, and the window size is not chosen appropriately. This, for example, affects use of ElGamal in OpenPGP.
 </code>
 
-- [IBM/PGP-client-checker-CVE-2021-33560](https://github.com/IBM/PGP-client-checker-CVE-2021-33560)
+- [IBM-Labs/PGP-client-checker-CVE-2021-33560](https://github.com/IBM-Labs/PGP-client-checker-CVE-2021-33560)
 
 ### CVE-2021-33564 (2021-05-29)
 
@@ -82811,7 +82881,6 @@
 - [greymd/CVE-2021-44228](https://github.com/greymd/CVE-2021-44228)
 - [mubix/CVE-2021-44228-Log4Shell-Hashes](https://github.com/mubix/CVE-2021-44228-Log4Shell-Hashes)
 - [OopsieWoopsie/mc-log4j-patcher](https://github.com/OopsieWoopsie/mc-log4j-patcher)
-- [wheezysec/CVE-2021-44228-kusto](https://github.com/wheezysec/CVE-2021-44228-kusto)
 - [izzyacademy/log4shell-mitigation](https://github.com/izzyacademy/log4shell-mitigation)
 - [Kadantte/CVE-2021-44228-poc](https://github.com/Kadantte/CVE-2021-44228-poc)
 - [takito1812/log4j-detect](https://github.com/takito1812/log4j-detect)
@@ -98826,6 +98895,7 @@
 - [ixtal23/spectreScope](https://github.com/ixtal23/spectreScope)
 - [albertleecn/cve-2017-5753](https://github.com/albertleecn/cve-2017-5753)
 - [sachinthaBS/Spectre-Vulnerability-CVE-2017-5753-](https://github.com/sachinthaBS/Spectre-Vulnerability-CVE-2017-5753-)
+- [BH3GEI/bad-apple-spectre](https://github.com/BH3GEI/bad-apple-spectre)
 
 ### CVE-2017-5754 (2018-01-04)
 
