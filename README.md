@@ -3953,7 +3953,7 @@
 
 ### CVE-2026-14871 (2026-07-17)
 
-<code>osTicket versions v1.18.3 and v1.17.7 contain a Broken Object Level Authorization (BOLA) leading to Insecure Direct Object Reference (IDOR) in the AJAX ticket-management subsystem.
+<code>osTicket 1.17.7 and 1.18.3 contain a broken object-level authorization vulnerability in the AJAX ticket field viewing endpoint. An authenticated agent can supply ticket and field identifiers to viewField(), which renders the field without checking access to its parent ticket. This allows disclosure of field data from tickets outside the agent's authorized department.
 </code>
 
 - [JFOZ1010/CVE-2026-14871](https://github.com/JFOZ1010/CVE-2026-14871)
@@ -5195,6 +5195,13 @@
 - [judgedbykira/CVE-2026-20896-Gitea-Authentication-Bypass](https://github.com/judgedbykira/CVE-2026-20896-Gitea-Authentication-Bypass)
 - [yym8538/CVE-2026-20896](https://github.com/yym8538/CVE-2026-20896)
 - [Raincombat/CVE-2026-20896-Gitea-CTF](https://github.com/Raincombat/CVE-2026-20896-Gitea-CTF)
+
+### CVE-2026-20961 (2026-12-08)
+
+<code>Incorrect authorization in Microsoft Entra Connect Sync allows an authorized attacker to elevate privileges over a network.
+</code>
+
+- [Fland0ru/CVE-2026-20961-Exploit](https://github.com/Fland0ru/CVE-2026-20961-Exploit)
 
 ### CVE-2026-20980 (2026-02-04)
 
@@ -16029,6 +16036,7 @@
 </code>
 
 - [JHenryArcaneCipher/CVE-2026-59309-PoC](https://github.com/JHenryArcaneCipher/CVE-2026-59309-PoC)
+- [BanroxArt/vcenter-sso-audit](https://github.com/BanroxArt/vcenter-sso-audit)
 
 ### CVE-2026-59310 (2026-07-30)
 
@@ -22388,7 +22396,7 @@
 
 - [Quaerendir/cve-2026-98432-audit](https://github.com/Quaerendir/cve-2026-98432-audit)
 - [suominen/CVE-2026-98432](https://github.com/suominen/CVE-2026-98432)
-- [nsrg-fmlorg/kpatch-cve-2026-98432](https://github.com/nsrg-fmlorg/kpatch-cve-2026-98432)
+- [zakinko/kpatch-cve-2026-98432](https://github.com/zakinko/kpatch-cve-2026-98432)
 - [typhoon1217/cve-2026-98432-mitigation](https://github.com/typhoon1217/cve-2026-98432-mitigation)
 - [axisops/CVE-2026-98432](https://github.com/axisops/CVE-2026-98432)
 - [techtaek77/ubuntu-tcp-guide](https://github.com/techtaek77/ubuntu-tcp-guide)
@@ -22649,11 +22657,11 @@
 - [PeronGH/CVE-2026-99999](https://github.com/PeronGH/CVE-2026-99999)
 - [Quaerendir/cve-2026-99999-audit](https://github.com/Quaerendir/cve-2026-99999-audit)
 - [kingahmadr/CVE-2026-99999-kernel-check](https://github.com/kingahmadr/CVE-2026-99999-kernel-check)
-- [nsrg-fmlorg/kpatch-alma-cve-2026-99999](https://github.com/nsrg-fmlorg/kpatch-alma-cve-2026-99999)
+- [zakinko/kpatch-alma-cve-2026-99999](https://github.com/zakinko/kpatch-alma-cve-2026-99999)
 - [01luyicheng/CVE-2026-99999](https://github.com/01luyicheng/CVE-2026-99999)
 - [gandli/CVE-2026-99999-pwnescape](https://github.com/gandli/CVE-2026-99999-pwnescape)
 - [shizuku198411/CVE-2026-99999-KVM-checksum-metadata-non-destructive-PoC](https://github.com/shizuku198411/CVE-2026-99999-KVM-checksum-metadata-non-destructive-PoC)
-- [nsrg-fmlorg/kpatch-rocky-cve-2026-99999](https://github.com/nsrg-fmlorg/kpatch-rocky-cve-2026-99999)
+- [zakinko/kpatch-rocky-cve-2026-99999](https://github.com/zakinko/kpatch-rocky-cve-2026-99999)
 - [alvaroguzmancode/CVE-2026-99999](https://github.com/alvaroguzmancode/CVE-2026-99999)
 - [debuman/cve-2026-99999-scanner](https://github.com/debuman/cve-2026-99999-scanner)
 - [01luyicheng/CVE-2026-99999-analysis](https://github.com/01luyicheng/CVE-2026-99999-analysis)
@@ -24172,6 +24180,13 @@
 
 - [techupdate24/citrix-netscaler-rce-cve-2026-107406](https://github.com/techupdate24/citrix-netscaler-rce-cve-2026-107406)
 - [maxprog-svg/CVE-2026-107406](https://github.com/maxprog-svg/CVE-2026-107406)
+
+### CVE-2026-107412 (2026-11-13)
+
+<code>Multiple Memory overflow vulnerabilities can lead to unpredictable or erroneous behavior and Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+</code>
+
+- [Oviainc/netscaler-check-ovia-inc](https://github.com/Oviainc/netscaler-check-ovia-inc)
 
 ### CVE-2026-107441 (2026-11-03)
 
@@ -25968,6 +25983,7 @@
 
 - [Mas0nShi/CVE-2026-112445](https://github.com/Mas0nShi/CVE-2026-112445)
 - [therealcoiffeur/uscwoaPWN](https://github.com/therealcoiffeur/uscwoaPWN)
+- [andrewschreiber/uscwoap](https://github.com/andrewschreiber/uscwoap)
 
 ### CVE-2026-112477 (2026-10-26)
 
@@ -26420,7 +26436,6 @@
 - [alt3kx/CVE-2026-114938](https://github.com/alt3kx/CVE-2026-114938)
 - [Bluefire-Redteam-Cybersecurity/bluefire-java4shell-guard](https://github.com/Bluefire-Redteam-Cybersecurity/bluefire-java4shell-guard)
 - [shivabalaj/CVE-2026-114938](https://github.com/shivabalaj/CVE-2026-114938)
-- [rzkyp/java4shell-lab](https://github.com/rzkyp/java4shell-lab)
 - [gbuyssens/CVE-2026-114938-Check](https://github.com/gbuyssens/CVE-2026-114938-Check)
 - [tc4dy/CVE-2026-114938-Toolkit](https://github.com/tc4dy/CVE-2026-114938-Toolkit)
 - [FoxKyong/java4shell-checks](https://github.com/FoxKyong/java4shell-checks)
@@ -26508,6 +26523,13 @@
 </code>
 
 - [googlesky/CVE-2026-115463](https://github.com/googlesky/CVE-2026-115463)
+
+### CVE-2026-115487 (2026-12-14)
+
+<code>Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) versions 0.26.0 through 1.14.0 allows unauthenticated remote attackers to execute privileged tools and modify downstream Google Cloud resources via tool-level Authorized() method overrides when UseClientOAuth is disabled.
+</code>
+
+- [foxcornlab/mcp-toolbox-scanner](https://github.com/foxcornlab/mcp-toolbox-scanner)
 
 ### CVE-2026-115499 (2026-12-16)
 
@@ -29005,6 +29027,7 @@
 - [funwithscience-org/oracle24shell-checks](https://github.com/funwithscience-org/oracle24shell-checks)
 - [achrafzaryouh/CVE-2026-127507](https://github.com/achrafzaryouh/CVE-2026-127507)
 - [duy-31/CVE-2026-127507](https://github.com/duy-31/CVE-2026-127507)
+- [Jinxia62/Oracle24Shell-Detector](https://github.com/Jinxia62/Oracle24Shell-Detector)
 
 ### CVE-2026-127750
 - [protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750)
@@ -29643,6 +29666,7 @@
 </code>
 
 - [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
+- [Fland0ru/CVE-2026-130526-Exploit](https://github.com/Fland0ru/CVE-2026-130526-Exploit)
 
 ### CVE-2026-130587 (2026-11-17)
 
@@ -29692,7 +29716,7 @@
 <code>A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.
 </code>
 
-- [Sable-Research/CVE-2026-131524-Private-Module](https://github.com/Sable-Research/CVE-2026-131524-Private-Module)
+- [Sable-Research/CVE-2026-131524-Exploit](https://github.com/Sable-Research/CVE-2026-131524-Exploit)
 - [pjcampbe11/asaftd-vpn-detection](https://github.com/pjcampbe11/asaftd-vpn-detection)
 
 ### CVE-2026-131530 (2026-12-09)
@@ -30140,6 +30164,7 @@
 
 - [LLCForge/CVE-2026-133325](https://github.com/LLCForge/CVE-2026-133325)
 - [cveForge/CVE-2026-133325](https://github.com/cveForge/CVE-2026-133325)
+- [Fland0ru/CVE-2026-133325-Exploit](https://github.com/Fland0ru/CVE-2026-133325-Exploit)
 
 ### CVE-2026-133326 (2026-12-11)
 
@@ -31208,6 +31233,13 @@
 
 - [cveForge/CVE-2026-135300](https://github.com/cveForge/CVE-2026-135300)
 - [googlesky/CVE-2026-135300](https://github.com/googlesky/CVE-2026-135300)
+
+### CVE-2026-135352 (2026-12-08)
+
+<code>Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.
+</code>
+
+- [Fland0ru/CVE-2026-135352-Exploit](https://github.com/Fland0ru/CVE-2026-135352-Exploit)
 
 ### CVE-2026-135388 (2026-11-24)
 
@@ -32465,6 +32497,7 @@
 - [pouyadarabi/CVE-2026-142383](https://github.com/pouyadarabi/CVE-2026-142383)
 - [Hika-sec/Forti-Kill](https://github.com/Hika-sec/Forti-Kill)
 - [achrafzaryouh/CVE-2026-142383](https://github.com/achrafzaryouh/CVE-2026-142383)
+- [ansonhsu-ai/fortiweb-cve-2026-142383-ste](https://github.com/ansonhsu-ai/fortiweb-cve-2026-142383-ste)
 
 ### CVE-2026-142487 (2026-12-02)
 
@@ -32656,7 +32689,6 @@
 - [Y4y17/NemeScan-Burp](https://github.com/Y4y17/NemeScan-Burp)
 - [techdevfun/iisgate](https://github.com/techdevfun/iisgate)
 - [sunggongoffice-tech/dotnet-cve-2026-142748-check](https://github.com/sunggongoffice-tech/dotnet-cve-2026-142748-check)
-- [catnotfish/nemesiis-cve-2026-142748-detection](https://github.com/catnotfish/nemesiis-cve-2026-142748-detection)
 - [YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI](https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI)
 - [Bluefire-Redteam-Cybersecurity/bluefire-nemesiis-guard](https://github.com/Bluefire-Redteam-Cybersecurity/bluefire-nemesiis-guard)
 - [Pretera/nemesiis-toolkit](https://github.com/Pretera/nemesiis-toolkit)
@@ -32848,6 +32880,7 @@
 - [hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth](https://github.com/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth)
 - [dexteon/cve-2026-143204-linux-socket-uaf-poc](https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc)
 - [xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot)
+- [xplicit-dev/CVE-2026-143204-UAR-Android](https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android)
 
 ### CVE-2026-143466 (2026-12-07)
 
@@ -33097,6 +33130,14 @@
 
 - [D7EAD/CVE-2026-145824](https://github.com/D7EAD/CVE-2026-145824)
 
+### CVE-2026-145930 (2026-12-16)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\ntls: set the copy cursor before cloning plaintext\n\ntls_sw_sendmsg_locked() copies into the open record by cloning space\nwith tls_clone_plaintext_msg() and filling it with\nsk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak\nas left by whatever last added to the record. The copy trusts other\npaths to leave that cursor in the right state, and they have not.\n\nSince commit d829e9c4112b (&quot;tls: convert to generic sk_msg interface&quot;),\nthe path that adds the caller's own pages (sendpage, later splice) did\nnot move sg.curr, so the next copy wrote into those pages. Commit\nc5a595000e26 (&quot;net: tls, update curr on splice as well&quot;) fixed that by\nmaking the splice path leave sg.curr at sg.end with copybreak 0. That\nis only correct if the clone adds a new element. sk_msg_clone() instead\ngrows the last element when the cloned range is contiguous with it, so\nsg.end does not move, and the copy starts at an unused slot, wraps\naround the ring and writes from sg.start, into the spliced pages again.\n\nThe spliced pages can be page cache pages of a file the caller opened\nread-only, so an unprivileged user can change the cached contents of a\nfile it cannot write.\n\nThe copy path always appends after the data already in the record, so\nset the cursor there before cloning: on the last element with copybreak\nat its length, or at sg.start when the record is empty, as\nsk_msg_reset_curr() does. That holds whether the clone grows the last\nelement or adds a new one, and it covers every path that adds to the\nrecord, whatever state it left the cursor in.\n\nThis is where the cursor should have been set all along. With it set\nhere, the copy never depended on the splice path moving sg.curr, so\nneither the original bug nor the one introduced by its fix would\nhave existed.\n\nI found this bug during an LLM-based audit. Kyle Zeng and Eddy\nTsalolikhin independently reported it before and are credited below.
+</code>
+
+- [B1a0k/pcx](https://github.com/B1a0k/pcx)
+- [davidwkr/CVE-2026-145930](https://github.com/davidwkr/CVE-2026-145930)
+
 ### CVE-2026-146431 (2026-12-09)
 
 <code>Dropbear SSH before 2026.95 allows rapid extraction of private keys over a network, in part because ECDSA signing in libtomcrypt leaks information through timing. This can allow extracting host private keys or user authentication keys, by making a number of connections and observing timing differences. On 32-bit systems about 1500 connections are required, and on 64-bit systems about 1.5 million, for nistp256. The timing difference is feasible to observe over a network. (If Dropbear SSH is linked against libtomcrypt from an OS, then a patched libtomcrypt is required to address this issue.)
@@ -33104,6 +33145,7 @@
 
 - [pppkz/cve-2026-146431-dropbear](https://github.com/pppkz/cve-2026-146431-dropbear)
 - [dinosn/CVE-2026-146431-timing-validation](https://github.com/dinosn/CVE-2026-146431-timing-validation)
+- [Oviainc/router-exposure-check-ovia-inc](https://github.com/Oviainc/router-exposure-check-ovia-inc)
 
 ### CVE-2026-146593 (2026-12-07)
 
@@ -33391,6 +33433,13 @@
 
 - [1337Skid/CVE-2026-150704](https://github.com/1337Skid/CVE-2026-150704)
 
+### CVE-2026-150796 (2026-12-14)
+
+<code>A vulnerability was determined in nfdump up to 1.7.10. This impacts the function Process_ipfix_template_add/Process_ipfix_option_templates of the file src/netflow/ipfix.c of the component IPFIX Parser. This manipulation causes memory leak. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. Patch name: b945a322593cccfc00de17f9286d1f1eccf1d507. To fix this issue, it is recommended to deploy a patch.
+</code>
+
+- [fuckth3w0r1d/nfdump-memory-leak](https://github.com/fuckth3w0r1d/nfdump-memory-leak)
+
 ### CVE-2026-151114 (2026-12-14)
 
 <code>A security vulnerability has been detected in BeikeShop up to 2.0.0.32. This impacts the function verifyAndChangePassword of the file beike/Shop/Services/AccountService.php of the component Password Recovery. Such manipulation of the argument code leads to incorrect comparison. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. The name of the patch is 1d0d946e992522b748d44818335d8a7af21708a3. Upgrading the affected component is advised.
@@ -33449,12 +33498,25 @@
 
 - [elmatador27/cve-2026-152932-mcp-atlassian-check](https://github.com/elmatador27/cve-2026-152932-mcp-atlassian-check)
 
+### CVE-2026-153343 (2026-12-16)
+
+<code>A vulnerability has been found in code-projects Hospital Management System 1.0. The affected element is an unknown function of the file receptionist.php of the component Employee Panel. Such manipulation leads to missing authorization. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.
+</code>
+
+- [krishnakushwah0310/My-CVE](https://github.com/krishnakushwah0310/My-CVE)
+
 ### CVE-2026-154161 (2026-12-16)
 
 <code>Valve Source SDK 2013 before commit f7095e3 contains an incorrect authorization vulnerability in the CC_Ent_Create handler that lets unprivileged players apply arbitrary keyvalues to spawned entities. On servers with sv_cheats 1, attackers can create a logic_auto entity whose OnMapSpawn output runs VScript to spawn point_servercommand, set rcon_password, and take over the server console.
 </code>
 
 - [googlesky/CVE-2026-154161](https://github.com/googlesky/CVE-2026-154161)
+
+### CVE-2026-154269
+- [dinosn/CVE-2026-154269](https://github.com/dinosn/CVE-2026-154269)
+
+### CVE-2026-154878
+- [fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
