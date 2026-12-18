@@ -12547,6 +12547,8 @@
 - [threegod3/ALN-AL00-43499](https://github.com/threegod3/ALN-AL00-43499)
 - [saberafk/CarRoot-IMX8QM](https://github.com/saberafk/CarRoot-IMX8QM)
 - [xccb666/tb322fc-kernel](https://github.com/xccb666/tb322fc-kernel)
+- [67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot](https://github.com/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot)
+- [jejhssy/redmi-k60-510-root](https://github.com/jejhssy/redmi-k60-510-root)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -22685,6 +22687,8 @@
 - [jonrazta89/1Root-S26](https://github.com/jonrazta89/1Root-S26)
 - [LJ6776/HonorTempRoot](https://github.com/LJ6776/HonorTempRoot)
 - [YOUIMARK/cve-2026-99491-vivo-x100s-temproot](https://github.com/YOUIMARK/cve-2026-99491-vivo-x100s-temproot)
+- [Ff428/SM-S9480-OneUI9-TempRoot](https://github.com/Ff428/SM-S9480-OneUI9-TempRoot)
+- [fengnanrui/Henry-Root](https://github.com/fengnanrui/Henry-Root)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -28530,6 +28534,13 @@
 
 - [im0xfay/CVE-2026-124997](https://github.com/im0xfay/CVE-2026-124997)
 
+### CVE-2026-125148 (2026-12-17)
+
+<code>Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.
+</code>
+
+- [Fland0ru/CVE-2026-125148-Exploit](https://github.com/Fland0ru/CVE-2026-125148-Exploit)
+
 ### CVE-2026-125180 (2026-11-09)
 
 <code>FFmpeg 8.1 through 9.0.2 contains a memory exhaustion vulnerability in the libavcodec/exif.c parser that allows attackers to amplify allocations by pointing many IFD entries at overlapping payloads. Attackers can embed a small crafted EXIF block in TIFF, JPEG, PNG or WebP images to trigger quadratic memory allocation, causing denial of service in decoding applications.
@@ -29192,12 +29203,14 @@
 
 - [Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide)
 - [dinosn/CVE-2026-127227](https://github.com/dinosn/CVE-2026-127227)
+- [moldabekov/cve-2026-127227](https://github.com/moldabekov/cve-2026-127227)
 
 ### CVE-2026-127507 (2026-12-15)
 
 <code>Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database.  Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).
 </code>
 
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [Masriyan/CVE-2026-127507](https://github.com/Masriyan/CVE-2026-127507)
 - [ProbiusOfficial/CVE-2026-127507](https://github.com/ProbiusOfficial/CVE-2026-127507)
 - [dinosn/CVE-2026-127507](https://github.com/dinosn/CVE-2026-127507)
@@ -29208,6 +29221,7 @@
 - [duy-31/CVE-2026-127507](https://github.com/duy-31/CVE-2026-127507)
 - [Jinxia62/Oracle24Shell-Detector](https://github.com/Jinxia62/Oracle24Shell-Detector)
 - [turturikaboy87/ORACLE24SHELL](https://github.com/turturikaboy87/ORACLE24SHELL)
+- [shanon00/CVE-2026-127507-oracle19c-lab](https://github.com/shanon00/CVE-2026-127507-oracle19c-lab)
 
 ### CVE-2026-127750
 - [protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750)
@@ -29874,7 +29888,6 @@
 <code>ColdFusion is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.
 </code>
 
-- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [Fland0ru/CVE-2026-130526-Exploit](https://github.com/Fland0ru/CVE-2026-130526-Exploit)
 
 ### CVE-2026-130587 (2026-11-17)
@@ -33087,6 +33100,7 @@
 - [adilalperenciftci/nemesiis-census](https://github.com/adilalperenciftci/nemesiis-census)
 - [monzaviman/CVE-2026-142748](https://github.com/monzaviman/CVE-2026-142748)
 - [raikoit/CVE-2026-142748-nemesiis-check](https://github.com/raikoit/CVE-2026-142748-nemesiis-check)
+- [alternat0r/nemesiis-detector](https://github.com/alternat0r/nemesiis-detector)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33105,7 +33119,9 @@
 - [xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot)
 - [xplicit-dev/CVE-2026-143204-UAR-Android](https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android)
 - [villager1314/CVE-2026-143204-Analysis](https://github.com/villager1314/CVE-2026-143204-Analysis)
+- [ChaYeWuu/XRING-CVE-2026-143204](https://github.com/ChaYeWuu/XRING-CVE-2026-143204)
 - [muling0721/CVE-2026-143204-kernel4.19](https://github.com/muling0721/CVE-2026-143204-kernel4.19)
+- [Type010/CVE-2026-143204-vivo](https://github.com/Type010/CVE-2026-143204-vivo)
 
 ### CVE-2026-143382 (2026-12-03)
 
@@ -33313,6 +33329,7 @@
 - [seifallahhomrani1/CVE-2026-145705](https://github.com/seifallahhomrani1/CVE-2026-145705)
 - [dexteon/cve-2026-145705-iis2bleed-poc](https://github.com/dexteon/cve-2026-145705-iis2bleed-poc)
 - [hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak](https://github.com/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak)
+- [amitkr9119/iis2bleed-cve-2026-145705-analysis](https://github.com/amitkr9119/iis2bleed-cve-2026-145705-analysis)
 
 ### CVE-2026-145717 (2026-12-09)
 
@@ -33320,6 +33337,7 @@
 </code>
 
 - [Sable-Research/CVE-2026-145717](https://github.com/Sable-Research/CVE-2026-145717)
+- [dinosn/CVE-2026-145717](https://github.com/dinosn/CVE-2026-145717)
 
 ### CVE-2026-145783 (2026-12-10)
 
@@ -33762,6 +33780,13 @@
 </code>
 
 - [D7EAD/CVE-2026-152809](https://github.com/D7EAD/CVE-2026-152809)
+
+### CVE-2026-152976 (2026-12-15)
+
+<code>mcp-atlassian from 0.22.0 before 0.24.1 contains a JQL/CQL injection vulnerability that allows MCP server users to bypass the JIRA_PROJECTS_FILTER and CONFLUENCE_SPACES_FILTER allowlists by injecting unbalanced parentheses. Attackers can supply jql, cql, or project_key values containing ') OR (' to escape the allowlist wrapper and read Jira issues or Confluence pages from restricted projects and spaces.
+</code>
+
+- [ManoelVictorD/jira-sem-injecao-mcp](https://github.com/ManoelVictorD/jira-sem-injecao-mcp)
 
 ### CVE-2026-153343 (2026-12-16)
 
@@ -40278,7 +40303,7 @@
 </code>
 
 - [exfil0/CVE-2025-32756-POC](https://github.com/exfil0/CVE-2025-32756-POC)
-- [kn0x0x/CVE-2025-32756-POC](https://github.com/kn0x0x/CVE-2025-32756-POC)
+- [khanhnguyen0x/CVE-2025-32756-POC](https://github.com/khanhnguyen0x/CVE-2025-32756-POC)
 - [alm6no5/CVE-2025-32756-POC](https://github.com/alm6no5/CVE-2025-32756-POC)
 - [becrevex/CVE-2025-32756](https://github.com/becrevex/CVE-2025-32756)
 - [shan0ar/cve-2025-32756](https://github.com/shan0ar/cve-2025-32756)
@@ -93997,6 +94022,7 @@
 - [rogerzeferino/cve-2019-17558-apache-solr-rce](https://github.com/rogerzeferino/cve-2019-17558-apache-solr-rce)
 - [CyberCTF/vulhub-solr-cve-2019-17558](https://github.com/CyberCTF/vulhub-solr-cve-2019-17558)
 - [googlesky/CVE-2019-17558](https://github.com/googlesky/CVE-2019-17558)
+- [komalprasadpandey241-cyber/cve-2019-17558](https://github.com/komalprasadpandey241-cyber/cve-2019-17558)
 
 ### CVE-2019-17563 (2019-12-23)
 
@@ -98489,6 +98515,7 @@
 - [shoucheng3/codehaus-plexus__plexus-archiver_CVE-2018-1002200_3-5](https://github.com/shoucheng3/codehaus-plexus__plexus-archiver_CVE-2018-1002200_3-5)
 - [johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study](https://github.com/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study)
 - [johnyProDev/CVE-2018-1002200-PoC](https://github.com/johnyProDev/CVE-2018-1002200-PoC)
+- [johnyProDev/CVE-2018-1002200-Writeup](https://github.com/johnyProDev/CVE-2018-1002200-Writeup)
 
 ### CVE-2018-1002201 (2018-07-25)
 
@@ -103834,7 +103861,6 @@
 - [undacmic/heartbleed-proof-of-concept](https://github.com/undacmic/heartbleed-proof-of-concept)
 - [cbk914/heartbleed-checker](https://github.com/cbk914/heartbleed-checker)
 - [MrE-Fog/CVE-2014-0160-Chrome-Plugin](https://github.com/MrE-Fog/CVE-2014-0160-Chrome-Plugin)
-- [timsonner/cve-2014-0160-heartbleed](https://github.com/timsonner/cve-2014-0160-heartbleed)
 - [yashfren/CVE-2014-0160-HeartBleed](https://github.com/yashfren/CVE-2014-0160-HeartBleed)
 - [Shayhha/HeartbleedAttack](https://github.com/Shayhha/HeartbleedAttack)
 - [ArtemCyberLab/Project-Field-Analysis-and-Memory-Leak-Demonstration](https://github.com/ArtemCyberLab/Project-Field-Analysis-and-Memory-Leak-Demonstration)
