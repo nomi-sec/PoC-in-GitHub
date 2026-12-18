@@ -1624,13 +1624,6 @@
 
 - [do4choo/CVE-2026-5054_NoMachine_LPE](https://github.com/do4choo/CVE-2026-5054_NoMachine_LPE)
 
-### CVE-2026-5059 (2026-04-11)
-
-<code>aws-mcp-server AWS CLI Command Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of aws-mcp-server. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of the allowed commands list. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code in the context of the MCP server. Was ZDI-CAN-27969.
-</code>
-
-- [0xmuh/CVE-2026-5059-poc](https://github.com/0xmuh/CVE-2026-5059-poc)
-
 ### CVE-2026-5061 (2026-05-12)
 
 <code>The consul-template library before version 0.42.0 is vulnerable to a sandbox path bypass in the file template helper that may allow reading an out-of-sandbox file. This vulnerability (CVE-2026-5061) is fixed in consul-template 0.42.0.
@@ -3471,6 +3464,13 @@
 ### CVE-2026-11991
 - [0x00phantom-hat/CVE-2026-11991-Exploit](https://github.com/0x00phantom-hat/CVE-2026-11991-Exploit)
 
+### CVE-2026-11998 (2026-06-24)
+
+<code>A flaw in AngularJS' Strict Contextual Escaping (SCE) logic allows bypassing certain SCE policies for resource URLs and can lead to arbitrary JavaScript execution within the context of the victim's browser session.\n\n\nSCE's purpose is to ensure that only trusted or safe values are used in certain security-sensitive contexts, such as resource URLs, including URLs that define executable JavaScript scripts, '&lt;iframe&gt;' documents, route templates, etc. A flaw in the logic that tries to match entire URLs against regular expression matchers can result in partial matches for certain types of regular expressions, effectively bypassing the policies and allowing the use of unsafe values as resource URLs.\n\n\nThis issue affects AngularJS versions greater than or equal to 1.2.0-rc.3.\n\n\nNote:\nThe AngularJS project was already End-of-Life when this CVE was published and will not receive any updates to address this issue. For more information see the  End-of-Life announcement https://docs.angularjs.org/misc/version-support-status .
+</code>
+
+- [sassoftware/angularjs](https://github.com/sassoftware/angularjs)
+
 ### CVE-2026-12080 (2026-07-20)
 
 <code>A flaw was found in the QEMU Guest Agent (qga). A local unprivileged user can exploit a vulnerability in the guest-ssh-add-authorized-keys command handler by manipulating symbolic links. This can occur either through a deterministic directory-symlink bypass or a Time-of-Check to Time-of-Use (TOCTOU) file-symlink race. Successful exploitation allows the attacker to gain ownership of arbitrary root-owned files or directories, leading to root access. This vulnerability requires an external management layer (e.g., libvirt) to trigger the affected code path.
@@ -4641,6 +4641,13 @@
 </code>
 
 - [patrickt2017/CVE-2026-19195-PoC](https://github.com/patrickt2017/CVE-2026-19195-PoC)
+
+### CVE-2026-19230 (2026-08-07)
+
+<code>A vulnerability was identified in SourceCodester Photo Share Website 1.0. This affects an unknown part of the file /social/ajax.php?action=save_upload of the component Comment Input Box. The manipulation of the argument content leads to cross site scripting. The attack may be initiated remotely. The exploit is publicly available and might be used.
+</code>
+
+- [Andyov0/cve](https://github.com/Andyov0/cve)
 
 ### CVE-2026-19264 (2026-08-07)
 
@@ -12886,6 +12893,13 @@
 ### CVE-2026-44438
 - [llaytynher/CVE-2026-44438](https://github.com/llaytynher/CVE-2026-44438)
 
+### CVE-2026-44573 (2026-05-13)
+
+<code>Next.js is a React framework for building full-stack web applications. From 12.2.0 to before 15.5.16 and 16.2.5, Applications using the Pages Router with i18n configured and middleware/proxy-based authorization can allow unauthorized access to protected page data through locale-less /_next/data/&lt;buildId&gt;/&lt;page&gt;.json requests. In affected configurations, middleware does not run for the unprefixed data route, allowing an attacker to retrieve SSR JSON for protected pages without passing the intended authorization checks. This vulnerability is fixed in 15.5.16 and 16.2.5.
+</code>
+
+- [CrashizVok/CVE-2026-44573](https://github.com/CrashizVok/CVE-2026-44573)
+
 ### CVE-2026-44578 (2026-05-13)
 
 <code>Next.js is a React framework for building full-stack web applications. From 13.4.13 to before 15.5.16 and 16.2.5, self-hosted applications using the built-in Node.js server can be vulnerable to server-side request forgery through crafted WebSocket upgrade requests. An attacker can cause the server to proxy requests to arbitrary internal or external destinations, which may expose internal services or cloud metadata endpoints. Vercel-hosted deployments are not affected. This vulnerability is fixed in 15.5.16 and 16.2.5.
@@ -15107,6 +15121,7 @@
 - [L0u7r3/certighost](https://github.com/L0u7r3/certighost)
 - [ushst/CVE-2026-54121-adcs-chase-nxc](https://github.com/ushst/CVE-2026-54121-adcs-chase-nxc)
 - [anubis-update/CVE-2026-54121-Certighost](https://github.com/anubis-update/CVE-2026-54121-Certighost)
+- [araizcorp/MORRIGAN-ADCS](https://github.com/araizcorp/MORRIGAN-ADCS)
 
 ### CVE-2026-54161 (2026-11-03)
 
@@ -20417,6 +20432,7 @@
 </code>
 
 - [xiangmaster/cve-2026-85259-repro](https://github.com/xiangmaster/cve-2026-85259-repro)
+- [numoru-ia/gemini-actions-check](https://github.com/numoru-ia/gemini-actions-check)
 
 ### CVE-2026-85260 (2026-10-19)
 
@@ -22489,6 +22505,7 @@
 - [arpangl/CVE-2026-98260-poc-vivo-x300-pro](https://github.com/arpangl/CVE-2026-98260-poc-vivo-x300-pro)
 - [cailuoli520/o3root](https://github.com/cailuoli520/o3root)
 - [Ser1-1y/rmg-next-s931b-source](https://github.com/Ser1-1y/rmg-next-s931b-source)
+- [malachinum/SamTimerPrime](https://github.com/malachinum/SamTimerPrime)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -22716,6 +22733,7 @@
 - [AwesomeHyper/CVE-2026-99490](https://github.com/AwesomeHyper/CVE-2026-99490)
 - [mlc727/CVE-2026-99490](https://github.com/mlc727/CVE-2026-99490)
 - [fvhfn-ai/CVE-2026-99490-credload-route](https://github.com/fvhfn-ai/CVE-2026-99490-credload-route)
+- [lcx266/xiaojing-root](https://github.com/lcx266/xiaojing-root)
 
 ### CVE-2026-99491 (2026-11-19)
 
@@ -22976,7 +22994,6 @@
 
 - [seck19/CVE-2026-101767-POC](https://github.com/seck19/CVE-2026-101767-POC)
 - [achrafzaryouh/CVE-2026-101767](https://github.com/achrafzaryouh/CVE-2026-101767)
-- [Sable-Research/CVE-2026-101767-research](https://github.com/Sable-Research/CVE-2026-101767-research)
 - [shivrajem/ebs-cve-2026-101767-check](https://github.com/shivrajem/ebs-cve-2026-101767-check)
 
 ### CVE-2026-101862 (2026-11-23)
@@ -23356,7 +23373,6 @@
 </code>
 
 - [Frostmoon39206/CVE-2026-103406-PoC](https://github.com/Frostmoon39206/CVE-2026-103406-PoC)
-- [Sable-Research/CVE-2026-103406-Analysis](https://github.com/Sable-Research/CVE-2026-103406-Analysis)
 
 ### CVE-2026-103437 (2026-09-30)
 
@@ -25302,7 +25318,6 @@
 - [yunuscobas/php-inventory-scanner](https://github.com/yunuscobas/php-inventory-scanner)
 - [ggsec-de/php2shell-analysis](https://github.com/ggsec-de/php2shell-analysis)
 - [ggsec-de/php2shell-lab](https://github.com/ggsec-de/php2shell-lab)
-- [gorgeoushos/CVE-2026-109618-research](https://github.com/gorgeoushos/CVE-2026-109618-research)
 - [akaihigurashi/php2scan](https://github.com/akaihigurashi/php2scan)
 - [roloVibes/php2shell](https://github.com/roloVibes/php2shell)
 - [cyrilshaji38/php2shell_offsec](https://github.com/cyrilshaji38/php2shell_offsec)
@@ -25890,7 +25905,6 @@
 - [adachis/pillow-patched-brotli](https://github.com/adachis/pillow-patched-brotli)
 - [hayupisama/quarkus-brotli-audit](https://github.com/hayupisama/quarkus-brotli-audit)
 - [mehmet-emir-eroglu/NODE2SHELL](https://github.com/mehmet-emir-eroglu/NODE2SHELL)
-- [Sable-Research/brotli-decoder-overflow](https://github.com/Sable-Research/brotli-decoder-overflow)
 - [ChriSec7/CVE-2026-111497-POC](https://github.com/ChriSec7/CVE-2026-111497-POC)
 - [fortbridge/cve-2026-111497-wordpress-pingback-brotli](https://github.com/fortbridge/cve-2026-111497-wordpress-pingback-brotli)
 - [Certbn/Brotli-Node.js-CVE-2026-111497-Broccoli2Shell-Node2Shell-HTTP2Shell-](https://github.com/Certbn/Brotli-Node.js-CVE-2026-111497-Broccoli2Shell-Node2Shell-HTTP2Shell-)
@@ -26124,7 +26138,6 @@
 - [Sparticle62ops/israce-probe](https://github.com/Sparticle62ops/israce-probe)
 - [Rust505/CVE-2026-112477](https://github.com/Rust505/CVE-2026-112477)
 - [lixue1228321-cmyk/iOS-Exploitation](https://github.com/lixue1228321-cmyk/iOS-Exploitation)
-- [Szymon120000/ISRace](https://github.com/Szymon120000/ISRace)
 
 ### CVE-2026-112487 (2026-10-26)
 
@@ -26192,6 +26205,7 @@
 
 - [Lak453/CVE-2026-112705-poc](https://github.com/Lak453/CVE-2026-112705-poc)
 - [MchinaMd57764/AVETemporalPoC-CVE-2026-112705](https://github.com/MchinaMd57764/AVETemporalPoC-CVE-2026-112705)
+- [Szymon120000/0x1Break](https://github.com/Szymon120000/0x1Break)
 
 ### CVE-2026-112706 (2026-10-26)
 
@@ -26490,7 +26504,6 @@
 
 - [foxcornlab/unrealircd-scanner](https://github.com/foxcornlab/unrealircd-scanner)
 - [fixedbyreboot/CVE-2026-114713-POC](https://github.com/fixedbyreboot/CVE-2026-114713-POC)
-- [Sable-Research/CVE-2026-114713](https://github.com/Sable-Research/CVE-2026-114713)
 - [cveForge/CVE-2026-114713](https://github.com/cveForge/CVE-2026-114713)
 
 ### CVE-2026-114728 (2026-10-22)
@@ -27330,7 +27343,6 @@
 
 - [thiscitze/cve-2026-118423-poc](https://github.com/thiscitze/cve-2026-118423-poc)
 - [im0xfay/CVE-2026-118423](https://github.com/im0xfay/CVE-2026-118423)
-- [Sable-Research/CVE-2026-118423-WP-Libre-Form](https://github.com/Sable-Research/CVE-2026-118423-WP-Libre-Form)
 
 ### CVE-2026-118513 (2026-11-04)
 
@@ -28242,6 +28254,7 @@
 - [ikow/nginx2root-poc](https://github.com/ikow/nginx2root-poc)
 - [oflavioc/nginx2root](https://github.com/oflavioc/nginx2root)
 - [sweetpotatohack/CVE-2026-123007](https://github.com/sweetpotatohack/CVE-2026-123007)
+- [NafiGit/nginx-cve-2026-123007-checker](https://github.com/NafiGit/nginx-cve-2026-123007-checker)
 
 ### CVE-2026-123010 (2026-11-05)
 
@@ -28472,7 +28485,6 @@
 - [LLCForge/CVE-2026-123890](https://github.com/LLCForge/CVE-2026-123890)
 - [3tternp/vcenter-cve-2026-123890-check](https://github.com/3tternp/vcenter-cve-2026-123890-check)
 - [foxcornlab/vmware-vcenter-scanner](https://github.com/foxcornlab/vmware-vcenter-scanner)
-- [Sable-Research/CVE-2026-123890-Research](https://github.com/Sable-Research/CVE-2026-123890-Research)
 - [PARTSI14/armory-castle-vcenter-detections](https://github.com/PARTSI14/armory-castle-vcenter-detections)
 - [dinosn/CVE-2026-123890](https://github.com/dinosn/CVE-2026-123890)
 - [cveForge/CVE-2026-123890](https://github.com/cveForge/CVE-2026-123890)
@@ -29316,6 +29328,7 @@
 - [Jinxia62/Oracle24Shell-Detector](https://github.com/Jinxia62/Oracle24Shell-Detector)
 - [turturikaboy87/ORACLE24SHELL](https://github.com/turturikaboy87/ORACLE24SHELL)
 - [shanon00/CVE-2026-127507-oracle19c-lab](https://github.com/shanon00/CVE-2026-127507-oracle19c-lab)
+- [l3tchupkt/Oracle24Shell-CVE-2026-127507](https://github.com/l3tchupkt/Oracle24Shell-CVE-2026-127507)
 
 ### CVE-2026-127750
 - [protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750)
@@ -29447,6 +29460,7 @@
 
 - [CyberTuz/CVE-2026-128988](https://github.com/CyberTuz/CVE-2026-128988)
 - [centillex-labs/phpdec2026scan](https://github.com/centillex-labs/phpdec2026scan)
+- [achrafzaryouh/CVE-2026-128988](https://github.com/achrafzaryouh/CVE-2026-128988)
 
 ### CVE-2026-129024 (2026-11-22)
 
@@ -30032,7 +30046,6 @@
 <code>A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.
 </code>
 
-- [Sable-Research/CVE-2026-131524-Exploit](https://github.com/Sable-Research/CVE-2026-131524-Exploit)
 - [pjcampbe11/asaftd-vpn-detection](https://github.com/pjcampbe11/asaftd-vpn-detection)
 - [raikoit/CVE-2026-131524-cisco-asa-check](https://github.com/raikoit/CVE-2026-131524-cisco-asa-check)
 
@@ -30174,6 +30187,13 @@
 </code>
 
 - [googlesky/CVE-2026-132277](https://github.com/googlesky/CVE-2026-132277)
+
+### CVE-2026-132409 (2026-12-14)
+
+<code>A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to gain root privileges.
+</code>
+
+- [VladekTw/tvos273-root](https://github.com/VladekTw/tvos273-root)
 
 ### CVE-2026-132412 (2026-12-14)
 
@@ -32624,6 +32644,7 @@
 - [achrafzaryouh/CVE-2026-140097](https://github.com/achrafzaryouh/CVE-2026-140097)
 - [lazywack/vite-CVE-2026-140097-POC](https://github.com/lazywack/vite-CVE-2026-140097-POC)
 - [googlesky/CVE-2026-140097](https://github.com/googlesky/CVE-2026-140097)
+- [numoru-ia/vite-host-check](https://github.com/numoru-ia/vite-host-check)
 
 ### CVE-2026-140102 (2026-11-30)
 
@@ -33174,7 +33195,6 @@
 - [DDITTech/Writeup-CVE-2026-142748](https://github.com/DDITTech/Writeup-CVE-2026-142748)
 - [aydinmesut1923/nemesiis-response-kit](https://github.com/aydinmesut1923/nemesiis-response-kit)
 - [IAmLegionVaal/NemesIIS-CVE-2026-142748](https://github.com/IAmLegionVaal/NemesIIS-CVE-2026-142748)
-- [Sable-Research/CVE-2026-142748-Analysis](https://github.com/Sable-Research/CVE-2026-142748-Analysis)
 - [emnsec/emn-iis-threat-scanner](https://github.com/emnsec/emn-iis-threat-scanner)
 - [navid-alizadeh-v/Velociraptor-NemesIIS-Inventory](https://github.com/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory)
 - [0xahmetcan/nemesiis-wazuh-detection-lab](https://github.com/0xahmetcan/nemesiis-wazuh-detection-lab)
@@ -33196,6 +33216,9 @@
 - [raikoit/CVE-2026-142748-nemesiis-check](https://github.com/raikoit/CVE-2026-142748-nemesiis-check)
 - [alternat0r/nemesiis-detector](https://github.com/alternat0r/nemesiis-detector)
 - [SAIM28826/NemesIIS-CVE-2026-142748](https://github.com/SAIM28826/NemesIIS-CVE-2026-142748)
+- [Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC](https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC)
+- [Cyber-Ninja-29/ethersnake-sigma-detections](https://github.com/Cyber-Ninja-29/ethersnake-sigma-detections)
+- [th3usz1/NemesIIS-Checker](https://github.com/th3usz1/NemesIIS-Checker)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33251,6 +33274,7 @@
 </code>
 
 - [badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945)
+- [scriptssniper/CVE-2026-143945](https://github.com/scriptssniper/CVE-2026-143945)
 
 ### CVE-2026-143951 (2026-12-09)
 
@@ -33433,7 +33457,6 @@
 <code>When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
 </code>
 
-- [Sable-Research/CVE-2026-145717](https://github.com/Sable-Research/CVE-2026-145717)
 - [dinosn/CVE-2026-145717](https://github.com/dinosn/CVE-2026-145717)
 
 ### CVE-2026-145783 (2026-12-10)
@@ -33508,6 +33531,7 @@
 - [gracecondition/CVE-2026-145930-POC](https://github.com/gracecondition/CVE-2026-145930-POC)
 - [durck/dirtywrap-go](https://github.com/durck/dirtywrap-go)
 - [The-DevOps-Daily/dirty-wrap-check](https://github.com/The-DevOps-Daily/dirty-wrap-check)
+- [BusyBox13/CVE-2026-145930](https://github.com/BusyBox13/CVE-2026-145930)
 
 ### CVE-2026-146431 (2026-12-09)
 
@@ -33566,7 +33590,6 @@
 </code>
 
 - [ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste)
-- [Sable-Research/CVE-2026-147577](https://github.com/Sable-Research/CVE-2026-147577)
 - [hashgraph-online/cve-2026-147577-fortimanager-auth-bypass](https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass)
 - [dexteon/CVE-2026-147577-poc](https://github.com/dexteon/CVE-2026-147577-poc)
 - [Fland0ru/CVE-2026-147577-Exploit](https://github.com/Fland0ru/CVE-2026-147577-Exploit)
@@ -33592,6 +33615,9 @@
 
 - [hashgraph-online/cve-2026-148141-pydantic-ai-harness-browser-ssrf](https://github.com/hashgraph-online/cve-2026-148141-pydantic-ai-harness-browser-ssrf)
 
+### CVE-2026-148826
+- [hossamradwaneg87-max/cve-2026-148826](https://github.com/hossamradwaneg87-max/cve-2026-148826)
+
 ### CVE-2026-148830 (2026-12-09)
 
 <code>many-notes before 0.19.0 contains an incomplete fix for a prior path traversal vulnerability, allowing authenticated attackers to escape the vault boundary by uploading a ZIP archive whose filename (e.g. '...zip') is used unvalidated as the vault name, since the VaultNodeName validation rule is never applied to the import path. Attackers can exploit this to read and overwrite other users' attachments or delete every user's vault files on the instance via a single DELETE /vaults/{id} request, with no user interaction required.
@@ -33612,6 +33638,13 @@
 </code>
 
 - [N3o-Qwerty/CVE-2026-148857](https://github.com/N3o-Qwerty/CVE-2026-148857)
+
+### CVE-2026-148969 (2026-12-09)
+
+<code>Improper Neutralization of Input During Web Page Generation (&quot;Cross-site Scripting&quot;) vulnerability in Drupal Webform allows Reflected XSS. This issue affects Webform versions: from 0.0.0 to 6.2.13, from 6.3.0 to 6.3.2.
+</code>
+
+- [wawdaneshankar/CVE-2026-148969](https://github.com/wawdaneshankar/CVE-2026-148969)
 
 ### CVE-2026-149029 (2026-12-09)
 
@@ -33942,6 +33975,13 @@
 </code>
 
 - [fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc)
+
+### CVE-2026-155645 (2026-12-18)
+
+<code>phpxmlrpc before 4.11.7 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource that allows malicious XML-RPC servers to execute code by supplying unescaped method names. Attackers controlling or intercepting a server can return a system.listMethods name containing a single quote and PHP code, which executes via eval() when the client wraps that server.
+</code>
+
+- [googlesky/CVE-2026-155645](https://github.com/googlesky/CVE-2026-155645)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -36569,6 +36609,7 @@
 - [dptsec/CVE-2025-10230](https://github.com/dptsec/CVE-2025-10230)
 - [nehkark/CVE-2025-10230](https://github.com/nehkark/CVE-2025-10230)
 - [marcostolosa/CVE-2025-10230](https://github.com/marcostolosa/CVE-2025-10230)
+- [sweetpotatohack/CVE-2025-10230](https://github.com/sweetpotatohack/CVE-2025-10230)
 
 ### CVE-2025-10263 (2026-06-09)
 
@@ -74471,6 +74512,13 @@
 - [tar1gan/exploit_CVE-2022-35914](https://github.com/tar1gan/exploit_CVE-2022-35914)
 - [cyb3rk0ala/CVE-2022-35914-RCE](https://github.com/cyb3rk0ala/CVE-2022-35914-RCE)
 
+### CVE-2022-35918 (2022-08-01)
+
+<code>Streamlit is a data oriented application development framework for python. Users hosting Streamlit app(s) that use custom components are vulnerable to a directory traversal attack that could leak data from their web server file-system such as: server logs, world readable files, and potentially other sensitive information. An attacker can craft a malicious URL with file paths and the streamlit server would process that URL and return the contents of that file. This issue has been resolved in version 1.11.1. Users are advised to upgrade. There are no known workarounds for this issue.
+</code>
+
+- [vmilekhin/streamlit-cve-2022-35918](https://github.com/vmilekhin/streamlit-cve-2022-35918)
+
 ### CVE-2022-35919 (2022-08-01)
 
 <code>MinIO is a High Performance Object Storage released under GNU Affero General Public License v3.0. In affected versions all 'admin' users authorized for `admin:ServerUpdate` can selectively trigger an error that in response, returns the content of the path requested. Any normal OS system would allow access to contents at any arbitrary paths that are readable by MinIO process. Users are advised to upgrade. Users unable to upgrade may disable ServerUpdate API by denying the `admin:ServerUpdate` action for your admin users via IAM policies.
@@ -77273,6 +77321,7 @@
 </code>
 
 - [Gonvar/movistar-home-root](https://github.com/Gonvar/movistar-home-root)
+- [jxfyouxiang/Redmi-note-7-root](https://github.com/jxfyouxiang/Redmi-note-7-root)
 
 ### CVE-2021-1931 (2021-07-13)
 
@@ -78794,6 +78843,7 @@
 - [Roronoawjd/CVE-2021-22204](https://github.com/Roronoawjd/CVE-2021-22204)
 - [d4ytox/CVE-2021-22204](https://github.com/d4ytox/CVE-2021-22204)
 - [cyfrowesny/exiftool-7.44-12.23-exploit-CVE-2021-22204](https://github.com/cyfrowesny/exiftool-7.44-12.23-exploit-CVE-2021-22204)
+- [Exript/CVE-2021-22204-privesc](https://github.com/Exript/CVE-2021-22204-privesc)
 
 ### CVE-2021-22205 (2021-04-23)
 
@@ -99766,13 +99816,13 @@
 - [mverschu/CVE-2017-7921](https://github.com/mverschu/CVE-2017-7921)
 - [KelvinWin10/CVE-2017-7921-rewrite](https://github.com/KelvinWin10/CVE-2017-7921-rewrite)
 - [MK-ULTRA-project-monarch/CVE-2017-7921-Writeup-2026](https://github.com/MK-ULTRA-project-monarch/CVE-2017-7921-Writeup-2026)
-- [xjghnxhlh/hikihack](https://github.com/xjghnxhlh/hikihack)
 - [Th3Purge/CVE-2017-7921-Exploit](https://github.com/Th3Purge/CVE-2017-7921-Exploit)
 - [m7arm4n/CVE-2017-7921](https://github.com/m7arm4n/CVE-2017-7921)
 - [MK-ULTRA-MK-ULTRA/CVE-2017-7921-2026-writeup](https://github.com/MK-ULTRA-MK-ULTRA/CVE-2017-7921-2026-writeup)
 - [intcost/cve-2017-7921-hikvision-poc](https://github.com/intcost/cve-2017-7921-hikvision-poc)
 - [Mr-Ochobot/Hikvision-CCTV-POC](https://github.com/Mr-Ochobot/Hikvision-CCTV-POC)
 - [Bethelhem-Yirga/hikvision-cve-2017-7921-lab](https://github.com/Bethelhem-Yirga/hikvision-cve-2017-7921-lab)
+- [xjghnxhlh/hikihack](https://github.com/xjghnxhlh/hikihack)
 
 ### CVE-2017-7998 (2018-01-08)
 
