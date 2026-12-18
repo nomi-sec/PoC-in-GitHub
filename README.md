@@ -18685,6 +18685,13 @@
 
 - [fixedbyreboot/CVE-2026-74756-POC](https://github.com/fixedbyreboot/CVE-2026-74756-POC)
 
+### CVE-2026-74910 (2026-12-17)
+
+<code>An unauthenticated remote code execution is possible in RackTables due to a combination of two weaknesses in the installer.  One contributing weakness is that the function init_config() stores user-provided MySQL/MariaDB connection parameters into the installation-specific configuration file (wwwroot/inc/secret.php), but does not escape the parameter values, which enables injection of PHP code into the file.  Another contributing weakness is that the function does not check whether the file already has any contents, which under specific conditions enables an attacker to overwrite the file.
+</code>
+
+- [googlesky/CVE-2026-74910](https://github.com/googlesky/CVE-2026-74910)
+
 ### CVE-2026-74936 (2026-08-18)
 
 <code>Use-after-free in the JavaScript: WebAssembly component. This vulnerability was fixed in Firefox 154, Firefox ESR 140.14, Firefox ESR 153.1, Thunderbird 154, Thunderbird 140.14, and Thunderbird 153.1.
@@ -22416,6 +22423,7 @@
 - [Sehan64/TimerRoot-EN](https://github.com/Sehan64/TimerRoot-EN)
 - [arpangl/CVE-2026-98260-poc-vivo-x300-pro](https://github.com/arpangl/CVE-2026-98260-poc-vivo-x300-pro)
 - [cailuoli520/o3root](https://github.com/cailuoli520/o3root)
+- [Ser1-1y/rmg-next-s931b-source](https://github.com/Ser1-1y/rmg-next-s931b-source)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -26362,6 +26370,7 @@
 </code>
 
 - [achrafzaryouh/CVE-2026-114595](https://github.com/achrafzaryouh/CVE-2026-114595)
+- [carneirofc/epics-base-vulnerability-detection-study](https://github.com/carneirofc/epics-base-vulnerability-detection-study)
 
 ### CVE-2026-114612 (2026-10-22)
 
@@ -26565,6 +26574,13 @@
 </code>
 
 - [mansurmavlankulov/CVE-2026-115411](https://github.com/mansurmavlankulov/CVE-2026-115411)
+
+### CVE-2026-115422 (2026-11-30)
+
+<code>A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute access controls, then publishes the resulting candidate count in the VLV response control. A client permitted to issue VLV requests can submit chosen ordering assertions against protected attributes and observe changes in contentCount, disclosing protected attribute values without read or search permission on those attributes.
+</code>
+
+- [sweetpotatohack/CVE-2026-115422](https://github.com/sweetpotatohack/CVE-2026-115422)
 
 ### CVE-2026-115463 (2026-11-19)
 
@@ -28100,7 +28116,6 @@
 - [rogersouzak8s/nginx-http2-check](https://github.com/rogersouzak8s/nginx-http2-check)
 - [arkrwn/NGINX2Root-CVE-2026-123007](https://github.com/arkrwn/NGINX2Root-CVE-2026-123007)
 - [achrafzaryouh/CVE-2026-123007](https://github.com/achrafzaryouh/CVE-2026-123007)
-- [Vajhra/npm-patcher](https://github.com/Vajhra/npm-patcher)
 - [TimTheBeastNL/nginx2root](https://github.com/TimTheBeastNL/nginx2root)
 - [akarkode/nginx-http2-cve-2026-123007-lab](https://github.com/akarkode/nginx-http2-cve-2026-123007-lab)
 - [maizarrahman/nginx_cve_2026_audit](https://github.com/maizarrahman/nginx_cve_2026_audit)
@@ -28606,6 +28621,13 @@
 </code>
 
 - [mallo-m/Lock2Win_CVE-2026-125526](https://github.com/mallo-m/Lock2Win_CVE-2026-125526)
+
+### CVE-2026-125554 (2026-12-08)
+
+<code>Heap-based buffer overflow in Windows NetBIOS allows an unauthorized attacker to execute code over a network.
+</code>
+
+- [raikoit/december-2026-windows-patch-check](https://github.com/raikoit/december-2026-windows-patch-check)
 
 ### CVE-2026-125615 (2026-12-01)
 
@@ -29905,6 +29927,7 @@
 
 - [Sable-Research/CVE-2026-131524-Exploit](https://github.com/Sable-Research/CVE-2026-131524-Exploit)
 - [pjcampbe11/asaftd-vpn-detection](https://github.com/pjcampbe11/asaftd-vpn-detection)
+- [raikoit/CVE-2026-131524-cisco-asa-check](https://github.com/raikoit/CVE-2026-131524-cisco-asa-check)
 
 ### CVE-2026-131530 (2026-12-09)
 
@@ -32695,6 +32718,7 @@
 - [achrafzaryouh/CVE-2026-142383](https://github.com/achrafzaryouh/CVE-2026-142383)
 - [ansonhsu-ai/fortiweb-cve-2026-142383-ste](https://github.com/ansonhsu-ai/fortiweb-cve-2026-142383-ste)
 - [gagaltotal/CVE-2026-142383-poc](https://github.com/gagaltotal/CVE-2026-142383-poc)
+- [raikoit/CVE-2026-142383-fortiweb-admin-audit](https://github.com/raikoit/CVE-2026-142383-fortiweb-admin-audit)
 
 ### CVE-2026-142505 (2026-12-02)
 
@@ -33060,6 +33084,9 @@
 - [KonjikiNoYami1991/NemesIIS-Mitigation-Playbook](https://github.com/KonjikiNoYami1991/NemesIIS-Mitigation-Playbook)
 - [sweetpotatohack/CVE-2026-142748](https://github.com/sweetpotatohack/CVE-2026-142748)
 - [TCSI-Consulting/nemesiis-fleet-assessment](https://github.com/TCSI-Consulting/nemesiis-fleet-assessment)
+- [adilalperenciftci/nemesiis-census](https://github.com/adilalperenciftci/nemesiis-census)
+- [monzaviman/CVE-2026-142748](https://github.com/monzaviman/CVE-2026-142748)
+- [raikoit/CVE-2026-142748-nemesiis-check](https://github.com/raikoit/CVE-2026-142748-nemesiis-check)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33104,6 +33131,13 @@
 - [suominen/CVE-2026-143532](https://github.com/suominen/CVE-2026-143532)
 - [ilnarildarovuch2/CVE-2026-143532-PoC](https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC)
 - [dexteon/CVE-2026-143532-poc](https://github.com/dexteon/CVE-2026-143532-poc)
+
+### CVE-2026-143945 (2026-12-17)
+
+<code>A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A remote, unauthenticated attacker who can send JSON to an application, for example through a request body parsed with JSON.parse() or a framework JSON body parser, can crash the process and, as demonstrated to the project, execute arbitrary code. This vulnerability affects Node.js 26.x.
+</code>
+
+- [badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945)
 
 ### CVE-2026-143951 (2026-12-09)
 
@@ -33350,6 +33384,10 @@
 - [naeemarsalan/cve-2026-145930-dirtywrap-openshift](https://github.com/naeemarsalan/cve-2026-145930-dirtywrap-openshift)
 - [guanting112/ubuntu-dirty-wrap-fix](https://github.com/guanting112/ubuntu-dirty-wrap-fix)
 - [moritakaaz/CVE-2026-145930](https://github.com/moritakaaz/CVE-2026-145930)
+- [34zY/DirtyWrap](https://github.com/34zY/DirtyWrap)
+- [MachoDrone/nosana-disable-ktls](https://github.com/MachoDrone/nosana-disable-ktls)
+- [aymenkmar/dirtywrap-check](https://github.com/aymenkmar/dirtywrap-check)
+- [Anhydrite/dirtywrap](https://github.com/Anhydrite/dirtywrap)
 
 ### CVE-2026-146431 (2026-12-09)
 
@@ -33395,7 +33433,11 @@
 
 - [googlesky/CVE-2026-147453](https://github.com/googlesky/CVE-2026-147453)
 
-### CVE-2026-147536
+### CVE-2026-147536 (2026-12-17)
+
+<code>In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user allowing them to reset the password and takeover accounts.
+</code>
+
 - [mda1r/CVE-2026-147536](https://github.com/mda1r/CVE-2026-147536)
 
 ### CVE-2026-147577 (2026-12-09)
@@ -33569,6 +33611,13 @@
 
 - [dotlinux26/pathway-disclosure](https://github.com/dotlinux26/pathway-disclosure)
 
+### CVE-2026-150239 (2026-12-17)
+
+<code>rsyncwrapper versions prior to 4.0.0 contain an OS command injection vulnerability in lib/rsyncwrapper.js. The library always assembles the rsync invocation as a single command string and executes it through a shell, using /bin/sh -c on POSIX systems and cmd.exe /s /c on Windows. Its only sanitizer, escapeSpaces(), escapes space characters only and is applied only to the src, dest, include, exclude and excludeFirst options, while the host, port, privateKey and sshCmdArgs options are interpolated without any escaping. Shell metacharacters such as ;, |, &amp;, $(), backticks, redirection operators and newlines therefore pass through unmodified. An attacker who can influence any option value passed to rsyncwrapper by a consuming application, such as a user-supplied file path or host name in a backup, sync or deployment service, can execute arbitrary operating system commands with the privileges of the Node.js process.
+</code>
+
+- [googlesky/CVE-2026-150239](https://github.com/googlesky/CVE-2026-150239)
+
 ### CVE-2026-150359 (2026-12-11)
 
 <code>freeDiameter 1.1.0 before 2.0.1 contains a stack-based buffer over-read in the app_radgw auth_diam_ans() function when formatting the Error-Reporting-Host AVP. A Diameter server or agent can send an Error-Reporting-Host value of 233 bytes or more to leak stack memory into RADIUS Reply-Message attributes or crash the daemon.
@@ -33660,6 +33709,7 @@
 </code>
 
 - [0xVyper/CVE-2026-151070-PoC](https://github.com/0xVyper/CVE-2026-151070-PoC)
+- [an00byss/php-CVE-2026-151070-checker](https://github.com/an00byss/php-CVE-2026-151070-checker)
 
 ### CVE-2026-151113 (2026-12-17)
 
@@ -33727,7 +33777,14 @@
 
 - [googlesky/CVE-2026-154161](https://github.com/googlesky/CVE-2026-154161)
 
-### CVE-2026-154269
+### CVE-2026-154253
+- [D7EAD/CVE-2026-154253](https://github.com/D7EAD/CVE-2026-154253)
+
+### CVE-2026-154269 (2026-12-17)
+
+<code>Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.
+</code>
+
 - [dinosn/CVE-2026-154269](https://github.com/dinosn/CVE-2026-154269)
 - [tkocon95/CVE-2026-154269](https://github.com/tkocon95/CVE-2026-154269)
 
@@ -97378,7 +97435,6 @@
 - [makmour/open-ssh-user-enumeration](https://github.com/makmour/open-ssh-user-enumeration)
 - [Alph4Sec/ssh_enum_py](https://github.com/Alph4Sec/ssh_enum_py)
 - [anonymous121029034720384234234/py-network-scanner](https://github.com/anonymous121029034720384234234/py-network-scanner)
-- [K3rn3l-32/Threaded-CVE-2018-15473](https://github.com/K3rn3l-32/Threaded-CVE-2018-15473)
 - [wtbacon/cve-2018-15473](https://github.com/wtbacon/cve-2018-15473)
 - [kaktus5454/CVE-2018-15473](https://github.com/kaktus5454/CVE-2018-15473)
 - [bdalrhmnhamdalalm-jpg/CVE-2018-15473-User-Enumeration-](https://github.com/bdalrhmnhamdalalm-jpg/CVE-2018-15473-User-Enumeration-)
@@ -100237,7 +100293,6 @@
 - [0x09AL/CVE-2017-11882-metasploit](https://github.com/0x09AL/CVE-2017-11882-metasploit)
 - [HZachev/ABC](https://github.com/HZachev/ABC)
 - [starnightcyber/CVE-2017-11882](https://github.com/starnightcyber/CVE-2017-11882)
-- [Grey-Li/CVE-2017-11882](https://github.com/Grey-Li/CVE-2017-11882)
 - [CSC-pentest/cve-2017-11882](https://github.com/CSC-pentest/cve-2017-11882)
 - [Shadowshusky/CVE-2017-11882-](https://github.com/Shadowshusky/CVE-2017-11882-)
 - [rxwx/CVE-2018-0802](https://github.com/rxwx/CVE-2018-0802)
