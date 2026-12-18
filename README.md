@@ -706,6 +706,13 @@
 
 - [seokjohn/CVE-2026-1880](https://github.com/seokjohn/CVE-2026-1880)
 
+### CVE-2026-1933 (2026-05-27)
+
+<code>A flaw was found in Samba’s handling of NTFS-style reparse points on shares configured with read only = yes. Due to missing SMB-layer access checks, authenticated users with underlying filesystem write permissions may create or delete reparse point metadata through SMB operations even on read-only exports. This could allow modification of SMB-visible file behavior, including converting files into symbolic links or other reparse point types.
+</code>
+
+- [sweetpotatohack/CVE-2026-1933](https://github.com/sweetpotatohack/CVE-2026-1933)
+
 ### CVE-2026-1937 (2026-02-18)
 
 <code>The YayMail – WooCommerce Email Customizer plugin for WordPress is vulnerable to unauthorized modification of data that can lead to privilege escalation due to a missing capability check on the `yaymail_import_state` AJAX action in all versions up to, and including, 4.3.2. This makes it possible for authenticated attackers, with Shop Manager-level access and above, to update arbitrary options on the WordPress site. This can be leveraged to update the default role for registration to administrator and enable user registration for attackers to gain administrative user access to a vulnerable site.
@@ -810,6 +817,13 @@
 </code>
 
 - [xiaoqiMikko/jetty-line-check](https://github.com/xiaoqiMikko/jetty-line-check)
+
+### CVE-2026-2340 (2026-05-27)
+
+<code>A flaw was found in Samba’s vfs_worm module. The module is intended to provide write-once, read-many (WORM) protections by preventing modification of files after a configurable grace period. Due to insufficient validation during rename operations, an authenticated user with write access to a share could overwrite a protected file by renaming a newly created file over the existing WORM-protected file.
+</code>
+
+- [sweetpotatohack/CVE-2026-2340](https://github.com/sweetpotatohack/CVE-2026-2340)
 
 ### CVE-2026-2395 (2026-07-22)
 
@@ -1002,6 +1016,13 @@
 </code>
 
 - [llgsjsm/CVE-2026-3008](https://github.com/llgsjsm/CVE-2026-3008)
+
+### CVE-2026-3012 (2026-05-27)
+
+<code>A flaw was found in Samba’s certificate auto-enrollment Group Policy handling. When certificate auto-enrollment is enabled, Samba may retrieve a CA certificate over an unencrypted HTTP connection and install it into the local trust store without proper verification. An attacker with the ability to intercept or redirect network traffic could exploit this behavior to supply a malicious certificate authority certificate, potentially allowing interception or spoofing of trusted communications.
+</code>
+
+- [sweetpotatohack/CVE-2026-3012](https://github.com/sweetpotatohack/CVE-2026-3012)
 
 ### CVE-2026-3030
 - [George0Papasotiriou/CVE-2026-3030-Prototype-Pollution-in-JSON-Merge-Patch](https://github.com/George0Papasotiriou/CVE-2026-3030-Prototype-Pollution-in-JSON-Merge-Patch)
@@ -1411,6 +1432,7 @@
 </code>
 
 - [SafeBreach-Labs/ForgottenButNotGone](https://github.com/SafeBreach-Labs/ForgottenButNotGone)
+- [sweetpotatohack/CVE-2026-4408](https://github.com/sweetpotatohack/CVE-2026-4408)
 
 ### CVE-2026-4444 (2026-03-20)
 
@@ -1432,6 +1454,7 @@
 - [ClearLotus-git/CVE-2026-4480-PoC](https://github.com/ClearLotus-git/CVE-2026-4480-PoC)
 - [timgad794/Abducted-HTB-Writeup](https://github.com/timgad794/Abducted-HTB-Writeup)
 - [AlanNewberry/CVE-2026-4480-samba-print-command-injection-rce](https://github.com/AlanNewberry/CVE-2026-4480-samba-print-command-injection-rce)
+- [sweetpotatohack/CVE-2026-4480](https://github.com/sweetpotatohack/CVE-2026-4480)
 
 ### CVE-2026-4484 (2026-03-26)
 
@@ -4393,6 +4416,13 @@
 
 - [murrez/CVE-2026-18143](https://github.com/murrez/CVE-2026-18143)
 - [Wayang1337/CVE-2026-18143](https://github.com/Wayang1337/CVE-2026-18143)
+
+### CVE-2026-18147 (2026-09-09)
+
+<code>A flaw was found in FreeIPA. An unauthenticated remote attacker could exploit a DOM Cross-Site Scripting (XSS) vulnerability in the FreeIPA/IdM Web UI password reset page. By enticing a victim to click a specially crafted link and complete a password reset, the attacker could inject and execute arbitrary JavaScript code. This allows the attacker to perform actions within the victim's authenticated session, potentially leading to full administrative control if an IdM administrator is targeted.
+</code>
+
+- [sweetpotatohack/CVE-2026-18147](https://github.com/sweetpotatohack/CVE-2026-18147)
 
 ### CVE-2026-18220 (2026-07-29)
 
@@ -15873,6 +15903,7 @@
 </code>
 
 - [DevAli00/CVE-2026-58221](https://github.com/DevAli00/CVE-2026-58221)
+- [sweetpotatohack/CVE-2026-58221](https://github.com/sweetpotatohack/CVE-2026-58221)
 
 ### CVE-2026-58222 (2026-07-30)
 
@@ -15880,6 +15911,7 @@
 </code>
 
 - [abdelaaziz0/KDSExtract](https://github.com/abdelaaziz0/KDSExtract)
+- [sweetpotatohack/CVE-2026-58222](https://github.com/sweetpotatohack/CVE-2026-58222)
 
 ### CVE-2026-58225 (2026-07-10)
 
@@ -16117,6 +16149,27 @@
 </code>
 
 - [googlesky/CVE-2026-59442](https://github.com/googlesky/CVE-2026-59442)
+
+### CVE-2026-59462
+- [daehyuh/CVE-2026-59462](https://github.com/daehyuh/CVE-2026-59462)
+
+### CVE-2026-59463
+- [daehyuh/CVE-2026-59463](https://github.com/daehyuh/CVE-2026-59463)
+
+### CVE-2026-59464
+- [daehyuh/CVE-2026-59464](https://github.com/daehyuh/CVE-2026-59464)
+
+### CVE-2026-59465
+- [daehyuh/CVE-2026-59465](https://github.com/daehyuh/CVE-2026-59465)
+
+### CVE-2026-59480
+- [daehyuh/CVE-2026-59480](https://github.com/daehyuh/CVE-2026-59480)
+
+### CVE-2026-59483
+- [daehyuh/CVE-2026-59483](https://github.com/daehyuh/CVE-2026-59483)
+
+### CVE-2026-59493
+- [daehyuh/CVE-2026-59493](https://github.com/daehyuh/CVE-2026-59493)
 
 ### CVE-2026-59550 (2026-07-27)
 
@@ -16672,6 +16725,7 @@
 - [bakos-sandor-nx/teamcity-cve-2026-63077-remediation](https://github.com/bakos-sandor-nx/teamcity-cve-2026-63077-remediation)
 - [basesixtythree/B63-POC-CVE-2026-63077](https://github.com/basesixtythree/B63-POC-CVE-2026-63077)
 - [Zwique/CVE-2026-63077](https://github.com/Zwique/CVE-2026-63077)
+- [araizcorp/CVE-2026-63077-HADES-TC](https://github.com/araizcorp/CVE-2026-63077-HADES-TC)
 
 ### CVE-2026-63129 (2026-11-18)
 
@@ -18978,6 +19032,7 @@
 </code>
 
 - [BrainBob/CVE-2026-76578](https://github.com/BrainBob/CVE-2026-76578)
+- [sweetpotatohack/CVE-2026-76578](https://github.com/sweetpotatohack/CVE-2026-76578)
 
 ### CVE-2026-76581 (2026-08-28)
 
@@ -20258,6 +20313,14 @@
 </code>
 
 - [SneakyNachos/CVE-2026-85048-the-gpu-died](https://github.com/SneakyNachos/CVE-2026-85048-the-gpu-died)
+
+### CVE-2026-85091 (2026-09-03)
+
+<code>zlib 1.2.11 through 1.3.2 contains a heap buffer overflow: after an underlying write() fails, gz_write() returns without resetting strm.next_in, leaving it pointed at the caller's buffer. A later gz* write call then derives a position from the stale pointer and writes past a heap allocation; any write() failure reaches it, including EPIPE on a blocking descriptor, and in versions before 1.3.1.2 the failed write must be followed by a gzclearerr() call.
+</code>
+
+- [coboliqcom/zlib-hardened-c](https://github.com/coboliqcom/zlib-hardened-c)
+- [coboliqcom/cve-2026-85091-zlib-safe-rust](https://github.com/coboliqcom/cve-2026-85091-zlib-safe-rust)
 
 ### CVE-2026-85097 (2026-10-08)
 
@@ -22687,8 +22750,6 @@
 - [jonrazta89/1Root-S26](https://github.com/jonrazta89/1Root-S26)
 - [LJ6776/HonorTempRoot](https://github.com/LJ6776/HonorTempRoot)
 - [YOUIMARK/cve-2026-99491-vivo-x100s-temproot](https://github.com/YOUIMARK/cve-2026-99491-vivo-x100s-temproot)
-- [Ff428/SM-S9480-OneUI9-TempRoot](https://github.com/Ff428/SM-S9480-OneUI9-TempRoot)
-- [fengnanrui/Henry-Root](https://github.com/fengnanrui/Henry-Root)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -23107,6 +23168,13 @@
 - [horizon3ai/CVE-2026-102489](https://github.com/horizon3ai/CVE-2026-102489)
 - [Hunt-Benito/the-cookie-in-the-error-message-cve-2026-102489-zammad-session-hijack-to-rce](https://github.com/Hunt-Benito/the-cookie-in-the-error-message-cve-2026-102489-zammad-session-hijack-to-rce)
 - [1xPwn/CVE-2026-102489](https://github.com/1xPwn/CVE-2026-102489)
+
+### CVE-2026-102498 (2026-12-03)
+
+<code>A flaw was found in FreeIPA. The VLV feature entry's ACI grants the proxy right to unauthenticated clients. An unauthenticated LDAP client can exploit this, combined with how the directory server evaluates proxied authorization, to be authorized as the built-in administrator for operations within the ACI's scope, and to add configuration entries there via a separately delegated permission. This allows a remote, unauthenticated attacker to obtain administrator-equivalent write access under cn=config, which can be further escalated to full FreeIPA administrator compromise once the planted configuration is loaded on the next server restart.
+</code>
+
+- [sweetpotatohack/CVE-2026-102498](https://github.com/sweetpotatohack/CVE-2026-102498)
 
 ### CVE-2026-102578 (2026-09-30)
 
@@ -23910,7 +23978,9 @@
 - [tc4dy/CVE-2026-105519-PoC-Exploit](https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit)
 - [basesixtythree/B63-POC-CVE-2026-105519](https://github.com/basesixtythree/B63-POC-CVE-2026-105519)
 - [funwithscience-org/iis-dec2026-checks](https://github.com/funwithscience-org/iis-dec2026-checks)
+- [araizcorp/CVE-2026-105519-JANUS-IIS](https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS)
 - [lrash/iis-nemesiis-sweep](https://github.com/lrash/iis-nemesiis-sweep)
+- [secplayground/cve-2026-105519-scanner](https://github.com/secplayground/cve-2026-105519-scanner)
 
 ### CVE-2026-105642 (2026-10-05)
 
@@ -24364,6 +24434,13 @@
 - [FurkanKAYAPINAR/CVE-2026-108097](https://github.com/FurkanKAYAPINAR/CVE-2026-108097)
 - [fortbridge/cve-2026-108097-research](https://github.com/fortbridge/cve-2026-108097-research)
 - [ExDev994/CVE-2026-108097](https://github.com/ExDev994/CVE-2026-108097)
+
+### CVE-2026-108122 (2026-11-30)
+
+<code>A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribute written on the next password change is a predictable all-zero value instead of being left unset. FreeIPA's Samba passdb backend accepts this value without validating its contents, allowing a remote attacker who knows a valid username to authenticate as that user via Samba NTLM pass-the-hash, without a password. On servers configured for Active Directory trust, this can allow impersonation of privileged accounts and unauthorized access to, or modification of, cross-forest trust configuration.
+</code>
+
+- [sweetpotatohack/CVE-2026-108122](https://github.com/sweetpotatohack/CVE-2026-108122)
 
 ### CVE-2026-108360 (2026-10-22)
 
@@ -25318,6 +25395,7 @@
 - [avrevic/php2shell-plain](https://github.com/avrevic/php2shell-plain)
 - [avrevic/php2shell-lean-chase](https://github.com/avrevic/php2shell-lean-chase)
 - [avrevic/php2shell-lean-plain](https://github.com/avrevic/php2shell-lean-plain)
+- [siedysoes/php2shell-scanner](https://github.com/siedysoes/php2shell-scanner)
 - [lanz/php2shell-coverage-check](https://github.com/lanz/php2shell-coverage-check)
 - [lutfizp/php2shell-lab](https://github.com/lutfizp/php2shell-lab)
 - [LiliNothere/CVE-2026-109618](https://github.com/LiliNothere/CVE-2026-109618)
@@ -25364,6 +25442,7 @@
 - [fleajion/PHP2shell-Labs](https://github.com/fleajion/PHP2shell-Labs)
 - [marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit](https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit)
 - [sweetpotatohack/CVE-2026-109618](https://github.com/sweetpotatohack/CVE-2026-109618)
+- [Abin-Sec/PHP2Shell-Security-Checker](https://github.com/Abin-Sec/PHP2Shell-Security-Checker)
 
 ### CVE-2026-109619 (2026-10-21)
 
@@ -26585,6 +26664,13 @@
 </code>
 
 - [sweetpotatohack/CVE-2026-115422](https://github.com/sweetpotatohack/CVE-2026-115422)
+
+### CVE-2026-115423 (2026-12-01)
+
+<code>A flaw was found in FreeIPA. An access control instruction (ACI) intended to allow presence-checking on password and Kerberos principal-key attributes grants unrestricted SEARCH rights on userPassword and krbPrincipalKey to all authenticated users. Because the SEARCH right in 389 Directory Server permits any filter type including explicit ordering filters, an ordinary authenticated user can reconstruct stored credential verifiers and encrypted principal-key\nrecords byte-by-byte without requiring Virtual List View access.
+</code>
+
+- [sweetpotatohack/CVE-2026-115423](https://github.com/sweetpotatohack/CVE-2026-115423)
 
 ### CVE-2026-115463 (2026-11-19)
 
@@ -28363,12 +28449,18 @@
 
 - [qianlijaingshan/signalk-audit](https://github.com/qianlijaingshan/signalk-audit)
 
+### CVE-2026-123884
+- [daehyuh/CVE-2026-123884](https://github.com/daehyuh/CVE-2026-123884)
+
 ### CVE-2026-123886 (2026-11-23)
 
 <code>Spring Data Elasticsearch replaces positional placeholders in string-based @Query methods with the method arguments before it evaluates SpEL expressions in the resulting query string.\n\n\n\nAs a result, an argument that contains a SpEL expression is evaluated as part of the query, even if the declared query does not use SpEL.\n\n\n\n An application is affected if it passes untrusted input as an argument to a repository query method that declares a @Query with positional placeholders.\n\n\n\nIn that case, a remote attacker can execute arbitrary code in the application, and repeated requests can exhaust memory through the unbounded expression cache.
 </code>
 
 - [googlesky/CVE-2026-123886](https://github.com/googlesky/CVE-2026-123886)
+
+### CVE-2026-123888
+- [daehyuh/CVE-2026-123888](https://github.com/daehyuh/CVE-2026-123888)
 
 ### CVE-2026-123890 (2026-11-19)
 
@@ -29204,6 +29296,8 @@
 - [Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide)
 - [dinosn/CVE-2026-127227](https://github.com/dinosn/CVE-2026-127227)
 - [moldabekov/cve-2026-127227](https://github.com/moldabekov/cve-2026-127227)
+- [techdevfun/brokerreach](https://github.com/techdevfun/brokerreach)
+- [Dancan254/keycloak-cve-2026-127227](https://github.com/Dancan254/keycloak-cve-2026-127227)
 
 ### CVE-2026-127507 (2026-12-15)
 
@@ -32869,6 +32963,7 @@
 - [achrafzaryouh/CVE-2026-142748](https://github.com/achrafzaryouh/CVE-2026-142748)
 - [Rex50527/CVE-2026-142748](https://github.com/Rex50527/CVE-2026-142748)
 - [bdziyi/CVE-2026-142748](https://github.com/bdziyi/CVE-2026-142748)
+- [gam4er/NemesIIS-CVE-2026-142748](https://github.com/gam4er/NemesIIS-CVE-2026-142748)
 - [godylockz/CVE-2026-142748](https://github.com/godylockz/CVE-2026-142748)
 - [ginnoir/nemeslab](https://github.com/ginnoir/nemeslab)
 - [mainaamos/CVE-2026-142748](https://github.com/mainaamos/CVE-2026-142748)
@@ -32876,7 +32971,6 @@
 - [cleverg0d/NemesIIS-CVE-2026-142748](https://github.com/cleverg0d/NemesIIS-CVE-2026-142748)
 - [gncnpk/nemesiis-honeypot](https://github.com/gncnpk/nemesiis-honeypot)
 - [SimsekBerk/CVE-2026-142748-NemesIIS-Scanner](https://github.com/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner)
-- [Guzzy711/CVE-2026-142748](https://github.com/Guzzy711/CVE-2026-142748)
 - [initconf/nemesiis](https://github.com/initconf/nemesiis)
 - [luizviana/iis2shell](https://github.com/luizviana/iis2shell)
 - [0xlyvio/NemesIIS-RCE-CVE-2026-142748-PoC-Exploit](https://github.com/0xlyvio/NemesIIS-RCE-CVE-2026-142748-PoC-Exploit)
@@ -33101,6 +33195,7 @@
 - [monzaviman/CVE-2026-142748](https://github.com/monzaviman/CVE-2026-142748)
 - [raikoit/CVE-2026-142748-nemesiis-check](https://github.com/raikoit/CVE-2026-142748-nemesiis-check)
 - [alternat0r/nemesiis-detector](https://github.com/alternat0r/nemesiis-detector)
+- [SAIM28826/NemesIIS-CVE-2026-142748](https://github.com/SAIM28826/NemesIIS-CVE-2026-142748)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33122,6 +33217,8 @@
 - [ChaYeWuu/XRING-CVE-2026-143204](https://github.com/ChaYeWuu/XRING-CVE-2026-143204)
 - [muling0721/CVE-2026-143204-kernel4.19](https://github.com/muling0721/CVE-2026-143204-kernel4.19)
 - [Type010/CVE-2026-143204-vivo](https://github.com/Type010/CVE-2026-143204-vivo)
+- [CrystalXYN/cve-2026-143204](https://github.com/CrystalXYN/cve-2026-143204)
+- [Mrqjj/uar-CVE-2026-143204](https://github.com/Mrqjj/uar-CVE-2026-143204)
 
 ### CVE-2026-143382 (2026-12-03)
 
@@ -33406,6 +33503,11 @@
 - [MachoDrone/nosana-disable-ktls](https://github.com/MachoDrone/nosana-disable-ktls)
 - [aymenkmar/dirtywrap-check](https://github.com/aymenkmar/dirtywrap-check)
 - [Anhydrite/dirtywrap](https://github.com/Anhydrite/dirtywrap)
+- [HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android)
+- [coboliqcom/cve-2026-145930-dirty-wrap-ktls-safe-rust](https://github.com/coboliqcom/cve-2026-145930-dirty-wrap-ktls-safe-rust)
+- [gracecondition/CVE-2026-145930-POC](https://github.com/gracecondition/CVE-2026-145930-POC)
+- [durck/dirtywrap-go](https://github.com/durck/dirtywrap-go)
+- [The-DevOps-Daily/dirty-wrap-check](https://github.com/The-DevOps-Daily/dirty-wrap-check)
 
 ### CVE-2026-146431 (2026-12-09)
 
@@ -33643,6 +33745,13 @@
 
 - [D7EAD/CVE-2026-150359](https://github.com/D7EAD/CVE-2026-150359)
 
+### CVE-2026-150447 (2026-12-11)
+
+<code>parse-nested-form-data from 1.0.0 before 1.1.0 contains an inefficient algorithmic complexity vulnerability in parseFormData that allows unauthenticated remote attackers to block the Node.js event loop. Attackers can submit a form field name with a large array index, forcing sparse array compaction via flat and splice to stall the server and deny service.
+</code>
+
+- [0x5t4l1n/CVE-2026-150447](https://github.com/0x5t4l1n/CVE-2026-150447)
+
 ### CVE-2026-150504 (2026-12-12)
 
 <code>Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers knowing an admin password to skip the passkey second factor via /complete-2fa. Attackers can submit the password to /login then POST directly to /complete-2fa to obtain an admin session controlling invitations, media server users, and stored credentials.
@@ -33720,6 +33829,13 @@
 </code>
 
 - [fuckth3w0r1d/nfdump-memory-leak](https://github.com/fuckth3w0r1d/nfdump-memory-leak)
+
+### CVE-2026-151056 (2026-12-17)
+
+<code>SOAP WSDL schema group references resolved without a depth limit can crash PHP.\n\nThe SOAP extension follows xsd:group and xsd:attributeGroup references in the schema of a WSDL document without a depth limit. A group that refers back to itself, or a long chain of groups that refer to one another, exhausts the native stack and terminates the PHP process. An attacker who controls a WSDL that an application loads with SoapClient or SoapServer, for example through a malicious SOAP service, a WSDL fetched over plain HTTP or a WSDL location supplied by users, can crash the process handling the request. On thread-based deployments other requests in the same process fail as well.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.
+</code>
+
+- [Saku0512/CVE-2026-151056-poc](https://github.com/Saku0512/CVE-2026-151056-poc)
 
 ### CVE-2026-151070 (2026-12-17)
 
