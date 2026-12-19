@@ -6492,7 +6492,6 @@
 - [hackervlogofficial/CVE-2026-23918](https://github.com/hackervlogofficial/CVE-2026-23918)
 - [CYFARE/CVE-2026-23918-Apache-HTTP-Server-DoubleFree-PoC](https://github.com/CYFARE/CVE-2026-23918-Apache-HTTP-Server-DoubleFree-PoC)
 - [alt3kx/CVE-2026-23918](https://github.com/alt3kx/CVE-2026-23918)
-- [insomnisec/Detections-CVE-2026-23918](https://github.com/insomnisec/Detections-CVE-2026-23918)
 - [striga-ai/CVE-2026-23918](https://github.com/striga-ai/CVE-2026-23918)
 - [Bencodin/CVE-2026-23918-poc](https://github.com/Bencodin/CVE-2026-23918-poc)
 - [sibersan/apache_audit_cve-2026-23918](https://github.com/sibersan/apache_audit_cve-2026-23918)
@@ -12587,6 +12586,7 @@
 - [xccb666/tb322fc-kernel](https://github.com/xccb666/tb322fc-kernel)
 - [67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot](https://github.com/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot)
 - [jejhssy/redmi-k60-510-root](https://github.com/jejhssy/redmi-k60-510-root)
+- [kknong/KernelSU-WLZ-AN00](https://github.com/kknong/KernelSU-WLZ-AN00)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -22006,6 +22006,13 @@
 
 - [googlesky/CVE-2026-95839](https://github.com/googlesky/CVE-2026-95839)
 
+### CVE-2026-95855 (2026-12-09)
+
+<code>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can run pipelines, rerun workflows, or initiate rollbacks with the victim token permissions. This issue is fixed in version 0.17.0.
+</code>
+
+- [ManoelVictorD/mcp-sem-rebinding](https://github.com/ManoelVictorD/mcp-sem-rebinding)
+
 ### CVE-2026-95856 (2026-12-09)
 
 <code>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.16.1, the run_evaluation_tests tool accepts promptFiles[].fileName as an unconstrained string and interpolates it without quoting into shell commands in a generated CircleCI pipeline configuration. In documented shared-token remote deployments, affected versions require no authentication when REQUIRE_REQUEST_TOKEN is unset, so an unauthenticated network caller can inject commands that execute in the CircleCI job under CIRCLE_TOKEN and can access context or environment secrets; authenticated callers can reach the same sink through other transports. This issue is fixed in version 0.16.1.
@@ -22651,6 +22658,7 @@
 - [Subtle-profound/CVE-2026-99235](https://github.com/Subtle-profound/CVE-2026-99235)
 - [wmdhs12138/CVE-2026-99235-vivo-5.15.197](https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197)
 - [Type010/tracing-cve-2026-99235](https://github.com/Type010/tracing-cve-2026-99235)
+- [xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12)
 
 ### CVE-2026-99273 (2026-11-07)
 
@@ -22769,6 +22777,8 @@
 - [jonrazta89/1Root-S26](https://github.com/jonrazta89/1Root-S26)
 - [LJ6776/HonorTempRoot](https://github.com/LJ6776/HonorTempRoot)
 - [YOUIMARK/cve-2026-99491-vivo-x100s-temproot](https://github.com/YOUIMARK/cve-2026-99491-vivo-x100s-temproot)
+- [cv-superding/stepx-neo-temp-root](https://github.com/cv-superding/stepx-neo-temp-root)
+- [mense/S24U-99491-RootTimer](https://github.com/mense/S24U-99491-RootTimer)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -23998,6 +24008,13 @@
 - [araizcorp/CVE-2026-105519-JANUS-IIS](https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS)
 - [lrash/iis-nemesiis-sweep](https://github.com/lrash/iis-nemesiis-sweep)
 - [secplayground/cve-2026-105519-scanner](https://github.com/secplayground/cve-2026-105519-scanner)
+
+### CVE-2026-105537 (2026-11-10)
+
+<code>Use of uninitialized resource in Mailslot File System allows an authorized attacker to disclose information locally.
+</code>
+
+- [adilalperenciftci/msfs-cve-2026-105537](https://github.com/adilalperenciftci/msfs-cve-2026-105537)
 
 ### CVE-2026-105642 (2026-10-05)
 
@@ -25385,7 +25402,6 @@
 - [riyadh920/php2shell-2026-incident-analysis](https://github.com/riyadh920/php2shell-2026-incident-analysis)
 - [esskslifetech/PROTECTION2Shell](https://github.com/esskslifetech/PROTECTION2Shell)
 - [mehmet-emir-eroglu/PHP2SHELL](https://github.com/mehmet-emir-eroglu/PHP2SHELL)
-- [ys0816/php56-security-backports-rpm](https://github.com/ys0816/php56-security-backports-rpm)
 - [sahmsec/CVE-2026-109618-PHP2SHELL](https://github.com/sahmsec/CVE-2026-109618-PHP2SHELL)
 - [PrasanthNarava/zero-day-php-rce-mitigation](https://github.com/PrasanthNarava/zero-day-php-rce-mitigation)
 - [drekbad/php-search](https://github.com/drekbad/php-search)
@@ -25493,7 +25509,7 @@
 - [solidevil14/php2shell-detections](https://github.com/solidevil14/php2shell-detections)
 - [K2uci/PHP2ShellPOC-CVE-2026-109619](https://github.com/K2uci/PHP2ShellPOC-CVE-2026-109619)
 - [blkph0x/CVE-2026-109619-ZendPipelineLab](https://github.com/blkph0x/CVE-2026-109619-ZendPipelineLab)
-- [LuckyFishOno/php2shell-619-poc](https://github.com/LuckyFishOno/php2shell-619-poc)
+- [NyxCatOno/php2shell-619-poc](https://github.com/NyxCatOno/php2shell-619-poc)
 - [MarceloAstudillo13/Tryhackme-PHP2Shell](https://github.com/MarceloAstudillo13/Tryhackme-PHP2Shell)
 - [Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI](https://github.com/Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI)
 - [luckythandel/archivist-vm](https://github.com/luckythandel/archivist-vm)
@@ -30049,6 +30065,8 @@
 
 - [pjcampbe11/asaftd-vpn-detection](https://github.com/pjcampbe11/asaftd-vpn-detection)
 - [raikoit/CVE-2026-131524-cisco-asa-check](https://github.com/raikoit/CVE-2026-131524-cisco-asa-check)
+- [MrMusaaa/cve-2026-131524-recon](https://github.com/MrMusaaa/cve-2026-131524-recon)
+- [foxcornlab/cisco-asa-ftd-scanner](https://github.com/foxcornlab/cisco-asa-ftd-scanner)
 
 ### CVE-2026-131530 (2026-12-09)
 
@@ -33225,6 +33243,7 @@
 - [Cyber-Ninja-29/ethersnake-sigma-detections](https://github.com/Cyber-Ninja-29/ethersnake-sigma-detections)
 - [th3usz1/NemesIIS-Checker](https://github.com/th3usz1/NemesIIS-Checker)
 - [JustDanz/CVE-2026-142748](https://github.com/JustDanz/CVE-2026-142748)
+- [10021725/CVE-2026-142748-Toolkit-v3.1](https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33248,6 +33267,7 @@
 - [Type010/CVE-2026-143204-vivo](https://github.com/Type010/CVE-2026-143204-vivo)
 - [CrystalXYN/cve-2026-143204](https://github.com/CrystalXYN/cve-2026-143204)
 - [Mrqjj/uar-CVE-2026-143204](https://github.com/Mrqjj/uar-CVE-2026-143204)
+- [evnrowa/vivo-x500-lpe](https://github.com/evnrowa/vivo-x500-lpe)
 
 ### CVE-2026-143382 (2026-12-03)
 
@@ -94690,7 +94710,6 @@
 - [becrevex/Citrix_CVE-2019-19781](https://github.com/becrevex/Citrix_CVE-2019-19781)
 - [unknowndevice64/Exploits_CVE-2019-19781](https://github.com/unknowndevice64/Exploits_CVE-2019-19781)
 - [jamesjguthrie/Shitrix-CVE-2019-19781](https://github.com/jamesjguthrie/Shitrix-CVE-2019-19781)
-- [hollerith/CVE-2019-19781](https://github.com/hollerith/CVE-2019-19781)
 - [aqhmal/CVE-2019-19781](https://github.com/aqhmal/CVE-2019-19781)
 - [MalwareTech/CitrixHoneypot](https://github.com/MalwareTech/CitrixHoneypot)
 - [mekhalleh/citrix_dir_traversal_rce](https://github.com/mekhalleh/citrix_dir_traversal_rce)
@@ -94732,6 +94751,13 @@
 </code>
 
 - [Underwood12/CVE-2019-19782](https://github.com/Underwood12/CVE-2019-19782)
+
+### CVE-2019-19783 (2019-12-16)
+
+<code>An issue was discovered in Cyrus IMAP before 2.5.15, 3.0.x before 3.0.13, and 3.1.x through 3.1.8. If sieve script uploading is allowed (3.x) or certain non-default sieve options are enabled (2.x), a user with a mail account on the service can use a sieve script containing a fileinto directive to create any mailbox with administrator privileges, because of folder mishandling in autosieve_createfolder() in imap/lmtp_sieve.c.
+</code>
+
+- [3453-315h/CVE-2019-19783](https://github.com/3453-315h/CVE-2019-19783)
 
 ### CVE-2019-19842 (2020-01-22)
 
