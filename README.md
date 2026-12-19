@@ -12587,6 +12587,7 @@
 - [67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot](https://github.com/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot)
 - [jejhssy/redmi-k60-510-root](https://github.com/jejhssy/redmi-k60-510-root)
 - [kknong/KernelSU-WLZ-AN00](https://github.com/kknong/KernelSU-WLZ-AN00)
+- [PRTS168/nubia-Z40Pro-temproot](https://github.com/PRTS168/nubia-Z40Pro-temproot)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -12617,6 +12618,7 @@
 - [SecureWithUmer/CVE-2026-43503](https://github.com/SecureWithUmer/CVE-2026-43503)
 - [lieehrdiansyah12/CVE-2026-43503](https://github.com/lieehrdiansyah12/CVE-2026-43503)
 - [bluekachina2/Shark-CVE-2026-43503](https://github.com/bluekachina2/Shark-CVE-2026-43503)
+- [nu11thing/px4tmproot](https://github.com/nu11thing/px4tmproot)
 
 ### CVE-2026-43512 (2026-05-12)
 
@@ -22514,6 +22516,7 @@
 - [cailuoli520/o3root](https://github.com/cailuoli520/o3root)
 - [Ser1-1y/rmg-next-s931b-source](https://github.com/Ser1-1y/rmg-next-s931b-source)
 - [malachinum/SamTimerPrime](https://github.com/malachinum/SamTimerPrime)
+- [shunyungwang/Root-My-Galaxy-S25](https://github.com/shunyungwang/Root-My-Galaxy-S25)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -25490,7 +25493,6 @@
 - [1Nightlovel/CVE-2026-109619](https://github.com/1Nightlovel/CVE-2026-109619)
 - [syrex1013/CVE-2026-109619](https://github.com/syrex1013/CVE-2026-109619)
 - [basesixtythree/B63-POC-CVE-2026-109619](https://github.com/basesixtythree/B63-POC-CVE-2026-109619)
-- [VKKKV/php2shell-exp](https://github.com/VKKKV/php2shell-exp)
 - [baimaobg/php-cve-2026-109619-lab](https://github.com/baimaobg/php-cve-2026-109619-lab)
 - [Prajjwal-Srivastava/php2shell_scanner](https://github.com/Prajjwal-Srivastava/php2shell_scanner)
 - [RuanSerraAzul/CVE-2026-109619-POC](https://github.com/RuanSerraAzul/CVE-2026-109619-POC)
@@ -33244,6 +33246,8 @@
 - [th3usz1/NemesIIS-Checker](https://github.com/th3usz1/NemesIIS-Checker)
 - [JustDanz/CVE-2026-142748](https://github.com/JustDanz/CVE-2026-142748)
 - [10021725/CVE-2026-142748-Toolkit-v3.1](https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1)
+- [johnlodan/nemesiis-rce](https://github.com/johnlodan/nemesiis-rce)
+- [rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH](https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33261,8 +33265,10 @@
 - [dexteon/cve-2026-143204-linux-socket-uaf-poc](https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc)
 - [xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot)
 - [xplicit-dev/CVE-2026-143204-UAR-Android](https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android)
+- [AwesomeHyper/CVE-2026-143204](https://github.com/AwesomeHyper/CVE-2026-143204)
 - [villager1314/CVE-2026-143204-Analysis](https://github.com/villager1314/CVE-2026-143204-Analysis)
 - [ChaYeWuu/XRING-CVE-2026-143204](https://github.com/ChaYeWuu/XRING-CVE-2026-143204)
+- [caodaxian007/uar-419](https://github.com/caodaxian007/uar-419)
 - [muling0721/CVE-2026-143204-kernel4.19](https://github.com/muling0721/CVE-2026-143204-kernel4.19)
 - [Type010/CVE-2026-143204-vivo](https://github.com/Type010/CVE-2026-143204-vivo)
 - [CrystalXYN/cve-2026-143204](https://github.com/CrystalXYN/cve-2026-143204)
@@ -33283,6 +33289,7 @@
 
 - [mc493/kshield](https://github.com/mc493/kshield)
 - [wnstify/cve-2026-143466-addrform-block](https://github.com/wnstify/cve-2026-143466-addrform-block)
+- [BeiChouA/UAR-Android-CVE-2026-143466](https://github.com/BeiChouA/UAR-Android-CVE-2026-143466)
 - [ylh440104/UAR-Android-CVE-2026-143466](https://github.com/ylh440104/UAR-Android-CVE-2026-143466)
 
 ### CVE-2026-143532 (2026-12-07)
@@ -33559,6 +33566,7 @@
 - [durck/dirtywrap-go](https://github.com/durck/dirtywrap-go)
 - [The-DevOps-Daily/dirty-wrap-check](https://github.com/The-DevOps-Daily/dirty-wrap-check)
 - [BusyBox13/CVE-2026-145930](https://github.com/BusyBox13/CVE-2026-145930)
+- [gagaltotal/CVE-2026-145930-poc](https://github.com/gagaltotal/CVE-2026-145930-poc)
 
 ### CVE-2026-146431 (2026-12-09)
 
@@ -88865,6 +88873,13 @@
 
 - [hamm0nz/CVE-2020-18326](https://github.com/hamm0nz/CVE-2020-18326)
 
+### CVE-2020-19248 (2025-02-21)
+
+<code>SQL Injection vulnerability in PbootCMS 1.4.1 in parsing if statements in templates, resulting in a malicious user's ability to contaminate template content by searching for page contamination URLs, thus triggering vulnerabilities when the program uses eval statements to parse templates.
+</code>
+
+- [six5coins/pbootcms-1x-ssti-research](https://github.com/six5coins/pbootcms-1x-ssti-research)
+
 ### CVE-2020-19360 (2021-01-20)
 
 <code>Local file inclusion in FHEM 6.0 allows in fhem/FileLog_logWrapper file parameter can allow an attacker to include a file, which can lead to sensitive information disclosure.
@@ -90627,6 +90642,7 @@
 - [Mohaimenul370/Perform-an-RDP-exploitation-using-the-BlueKeep-vulnerability-CVE-2019-0708-on-Windows](https://github.com/Mohaimenul370/Perform-an-RDP-exploitation-using-the-BlueKeep-vulnerability-CVE-2019-0708-on-Windows)
 - [SebasPV27/Explotacion-RCE-Pentesting-BlueKeep-CVE-2019-0708-](https://github.com/SebasPV27/Explotacion-RCE-Pentesting-BlueKeep-CVE-2019-0708-)
 - [googlesky/CVE-2019-0708](https://github.com/googlesky/CVE-2019-0708)
+- [fathimashaima-cyber/BlueKeep-VAPT](https://github.com/fathimashaima-cyber/BlueKeep-VAPT)
 
 ### CVE-2019-0709 (2019-06-12)
 
