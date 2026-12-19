@@ -2806,6 +2806,7 @@
 - [Riftweld/langflow-cve-2026-9198](https://github.com/Riftweld/langflow-cve-2026-9198)
 - [Edward-w-Jack/CVE-2026-9198](https://github.com/Edward-w-Jack/CVE-2026-9198)
 - [RiadhBenlamine/CVE-2026-9198-exploit](https://github.com/RiadhBenlamine/CVE-2026-9198-exploit)
+- [araizcorp/CVE-2026-9198-FLOWWEAVER](https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER)
 
 ### CVE-2026-9254 (2026-08-24)
 
@@ -9317,7 +9318,6 @@
 - [dinosn/cve-2026-32475-elementor-pro-lab](https://github.com/dinosn/cve-2026-32475-elementor-pro-lab)
 - [4minx/CVE-2026-32475](https://github.com/4minx/CVE-2026-32475)
 - [tenderacer-lgtm/cve-32475-lab](https://github.com/tenderacer-lgtm/cve-32475-lab)
-- [iratusnet/rvg-poc](https://github.com/iratusnet/rvg-poc)
 
 ### CVE-2026-32488 (2026-03-25)
 
@@ -12007,6 +12007,7 @@
 
 - [learner202649/CVE-2026-42271-PoC](https://github.com/learner202649/CVE-2026-42271-PoC)
 - [HORKimhab/CVE-2026-42271](https://github.com/HORKimhab/CVE-2026-42271)
+- [araizcorp/CVE-2026-42271-MCPFORGE](https://github.com/araizcorp/CVE-2026-42271-MCPFORGE)
 
 ### CVE-2026-42281 (2026-05-14)
 
@@ -30685,6 +30686,9 @@
 
 - [googlesky/CVE-2026-133780](https://github.com/googlesky/CVE-2026-133780)
 
+### CVE-2026-133866
+- [Leandro-Kogan/CVE-2026-133866](https://github.com/Leandro-Kogan/CVE-2026-133866)
+
 ### CVE-2026-133949 (2026-11-20)
 
 <code>pip prior to v26.2.2 the certifi bundled with pip contains the compromised eMudhra certificates. \n\n\n\n\nUpgrading to a secure version of pip should be done either by first upgrading Python to a version that rejects the compromised intermediates (CVE-2026-115557) or use hash pinning with a known-secure version of pip. pip is not vulnerable when using a Python version that rejects the compromised certificates. See the references below for more information.
@@ -32645,6 +32649,7 @@
 - [lazywack/vite-CVE-2026-140097-POC](https://github.com/lazywack/vite-CVE-2026-140097-POC)
 - [googlesky/CVE-2026-140097](https://github.com/googlesky/CVE-2026-140097)
 - [numoru-ia/vite-host-check](https://github.com/numoru-ia/vite-host-check)
+- [Quaerendir/cve-2026-140097-vite-audit](https://github.com/Quaerendir/cve-2026-140097-vite-audit)
 
 ### CVE-2026-140102 (2026-11-30)
 
@@ -33219,6 +33224,7 @@
 - [Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC](https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC)
 - [Cyber-Ninja-29/ethersnake-sigma-detections](https://github.com/Cyber-Ninja-29/ethersnake-sigma-detections)
 - [th3usz1/NemesIIS-Checker](https://github.com/th3usz1/NemesIIS-Checker)
+- [JustDanz/CVE-2026-142748](https://github.com/JustDanz/CVE-2026-142748)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33275,6 +33281,7 @@
 
 - [badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945)
 - [scriptssniper/CVE-2026-143945](https://github.com/scriptssniper/CVE-2026-143945)
+- [dringrayson/cve-2026-143945](https://github.com/dringrayson/cve-2026-143945)
 
 ### CVE-2026-143951 (2026-12-09)
 
@@ -33982,6 +33989,20 @@
 </code>
 
 - [googlesky/CVE-2026-155645](https://github.com/googlesky/CVE-2026-155645)
+
+### CVE-2026-155908 (2026-12-18)
+
+<code>Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can send 'Authorization: Access replace-me' to /api/admin/ routes to reset passwords, create accounts and API keys, transfer organization ownership, and forge Secret tokens for any user.
+</code>
+
+- [googlesky/CVE-2026-155908](https://github.com/googlesky/CVE-2026-155908)
+
+### CVE-2026-155919 (2026-12-18)
+
+<code>Lightpanda Browser 1.0.2 before 1.0.10 contains an integer overflow vulnerability in the WebCodecs AudioData constructor that allows attackers to bypass buffer length checks via wrapped size calculations. Attackers can serve a crafted page passing numberOfFrames and numberOfChannels of 2^31, then call AudioData.copyTo() with a large planeIndex to trigger an out-of-bounds read that crashes the shared browser process in CDP mode.
+</code>
+
+- [Teycir/lightpanda-cve](https://github.com/Teycir/lightpanda-cve)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -79038,7 +79059,6 @@
 - [lukwagoasuman/-home-lukewago-Downloads-CVE-2021-23017-Nginx-1.14](https://github.com/lukwagoasuman/-home-lukewago-Downloads-CVE-2021-23017-Nginx-1.14)
 - [Cybervixy/Vulnerability-Management](https://github.com/Cybervixy/Vulnerability-Management)
 - [moften/CVE-2021-23017](https://github.com/moften/CVE-2021-23017)
-- [6lj/EVIL-CVE-2021-23017-Update-2025](https://github.com/6lj/EVIL-CVE-2021-23017-Update-2025)
 
 ### CVE-2021-23132 (2021-03-04)
 
@@ -82562,7 +82582,7 @@
 - [TheoCerveraLede/practica-integradora-ciberseguridad](https://github.com/TheoCerveraLede/practica-integradora-ciberseguridad)
 - [R3leant/CVE-2021-41773](https://github.com/R3leant/CVE-2021-41773)
 - [itsDav804/CVE-2021-41773](https://github.com/itsDav804/CVE-2021-41773)
-- [xlondra/CVE-2021-41773](https://github.com/xlondra/CVE-2021-41773)
+- [Th3D4rkst4r/CVE-2021-41773](https://github.com/Th3D4rkst4r/CVE-2021-41773)
 - [TheoCerveraLede/auditoria-ciberseguridad-ypf](https://github.com/TheoCerveraLede/auditoria-ciberseguridad-ypf)
 - [YunesMa/CVE-2021-41773](https://github.com/YunesMa/CVE-2021-41773)
 - [Axe1592-code/CVE-2021-41773](https://github.com/Axe1592-code/CVE-2021-41773)
@@ -84412,6 +84432,13 @@
 </code>
 
 - [kagancapar/CVE-2021-47881](https://github.com/kagancapar/CVE-2021-47881)
+
+### CVE-2021-48030 (2026-12-17)
+
+<code>http-server-spa 1.0.0 through 1.3.0 contains a path traversal vulnerability in the server.js request handler that allows unauthenticated remote attackers to read files outside the served root. Attackers can send ../ or %2e%2e/ sequences in the request path to read dotted files such as .env, .npmrc, or .git-credentials readable by the process.
+</code>
+
+- [0xVyper/CVE-2021-48030-PoC](https://github.com/0xVyper/CVE-2021-48030-PoC)
 
 ### CVE-2021-56789
 - [DataSurgeon-ds/ds-cve-plugin](https://github.com/DataSurgeon-ds/ds-cve-plugin)
