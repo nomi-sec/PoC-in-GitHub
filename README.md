@@ -12612,6 +12612,7 @@
 - [kknong/KernelSU-WLZ-AN00](https://github.com/kknong/KernelSU-WLZ-AN00)
 - [PRTS168/nubia-Z40Pro-temproot](https://github.com/PRTS168/nubia-Z40Pro-temproot)
 - [heyang1743/JAD-AL80-CVE-2026-43499](https://github.com/heyang1743/JAD-AL80-CVE-2026-43499)
+- [molakesizhanfangguangmang/sharp-803sh-temp-root](https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -22539,6 +22540,7 @@
 - [Type010/timer](https://github.com/Type010/timer)
 - [Sehan64/TimerRoot-EN](https://github.com/Sehan64/TimerRoot-EN)
 - [arpangl/CVE-2026-98260-poc-vivo-x300-pro](https://github.com/arpangl/CVE-2026-98260-poc-vivo-x300-pro)
+- [shunyungwang/Root-My-Lenovo-TB375FC](https://github.com/shunyungwang/Root-My-Lenovo-TB375FC)
 - [cailuoli520/o3root](https://github.com/cailuoli520/o3root)
 - [Ser1-1y/rmg-next-s931b-source](https://github.com/Ser1-1y/rmg-next-s931b-source)
 - [malachinum/SamTimerPrime](https://github.com/malachinum/SamTimerPrime)
@@ -22647,6 +22649,7 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nHID: wacom: fix OOB read in wacom_wac_pen_serial_enforce()\n\nThe 'wacom_wac_pen_serial_enforce()' function may calculate and pass an\ninvalid offset to hid_field_extract(), resulting in memory reads at\nincorrect addresses -- possibly beyond the end of the report.  If a\nfield in the HID descriptor lists more usages than its Report Count\nactually reserves space for, the function's inner 'j' will walk past\nthe end of the field:\n\n</code>
 
 - [woshigenm/CVE-2026-98499](https://github.com/woshigenm/CVE-2026-98499)
+- [Cast131/uhidroot](https://github.com/Cast131/uhidroot)
 
 ### CVE-2026-98937 (2026-10-23)
 
@@ -22809,6 +22812,7 @@
 - [YOUIMARK/cve-2026-99491-vivo-x100s-temproot](https://github.com/YOUIMARK/cve-2026-99491-vivo-x100s-temproot)
 - [cv-superding/stepx-neo-temp-root](https://github.com/cv-superding/stepx-neo-temp-root)
 - [mense/S24U-99491-RootTimer](https://github.com/mense/S24U-99491-RootTimer)
+- [aeroheaven/cve-2026-99491-kernel-elevate](https://github.com/aeroheaven/cve-2026-99491-kernel-elevate)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -25424,7 +25428,6 @@
 - [Lydia-King-K/ddld36-solar-aegis](https://github.com/Lydia-King-K/ddld36-solar-aegis)
 - [psikoma/php2shell-CVE-2026-109618-109619](https://github.com/psikoma/php2shell-CVE-2026-109618-109619)
 - [shellharbor/php-8.1-cve-2026-docker](https://github.com/shellharbor/php-8.1-cve-2026-docker)
-- [esskslifetech/php-secure-patch](https://github.com/esskslifetech/php-secure-patch)
 - [shellharbor/php-7.4-cve-2026-docker](https://github.com/shellharbor/php-7.4-cve-2026-docker)
 - [marceloaugu/php2shell-ubuntu](https://github.com/marceloaugu/php2shell-ubuntu)
 - [piVentures/php2shell-agentic-offsec](https://github.com/piVentures/php2shell-agentic-offsec)
@@ -30390,6 +30393,13 @@
 - [LLCForge/CVE-2026-133117](https://github.com/LLCForge/CVE-2026-133117)
 - [cveForge/CVE-2026-133117](https://github.com/cveForge/CVE-2026-133117)
 
+### CVE-2026-133146 (2026-12-17)
+
+<code>An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.
+</code>
+
+- [foxcornlab/pingam-scanner](https://github.com/foxcornlab/pingam-scanner)
+
 ### CVE-2026-133168 (2026-11-19)
 
 <code>OFFIS DCMTK 3.7.1 contains a heap buffer overflow vulnerability in togglePlanarConfiguration8 and togglePlanarConfiguration16 in djcodece.cc, which compute row offsets using rows instead of columns. Attackers can supply a crafted color-by-plane DICOM image with more rows than columns that is compressed with the true-lossless JPEG codec to corrupt heap memory, causing crashes and potentially code execution.
@@ -33287,6 +33297,8 @@
 - [cybernerddd/NemesIIS-CVE-2026-142748-Exploit](https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit)
 - [Thorarin/RotateMachineKeys](https://github.com/Thorarin/RotateMachineKeys)
 - [Fiendglerejuvenate/sftynx](https://github.com/Fiendglerejuvenate/sftynx)
+- [MrDreamReal/NemesIIS-Ultima](https://github.com/MrDreamReal/NemesIIS-Ultima)
+- [Orideum-Inc/VULDEC202026SCAN](https://github.com/Orideum-Inc/VULDEC202026SCAN)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33331,6 +33343,7 @@
 - [wnstify/cve-2026-143466-addrform-block](https://github.com/wnstify/cve-2026-143466-addrform-block)
 - [BeiChouA/UAR-Android-CVE-2026-143466](https://github.com/BeiChouA/UAR-Android-CVE-2026-143466)
 - [ylh440104/UAR-Android-CVE-2026-143466](https://github.com/ylh440104/UAR-Android-CVE-2026-143466)
+- [FuckYourAndroid/UAR-Android-CVE-2026-143466](https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466)
 
 ### CVE-2026-143532 (2026-12-07)
 
@@ -33610,6 +33623,7 @@
 - [BusyBox13/CVE-2026-145930](https://github.com/BusyBox13/CVE-2026-145930)
 - [gagaltotal/CVE-2026-145930-poc](https://github.com/gagaltotal/CVE-2026-145930-poc)
 - [leon1006965/PuraRoot](https://github.com/leon1006965/PuraRoot)
+- [Cubiaa/CVE-2026-145930-go](https://github.com/Cubiaa/CVE-2026-145930-go)
 
 ### CVE-2026-146431 (2026-12-09)
 
@@ -33856,6 +33870,13 @@
 
 - [dotlinux26/pathway-disclosure](https://github.com/dotlinux26/pathway-disclosure)
 
+### CVE-2026-150238 (2026-12-17)
+
+<code>@agent-infra/mcp-server-filesystem through 1.2.29, an MCP filesystem server in the archived ByteDance UI-TARS-desktop project, contains a path traversal vulnerability in validatePath() that allows MCP clients, including AI agents acting on a chat prompt, to read files outside the configured allowed directories through the read_file tool. The allowed-directory check compares the normalized requested path with String.prototype.startsWith() against each allowed directory without enforcing a path separator boundary, so a sibling directory whose name begins with an allowed directory's name passes validation. For example, with --allowed-directories /home/ubuntu/folder, a read_file request for /home/ubuntu/folder_backup/test_backup.txt, or the relative path folder_backup/test_backup.txt, returns the file contents, while paths outside the shared prefix such as /home/ubuntu/another_folder are correctly denied.
+</code>
+
+- [ManoelVictorD/pasta-sem-fuga-mcp](https://github.com/ManoelVictorD/pasta-sem-fuga-mcp)
+
 ### CVE-2026-150239 (2026-12-17)
 
 <code>rsyncwrapper versions prior to 4.0.0 contain an OS command injection vulnerability in lib/rsyncwrapper.js. The library always assembles the rsync invocation as a single command string and executes it through a shell, using /bin/sh -c on POSIX systems and cmd.exe /s /c on Windows. Its only sanitizer, escapeSpaces(), escapes space characters only and is applied only to the src, dest, include, exclude and excludeFirst options, while the host, port, privateKey and sshCmdArgs options are interpolated without any escaping. Shell metacharacters such as ;, |, &amp;, $(), backticks, redirection operators and newlines therefore pass through unmodified. An attacker who can influence any option value passed to rsyncwrapper by a consuming application, such as a user-supplied file path or host name in a backup, sync or deployment service, can execute arbitrary operating system commands with the privileges of the Node.js process.
@@ -34096,8 +34117,15 @@
 
 - [Teycir/lightpanda-cve](https://github.com/Teycir/lightpanda-cve)
 
-### CVE-2026-155970
+### CVE-2026-155970 (2026-12-20)
+
+<code>A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by this vulnerability is an unknown functionality of the file mhs_diagnose.cgi of the component minihttpd_root. Performing a manipulation of the argument diagAddr results in os command injection. The attack is possible to be carried out remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
 - [miguelgonpam/CVE-2026-155970](https://github.com/miguelgonpam/CVE-2026-155970)
+
+### CVE-2026-156237
+- [tyldx/shandong-school-deeplink-jsbridge](https://github.com/tyldx/shandong-school-deeplink-jsbridge)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -42125,6 +42153,13 @@
 
 - [demining/Pixnapping-Attack-on-Android](https://github.com/demining/Pixnapping-Attack-on-Android)
 - [Ife-cyb/CYB-401-Pixnapping-CVE-2025-48561](https://github.com/Ife-cyb/CYB-401-Pixnapping-CVE-2025-48561)
+
+### CVE-2025-48572 (2025-12-08)
+
+<code>In multiple locations, there is a possible way to launch activities from the background due to a permissions bypass. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.
+</code>
+
+- [StevenCCCCC/CVE-2025-48572-vulnerability-exp](https://github.com/StevenCCCCC/CVE-2025-48572-vulnerability-exp)
 
 ### CVE-2025-48583 (2025-12-08)
 
@@ -98827,6 +98862,7 @@
 - [johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study](https://github.com/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study)
 - [johnyProDev/CVE-2018-1002200-PoC](https://github.com/johnyProDev/CVE-2018-1002200-PoC)
 - [johnyProDev/CVE-2018-1002200-Writeup](https://github.com/johnyProDev/CVE-2018-1002200-Writeup)
+- [johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling](https://github.com/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling)
 
 ### CVE-2018-1002201 (2018-07-25)
 
@@ -102299,7 +102335,7 @@
 - [GonzaBot/kernel-exploit-dirtycow](https://github.com/GonzaBot/kernel-exploit-dirtycow)
 - [gogooma125732/CVE-2016-5195](https://github.com/gogooma125732/CVE-2016-5195)
 - [AlonsoJuan1994/Escalamiento-de-Privilegios-usando-el-Kernel-Exploit-Dirty-Cow](https://github.com/AlonsoJuan1994/Escalamiento-de-Privilegios-usando-el-Kernel-Exploit-Dirty-Cow)
-- [voidgguy/lenovo-a1000g-mt8317-A412_01_09_130907-kernel-3.4.0-root-cve-2016-5195](https://github.com/voidgguy/lenovo-a1000g-mt8317-A412_01_09_130907-kernel-3.4.0-root-cve-2016-5195)
+- [vluxdev/lenovo-a1000g-mt8317-A412_01_09_130907-kernel-3.4.0-root-cve-2016-5195](https://github.com/vluxdev/lenovo-a1000g-mt8317-A412_01_09_130907-kernel-3.4.0-root-cve-2016-5195)
 - [KongQBin/CVE-2016-5195](https://github.com/KongQBin/CVE-2016-5195)
 - [vudangducminh/CVE-2016-5195](https://github.com/vudangducminh/CVE-2016-5195)
 - [Mr-Ochobot/CVE-2016-5195](https://github.com/Mr-Ochobot/CVE-2016-5195)
