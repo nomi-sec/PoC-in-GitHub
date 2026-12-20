@@ -6391,6 +6391,7 @@
 - [sonnelon/CVE-2026-23744-PoC](https://github.com/sonnelon/CVE-2026-23744-PoC)
 - [itsC1SCO/mcpjam-to-root](https://github.com/itsC1SCO/mcpjam-to-root)
 - [01xJB/CVE-2026-23744-POC](https://github.com/01xJB/CVE-2026-23744-POC)
+- [dua2z3rr/CVE-2026-23744-PoC](https://github.com/dua2z3rr/CVE-2026-23744-PoC)
 
 ### CVE-2026-23745 (2026-01-16)
 
@@ -12614,6 +12615,7 @@
 - [heyang1743/JAD-AL80-CVE-2026-43499](https://github.com/heyang1743/JAD-AL80-CVE-2026-43499)
 - [molakesizhanfangguangmang/sharp-803sh-temp-root](https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root)
 - [FatBrother1/k40-kernelsu-repo](https://github.com/FatBrother1/k40-kernelsu-repo)
+- [starman2k01/echo-show-15-ghostlock](https://github.com/starman2k01/echo-show-15-ghostlock)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -16103,7 +16105,6 @@
 <code>ELRequestMatcher evaluates a provided SpEL expression against an unrestricted evaluation context that grants full reflection, type references, and arbitrary method invocation, rather than a context limited to its documented request-matching operations.\n\n\n\n Because Spring Framework's data binding auto-discovers a property editor for this type by naming convention, an application that binds untrusted input to a bean property of this matcher type can have that input evaluated as a SpEL expression under this permissive context, if invoked by the application.\n\n\n\n This can allow an attacker who controls such bound input to achieve remote code execution in the application's process.
 </code>
 
-- [afernandesvigo/PoC-CVE-2026-59273](https://github.com/afernandesvigo/PoC-CVE-2026-59273)
 - [abraxas/cve-2026-59273-spring-security-elmatcher](https://github.com/abraxas/cve-2026-59273-spring-security-elmatcher)
 
 ### CVE-2026-59309 (2026-07-30)
@@ -20951,7 +20952,6 @@
 - [bhideki/CVE-2026-87902](https://github.com/bhideki/CVE-2026-87902)
 - [tc4dy/CVE-2026-87902-Toolkit](https://github.com/tc4dy/CVE-2026-87902-Toolkit)
 - [nextco/wordpress-cve-2026-87902](https://github.com/nextco/wordpress-cve-2026-87902)
-- [zyphorixofficialmain-lab/cve-2026-87902](https://github.com/zyphorixofficialmain-lab/cve-2026-87902)
 - [crowsec-edtech/CVE-2026-87902](https://github.com/crowsec-edtech/CVE-2026-87902)
 - [joaovicdev/EXPLOIT-CVE-2026-87902](https://github.com/joaovicdev/EXPLOIT-CVE-2026-87902)
 - [SVTagan/WP-CVE-2026-87902](https://github.com/SVTagan/WP-CVE-2026-87902)
@@ -22668,6 +22668,7 @@
 - [cveForge/CVE-2026-98432](https://github.com/cveForge/CVE-2026-98432)
 - [CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432](https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432)
 - [wzjwzjsd/cve-2026-98432-tcp-uaf](https://github.com/wzjwzjsd/cve-2026-98432-tcp-uaf)
+- [cyberpanda/CVE-2026-98432-checker](https://github.com/cyberpanda/CVE-2026-98432-checker)
 
 ### CVE-2026-98499 (2026-10-18)
 
@@ -27280,6 +27281,9 @@
 ### CVE-2026-117226
 - [xherogasm/CVE-Disclosures](https://github.com/xherogasm/CVE-Disclosures)
 
+### CVE-2026-117348
+- [GuiSchet/CVE-2026-117348-research](https://github.com/GuiSchet/CVE-2026-117348-research)
+
 ### CVE-2026-117368
 - [yukinkoNo1/prestashop-security-advisories](https://github.com/yukinkoNo1/prestashop-security-advisories)
 
@@ -27703,6 +27707,13 @@
 </code>
 
 - [karollooool/CVE-2026-119987-writeup](https://github.com/karollooool/CVE-2026-119987-writeup)
+
+### CVE-2026-120017 (2026-11-10)
+
+<code>SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.
+</code>
+
+- [helixml/sap-saml-ebpf-shield](https://github.com/helixml/sap-saml-ebpf-shield)
 
 ### CVE-2026-120019 (2026-10-31)
 
@@ -28890,6 +28901,7 @@
 - [3tternp/wp-rocket-cve-2026-125812-check](https://github.com/3tternp/wp-rocket-cve-2026-125812-check)
 - [hashgraph-online/cve-2026-125812-wp-rocket-rce](https://github.com/hashgraph-online/cve-2026-125812-wp-rocket-rce)
 - [h0tak88r/rmit-marker](https://github.com/h0tak88r/rmit-marker)
+- [alsoftspoken/CVE-2026-125812](https://github.com/alsoftspoken/CVE-2026-125812)
 
 ### CVE-2026-125855 (2026-11-13)
 
@@ -32286,6 +32298,7 @@
 </code>
 
 - [foxcornlab/teamcity-scanner](https://github.com/foxcornlab/teamcity-scanner)
+- [pr0metheusunbound/teamcity-agent-check](https://github.com/pr0metheusunbound/teamcity-agent-check)
 
 ### CVE-2026-136950 (2026-11-26)
 
@@ -33324,6 +33337,16 @@
 - [MrDreamReal/NemesIIS-Ultima](https://github.com/MrDreamReal/NemesIIS-Ultima)
 - [Orideum-Inc/VULDEC202026SCAN](https://github.com/Orideum-Inc/VULDEC202026SCAN)
 - [a1ohadance/nemesiis-scanner](https://github.com/a1ohadance/nemesiis-scanner)
+- [ClaudeStabile/nemesiis_ip](https://github.com/ClaudeStabile/nemesiis_ip)
+
+### CVE-2026-143147 (2026-12-03)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: keep XFRM headers out of corked skb lengths\n\n__ip_append_data() allocates space for dst.header_len in the first skb,\nbut includes that space in skb-&gt;len until __ip_make_skb() pulls it.\nFragment accounting uses an MTU that already excludes the XFRM headers.\nAs a result, the next skb can have a fraggap larger than its capped\ndatalen, and skb_copy_and_csum_bits() can overwrite its shared info.\n\nFor example, five AH tunnel states can reserve 500 bytes while leaving\nan effective MTU of 348. With 40 bytes of IPv4 options, the second skb\nhas room for 288 bytes of fragment data but receives a 500-byte gap\ncopy. The overwritten shared info is subsequently consumed by the skb\nrelease paths.\n\nReserve the XFRM headers together with the link-layer headroom instead.\nThis keeps skb-&gt;len, the gap-copy offsets and the trim lengths relative\nto the IPv4 packet throughout corking. The network and transport header\naddresses and the headroom available to XFRM at output are unchanged.\nBoth paged and linear allocations, including subsequent corked appends,\nuse the corrected accounting.
+</code>
+
+- [tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1](https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1)
+- [tsalulsatou/CVE-2026-143147-PoC-pagecache](https://github.com/tsalulsatou/CVE-2026-143147-PoC-pagecache)
+- [tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2](https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33352,6 +33375,7 @@
 - [evnrowa/vivo-x500-lpe](https://github.com/evnrowa/vivo-x500-lpe)
 - [Ki123e/143204](https://github.com/Ki123e/143204)
 - [FuckYourAndroid/CVE-2026-143204](https://github.com/FuckYourAndroid/CVE-2026-143204)
+- [mingyu0401/CVE-2026-143204-WinPad](https://github.com/mingyu0401/CVE-2026-143204-WinPad)
 
 ### CVE-2026-143382 (2026-12-03)
 
@@ -34064,6 +34088,13 @@
 
 - [googlesky/CVE-2026-151973](https://github.com/googlesky/CVE-2026-151973)
 
+### CVE-2026-152070 (2026-12-17)
+
+<code>Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel &amp; WHM (Linux) before build 1.9.3.1039.
+</code>
+
+- [Christbowel/CVE-2026-152070-152079-POC](https://github.com/Christbowel/CVE-2026-152070-152079-POC)
+
 ### CVE-2026-152654 (2026-12-17)
 
 <code>The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.
@@ -34137,6 +34168,13 @@
 </code>
 
 - [dinosn/CVE-2026-155121](https://github.com/dinosn/CVE-2026-155121)
+
+### CVE-2026-155441 (2026-12-19)
+
+<code>In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request.
+</code>
+
+- [gh5sty/CVE-2026-155441-](https://github.com/gh5sty/CVE-2026-155441-)
 
 ### CVE-2026-155645 (2026-12-18)
 
@@ -67401,7 +67439,6 @@
 - [TAVARDT-France/http2-kernel-dos-resilience-checker-fr](https://github.com/TAVARDT-France/http2-kernel-dos-resilience-checker-fr)
 - [TAVARDT-Italia/http2-kernel-dos-resilience-checker-it](https://github.com/TAVARDT-Italia/http2-kernel-dos-resilience-checker-it)
 - [efekirbas/CVE-2023-44487-PoC](https://github.com/efekirbas/CVE-2023-44487-PoC)
-- [danieljohnmorris/rattle-h2](https://github.com/danieljohnmorris/rattle-h2)
 
 ### CVE-2023-44758 (2023-10-06)
 
@@ -82938,6 +82975,7 @@
 - [ly4k/Pachine](https://github.com/ly4k/Pachine)
 - [cybersecurityworks553/noPac-detection](https://github.com/cybersecurityworks553/noPac-detection)
 - [xLTJ/noPac](https://github.com/xLTJ/noPac)
+- [araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC](https://github.com/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC)
 
 ### CVE-2021-42287 (2021-11-10)
 
@@ -96858,6 +96896,7 @@
 
 - [lsw29475/CVE-2018-8611](https://github.com/lsw29475/CVE-2018-8611)
 - [ahm3dgg/cve-2018-8611](https://github.com/ahm3dgg/cve-2018-8611)
+- [0xNullShadow/CVE-2018-8611-PoC](https://github.com/0xNullShadow/CVE-2018-8611-PoC)
 
 ### CVE-2018-8639 (2018-12-12)
 
