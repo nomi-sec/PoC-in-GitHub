@@ -17531,6 +17531,7 @@
 </code>
 
 - [theopaid/CVE-2026-66748-Camaleon-CMS---Authenticated-RCE-via-select_eval-Custom-Field](https://github.com/theopaid/CVE-2026-66748-Camaleon-CMS---Authenticated-RCE-via-select_eval-Custom-Field)
+- [arielmazor/CVE-2026-66748](https://github.com/arielmazor/CVE-2026-66748)
 
 ### CVE-2026-66749 (2026-07-28)
 
@@ -24031,6 +24032,7 @@
 - [valystrum/Valystrum-CVE-2026-105519-Hunt](https://github.com/valystrum/Valystrum-CVE-2026-105519-Hunt)
 - [3tternp/CVE-2026-105519-IIS-Checker](https://github.com/3tternp/CVE-2026-105519-IIS-Checker)
 - [litobro/CVE-2026-105519_check](https://github.com/litobro/CVE-2026-105519_check)
+- [um3b0shi/CVE-2026-105519](https://github.com/um3b0shi/CVE-2026-105519)
 - [tc4dy/CVE-2026-105519-PoC-Exploit](https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit)
 - [basesixtythree/B63-POC-CVE-2026-105519](https://github.com/basesixtythree/B63-POC-CVE-2026-105519)
 - [funwithscience-org/iis-dec2026-checks](https://github.com/funwithscience-org/iis-dec2026-checks)
@@ -26431,6 +26433,13 @@
 </code>
 
 - [5ilver-bullet/cve-2026-114432-lab](https://github.com/5ilver-bullet/cve-2026-114432-lab)
+
+### CVE-2026-114461 (2026-12-15)
+
+<code>A flaw was found in the WebAuthn Passwordless Authenticator component of Keycloak, which provides secure, password-free login capabilities. The issue occurs when the system fails to verify if a user identity is already set before accepting a new username during the authentication process. This allows an attacker to silently swap their identity for a victim's identity, leading to a complete account takeover without needing the victim's credentials.
+</code>
+
+- [shinyColumn/CVE-2026-114461](https://github.com/shinyColumn/CVE-2026-114461)
 
 ### CVE-2026-114466 (2026-11-12)
 
@@ -29355,6 +29364,7 @@
 - [moldabekov/cve-2026-127227](https://github.com/moldabekov/cve-2026-127227)
 - [techdevfun/brokerreach](https://github.com/techdevfun/brokerreach)
 - [Dancan254/keycloak-cve-2026-127227](https://github.com/Dancan254/keycloak-cve-2026-127227)
+- [BlackHatExploitation/CVE-2026-127227](https://github.com/BlackHatExploitation/CVE-2026-127227)
 
 ### CVE-2026-127507 (2026-12-15)
 
@@ -33276,6 +33286,7 @@
 - [rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH](https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH)
 - [cybernerddd/NemesIIS-CVE-2026-142748-Exploit](https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit)
 - [Thorarin/RotateMachineKeys](https://github.com/Thorarin/RotateMachineKeys)
+- [Fiendglerejuvenate/sftynx](https://github.com/Fiendglerejuvenate/sftynx)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33338,6 +33349,7 @@
 - [badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945)
 - [scriptssniper/CVE-2026-143945](https://github.com/scriptssniper/CVE-2026-143945)
 - [dringrayson/cve-2026-143945](https://github.com/dringrayson/cve-2026-143945)
+- [olise-j/CVE-2026-143945-poc](https://github.com/olise-j/CVE-2026-143945-poc)
 
 ### CVE-2026-143951 (2026-12-09)
 
@@ -33597,6 +33609,7 @@
 - [The-DevOps-Daily/dirty-wrap-check](https://github.com/The-DevOps-Daily/dirty-wrap-check)
 - [BusyBox13/CVE-2026-145930](https://github.com/BusyBox13/CVE-2026-145930)
 - [gagaltotal/CVE-2026-145930-poc](https://github.com/gagaltotal/CVE-2026-145930-poc)
+- [leon1006965/PuraRoot](https://github.com/leon1006965/PuraRoot)
 
 ### CVE-2026-146431 (2026-12-09)
 
@@ -33995,6 +34008,13 @@
 
 - [googlesky/CVE-2026-151973](https://github.com/googlesky/CVE-2026-151973)
 
+### CVE-2026-152654 (2026-12-17)
+
+<code>The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.
+</code>
+
+- [0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654)
+
 ### CVE-2026-152762 (2026-12-15)
 
 <code>XWiki Platform is a generic wiki platform. A vulnerability present in the root parameter of the Children macro allows a guest user to perform remote code execution. The vulnerability impacts XWiki since 17.3.0, and since 16.10.6 on the 16.10 branch.\n\n\n\nThe vulnerability has been patched in XWiki 18.4.1, 17.10.9 and 16.10.18.\n\n\n\nA vulnerable instance can be patched without upgrading by applying the changes performed in commit  bde0c96af4613b29d8607c7f4b14835c60605f1b https://github.com/xwiki/xwiki-platform/commit/bde0c96af4613b29d8607c7f4b14835c60605f1b  to the XWiki.ChildrenMacro page.
@@ -34075,6 +34095,9 @@
 </code>
 
 - [Teycir/lightpanda-cve](https://github.com/Teycir/lightpanda-cve)
+
+### CVE-2026-155970
+- [miguelgonpam/CVE-2026-155970](https://github.com/miguelgonpam/CVE-2026-155970)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -38354,7 +38377,7 @@
 <code>External control of file name or path in Windows NTLM allows an unauthorized attacker to perform spoofing over a network.
 </code>
 
-- [basekilll/CVE-2025-24054_PoC](https://github.com/basekilll/CVE-2025-24054_PoC)
+- [ravensec-co-uk/CVE-2025-24054_PoC](https://github.com/ravensec-co-uk/CVE-2025-24054_PoC)
 - [helidem/CVE-2025-24054_CVE-2025-24071-PoC](https://github.com/helidem/CVE-2025-24054_CVE-2025-24071-PoC)
 - [S4mma3l/CVE-2025-24054](https://github.com/S4mma3l/CVE-2025-24054)
 - [moften/CVE-2025-24054](https://github.com/moften/CVE-2025-24054)
@@ -44143,6 +44166,7 @@
 - [zuwasi/rsc-demo-admin](https://github.com/zuwasi/rsc-demo-admin)
 - [thiamyatma/CTF-Lab-ReactToShell](https://github.com/thiamyatma/CTF-Lab-ReactToShell)
 - [LucasThTrT/react2shell-n8n](https://github.com/LucasThTrT/react2shell-n8n)
+- [mhdnihan/THM-REACT2SHELL-CVE-2025-55182](https://github.com/mhdnihan/THM-REACT2SHELL-CVE-2025-55182)
 
 ### CVE-2025-55183 (2025-12-11)
 
@@ -100636,6 +100660,7 @@
 - [wunmi-commits/phishing-analysis-thm](https://github.com/wunmi-commits/phishing-analysis-thm)
 - [googlesky/CVE-2017-11882](https://github.com/googlesky/CVE-2017-11882)
 - [ugartificalg8djpg/SOC114-Phishing-Malware-Containment](https://github.com/ugartificalg8djpg/SOC114-Phishing-Malware-Containment)
+- [crycetmostesia/CVE-2017-11882-py3](https://github.com/crycetmostesia/CVE-2017-11882-py3)
 
 ### CVE-2017-12149 (2017-10-04)
 
@@ -104510,7 +104535,7 @@
 - [fbm31/Audit-BlackBox-Web-to-Root](https://github.com/fbm31/Audit-BlackBox-Web-to-Root)
 - [adfortunato/metasploitable3-pentest-writeup](https://github.com/adfortunato/metasploitable3-pentest-writeup)
 - [CyberCTF/vulhub-drupal-cve-2014-3704](https://github.com/CyberCTF/vulhub-drupal-cve-2014-3704)
-- [Mohamed-Koko/vulnhub-DC1-pentest-lab3](https://github.com/Mohamed-Koko/vulnhub-DC1-pentest-lab3)
+- [Mohamed-Koko/vulnhub-DC1-pentest-lab](https://github.com/Mohamed-Koko/vulnhub-DC1-pentest-lab)
 
 ### CVE-2014-4014 (2014-06-23)
 
