@@ -12613,6 +12613,7 @@
 - [PRTS168/nubia-Z40Pro-temproot](https://github.com/PRTS168/nubia-Z40Pro-temproot)
 - [heyang1743/JAD-AL80-CVE-2026-43499](https://github.com/heyang1743/JAD-AL80-CVE-2026-43499)
 - [molakesizhanfangguangmang/sharp-803sh-temp-root](https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root)
+- [FatBrother1/k40-kernelsu-repo](https://github.com/FatBrother1/k40-kernelsu-repo)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -15150,7 +15151,7 @@
 - [L0u7r3/certighost](https://github.com/L0u7r3/certighost)
 - [ushst/CVE-2026-54121-adcs-chase-nxc](https://github.com/ushst/CVE-2026-54121-adcs-chase-nxc)
 - [anubis-update/CVE-2026-54121-Certighost](https://github.com/anubis-update/CVE-2026-54121-Certighost)
-- [araizcorp/MORRIGAN-ADCS](https://github.com/araizcorp/MORRIGAN-ADCS)
+- [araizcorp/CVE-2026-54121-MORRIGAN-ADCS](https://github.com/araizcorp/CVE-2026-54121-MORRIGAN-ADCS)
 
 ### CVE-2026-54161 (2026-11-03)
 
@@ -16275,6 +16276,9 @@
 </code>
 
 - [googlesky/CVE-2026-59831](https://github.com/googlesky/CVE-2026-59831)
+
+### CVE-2026-59872
+- [pr0metheusunbound/basercms-conditions-probe](https://github.com/pr0metheusunbound/basercms-conditions-probe)
 
 ### CVE-2026-59891 (2026-07-14)
 
@@ -17776,6 +17780,13 @@
 
 - [LazyTitan33/CVE-2026-67599_ClearOS_RCE](https://github.com/LazyTitan33/CVE-2026-67599_ClearOS_RCE)
 
+### CVE-2026-67601 (2026-12-09)
+
+<code>Rotor CMS before 14.9.0 contains a server-side request forgery vulnerability in the resolveImage method of AjaxController that allows authenticated users with the lowest user role to make the server issue arbitrary outbound requests by supplying a crafted url parameter to the /ajax/resolve-image endpoint. Attackers can target loopback, private network, or cloud metadata addresses, since the url is validated only syntactically and redirects are followed without re-validation, and read the og:image meta content of the fetched internal response from the JSON reply.
+</code>
+
+- [IlhomjonR/CVE-2026-67601](https://github.com/IlhomjonR/CVE-2026-67601)
+
 ### CVE-2026-67602 (2026-08-24)
 
 <code>phpIPAM before 1.8.2 contains an authentication bypass vulnerability in the REST API that allows unauthenticated attackers to gain full API access by exploiting an insecure object cache keying mechanism. The cache is keyed by lookup value alone without including the searched column, enabling an entry written during an app_id lookup to satisfy a subsequent app_code lookup, allowing attackers to use the numeric database row identifier as an API token to read, write, and delete all IP address management records.
@@ -18842,6 +18853,13 @@
 
 - [LHeiakim/CVE-2026-75045-PoC](https://github.com/LHeiakim/CVE-2026-75045-PoC)
 
+### CVE-2026-75127 (2026-12-09)
+
+<code>mx-space mx-core before 15.2.0 contains a server-side request forgery vulnerability in the isPrivateIpv6() check of the shared outbound URL guard in apps/core/src/processors/agent-browser/url-guard.ts that allows unauthenticated attackers to reach loopback, private network, and cloud metadata services. The check only recognizes IPv4-mapped IPv6 addresses in dotted-decimal form, so a URL whose host is a hex-compressed IPv4-mapped IPv6 literal such as [::ffff:7f00:1] passes validation. Attackers can send such a URL to GET /api/v3/enrichment/resolve with a spoofed Origin or Referer header and read the Open Graph metadata of internal HTML responses reflected back by the server; the same guard protects other outbound fetchers, including link avatar auditing and markdown image metadata retrieval.
+</code>
+
+- [IlhomjonR/CVE-2026-75127](https://github.com/IlhomjonR/CVE-2026-75127)
+
 ### CVE-2026-75157 (2026-09-18)
 
 <code>Apache Airflow's asset queued-events DELETE endpoints checked the caller's Dag-axis permission with `READ` instead of `EDIT`. Any authenticated user who could read a Dag could therefore delete that Dag's queued asset events, silently suppressing asset-triggered scheduling for it — a state-changing action gated on a read-only permission. Deployments are affected whenever asset-triggered scheduling is in use and Dag read access is granted more widely than Dag edit access, which is the normal RBAC arrangement; no special configuration is required. Upgrade to apache-airflow 3.3.2 or later.
@@ -19674,6 +19692,13 @@
 </code>
 
 - [xqi1337/CVE-2026-79707-Exploitation](https://github.com/xqi1337/CVE-2026-79707-Exploitation)
+
+### CVE-2026-79724 (2026-09-10)
+
+<code>IBM Langflow OSS 1.0.0 through 1.11.5 could allow a remote attacker to execute arbitrary OS commands due to improper neutralization of special elements used in an OS command.
+</code>
+
+- [zenniskayy2k4/CVE-2026-79724](https://github.com/zenniskayy2k4/CVE-2026-79724)
 
 ### CVE-2026-79752 (2026-09-17)
 
@@ -29374,7 +29399,6 @@
 <code>Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database.  Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).
 </code>
 
-- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [Masriyan/CVE-2026-127507](https://github.com/Masriyan/CVE-2026-127507)
 - [ProbiusOfficial/CVE-2026-127507](https://github.com/ProbiusOfficial/CVE-2026-127507)
 - [dinosn/CVE-2026-127507](https://github.com/dinosn/CVE-2026-127507)
@@ -33299,6 +33323,7 @@
 - [Fiendglerejuvenate/sftynx](https://github.com/Fiendglerejuvenate/sftynx)
 - [MrDreamReal/NemesIIS-Ultima](https://github.com/MrDreamReal/NemesIIS-Ultima)
 - [Orideum-Inc/VULDEC202026SCAN](https://github.com/Orideum-Inc/VULDEC202026SCAN)
+- [a1ohadance/nemesiis-scanner](https://github.com/a1ohadance/nemesiis-scanner)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -33326,6 +33351,7 @@
 - [Mrqjj/uar-CVE-2026-143204](https://github.com/Mrqjj/uar-CVE-2026-143204)
 - [evnrowa/vivo-x500-lpe](https://github.com/evnrowa/vivo-x500-lpe)
 - [Ki123e/143204](https://github.com/Ki123e/143204)
+- [FuckYourAndroid/CVE-2026-143204](https://github.com/FuckYourAndroid/CVE-2026-143204)
 
 ### CVE-2026-143382 (2026-12-03)
 
@@ -33343,7 +33369,7 @@
 - [wnstify/cve-2026-143466-addrform-block](https://github.com/wnstify/cve-2026-143466-addrform-block)
 - [BeiChouA/UAR-Android-CVE-2026-143466](https://github.com/BeiChouA/UAR-Android-CVE-2026-143466)
 - [ylh440104/UAR-Android-CVE-2026-143466](https://github.com/ylh440104/UAR-Android-CVE-2026-143466)
-- [FuckYourAndroid/UAR-Android-CVE-2026-143466](https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466)
+- [FuckYourAndroid/CVE-2026-143466](https://github.com/FuckYourAndroid/CVE-2026-143466)
 
 ### CVE-2026-143532 (2026-12-07)
 
@@ -33359,6 +33385,7 @@
 <code>A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A remote, unauthenticated attacker who can send JSON to an application, for example through a request body parsed with JSON.parse() or a framework JSON body parser, can crash the process and, as demonstrated to the project, execute arbitrary code. This vulnerability affects Node.js 26.x.
 </code>
 
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945)
 - [scriptssniper/CVE-2026-143945](https://github.com/scriptssniper/CVE-2026-143945)
 - [dringrayson/cve-2026-143945](https://github.com/dringrayson/cve-2026-143945)
@@ -33654,6 +33681,13 @@
 </code>
 
 - [Try2Take/CVE-2026-146825](https://github.com/Try2Take/CVE-2026-146825)
+
+### CVE-2026-146888 (2026-12-18)
+
+<code>A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.
+</code>
+
+- [dinosn/CVE-2026-146888](https://github.com/dinosn/CVE-2026-146888)
 
 ### CVE-2026-147017 (2026-12-08)
 
@@ -33998,6 +34032,7 @@
 
 - [TheGoauld/php-errdoc-check](https://github.com/TheGoauld/php-errdoc-check)
 - [CyberTuz/CVE-2026-151113](https://github.com/CyberTuz/CVE-2026-151113)
+- [everythingBlackkk/CVE-2026-151113-POC](https://github.com/everythingBlackkk/CVE-2026-151113-POC)
 
 ### CVE-2026-151114 (2026-12-14)
 
@@ -34095,6 +34130,13 @@
 </code>
 
 - [fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc)
+
+### CVE-2026-155121 (2026-12-18)
+
+<code>A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.
+</code>
+
+- [dinosn/CVE-2026-155121](https://github.com/dinosn/CVE-2026-155121)
 
 ### CVE-2026-155645 (2026-12-18)
 
@@ -44335,6 +44377,14 @@
 
 - [gregk4sec/CVE-2025-55668](https://github.com/gregk4sec/CVE-2025-55668)
 
+### CVE-2025-55680 (2025-10-14)
+
+<code>Time-of-check time-of-use (toctou) race condition in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.
+</code>
+
+- [y637F9QQ2x/ioctl-amm-pairing](https://github.com/y637F9QQ2x/ioctl-amm-pairing)
+- [y637F9QQ2x/double-fetch-userbuffer](https://github.com/y637F9QQ2x/double-fetch-userbuffer)
+
 ### CVE-2025-55746 (2025-08-20)
 
 <code>Directus is a real-time API and App dashboard for managing SQL database content. From 10.8.0 to before 11.9.3, a vulnerability exists in the file update mechanism which allows an unauthenticated actor to modify existing files with arbitrary contents (without changes being applied to the files' database-resident metadata) and / or upload new files, with arbitrary content and extensions, which won't show up in the Directus UI. This vulnerability is fixed in 11.9.3.
@@ -46278,7 +46328,6 @@
 <code>LIBPNG is a reference library for use in applications that read, create, and manipulate PNG (Portable Network Graphics) raster image files. From version 1.6.0 to before 1.6.51, there is a heap buffer overflow vulnerability in the libpng simplified API function png_image_finish_read when processing 16-bit interlaced PNGs with 8-bit output format. Attacker-crafted interlaced PNG files cause heap writes beyond allocated buffer bounds. This issue has been patched in version 1.6.51.
 </code>
 
-- [Neo-Neo6/CVE-2025-65018-Heap-buffer-overflow-in-libpng-ps4-ps5-](https://github.com/Neo-Neo6/CVE-2025-65018-Heap-buffer-overflow-in-libpng-ps4-ps5-)
 - [bohemian-miser/CVE-2025-65018_Exploit_Challenge](https://github.com/bohemian-miser/CVE-2025-65018_Exploit_Challenge)
 
 ### CVE-2025-65094 (2025-11-19)
@@ -49258,7 +49307,6 @@
 - [Ghost-Bx1/php-exploits-CVE-2026-109618-CVE-2026-109619-CVE-2024-4577](https://github.com/Ghost-Bx1/php-exploits-CVE-2026-109618-CVE-2026-109619-CVE-2024-4577)
 - [CyberDefenderAI/AI-Threat-Detection-PHP-CGI-Vulnerabilities](https://github.com/CyberDefenderAI/AI-Threat-Detection-PHP-CGI-Vulnerabilities)
 - [kokilyadm/waffers](https://github.com/kokilyadm/waffers)
-- [esskslifetech/php-secure-patch](https://github.com/esskslifetech/php-secure-patch)
 - [esskslifetech/PROTECTION2Shell](https://github.com/esskslifetech/PROTECTION2Shell)
 - [artnet82/CVE-2024-4577](https://github.com/artnet82/CVE-2024-4577)
 - [TrangTuanAnh/php2shell](https://github.com/TrangTuanAnh/php2shell)
@@ -67353,6 +67401,7 @@
 - [TAVARDT-France/http2-kernel-dos-resilience-checker-fr](https://github.com/TAVARDT-France/http2-kernel-dos-resilience-checker-fr)
 - [TAVARDT-Italia/http2-kernel-dos-resilience-checker-it](https://github.com/TAVARDT-Italia/http2-kernel-dos-resilience-checker-it)
 - [efekirbas/CVE-2023-44487-PoC](https://github.com/efekirbas/CVE-2023-44487-PoC)
+- [danieljohnmorris/rattle-h2](https://github.com/danieljohnmorris/rattle-h2)
 
 ### CVE-2023-44758 (2023-10-06)
 
@@ -73625,6 +73674,7 @@
 </code>
 
 - [corelight/CVE-2022-30216](https://github.com/corelight/CVE-2022-30216)
+- [y637F9QQ2x/rpc-opnum-range-gap](https://github.com/y637F9QQ2x/rpc-opnum-range-gap)
 
 ### CVE-2022-30292 (2022-05-04)
 
@@ -77474,6 +77524,7 @@
 
 - [Gonvar/movistar-home-root](https://github.com/Gonvar/movistar-home-root)
 - [jxfyouxiang/Redmi-note-7-root](https://github.com/jxfyouxiang/Redmi-note-7-root)
+- [kaislate/lg-g7-thinq-root](https://github.com/kaislate/lg-g7-thinq-root)
 
 ### CVE-2021-1931 (2021-07-13)
 
@@ -88848,6 +88899,7 @@
 
 - [xyddnljydd/CVE-2020-17136](https://github.com/xyddnljydd/CVE-2020-17136)
 - [cssxn/CVE-2020-17136](https://github.com/cssxn/CVE-2020-17136)
+- [y637F9QQ2x/minifilter-forced-access](https://github.com/y637F9QQ2x/minifilter-forced-access)
 
 ### CVE-2020-17144 (2020-12-09)
 
@@ -92781,7 +92833,6 @@
 - [MagentaBear/CVE-2019-11043-Vulnerability](https://github.com/MagentaBear/CVE-2019-11043-Vulnerability)
 - [gon905332-jpg/cve-2019-11043.py](https://github.com/gon905332-jpg/cve-2019-11043.py)
 - [CyberCTF/vulhub-php-cve-2019-11043](https://github.com/CyberCTF/vulhub-php-cve-2019-11043)
-- [esskslifetech/php-secure-patch](https://github.com/esskslifetech/php-secure-patch)
 - [esskslifetech/PROTECTION2Shell](https://github.com/esskslifetech/PROTECTION2Shell)
 
 ### CVE-2019-11061 (2019-08-29)
@@ -93508,6 +93559,13 @@
 </code>
 
 - [masahiro331/CVE-2019-13574](https://github.com/masahiro331/CVE-2019-13574)
+
+### CVE-2019-13627 (2019-09-25)
+
+<code>It was discovered that there was a ECDSA timing attack in the libgcrypt20 cryptographic library. Version affected: 1.8.4-5, 1.7.6-2+deb9u3, and 1.6.3-2+deb8u4. Versions fixed: 1.8.5-2 and 1.6.3-2+deb8u7.
+</code>
+
+- [adilalperenciftci/libgcrypt-minerva-p256](https://github.com/adilalperenciftci/libgcrypt-minerva-p256)
 
 ### CVE-2019-13633 (2020-10-19)
 
@@ -98863,6 +98921,7 @@
 - [johnyProDev/CVE-2018-1002200-PoC](https://github.com/johnyProDev/CVE-2018-1002200-PoC)
 - [johnyProDev/CVE-2018-1002200-Writeup](https://github.com/johnyProDev/CVE-2018-1002200-Writeup)
 - [johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling](https://github.com/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling)
+- [johnyProDev/CVE-2018-1002200-Essay](https://github.com/johnyProDev/CVE-2018-1002200-Essay)
 
 ### CVE-2018-1002201 (2018-07-25)
 
