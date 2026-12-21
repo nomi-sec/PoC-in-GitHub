@@ -1821,6 +1821,13 @@
 
 - [tibrn/CVE-2026-5724](https://github.com/tibrn/CVE-2026-5724)
 
+### CVE-2026-5747 (2026-04-07)
+
+<code>An out-of-bounds write issue in the virtio PCI transport in Firecracker 1.13.0 through 1.14.3 and 1.15.0 on x86_64 and aarch64 might allow a local guest user with root privileges to crash the Firecracker VMM process or potentially execute arbitrary code on the host via modification of virtio queue configuration registers after device activation. Achieving code execution on the host requires additional preconditions, such as the use of a custom guest kernel or specific snapshot configurations.\n\nTo remediate this, users should upgrade to Firecracker 1.14.4 or 1.15.1 and later.
+</code>
+
+- [qyz-pi/cve-2026-5747-arm64](https://github.com/qyz-pi/cve-2026-5747-arm64)
+
 ### CVE-2026-5760 (2026-04-20)
 
 <code>SGLang's reranking endpoint (/v1/rerank) achieves Remote Code Execution (RCE) when a model file containing a malcious tokenizer.chat_template is loaded, as the Jinja2 chat templates are rendered using an unsandboxed jinja2.Environment().
@@ -13069,6 +13076,7 @@
 </code>
 
 - [grassplatypus/cve-2026-45033-class](https://github.com/grassplatypus/cve-2026-45033-class)
+- [toshicloud/safe-git](https://github.com/toshicloud/safe-git)
 
 ### CVE-2026-45034 (2026-06-22)
 
@@ -25575,6 +25583,7 @@
 - [NewbieMt/php2shell-header-amplification-poc](https://github.com/NewbieMt/php2shell-header-amplification-poc)
 - [iosif2/CVE-2026-109619-Cross-Request-UAF-Reproduction](https://github.com/iosif2/CVE-2026-109619-Cross-Request-UAF-Reproduction)
 - [sweetpotatohack/CVE-2026-109619](https://github.com/sweetpotatohack/CVE-2026-109619)
+- [yakeworld/php2shell](https://github.com/yakeworld/php2shell)
 
 ### CVE-2026-109652 (2026-10-12)
 
@@ -33338,6 +33347,8 @@
 - [Orideum-Inc/VULDEC202026SCAN](https://github.com/Orideum-Inc/VULDEC202026SCAN)
 - [a1ohadance/nemesiis-scanner](https://github.com/a1ohadance/nemesiis-scanner)
 - [ClaudeStabile/nemesiis_ip](https://github.com/ClaudeStabile/nemesiis_ip)
+- [cicinauramaya/NemesIIS-Mitigation](https://github.com/cicinauramaya/NemesIIS-Mitigation)
+- [K3ysTr0K3R/NemesIIS-Scanner](https://github.com/K3ysTr0K3R/NemesIIS-Scanner)
 
 ### CVE-2026-143147 (2026-12-03)
 
@@ -33394,6 +33405,7 @@
 - [BeiChouA/UAR-Android-CVE-2026-143466](https://github.com/BeiChouA/UAR-Android-CVE-2026-143466)
 - [ylh440104/UAR-Android-CVE-2026-143466](https://github.com/ylh440104/UAR-Android-CVE-2026-143466)
 - [FuckYourAndroid/CVE-2026-143466](https://github.com/FuckYourAndroid/CVE-2026-143466)
+- [mingyu0401/CVE-2026-143466-6.12.81](https://github.com/mingyu0401/CVE-2026-143466-6.12.81)
 
 ### CVE-2026-143532 (2026-12-07)
 
@@ -33675,6 +33687,7 @@
 - [gagaltotal/CVE-2026-145930-poc](https://github.com/gagaltotal/CVE-2026-145930-poc)
 - [leon1006965/PuraRoot](https://github.com/leon1006965/PuraRoot)
 - [Cubiaa/CVE-2026-145930-go](https://github.com/Cubiaa/CVE-2026-145930-go)
+- [xiaoyi954/aln80-timerroot-bakasu](https://github.com/xiaoyi954/aln80-timerroot-bakasu)
 
 ### CVE-2026-146431 (2026-12-09)
 
@@ -34204,7 +34217,18 @@
 
 - [miguelgonpam/CVE-2026-155970](https://github.com/miguelgonpam/CVE-2026-155970)
 
-### CVE-2026-156237
+### CVE-2026-156125 (2026-12-19)
+
+<code>Grokability Snipe-IT before 8.8.1 contains an authentication bypass vulnerability in LoginController::loginViaRemoteUser that allows unauthenticated attackers to log in as any user by spoofing HTTP headers. When login_remote_user_header_name is set to an HTTP_-prefixed value, attackers can send the matching header on GET /login to hijack superuser sessions without MFA or audit logging.
+</code>
+
+- [googlesky/CVE-2026-156125](https://github.com/googlesky/CVE-2026-156125)
+
+### CVE-2026-156237 (2026-12-20)
+
+<code>A vulnerability has been found in Hangzhou Shandong Information Service Shandong School App up to 8.8.1 on Android. Impacted is an unknown function of the component com.huachenjie.shandong_school. The manipulation of the argument url leads to permissive list of allowed inputs. Remote exploitation of the attack is possible. The attack's complexity is rated as high. The exploitability is considered difficult. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
 - [tyldx/shandong-school-deeplink-jsbridge](https://github.com/tyldx/shandong-school-deeplink-jsbridge)
 
 ### CVE-2026-350234
@@ -49437,7 +49461,6 @@
 - [art-of-defence/CVE-2024-4956](https://github.com/art-of-defence/CVE-2024-4956)
 - [Buff3st-0v3rfl0w/CVE-2024-4956](https://github.com/Buff3st-0v3rfl0w/CVE-2024-4956)
 - [amalpvatayam67/day04-nexus-4956](https://github.com/amalpvatayam67/day04-nexus-4956)
-- [Orewek/Charykov_Danila_HW10](https://github.com/Orewek/Charykov_Danila_HW10)
 
 ### CVE-2024-5009 (2024-06-25)
 
@@ -53890,13 +53913,6 @@
 - [ThaySolis/CVE-2024-29296](https://github.com/ThaySolis/CVE-2024-29296)
 - [Lavender-exe/CVE-2024-29296-PoC](https://github.com/Lavender-exe/CVE-2024-29296-PoC)
 
-### CVE-2024-29375 (2024-04-04)
-
-<code>CSV Injection vulnerability in Addactis IBNRS v.3.10.3.107 allows a remote attacker to execute arbitrary code via a crafted .ibnrs file to the Project Description, Identifiers, Custom Triangle Name (inside Input Triangles) and Yield Curve Name parameters.
-</code>
-
-- [ismailcemunver/CVE-2024-29375](https://github.com/ismailcemunver/CVE-2024-29375)
-
 ### CVE-2024-29399 (2024-04-11)
 
 <code>An issue was discovered in GNU Savane v.3.13 and before, allows a remote attacker to execute arbitrary code and escalate privileges via a crafted file to the upload.php component.
@@ -56556,6 +56572,13 @@
 </code>
 
 - [theMcSam/CVE-2024-42471-PoC](https://github.com/theMcSam/CVE-2024-42471-PoC)
+
+### CVE-2024-42483 (2024-09-12)
+
+<code>ESP-NOW Component provides a connectionless Wi-Fi communication protocol. An replay attacks vulnerability was discovered in the implementation of the ESP-NOW because the caches is not differentiated by message types, it is a single, shared resource for all kinds of messages, whether they are broadcast or unicast, and regardless of whether they are ciphertext or plaintext. This can result an attacker to clear the cache of its legitimate entries, there by creating an opportunity to re-inject previously captured packets. This vulnerability is fixed in 2.5.2.
+</code>
+
+- [KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-](https://github.com/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-)
 
 ### CVE-2024-42640 (2024-10-11)
 
@@ -91286,6 +91309,7 @@
 - [RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI](https://github.com/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI)
 - [PerDaw/CVE-2019-2215-Samsung-SM-G930F](https://github.com/PerDaw/CVE-2019-2215-Samsung-SM-G930F)
 - [wzjwzjsd/cve-2019-2215-sagit-temp-root](https://github.com/wzjwzjsd/cve-2019-2215-sagit-temp-root)
+- [cnwc/lg-g6-h870s-temp-root](https://github.com/cnwc/lg-g6-h870s-temp-root)
 
 ### CVE-2019-2525 (2019-01-16)
 
