@@ -9850,13 +9850,6 @@
 
 - [pl4tyz/CVE-2026-33701-Unsafe-Deserialization-in-OpenTelemetry-Java-Agent-RMI-Instrumentation](https://github.com/pl4tyz/CVE-2026-33701-Unsafe-Deserialization-in-OpenTelemetry-Java-Agent-RMI-Instrumentation)
 
-### CVE-2026-33704 (2026-04-10)
-
-<code>Chamilo LMS is a learning management system. Prior to 1.11.38, any authenticated user (including students) can write arbitrary content to files on the server via the BigUpload endpoint. The key parameter controls the filename and the raw POST body becomes the file content. While .php extensions are filtered to .phps, the .pht extension passes through unmodified. On Apache configurations where .pht is handled as PHP, this leads to Remote Code Execution. This vulnerability is fixed in 1.11.38.
-</code>
-
-- [duypt02/CVE-2026-33704-PoC](https://github.com/duypt02/CVE-2026-33704-PoC)
-
 ### CVE-2026-33712 (2026-05-22)
 
 <code>Typebot is a chatbot builder tool. In versions 3.15.2 and prior, the preview chat endpoint (POST /api/v1/typebots/{typebotId}/preview/startChat) allows unauthenticated users to achieve Server-Side Request Forgery (SSRF) by supplying a custom typebot definition with server-side code blocks. The fetch function exposed inside the isolated-vm sandbox calls Node.js native fetch without the SSRF validation (validateHttpReqUrl) that protects the HTTP Request block. This bypasses all SSRF mitigations added after GHSA-8gq9-rw7v-3jpr. Exploitation of this unauthenticated SSRF vulnerability can lead to cloud credential theft, internal network access and data exfiltration for any self-hosted Typebot deployments and hosted services. This issue has been fixed in version 3.16.0.
@@ -11879,7 +11872,6 @@
 - [imbas007/POC_CVE-2026-41940](https://github.com/imbas007/POC_CVE-2026-41940)
 - [tfawnies/CVE-2026-41940-next](https://github.com/tfawnies/CVE-2026-41940-next)
 - [Underh0st/CPanel-Audit-Remediation-Tool](https://github.com/Underh0st/CPanel-Audit-Remediation-Tool)
-- [zwanski2019/cPanelSniper](https://github.com/zwanski2019/cPanelSniper)
 - [habibkaratas/sorry-ransomware-analysis](https://github.com/habibkaratas/sorry-ransomware-analysis)
 - [sercanokur/CVE-2026-41940-cPanel-WHM-Verification-Tool](https://github.com/sercanokur/CVE-2026-41940-cPanel-WHM-Verification-Tool)
 - [nickpaulsec/2026-41940-poc](https://github.com/nickpaulsec/2026-41940-poc)
@@ -12623,6 +12615,7 @@
 - [molakesizhanfangguangmang/sharp-803sh-temp-root](https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root)
 - [FatBrother1/k40-kernelsu-repo](https://github.com/FatBrother1/k40-kernelsu-repo)
 - [starman2k01/echo-show-15-ghostlock](https://github.com/starman2k01/echo-show-15-ghostlock)
+- [ngiokweng/Root_shiba-BP4A.260105.004.E1](https://github.com/ngiokweng/Root_shiba-BP4A.260105.004.E1)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -12952,6 +12945,7 @@
 - [achrafzaryouh/CVE-2026-44578](https://github.com/achrafzaryouh/CVE-2026-44578)
 - [lxxexxbxx/CVE-2026-44578](https://github.com/lxxexxbxx/CVE-2026-44578)
 - [isaca0315/CVE-2026-44578-next-js-ssrf](https://github.com/isaca0315/CVE-2026-44578-next-js-ssrf)
+- [silver-zzZ/EchoLab](https://github.com/silver-zzZ/EchoLab)
 
 ### CVE-2026-44579 (2026-05-13)
 
@@ -15224,7 +15218,7 @@
 
 ### CVE-2026-54424 (2026-07-04)
 
-<code>An Incorrect Use of Privileged APIs vulnerability in Unity Parsec on Windows hosts leads to a potential Elevation of Privilege. This issue affects Parsec through v2026-05-04.0. The patched version is Parsec for Windows version 150-104a. A user can generate a situation where there is an instance of parsecd.exe running as NT AUTHORITY\SYSTEM with a user-controlled value of the AppData environment variable.
+<code>An Incorrect Use of Privileged APIs vulnerability in Unity Parsec on Windows hosts leads to a potential Elevation of Privilege. This issue affects Parsec through v2026-05-04.0. The patched version is Parsec for Windows version 150-104a. A user can generate a situation where there is an instance of parsecd.exe running as NT AUTHORITY\SYSTEM with a user-controlled value of the AppData environment variable.
 </code>
 
 - [tomadimitrie/CVE-2026-54424](https://github.com/tomadimitrie/CVE-2026-54424)
@@ -15357,7 +15351,7 @@
 - [l0ggg/CVE-2026-55040](https://github.com/l0ggg/CVE-2026-55040)
 - [sfewer-r7/CVE-2026-55040](https://github.com/sfewer-r7/CVE-2026-55040)
 - [zenzue/CVE-2026-55040](https://github.com/zenzue/CVE-2026-55040)
-- [maxprog-svg/CVE-2026-55040-Mass-Exploit](https://github.com/maxprog-svg/CVE-2026-55040-Mass-Exploit)
+- [maxprog-svg/CVE-2026-55040](https://github.com/maxprog-svg/CVE-2026-55040)
 - [virologi-info/mssharepoint-scanner](https://github.com/virologi-info/mssharepoint-scanner)
 
 ### CVE-2026-55061 (2026-09-17)
@@ -17950,7 +17944,7 @@
 - [HORKimhab/CVE-2026-68820](https://github.com/HORKimhab/CVE-2026-68820)
 - [ubitquity/Windows-WinSock-UAF-Mitigation](https://github.com/ubitquity/Windows-WinSock-UAF-Mitigation)
 - [fevar54/CVE-2026-68820-Mitigation-PoC-](https://github.com/fevar54/CVE-2026-68820-Mitigation-PoC-)
-- [maxprog-svg/CVE-2026-68820_Mass_Exploit](https://github.com/maxprog-svg/CVE-2026-68820_Mass_Exploit)
+- [maxprog-svg/CVE-2026-68820](https://github.com/maxprog-svg/CVE-2026-68820)
 
 ### CVE-2026-68929 (2026-08-27)
 
@@ -18315,13 +18309,6 @@
 </code>
 
 - [Boreas37/CVE-2026-71963-PoC](https://github.com/Boreas37/CVE-2026-71963-PoC)
-
-### CVE-2026-71965 (2026-08-10)
-
-<code>CyberPanel 2.4.3, fixed in commit eca0c3c, contains an authenticated remote code execution vulnerability in the remote backup feature that allows authenticated attackers to gain root-level SSH access by supplying a malicious remote server address. Attackers can exploit the unverified SSH public key retrieval process to write an attacker-controlled public key directly to /root/.ssh/authorized_keys, granting persistent root access to the host system.
-</code>
-
-- [duypt02/CVE-2026-71965-PoC](https://github.com/duypt02/CVE-2026-71965-PoC)
 
 ### CVE-2026-71981 (2026-09-01)
 
@@ -19846,6 +19833,7 @@
 </code>
 
 - [ylh440104/InfinityCore-Android-CVE-2026-80775](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-80775)
+- [AwesomeHyper/CVE-2026-80775](https://github.com/AwesomeHyper/CVE-2026-80775)
 
 ### CVE-2026-80844 (2026-09-04)
 
@@ -19976,7 +19964,7 @@
 
 ### CVE-2026-82090 (2026-08-28)
 
-<code>Pocket through 8.33.0.0 allows XSS because &quot;Save to Pocket&quot; injects external HTML into the DOM.  JavaScript code can alter the application state via native bridge methods.
+<code>Pocket through 8.33.0.0 allows XSS because &quot;Save to Pocket&quot; injects external HTML into the DOM. JavaScript code can alter the application state via native bridge methods.
 </code>
 
 - [FUNFACTOR1/CVE-2026-82090-18-Years-All-Versions-CVSS-9.2-CRITICAL-The-Pocket-Forever-Day](https://github.com/FUNFACTOR1/CVE-2026-82090-18-Years-All-Versions-CVSS-9.2-CRITICAL-The-Pocket-Forever-Day)
@@ -22475,6 +22463,7 @@
 - [SanWRoot/USB2Shell-POC](https://github.com/SanWRoot/USB2Shell-POC)
 - [Quaerendir/cve-2026-98232-usb2shell-audit](https://github.com/Quaerendir/cve-2026-98232-usb2shell-audit)
 - [sweetpotatohack/CVE-2026-98232](https://github.com/sweetpotatohack/CVE-2026-98232)
+- [donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook](https://github.com/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook)
 
 ### CVE-2026-98256 (2026-10-06)
 
@@ -22578,6 +22567,8 @@
 - [Ser1-1y/rmg-next-s931b-source](https://github.com/Ser1-1y/rmg-next-s931b-source)
 - [malachinum/SamTimerPrime](https://github.com/malachinum/SamTimerPrime)
 - [shunyungwang/Root-My-Galaxy-S25](https://github.com/shunyungwang/Root-My-Galaxy-S25)
+- [ohitsahmad/dzl1-gate-checker](https://github.com/ohitsahmad/dzl1-gate-checker)
+- [murordev/MuraByte-pixel](https://github.com/murordev/MuraByte-pixel)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -30604,7 +30595,6 @@
 </code>
 
 - [cveForge/CVE-2026-133323](https://github.com/cveForge/CVE-2026-133323)
-- [foxcornlab/mitel-micollab-scanner](https://github.com/foxcornlab/mitel-micollab-scanner)
 - [mehmet-emir-eroglu/CVE-2026-133323](https://github.com/mehmet-emir-eroglu/CVE-2026-133323)
 
 ### CVE-2026-133325 (2026-11-19)
@@ -33698,6 +33688,13 @@
 - [dinosn/CVE-2026-146431-timing-validation](https://github.com/dinosn/CVE-2026-146431-timing-validation)
 - [Oviainc/router-exposure-check-ovia-inc](https://github.com/Oviainc/router-exposure-check-ovia-inc)
 
+### CVE-2026-146477 (2026-12-15)
+
+<code>An authentication bypass vulnerability in Security Management Servers and Multi-Domain Servers could expose Remote Access Gateways to unauthorized access.
+</code>
+
+- [sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477](https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477)
+
 ### CVE-2026-146593 (2026-12-07)
 
 <code>FreeRDP before 3.34.0 contains a heap out-of-bounds read vulnerability in smartcard_Transmit_Call that allows malicious RDP servers to read client heap memory when smartcard redirection is enabled. Attackers can send ESTABLISHCONTEXT, CONNECT and a TRANSMIT with a small cbRecvLength, causing the unchecked full answer length to serialize heap bytes back to the server.
@@ -33718,6 +33715,13 @@
 </code>
 
 - [Try2Take/CVE-2026-146825](https://github.com/Try2Take/CVE-2026-146825)
+
+### CVE-2026-146868 (2026-12-18)
+
+<code>An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.
+</code>
+
+- [foxcornlab/mitel-micollab-scanner](https://github.com/foxcornlab/mitel-micollab-scanner)
 
 ### CVE-2026-146888 (2026-12-18)
 
@@ -34064,7 +34068,7 @@
 
 ### CVE-2026-151113 (2026-12-17)
 
-<code>PHP Apache module use-after-free during internal redirects.\n\nPHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as a PHP-backed ErrorDocument 500, need a trigger in the application. PHP-FPM and PHP-CGI are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.
+<code>PHP Apache module use-after-free during internal redirects.\n\n\n\nPHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as a PHP-backed ErrorDocument 500, need a trigger in the application. PHP-FPM and PHP-CGI are not affected.\n\n\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.
 </code>
 
 - [TheGoauld/php-errdoc-check](https://github.com/TheGoauld/php-errdoc-check)
@@ -34167,6 +34171,13 @@
 </code>
 
 - [googlesky/CVE-2026-154719](https://github.com/googlesky/CVE-2026-154719)
+
+### CVE-2026-154815 (2026-12-17)
+
+<code>Incorrect Authorization vulnerability in Apache IoTDB MCP Server.\n\n\n\nThis issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0.\n\n\n\nUsers are recommended to upgrade to version 0.4.0, which fixes the issue.
+</code>
+
+- [ManoelVictorD/somente-leitura-mcp](https://github.com/ManoelVictorD/somente-leitura-mcp)
 
 ### CVE-2026-154878 (2026-12-17)
 
@@ -40488,6 +40499,7 @@
 - [P34NUT2/CVE-2025-32432-exploit-by-P34NUT](https://github.com/P34NUT2/CVE-2025-32432-exploit-by-P34NUT)
 - [l0lsuit/CVE-2025-32432-craftcms-rce](https://github.com/l0lsuit/CVE-2025-32432-craftcms-rce)
 - [godylockz/CVE-2025-32432](https://github.com/godylockz/CVE-2025-32432)
+- [batj44/CVE-2025-32432-CraftCMS-5.6.16](https://github.com/batj44/CVE-2025-32432-CraftCMS-5.6.16)
 
 ### CVE-2025-32433 (2025-04-16)
 
