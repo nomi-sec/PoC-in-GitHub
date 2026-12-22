@@ -12584,6 +12584,7 @@
 - [starman2k01/echo-show-15-ghostlock](https://github.com/starman2k01/echo-show-15-ghostlock)
 - [ngiokweng/Root_shiba-BP4A.260105.004.E1](https://github.com/ngiokweng/Root_shiba-BP4A.260105.004.E1)
 - [qq37836064-bit/vivo-x90-root](https://github.com/qq37836064-bit/vivo-x90-root)
+- [prada101010/ghostlock-k419-adapter](https://github.com/prada101010/ghostlock-k419-adapter)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -14454,6 +14455,7 @@
 - [WismanSec/sharepoint-2026-poc](https://github.com/WismanSec/sharepoint-2026-poc)
 - [ChPratik/CVE-2026-50522](https://github.com/ChPratik/CVE-2026-50522)
 - [darses/CVE-2026-50522](https://github.com/darses/CVE-2026-50522)
+- [0x45dd/CVE-2026-50522](https://github.com/0x45dd/CVE-2026-50522)
 
 ### CVE-2026-50656 (2026-06-16)
 
@@ -16178,6 +16180,9 @@
 
 ### CVE-2026-59483
 - [daehyuh/CVE-2026-59483](https://github.com/daehyuh/CVE-2026-59483)
+
+### CVE-2026-59490
+- [ManoelVictorD/sessao-com-prazo-mcp](https://github.com/ManoelVictorD/sessao-com-prazo-mcp)
 
 ### CVE-2026-59493
 - [daehyuh/CVE-2026-59493](https://github.com/daehyuh/CVE-2026-59493)
@@ -18150,28 +18155,28 @@
 <code>changedetection.io's REST API resources are protected by an @auth.check_token decorator validating the caller's x-api-key header, except the Spec resource registered at /api/v1/full-spec (changedetectionio/api/Spec.py), whose get method carries neither @auth.check_token nor @validate_openapi_request.
 </code>
 
-- [Nel-droid/CVE-2026-71203-PoC](https://github.com/Nel-droid/CVE-2026-71203-PoC)
+- [cipheryx/CVE-2026-71203-PoC](https://github.com/cipheryx/CVE-2026-71203-PoC)
 
 ### CVE-2026-71204 (2026-08-05)
 
 <code>changedetection.io's /settings save handler builds an update dict from form.data['application'] and blind-merges it into the stored application settings via .update.
 </code>
 
-- [Nel-droid/CVE-2026-71204-PoC](https://github.com/Nel-droid/CVE-2026-71204-PoC)
+- [cipheryx/CVE-2026-71204-PoC](https://github.com/cipheryx/CVE-2026-71204-PoC)
 
 ### CVE-2026-71205 (2026-08-05)
 
 <code>changedetection.io's /login route checks the submitted password against a single PBKDF2-HMAC-SHA256 hash with no per-IP or per-session rate limiting, failed-attempt counter, or lockout (no rate-limiting library is present in requirements.txt).
 </code>
 
-- [Nel-droid/CVE-2026-71205-PoC](https://github.com/Nel-droid/CVE-2026-71205-PoC)
+- [cipheryx/CVE-2026-71205-PoC](https://github.com/cipheryx/CVE-2026-71205-PoC)
 
 ### CVE-2026-71206 (2026-08-05)
 
 <code>Shiori's CheckToken function (internal/domains/auth.go) validates only the JWT's HMAC signature and returns the embedded claims.Account object unmodified, never re-fetching the account from the database. No session store or token-revocation mechanism exists in the codebase.
 </code>
 
-- [Nel-droid/CVE-2026-71206-PoC](https://github.com/Nel-droid/CVE-2026-71206-PoC)
+- [cipheryx/CVE-2026-71206-PoC](https://github.com/cipheryx/CVE-2026-71206-PoC)
 
 ### CVE-2026-71211 (2026-08-05)
 
@@ -18323,7 +18328,7 @@
 - [abdugafforov-bobur/CVE-2026-72550-poc](https://github.com/abdugafforov-bobur/CVE-2026-72550-poc)
 
 ### CVE-2026-72585
-- [Nel-droid/CVE-2026-72585-PoC](https://github.com/Nel-droid/CVE-2026-72585-PoC)
+- [cipheryx/CVE-2026-72585-PoC](https://github.com/cipheryx/CVE-2026-72585-PoC)
 
 ### CVE-2026-72703 (2026-08-24)
 
@@ -22374,6 +22379,7 @@
 - [j0wii/CVE-2026-97798_LPE_Windows](https://github.com/j0wii/CVE-2026-97798_LPE_Windows)
 - [ashrafzaryouh/CVE-2026-97798](https://github.com/ashrafzaryouh/CVE-2026-97798)
 - [noname2kz/LPE_CVE-2026-97798_Research](https://github.com/noname2kz/LPE_CVE-2026-97798_Research)
+- [rivetline-co-uk/CVE-2026-97798-faultrep-lpe-poc](https://github.com/rivetline-co-uk/CVE-2026-97798-faultrep-lpe-poc)
 
 ### CVE-2026-97799 (2026-10-13)
 
@@ -22487,7 +22493,7 @@
 - [skyrocketingHong/CVE-2026-98260_nezha](https://github.com/skyrocketingHong/CVE-2026-98260_nezha)
 - [jonrazta89/OneSamAKAGhostKey](https://github.com/jonrazta89/OneSamAKAGhostKey)
 - [linux-tools/Shark-Root-Folk_for_VIVO_Y500i](https://github.com/linux-tools/Shark-Root-Folk_for_VIVO_Y500i)
-- [mrlihx/galaxy-s24-e1q-dzj3-temp-root](https://github.com/mrlihx/galaxy-s24-e1q-dzj3-temp-root)
+- [mrlihx/galaxy-s24-root](https://github.com/mrlihx/galaxy-s24-root)
 - [BKV0369/CVE-2026-98260-Motorola](https://github.com/BKV0369/CVE-2026-98260-Motorola)
 - [Yunxi422/CVE-2026-98260-OPD2405](https://github.com/Yunxi422/CVE-2026-98260-OPD2405)
 - [idk12345-desigh/lapis-mt6878-root](https://github.com/idk12345-desigh/lapis-mt6878-root)
@@ -22762,7 +22768,6 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nHID: wacom: Fix Use-After-Free in wacom_intuos_pad\n\nwacom_intuos_pad() accesses wacom-&gt;shared-&gt;touch_input locklessly\ninside the interrupt handler context.  If the Touch sibling device\nis disconnected, wacom_remove_shared_data() clears 'touch_input'\noutside any lock, creating a Time-of-Check to Time-of-Use (TOCTOU)\nrace condition where a preempted reader in interrupt context\ndereferences the freed pointer, leading to a Use-After-Free.\n\nResolve this by introducing RCU protection for the touch_input\npointer:\n\n - Annotate 'touch_input' in wacom_shared struct with __rcu\n - Wrap all lockless readers in wacom_wac.c with guard(rcu)() and\n   rcu_dereference() using a unified wacom_report_touch_mute()\n   helper\n - Update writers in wacom_sys.c using rcu_assign_pointer()\n - Call synchronize_rcu() in wacom_remove_shared_data() to ensure\n   all active RCU readers have finished before the input device is\n   freed\n\nAlso wrap wacom_set_shared_values() and touch/pen assignments in\nwacom_add_shared_data() inside the wacom_udev_list_lock to serialize\nconcurrent probe assignments, and verify that 'shared-&gt;touch == hdev'\nbefore setting touch_input to prevent concurrent sibling probe state\ndesynchronization.
 </code>
 
-- [xorpix/Root-My-Galaxy-Ultra](https://github.com/xorpix/Root-My-Galaxy-Ultra)
 - [woshigenm/CVE-2026-99491](https://github.com/woshigenm/CVE-2026-99491)
 - [Yunnijian/CVE-2026-99491](https://github.com/Yunnijian/CVE-2026-99491)
 - [FatBrother1/hapt-99491](https://github.com/FatBrother1/hapt-99491)
@@ -23829,6 +23834,7 @@
 - [maxprog-svg/CVE-2026-104935](https://github.com/maxprog-svg/CVE-2026-104935)
 - [Bluefire-Redteam-Cybersecurity/bluefire-ivanti-ics-guard](https://github.com/Bluefire-Redteam-Cybersecurity/bluefire-ivanti-ics-guard)
 - [CompleteTech-Security/ivanti-connect-secure-cve-2026-104935-check](https://github.com/CompleteTech-Security/ivanti-connect-secure-cve-2026-104935-check)
+- [0x45dd/CVE-2026-104935](https://github.com/0x45dd/CVE-2026-104935)
 
 ### CVE-2026-104944 (2026-10-06)
 
@@ -30121,6 +30127,7 @@
 - [raikoit/CVE-2026-131524-cisco-asa-check](https://github.com/raikoit/CVE-2026-131524-cisco-asa-check)
 - [MrMusaaa/cve-2026-131524-recon](https://github.com/MrMusaaa/cve-2026-131524-recon)
 - [foxcornlab/cisco-asa-ftd-scanner](https://github.com/foxcornlab/cisco-asa-ftd-scanner)
+- [donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook](https://github.com/donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook)
 
 ### CVE-2026-131530 (2026-12-09)
 
@@ -30661,6 +30668,13 @@
 </code>
 
 - [joshuavanderpoll/CVE-2026-133347](https://github.com/joshuavanderpoll/CVE-2026-133347)
+
+### CVE-2026-133410 (2026-12-09)
+
+<code>The Majestic Support – The Leading-Edge Help Desk &amp; Customer Support Plugin plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'mjsupport_message' parameter in all versions up to, and including, 1.2.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires that a legitimate image attachment be present in a prior reply on the same ticket, as the injected anchor element must join an existing VenoBox gallery; in the default configuration this condition is trivially met since unauthenticated visitors can both create tickets and post replies without any capability check. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own.
+</code>
+
+- [hjkim-secutest/majestic-support-venobox-xss-poc](https://github.com/hjkim-secutest/majestic-support-venobox-xss-poc)
 
 ### CVE-2026-133430 (2026-11-19)
 
@@ -32974,6 +32988,7 @@
 - [ansonhsu-ai/fortiweb-cve-2026-142383-ste](https://github.com/ansonhsu-ai/fortiweb-cve-2026-142383-ste)
 - [gagaltotal/CVE-2026-142383-poc](https://github.com/gagaltotal/CVE-2026-142383-poc)
 - [raikoit/CVE-2026-142383-fortiweb-admin-audit](https://github.com/raikoit/CVE-2026-142383-fortiweb-admin-audit)
+- [0x45dd/CVE-2026-142383](https://github.com/0x45dd/CVE-2026-142383)
 
 ### CVE-2026-142505 (2026-12-02)
 
@@ -33358,6 +33373,7 @@
 - [cicinauramaya/NemesIIS-Mitigation](https://github.com/cicinauramaya/NemesIIS-Mitigation)
 - [K3ysTr0K3R/NemesIIS-Scanner](https://github.com/K3ysTr0K3R/NemesIIS-Scanner)
 - [thiagosmith/CVE-2026-142748](https://github.com/thiagosmith/CVE-2026-142748)
+- [nemesiis-cve/nemesiis-cve-2026-142748-Patch](https://github.com/nemesiis-cve/nemesiis-cve-2026-142748-Patch)
 
 ### CVE-2026-143147 (2026-12-03)
 
@@ -33382,7 +33398,6 @@
 - [ylh440104/UAR-Android-CVE-2026-143204](https://github.com/ylh440104/UAR-Android-CVE-2026-143204)
 - [hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth](https://github.com/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth)
 - [dexteon/cve-2026-143204-linux-socket-uaf-poc](https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc)
-- [xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot)
 - [xplicit-dev/CVE-2026-143204-UAR-Android](https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android)
 - [AwesomeHyper/CVE-2026-143204](https://github.com/AwesomeHyper/CVE-2026-143204)
 - [villager1314/CVE-2026-143204-Analysis](https://github.com/villager1314/CVE-2026-143204-Analysis)
@@ -33394,6 +33409,7 @@
 - [Mrqjj/uar-CVE-2026-143204](https://github.com/Mrqjj/uar-CVE-2026-143204)
 - [evnrowa/vivo-x500-lpe](https://github.com/evnrowa/vivo-x500-lpe)
 - [Ki123e/143204](https://github.com/Ki123e/143204)
+- [lzg134679/IQOO11Pro-root-unlock_bl](https://github.com/lzg134679/IQOO11Pro-root-unlock_bl)
 - [FuckYourAndroid/CVE-2026-143204](https://github.com/FuckYourAndroid/CVE-2026-143204)
 - [mingyu0401/CVE-2026-143204-WinPad](https://github.com/mingyu0401/CVE-2026-143204-WinPad)
 
@@ -33412,10 +33428,12 @@
 - [mc493/kshield](https://github.com/mc493/kshield)
 - [wnstify/cve-2026-143466-addrform-block](https://github.com/wnstify/cve-2026-143466-addrform-block)
 - [BeiChouA/UAR-Android-CVE-2026-143466](https://github.com/BeiChouA/UAR-Android-CVE-2026-143466)
+- [xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot)
 - [ylh440104/UAR-Android-CVE-2026-143466](https://github.com/ylh440104/UAR-Android-CVE-2026-143466)
 - [FuckYourAndroid/CVE-2026-143466](https://github.com/FuckYourAndroid/CVE-2026-143466)
 - [mingyu0401/CVE-2026-143466-6.12.81](https://github.com/mingyu0401/CVE-2026-143466-6.12.81)
 - [AwesomeHyper/CVE-2026-143466](https://github.com/AwesomeHyper/CVE-2026-143466)
+- [xplicit-dev/CVE-2026-143466-UAR-Android](https://github.com/xplicit-dev/CVE-2026-143466-UAR-Android)
 
 ### CVE-2026-143532 (2026-12-07)
 
@@ -34391,12 +34409,26 @@
 
 - [googlesky/CVE-2026-156317](https://github.com/googlesky/CVE-2026-156317)
 
+### CVE-2026-156441 (2026-12-21)
+
+<code>Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.
+</code>
+
+- [foxcornlab/catdv-scanner](https://github.com/foxcornlab/catdv-scanner)
+
 ### CVE-2026-156554 (2026-12-21)
 
 <code>Daptin before 0.13.85 contains an authentication bypass vulnerability that allows unauthenticated attackers to impersonate administrators by writing to an exposed, unauthenticated Olric cache listener. Attackers can store forged jwt-prefixed tokens that CheckExtractedJWT() accepts without signature validation, or delete OTP and rate-limit keys to replay one-time codes.
 </code>
 
 - [googlesky/CVE-2026-156554](https://github.com/googlesky/CVE-2026-156554)
+
+### CVE-2026-156569 (2026-12-21)
+
+<code>Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's full PAM conversation login that allows unauthenticated attackers to forge successful logins via whitespace field injection. Attackers can insert spaces and extra fields into the Host header or username so a failed PAM login is parsed as success, gaining root sessions and executing OS commands.
+</code>
+
+- [0x45dd/CVE-2026-156569](https://github.com/0x45dd/CVE-2026-156569)
 
 ### CVE-2026-156781 (2026-12-21)
 
@@ -34407,6 +34439,20 @@
 
 ### CVE-2026-156840
 - [CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept](https://github.com/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept)
+
+### CVE-2026-156964 (2026-12-21)
+
+<code>Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer service's VNC port 5900 on all interfaces with a hard-coded password. Unauthenticated remote attackers can log in to the VNC desktop and use passwordless sudo to gain root code execution and reach other Khoj services.
+</code>
+
+- [googlesky/CVE-2026-156964](https://github.com/googlesky/CVE-2026-156964)
+
+### CVE-2026-157031 (2026-12-22)
+
+<code>Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticated attackers can call API v3 and legacy routes directly or obtain session tokens via /api/v3/auth/sso or empty-credential signin to read, modify, delete keys and run Redis commands.
+</code>
+
+- [googlesky/CVE-2026-157031](https://github.com/googlesky/CVE-2026-157031)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -38190,6 +38236,7 @@
 </code>
 
 - [SpiritualMachines/buds-audit](https://github.com/SpiritualMachines/buds-audit)
+- [srioo10/budcheck](https://github.com/srioo10/budcheck)
 
 ### CVE-2025-20701 (2025-08-04)
 
@@ -38308,6 +38355,7 @@
 - [Type010/cheese-app](https://github.com/Type010/cheese-app)
 - [xianwan1314/cheese-app](https://github.com/xianwan1314/cheese-app)
 - [CatXiaoShi/CVE-2025-21479](https://github.com/CatXiaoShi/CVE-2025-21479)
+- [lzg134679/IQOO11Pro-root-unlock_bl](https://github.com/lzg134679/IQOO11Pro-root-unlock_bl)
 
 ### CVE-2025-21574 (2025-04-15)
 
@@ -40117,6 +40165,7 @@
 - [Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab)
 - [Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927](https://github.com/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927)
 - [Renzo2812/ethical-hacking-grupo6](https://github.com/Renzo2812/ethical-hacking-grupo6)
+- [0x45dd/CVE-2025-29927](https://github.com/0x45dd/CVE-2025-29927)
 
 ### CVE-2025-29943 (2026-01-16)
 
@@ -40815,6 +40864,7 @@
 - [roock3t/CVE-2025-32463](https://github.com/roock3t/CVE-2025-32463)
 - [2gu2gu/CVE-2025-32463-Chwoot](https://github.com/2gu2gu/CVE-2025-32463-Chwoot)
 - [chenceyang/cve-2025-32463-presentation](https://github.com/chenceyang/cve-2025-32463-presentation)
+- [jonathan-k05/CVE-2025-32463](https://github.com/jonathan-k05/CVE-2025-32463)
 
 ### CVE-2025-32579 (2025-04-11)
 
@@ -55890,6 +55940,7 @@
 </code>
 
 - [d13-l1t3/cve-2024-38474](https://github.com/d13-l1t3/cve-2024-38474)
+- [0x45dd/CVE-2024-38474](https://github.com/0x45dd/CVE-2024-38474)
 
 ### CVE-2024-38475 (2024-07-01)
 
@@ -68593,7 +68644,6 @@
 - [fumioryoto/Terrapin-attack](https://github.com/fumioryoto/Terrapin-attack)
 - [oseasfr/Scanner_CVE_OpenSSH](https://github.com/oseasfr/Scanner_CVE_OpenSSH)
 - [Mr-Whiskerss/SSH-Terrapin-Prefix-Truncation-Weakness-CVE-2023-48795-Checker](https://github.com/Mr-Whiskerss/SSH-Terrapin-Prefix-Truncation-Weakness-CVE-2023-48795-Checker)
-- [breaksek/CVE-2023-48795](https://github.com/breaksek/CVE-2023-48795)
 - [federiconbaez/cortex9-terrapin-strict-kex-model](https://github.com/federiconbaez/cortex9-terrapin-strict-kex-model)
 - [BegdeBekir/SSHAudit](https://github.com/BegdeBekir/SSHAudit)
 
@@ -69768,6 +69818,7 @@
 - [vudangducminh/CVE-2022-0847](https://github.com/vudangducminh/CVE-2022-0847)
 - [mlucianoeze/linux-backport-CVE-2022-0847](https://github.com/mlucianoeze/linux-backport-CVE-2022-0847)
 - [googlesky/CVE-2022-0847](https://github.com/googlesky/CVE-2022-0847)
+- [unisocsu/deeppipe](https://github.com/unisocsu/deeppipe)
 
 ### CVE-2022-0848 (2022-03-04)
 
@@ -74504,6 +74555,13 @@
 </code>
 
 - [MosaedH/CVE-2022-32548-RCE-POC](https://github.com/MosaedH/CVE-2022-32548-RCE-POC)
+
+### CVE-2022-32793 (2022-08-24)
+
+<code>Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to disclose kernel memory.
+</code>
+
+- [0x45dd/CVE-2022-32793](https://github.com/0x45dd/CVE-2022-32793)
 
 ### CVE-2022-32832 (2022-09-23)
 
