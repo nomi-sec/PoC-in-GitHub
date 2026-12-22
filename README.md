@@ -11372,6 +11372,7 @@
 
 - [learner202649/CVE-2026-40217-PoC](https://github.com/learner202649/CVE-2026-40217-PoC)
 - [cveForge/CVE-2026-40217](https://github.com/cveForge/CVE-2026-40217)
+- [hikmat-m/CVE-2026-40217-litellm-guardrail-sandbox-escape](https://github.com/hikmat-m/CVE-2026-40217-litellm-guardrail-sandbox-escape)
 
 ### CVE-2026-40261 (2026-04-15)
 
@@ -12582,10 +12583,14 @@
 - [heyang1743/JAD-AL80-CVE-2026-43499](https://github.com/heyang1743/JAD-AL80-CVE-2026-43499)
 - [molakesizhanfangguangmang/sharp-803sh-temp-root](https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root)
 - [FatBrother1/k40-kernelsu-repo](https://github.com/FatBrother1/k40-kernelsu-repo)
+- [viperulez/tcl-32s5k-root](https://github.com/viperulez/tcl-32s5k-root)
 - [starman2k01/echo-show-15-ghostlock](https://github.com/starman2k01/echo-show-15-ghostlock)
 - [ngiokweng/Root_shiba-BP4A.260105.004.E1](https://github.com/ngiokweng/Root_shiba-BP4A.260105.004.E1)
 - [qq37836064-bit/vivo-x90-root](https://github.com/qq37836064-bit/vivo-x90-root)
 - [prada101010/ghostlock-k419-adapter](https://github.com/prada101010/ghostlock-k419-adapter)
+- [TheSayOL/GhostRoot](https://github.com/TheSayOL/GhostRoot)
+- [OpenZybTeam/T20Pro-v4.3.0-GhostLock](https://github.com/OpenZybTeam/T20Pro-v4.3.0-GhostLock)
+- [wudi-try/rne-al00-ghostlock-root](https://github.com/wudi-try/rne-al00-ghostlock-root)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -20974,6 +20979,7 @@
 - [crisprss/CVE-2026-88235](https://github.com/crisprss/CVE-2026-88235)
 - [wa6n3r/CVE-2026-88235](https://github.com/wa6n3r/CVE-2026-88235)
 - [araizcorp/CVE-2026-88235-DAEDALUS-CBS](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS)
+- [godylockz/CVE-2026-88235](https://github.com/godylockz/CVE-2026-88235)
 
 ### CVE-2026-88533
 - [HEMLOCK-LYK/CVE-2026-88533](https://github.com/HEMLOCK-LYK/CVE-2026-88533)
@@ -24562,7 +24568,7 @@
 
 ### CVE-2026-108924 (2026-10-12)
 
-<code>A vulnerability was identified in getkirby Kirby up to 4.9.5/5.5.3. Affected by this issue is the function OptionsQuery::resolve of the file src/Option/OptionsQuery.php of the component Dynamic Option Generation. The manipulation leads to authorization bypass. The attack is possible to be carried out remotely. Upgrading to version 4.9.6 and 5.6.0 can resolve this issue. You should upgrade the affected component.
+<code>A vulnerability was identified in getkirby Kirby up to 5.6.3. Affected by this issue is the function OptionsQuery::resolve of the file src/Option/OptionsQuery.php of the component Dynamic Option Generation. The manipulation leads to authorization bypass. The attack is possible to be carried out remotely. Upgrading to version 4.9.8 and 5.6.4 can resolve this issue. You should upgrade the affected component. The initial version of this entry listed incomplete version details.
 </code>
 
 - [capivara-research/CVE-2026-108924](https://github.com/capivara-research/CVE-2026-108924)
@@ -26207,6 +26213,7 @@
 </code>
 
 - [ecc521/CVE-2026-112554](https://github.com/ecc521/CVE-2026-112554)
+- [furkuki-dev/cve-2026-112554](https://github.com/furkuki-dev/cve-2026-112554)
 
 ### CVE-2026-112611 (2026-10-26)
 
@@ -26389,6 +26396,7 @@
 
 - [iCrazeiOS/BoringSSLCertFix](https://github.com/iCrazeiOS/BoringSSLCertFix)
 - [acheong08/CVE-2026-114015](https://github.com/acheong08/CVE-2026-114015)
+- [jaikishantulswani/CVE-2026-114015-Burp-Bridge](https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -28836,6 +28844,7 @@
 </code>
 
 - [Dannners/CVE-2026-125632_POC](https://github.com/Dannners/CVE-2026-125632_POC)
+- [Ishanoshada/Sambav](https://github.com/Ishanoshada/Sambav)
 
 ### CVE-2026-125683 (2026-11-23)
 
@@ -30793,6 +30802,13 @@
 </code>
 
 - [cveForge/CVE-2026-133680](https://github.com/cveForge/CVE-2026-133680)
+
+### CVE-2026-133730 (2026-11-20)
+
+<code>A flaw was found in dnsmasq, where a memory handling issue exists in its Dynamic Host Configuration Protocol for IPv6 (DHCPv6) relay processing. A remote attacker can exploit this vulnerability by sending a sequence of network packets to a system configured as a DHCPv6 relay. This causes the service to write data to previously freed memory and crash, resulting in a Denial of Service (DoS).
+</code>
+
+- [buakyi/CVE-2026-133730](https://github.com/buakyi/CVE-2026-133730)
 
 ### CVE-2026-133742 (2026-11-25)
 
@@ -33356,6 +33372,7 @@
 - [L33t33L/nemesiis-autohunt](https://github.com/L33t33L/nemesiis-autohunt)
 - [ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-](https://github.com/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-)
 - [mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker](https://github.com/mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker)
+- [wongalus7/IIS-Exploit-Pack](https://github.com/wongalus7/IIS-Exploit-Pack)
 - [aydinmesut1923/nemesiis-response-kit](https://github.com/aydinmesut1923/nemesiis-response-kit)
 - [IAmLegionVaal/NemesIIS-CVE-2026-142748](https://github.com/IAmLegionVaal/NemesIIS-CVE-2026-142748)
 - [emnsec/emn-iis-threat-scanner](https://github.com/emnsec/emn-iis-threat-scanner)
@@ -33704,6 +33721,7 @@
 - [amitkr9119/iis2bleed-cve-2026-145705-analysis](https://github.com/amitkr9119/iis2bleed-cve-2026-145705-analysis)
 - [cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit](https://github.com/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit)
 - [thiagosmith/CVE-2026-145705](https://github.com/thiagosmith/CVE-2026-145705)
+- [godylockz/CVE-2026-145705](https://github.com/godylockz/CVE-2026-145705)
 
 ### CVE-2026-145717 (2026-12-09)
 
@@ -33789,6 +33807,7 @@
 - [leon1006965/PuraRoot](https://github.com/leon1006965/PuraRoot)
 - [Cubiaa/CVE-2026-145930-go](https://github.com/Cubiaa/CVE-2026-145930-go)
 - [xiaoyi954/aln80-timerroot-bakasu](https://github.com/xiaoyi954/aln80-timerroot-bakasu)
+- [ChrishSec/DirtyWrap](https://github.com/ChrishSec/DirtyWrap)
 
 ### CVE-2026-146431 (2026-12-09)
 
@@ -33819,6 +33838,13 @@
 </code>
 
 - [D7EAD/CVE-2026-146594](https://github.com/D7EAD/CVE-2026-146594)
+
+### CVE-2026-146652 (2026-12-18)
+
+<code>In ConnectWise RMM™ scripting plugin versions prior to 1247, the plugin on Windows applied directory permissions that could allow an authenticated local user to gain elevated privilege. ConnectWise has addressed this issue in scripting plugin version 1247 which restricts access to the directory and adds safeguards before scripts are executed. The update is deployed automatically, and no partner action is required. Linux and macOS are not affected.
+</code>
+
+- [Structured-Faultline/CVE-2026-146652](https://github.com/Structured-Faultline/CVE-2026-146652)
 
 ### CVE-2026-146654 (2026-12-07)
 
@@ -33966,6 +33992,13 @@
 </code>
 
 - [D7EAD/CVE-2026-149074](https://github.com/D7EAD/CVE-2026-149074)
+
+### CVE-2026-149109 (2026-12-22)
+
+<code>BookStack 0.28.0 before 26.12.1 contains an improper certificate validation vulnerability that allows man-in-the-middle attackers to supply malicious SAML2 IdP metadata because Saml2Service::getToolkit() fetches metadata without verifying TLS peer certificates. Attackers can inject their own X.509 signing certificate into the metadata and forge signed SAML assertions to log in as any user, including administrators.
+</code>
+
+- [googlesky/CVE-2026-149109](https://github.com/googlesky/CVE-2026-149109)
 
 ### CVE-2026-149136 (2026-12-09)
 
@@ -34459,6 +34492,14 @@
 </code>
 
 - [0x45dd/CVE-2026-156569](https://github.com/0x45dd/CVE-2026-156569)
+- [thehackerwire/CVE-2026-156569](https://github.com/thehackerwire/CVE-2026-156569)
+
+### CVE-2026-156671 (2026-12-21)
+
+<code>Cursor renders Git commit metadata (author name, author email and commit message) into Markdown hovers for the blame, timeline and source-control graph views with the MarkdownString marked isTrusted=true. The author fields are appended without neutralizing Markdown link syntax, so a commit whose author name or email contains a command: URI (for example command:workbench.action.terminal.sendSequence) produces a clickable link that executes an editor command with no confirmation prompt when a victim opens a malicious repository and clicks it. Because editor commands can drive the integrated terminal, this yields arbitrary command execution (data exfiltration, persistence, file deletion). The exposure is amplified when an AI agent surfaces the commit content. Cursor is built on VS Code; the upstream fix constrains the hover to an explicit command allow-list (microsoft/vscode bc01289e90a7, PR #271530, in VS Code 1.106). NOTE: the fixed Cursor version is pending vendor confirmation; AISLE's advisory states the issue was remediated by the vendor.
+</code>
+
+- [trinathone/hovercheck](https://github.com/trinathone/hovercheck)
 
 ### CVE-2026-156781 (2026-12-21)
 
@@ -34495,8 +34536,20 @@
 
 - [googlesky/CVE-2026-157032](https://github.com/googlesky/CVE-2026-157032)
 
-### CVE-2026-157075
+### CVE-2026-157075 (2026-12-22)
+
+<code>A vulnerability has been found in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the component dms Service. Such manipulation of the argument Password as part of JSON leads to null pointer dereference. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
 - [xiaobai718-ab/CVE-2026-157075](https://github.com/xiaobai718-ab/CVE-2026-157075)
+
+### CVE-2026-157312 (2026-12-22)
+
+<code>Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that allows users with VM.Console permission to overflow the heap by sending unclamped terminal dimensions. Attackers can send a crafted VD_AGENT_MONITORS_CONFIG message over a SPICE console to wrap the cell buffer size and execute commands as root on the host.
+</code>
+
+- [raikoit/proxmox-console-cve-2026-157312-check](https://github.com/raikoit/proxmox-console-cve-2026-157312-check)
+- [googlesky/CVE-2026-157312](https://github.com/googlesky/CVE-2026-157312)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -56626,6 +56679,9 @@
 
 - [code5ecure/CVE-2024-41453_CVE-2024-41454](https://github.com/code5ecure/CVE-2024-41453_CVE-2024-41454)
 
+### CVE-2024-41488
+- [kele2016/CVE-2024-41488](https://github.com/kele2016/CVE-2024-41488)
+
 ### CVE-2024-41502 (2025-06-10)
 
 <code>Jetimob Plataforma Imobiliaria 20240627-0 is vulnerable to Cross Site Scripting (XSS) via the form field &quot;Observaces&quot; (observances) in the &quot;Pessoas&quot; (persons) section when creating or editing either a legal or a natural person.
@@ -58031,6 +58087,9 @@
 </code>
 
 - [mutkus/Microsoft-2024-December-Update-Control](https://github.com/mutkus/Microsoft-2024-December-Update-Control)
+
+### CVE-2024-49133
+- [overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell](https://github.com/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell)
 
 ### CVE-2024-49138 (2024-12-10)
 
@@ -83093,7 +83152,6 @@
 - [twq0316/work1-secure-rest-api](https://github.com/twq0316/work1-secure-rest-api)
 - [foreverlanterns/secure-demo-api](https://github.com/foreverlanterns/secure-demo-api)
 - [TheoCerveraLede/practica-integradora-ciberseguridad](https://github.com/TheoCerveraLede/practica-integradora-ciberseguridad)
-- [R3leant/CVE-2021-41773](https://github.com/R3leant/CVE-2021-41773)
 - [itsDav804/CVE-2021-41773](https://github.com/itsDav804/CVE-2021-41773)
 - [Th3D4rkst4r/CVE-2021-41773](https://github.com/Th3D4rkst4r/CVE-2021-41773)
 - [TheoCerveraLede/auditoria-ciberseguridad-ypf](https://github.com/TheoCerveraLede/auditoria-ciberseguridad-ypf)
@@ -83397,7 +83455,6 @@
 - [Kishan-shah12/Personal-Data-Leak-Detector](https://github.com/Kishan-shah12/Personal-Data-Leak-Detector)
 - [gitstq/GlyphGuard](https://github.com/gitstq/GlyphGuard)
 - [mehul82099/trojan-source-check](https://github.com/mehul82099/trojan-source-check)
-- [Unskilled0ne/reveal](https://github.com/Unskilled0ne/reveal)
 - [hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine](https://github.com/hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine)
 - [zoupeng-ai/gitguard](https://github.com/zoupeng-ai/gitguard)
 
@@ -94485,7 +94542,7 @@
 - [alexander-fernandes/CVE-2019-16278](https://github.com/alexander-fernandes/CVE-2019-16278)
 - [FredBrave/CVE-2019-16278-Nostromo-1.9.6-RCE](https://github.com/FredBrave/CVE-2019-16278-Nostromo-1.9.6-RCE)
 - [cancela24/CVE-2019-16278-Nostromo-1.9.6-RCE](https://github.com/cancela24/CVE-2019-16278-Nostromo-1.9.6-RCE)
-- [CybermonkX/CVE-2019-16278_Nostromo-1.9.6---Remote-Code-Execution](https://github.com/CybermonkX/CVE-2019-16278_Nostromo-1.9.6---Remote-Code-Execution)
+- [Root200X/CVE-2019-16278_Nostromo-1.9.6---Remote-Code-Execution](https://github.com/Root200X/CVE-2019-16278_Nostromo-1.9.6---Remote-Code-Execution)
 - [andknownmaly/CVE-2019-16278](https://github.com/andknownmaly/CVE-2019-16278)
 
 ### CVE-2019-16279 (2019-10-14)
@@ -102937,7 +102994,7 @@
 <code>Ubiquiti UniFi Video before 3.8.0 for Windows uses weak permissions for the installation directory, which allows local users to gain SYSTEM privileges via a Trojan horse taskkill.exe file.
 </code>
 
-- [CybermonkX/CVE-2016-6914-UniFiVideo-LPE](https://github.com/CybermonkX/CVE-2016-6914-UniFiVideo-LPE)
+- [Root200X/CVE-2016-6914-UniFiVideo-LPE](https://github.com/Root200X/CVE-2016-6914-UniFiVideo-LPE)
 
 ### CVE-2016-7144 (2017-01-18)
 
