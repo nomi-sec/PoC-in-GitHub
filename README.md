@@ -11873,6 +11873,7 @@
 - [0xgh057r3c0n/CVE-2026-41940](https://github.com/0xgh057r3c0n/CVE-2026-41940)
 - [Xrzmodz444/cve-2026-41940-PoC-Linux](https://github.com/Xrzmodz444/cve-2026-41940-PoC-Linux)
 - [cveForge/CVE-2026-41940](https://github.com/cveForge/CVE-2026-41940)
+- [Keller-EC/CVE-2026-41940](https://github.com/Keller-EC/CVE-2026-41940)
 
 ### CVE-2026-42016 (2026-07-27)
 
@@ -16079,6 +16080,7 @@
 <code>VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. A malicious actor with network access to vCenter may exploit this issue to bypass authentication and gain unauthorized access to the system.
 </code>
 
+- [nullbyter19/vcenter-vmdir-srp-bypass](https://github.com/nullbyter19/vcenter-vmdir-srp-bypass)
 - [JHenryArcaneCipher/CVE-2026-59309-PoC](https://github.com/JHenryArcaneCipher/CVE-2026-59309-PoC)
 - [BanroxArt/vcenter-sso-audit](https://github.com/BanroxArt/vcenter-sso-audit)
 
@@ -21646,7 +21648,7 @@
 <code>The NP Quote Request for WooCommerce WordPress plugin before 2.4.16 does not verify order ownership before rendering an order's details, allowing unauthenticated attackers to view another customer's order using the order's key.
 </code>
 
-- [muradislamzada/CVE-2026-93528](https://github.com/muradislamzada/CVE-2026-93528)
+- [VulnX0/CVE-2026-93528](https://github.com/VulnX0/CVE-2026-93528)
 
 ### CVE-2026-93616 (2026-09-22)
 
@@ -22799,6 +22801,7 @@
 - [cv-superding/stepx-neo-temp-root](https://github.com/cv-superding/stepx-neo-temp-root)
 - [mense/S24U-99491-RootTimer](https://github.com/mense/S24U-99491-RootTimer)
 - [aeroheaven/cve-2026-99491-kernel-elevate](https://github.com/aeroheaven/cve-2026-99491-kernel-elevate)
+- [lyu323/x100spro-pd2324j-one-tap-root](https://github.com/lyu323/x100spro-pd2324j-one-tap-root)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -26385,6 +26388,7 @@
 </code>
 
 - [iCrazeiOS/BoringSSLCertFix](https://github.com/iCrazeiOS/BoringSSLCertFix)
+- [acheong08/CVE-2026-114015](https://github.com/acheong08/CVE-2026-114015)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -28418,6 +28422,7 @@
 - [PatyManuCryBone/CVE-2026-123158-SSHole](https://github.com/PatyManuCryBone/CVE-2026-123158-SSHole)
 - [araizcorp/CVE-2026-123158-SALTPHANTOM-SSH](https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH)
 - [Fland0ru/CVE-2026-123158-Exploit](https://github.com/Fland0ru/CVE-2026-123158-Exploit)
+- [Nexalyx/CVE-2026-123158_SSHole_PoC](https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC)
 
 ### CVE-2026-123210 (2026-11-24)
 
@@ -28825,7 +28830,11 @@
 - [foxcornlab/movabletype-scanner](https://github.com/foxcornlab/movabletype-scanner)
 - [Augmaster/POC-CVE-2026-125615](https://github.com/Augmaster/POC-CVE-2026-125615)
 
-### CVE-2026-125632
+### CVE-2026-125632 (2026-12-22)
+
+<code>A **heap-based buffer over-read** vulnerability has been found in the _svcctl_QueryServiceStatusEx function in srv_svcctl_nt.c of the svcctl service in the **Samba** package. The server stores the service status in a short internal buffer, and the reply sends the full length the client requested from that buffer. A network attacker or user can connect to the server without an account and request the status of a built-in service. When that request asks for more than 36 bytes, up to 8192 bytes, the reply includes the service status and a limited amount of other memory from the process that handled the request. This discloses that memory to the attacker which may include sensitive data.
+</code>
+
 - [Dannners/CVE-2026-125632_POC](https://github.com/Dannners/CVE-2026-125632_POC)
 
 ### CVE-2026-125683 (2026-11-23)
@@ -32303,6 +32312,13 @@
 
 - [googlesky/CVE-2026-136412](https://github.com/googlesky/CVE-2026-136412)
 
+### CVE-2026-136453 (2026-11-24)
+
+<code>browser-use before 1.0.0 contains an allowlist bypass vulnerability in the SecurityWatchdog's _is_url_match function that allows attackers to bypass domain restrictions by exploiting a raw-string startswith() comparison instead of parsed hostname validation. Attackers can craft URLs using userinfo injection or domain prefix confusion (e.g. example.com@attacker.com or example.com.attacker.com) to redirect an LLM-controlled navigation to an arbitrary host, exfiltrating sensitive data such as secrets embedded in the URL to an attacker-controlled endpoint.
+</code>
+
+- [pr0metheusunbound/url-allowlist-check](https://github.com/pr0metheusunbound/url-allowlist-check)
+
 ### CVE-2026-136657 (2026-12-02)
 
 <code>IBM ContextForge MCP Gateway could allow an authenticated user to conduct server-side request forgery (SSRF) attacks, caused by improper pinning of resolved addresses for user-supplied MCP server URLs. An attacker could exploit this vulnerability to list and invoke tools on internal MCP servers reachable from the gateway.
@@ -32600,6 +32616,13 @@
 </code>
 
 - [D7EAD/CVE-2026-137974](https://github.com/D7EAD/CVE-2026-137974)
+
+### CVE-2026-138046 (2026-12-15)
+
+<code>Authentication bypass using an alternate path or channel vulnerability in Apache Tomcat processing requests with a trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.1 through 11.0.29, from 10.1.32 through 10.1.62, from 9.0.97 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue.
+</code>
+
+- [Xeyalm/CVE-2026-138046](https://github.com/Xeyalm/CVE-2026-138046)
 
 ### CVE-2026-138092 (2026-11-28)
 
@@ -34237,6 +34260,13 @@
 
 - [Christbowel/CVE-2026-152070-152079-POC](https://github.com/Christbowel/CVE-2026-152070-152079-POC)
 
+### CVE-2026-152556 (2026-12-22)
+
+<code>Missing Authorization vulnerability in Ahmad Majestic Support majestic-support allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Majestic Support: from n/a before 1.2.8.
+</code>
+
+- [0xZep0/CVE-2026-152556](https://github.com/0xZep0/CVE-2026-152556)
+
 ### CVE-2026-152654 (2026-12-17)
 
 <code>The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.
@@ -34437,7 +34467,11 @@
 
 - [googlesky/CVE-2026-156781](https://github.com/googlesky/CVE-2026-156781)
 
-### CVE-2026-156840
+### CVE-2026-156840 (2026-12-22)
+
+<code>A vulnerability was identified in CardForest key-path up to 0.3.2. Affected is the function compiledGetValueFromFn of the file index.js. The manipulation of the argument pathString leads to code injection. The attack can be initiated remotely. The complexity of an attack is rather high. The exploitability is told to be difficult. The exploit is publicly available and might be used. Upgrading to version 0.4.0 is able to address this issue. The identifier of the patch is 422b677ab898d8ca2dff7378fd7aaf2092271177. Upgrading the affected component is advised.
+</code>
+
 - [CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept](https://github.com/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept)
 
 ### CVE-2026-156964 (2026-12-21)
@@ -34453,6 +34487,16 @@
 </code>
 
 - [googlesky/CVE-2026-157031](https://github.com/googlesky/CVE-2026-157031)
+
+### CVE-2026-157032 (2026-12-22)
+
+<code>OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts vulnerability in the AuthLoginAsMail cloud function that allows unauthenticated attackers to obtain session tokens. Attackers who know a victim's email can request an OTP via SendOTPMailV1 and brute-force the 4-digit code to take over any account, including administrators.
+</code>
+
+- [googlesky/CVE-2026-157032](https://github.com/googlesky/CVE-2026-157032)
+
+### CVE-2026-157075
+- [xiaobai718-ab/CVE-2026-157075](https://github.com/xiaobai718-ab/CVE-2026-157075)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -42076,6 +42120,13 @@
 
 - [soliantconsulting/CVE-2025-46295-fix-fms](https://github.com/soliantconsulting/CVE-2025-46295-fix-fms)
 
+### CVE-2025-46337 (2025-05-01)
+
+<code>ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and calls pg_insert_id() with user-supplied data. This issue has been patched in version 5.22.9.
+</code>
+
+- [mahdirakizadeh/CVE-2025-46337](https://github.com/mahdirakizadeh/CVE-2025-46337)
+
 ### CVE-2025-46408 (2025-09-15)
 
 <code>An issue was discovered in the methods push.lite.avtech.com.AvtechLib.GetHttpsResponse and push.lite.avtech.com.Push_HttpService.getNewHttpClient in AVTECH EagleEyes 2.0.0. The methods set ALLOW_ALL_HOSTNAME_VERIFIER, bypassing domain validation.
@@ -45697,7 +45748,7 @@
 <code>UxPlay 1.72 contains a double free vulnerability in its RTSP request handling. A specially crafted RTSP TEARDOWN request can trigger multiple calls to free() on the same memory address, potentially causing a Denial of Service.
 </code>
 
-- [0pepsi/CVE-2025-60458](https://github.com/0pepsi/CVE-2025-60458)
+- [ayjaytech/CVE-2025-60458](https://github.com/ayjaytech/CVE-2025-60458)
 
 ### CVE-2025-60500 (2025-10-21)
 
@@ -46600,6 +46651,13 @@
 </code>
 
 - [dantsco/CVE-2025-64720-PoC](https://github.com/dantsco/CVE-2025-64720-PoC)
+
+### CVE-2025-65015 (2025-11-18)
+
+<code>joserfc is a Python library that provides an implementation of several JSON Object Signing and Encryption (JOSE) standards. In versions from 1.3.3 to before 1.3.5 and from 1.4.0 to before 1.4.2, the ExceededSizeError exception messages are embedded with non-decoded JWT token parts and may cause Python logging to record an arbitrarily large, forged JWT payload. In situations where a misconfigured — or entirely absent — production-grade web server sits in front of a Python web application, an attacker may be able to send arbitrarily large bearer tokens in the HTTP request headers. When this occurs, Python logging or diagnostic tools (e.g., Sentry) may end up processing extremely large log messages containing the full JWT header during the joserfc.jwt.decode() operation. The same behavior also appears when validating claims and signature payload sizes, as the library raises joserfc.errors.ExceededSizeError() with the full payload embedded in the exception message. Since the payload is already fully loaded into memory at this stage, the library cannot prevent or reject it. This issue has been patched in versions 1.3.5 and 1.4.2.
+</code>
+
+- [mahdirakizadeh/CVE-2025-65015](https://github.com/mahdirakizadeh/CVE-2025-65015)
 
 ### CVE-2025-65018 (2025-11-24)
 
@@ -71707,6 +71765,7 @@
 - [beulahhh-coder/-CVE-2022-22965-Spring4Shell](https://github.com/beulahhh-coder/-CVE-2022-22965-Spring4Shell)
 - [googlesky/CVE-2022-22965](https://github.com/googlesky/CVE-2022-22965)
 - [K3ysTr0K3R/CVE-2022-22965](https://github.com/K3ysTr0K3R/CVE-2022-22965)
+- [jonathan-k05/CVE-2022-22965](https://github.com/jonathan-k05/CVE-2022-22965)
 
 ### CVE-2022-22968 (2022-04-14)
 
@@ -84461,7 +84520,7 @@
 </code>
 
 - [cckuailong/log4j_RCE_CVE-2021-44832](https://github.com/cckuailong/log4j_RCE_CVE-2021-44832)
-- [name/log4j-scanner](https://github.com/name/log4j-scanner)
+- [Amansinghrawat42/log4j](https://github.com/Amansinghrawat42/log4j)
 
 ### CVE-2021-44852 (2022-01-01)
 
