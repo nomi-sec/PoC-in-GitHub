@@ -9610,7 +9610,6 @@
 
 - [JohannesLks/CVE-2026-33186](https://github.com/JohannesLks/CVE-2026-33186)
 - [basesixtythree/B63-POC-CVE-2026-33186](https://github.com/basesixtythree/B63-POC-CVE-2026-33186)
-- [LanYangYangCN/grpcproof](https://github.com/LanYangYangCN/grpcproof)
 
 ### CVE-2026-33203 (2026-03-20)
 
@@ -12591,6 +12590,7 @@
 - [TheSayOL/GhostRoot](https://github.com/TheSayOL/GhostRoot)
 - [OpenZybTeam/T20Pro-v4.3.0-GhostLock](https://github.com/OpenZybTeam/T20Pro-v4.3.0-GhostLock)
 - [wudi-try/rne-al00-ghostlock-root](https://github.com/wudi-try/rne-al00-ghostlock-root)
+- [cat-huahua/honor30pro-dehuawei](https://github.com/cat-huahua/honor30pro-dehuawei)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -19129,6 +19129,13 @@
 
 - [HORKimhab/CVE-2026-77179](https://github.com/HORKimhab/CVE-2026-77179)
 
+### CVE-2026-77229 (2026-12-22)
+
+<code>Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecure deserialization vulnerability in the Zeebe cluster transport, where Namespaces.BASIC registers Kryo's JavaSerializer for the map entry type returned by Guava's Maps.immutableEntry. JavaSerializer delegates to java.io.ObjectInputStream, which ignores Kryo's registration allowlist, so any object graph nested in a map entry key or value is reconstructed despite setRegistrationRequired(true) on the SWIM gossip, cluster event, unicast and Raft paths. Attackers able to reach the unauthenticated cluster ports can send a crafted message that deserializes arbitrary classes and, combined with a gadget chain such as the bundled Commons Collections 3.1-RC1 library, can lead to code execution as the broker service account.
+</code>
+
+- [googlesky/CVE-2026-77229](https://github.com/googlesky/CVE-2026-77229)
+
 ### CVE-2026-77230 (2026-11-25)
 
 <code>Camunda 8.8.0 before 8.8.47, 8.9.0 before 8.9.29, 8.10.0 before 8.10.10, and 8.11.0-alpha1 contain an insecure deserialization vulnerability in the persistent web session feature, which stores session attributes as Java-serialized data in secondary storage and deserializes them via an ObjectInputStream without an ObjectInputFilter. Attackers with write access to the web session index, such as an unauthenticated Elasticsearch cluster deployed via Camunda's docker-compose files, can plant a crafted serialized object and trigger deserialization by presenting a matching session cookie, which combined with a gadget chain like the bundled Commons Collections 3.1-RC1 library can lead to code execution as the Camunda service account.
@@ -21655,6 +21662,13 @@
 </code>
 
 - [VulnX0/CVE-2026-93528](https://github.com/VulnX0/CVE-2026-93528)
+
+### CVE-2026-93603 (2026-09-18)
+
+<code>vm2 through 3.12.0 (fixed in 3.12.1) does not correctly handle a nullish `this` receiver in the apply trap of its bridge (lib/bridge.js): when sandboxed code calls a host-provided non-strict (sloppy-mode) function without a receiver — e.g. `fn()`, a detached method, `fn.call()`, `fn.apply(undefined)`, `Reflect.apply(fn, undefined, [])`, or `fn.bind()()` — the undefined receiver is passed straight through to the host call, and V8 substitutes the host realm's global object for `this`. vm2 then wraps and returns that object to the sandbox, giving sandboxed script a live proxy of the host global. This allows a complete sandbox escape: untrusted script can reach `process` and execute arbitrary code/commands on the host (for example via `process.getBuiltinModule('child_process').execSync`). Exploitation requires that the embedding application expose at least one non-strict host function to the sandbox; strict-mode and ES module host functions are not affected.
+</code>
+
+- [googlesky/CVE-2026-93603](https://github.com/googlesky/CVE-2026-93603)
 
 ### CVE-2026-93616 (2026-09-22)
 
@@ -24984,7 +24998,6 @@
 - [mbelsis/php2shell_scan](https://github.com/mbelsis/php2shell_scan)
 - [pattingbabies/php2shell-CVE-2026-109618-109619](https://github.com/pattingbabies/php2shell-CVE-2026-109618-109619)
 - [sprabhav7/php2shell-detection](https://github.com/sprabhav7/php2shell-detection)
-- [valentin-marquez/php](https://github.com/valentin-marquez/php)
 - [Anwar0904/php2shell-guard](https://github.com/Anwar0904/php2shell-guard)
 - [yu1row/php-cve-2026-check](https://github.com/yu1row/php-cve-2026-check)
 - [mohamedation/php2shell-scanner](https://github.com/mohamedation/php2shell-scanner)
@@ -26397,6 +26410,9 @@
 - [iCrazeiOS/BoringSSLCertFix](https://github.com/iCrazeiOS/BoringSSLCertFix)
 - [acheong08/CVE-2026-114015](https://github.com/acheong08/CVE-2026-114015)
 - [jaikishantulswani/CVE-2026-114015-Burp-Bridge](https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge)
+- [Reukix/Reloc2](https://github.com/Reukix/Reloc2)
+- [huami1314/mloc](https://github.com/huami1314/mloc)
+- [ice21415/WebKitShield](https://github.com/ice21415/WebKitShield)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -27388,7 +27404,7 @@
 
 ### CVE-2026-118368 (2026-11-11)
 
-<code>Akaunting 3.3.0 contains a stored cross-site scripting vulnerability in the XLSX item-import workflow. An authenticated Manager can import an item whose name contains HTML. When another authenticated user selects that item while creating a document, Akaunting places the stored name in an invoice or bill line item through Vue v-html, causing attacker-controlled markup to execute in the victim's Akaunting origin.
+<code>Akaunting 3.3.0 through 3.3.2 contains a stored cross-site scripting vulnerability in the XLSX item-import workflow. An authenticated Manager can import an item whose name contains HTML. When another authenticated user selects that item while creating an invoice or bill, Akaunting renders the stored name as HTML through Vue v-html, causing attacker-controlled markup to execute in the victim's authenticated Akaunting origin. The issue is fixed in version 3.3.3.
 </code>
 
 - [k2nguts/akaunting-3.3.0-stored-xss](https://github.com/k2nguts/akaunting-3.3.0-stored-xss)
@@ -28845,6 +28861,7 @@
 
 - [Dannners/CVE-2026-125632_POC](https://github.com/Dannners/CVE-2026-125632_POC)
 - [Ishanoshada/Sambav](https://github.com/Ishanoshada/Sambav)
+- [its-mr-monday/cve-2026-125632](https://github.com/its-mr-monday/cve-2026-125632)
 
 ### CVE-2026-125683 (2026-11-23)
 
@@ -30824,7 +30841,11 @@
 
 - [googlesky/CVE-2026-133780](https://github.com/googlesky/CVE-2026-133780)
 
-### CVE-2026-133866
+### CVE-2026-133866 (2026-12-22)
+
+<code>The Netis MW5360 4G LTE router (firmware V1.0.1.7563) contains an OS command injection vulnerability in its LTE AT-command feature. Input submitted through the router's web management interface is not properly sanitized before being passed to the underlying operating system shell, allowing an attacker to inject and run arbitrary commands with root privileges. Exploitation requires network access to the device and a valid authenticated session.
+</code>
+
 - [Leandro-Kogan/CVE-2026-133866](https://github.com/Leandro-Kogan/CVE-2026-133866)
 
 ### CVE-2026-133949 (2026-11-20)
@@ -33325,7 +33346,6 @@
 - [m4nbat/iis-exploit-checker-cve-2026-142748-](https://github.com/m4nbat/iis-exploit-checker-cve-2026-142748-)
 - [renmizo/msf_nemesiis](https://github.com/renmizo/msf_nemesiis)
 - [SAMsploit1/nemesiis-wazuh](https://github.com/SAMsploit1/nemesiis-wazuh)
-- [fism/nemesiis-host-mitigation](https://github.com/fism/nemesiis-host-mitigation)
 - [cuiwenyuan/DotNet.NemesIIS.Hot.Fix](https://github.com/cuiwenyuan/DotNet.NemesIIS.Hot.Fix)
 - [socanalyst81-dotcom/NemesIIS-CVE-2026-142748---Detections-](https://github.com/socanalyst81-dotcom/NemesIIS-CVE-2026-142748---Detections-)
 - [pseudosu/nemesiis-iocs](https://github.com/pseudosu/nemesiis-iocs)
@@ -33452,6 +33472,7 @@
 - [lzg134679/IQOO11Pro-root-unlock_bl](https://github.com/lzg134679/IQOO11Pro-root-unlock_bl)
 - [FuckYourAndroid/CVE-2026-143204](https://github.com/FuckYourAndroid/CVE-2026-143204)
 - [mingyu0401/CVE-2026-143204-WinPad](https://github.com/mingyu0401/CVE-2026-143204-WinPad)
+- [zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged)
 
 ### CVE-2026-143382 (2026-12-03)
 
@@ -34335,6 +34356,13 @@
 
 - [ManoelVictorD/jira-sem-injecao-mcp](https://github.com/ManoelVictorD/jira-sem-injecao-mcp)
 
+### CVE-2026-152979 (2026-12-15)
+
+<code>mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths under SSE transport. With ALLOW_GLOBAL_CRED_FALLBACK enabled, attackers can call tools like jira_search over SSE sessions to read, create, and delete Jira and Confluence content using the operator's credentials.
+</code>
+
+- [neerazz/mcp-login-check](https://github.com/neerazz/mcp-login-check)
+
 ### CVE-2026-153343 (2026-12-16)
 
 <code>A vulnerability has been found in code-projects Hospital Management System 1.0. The affected element is an unknown function of the file receptionist.php of the component Employee Panel. Such manipulation leads to missing authorization. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.
@@ -34508,6 +34536,13 @@
 
 - [googlesky/CVE-2026-156781](https://github.com/googlesky/CVE-2026-156781)
 
+### CVE-2026-156799 (2026-12-22)
+
+<code>A security flaw has been discovered in Anchor CMS up to 0.12.7. This vulnerability affects the function __construct of the file anchor/libraries/template.php of the component Admin Extend Metadata. Performing a manipulation of the argument theme results in path traversal. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. This vulnerability only affects products that are no longer supported by the maintainer.
+</code>
+
+- [t3rm1nal666/CVE-2026-156799](https://github.com/t3rm1nal666/CVE-2026-156799)
+
 ### CVE-2026-156840 (2026-12-22)
 
 <code>A vulnerability was identified in CardForest key-path up to 0.3.2. Affected is the function compiledGetValueFromFn of the file index.js. The manipulation of the argument pathString leads to code injection. The attack can be initiated remotely. The complexity of an attack is rather high. The exploitability is told to be difficult. The exploit is publicly available and might be used. Upgrading to version 0.4.0 is able to address this issue. The identifier of the patch is 422b677ab898d8ca2dff7378fd7aaf2092271177. Upgrading the affected component is advised.
@@ -34542,6 +34577,13 @@
 </code>
 
 - [xiaobai718-ab/CVE-2026-157075](https://github.com/xiaobai718-ab/CVE-2026-157075)
+
+### CVE-2026-157272 (2026-12-22)
+
+<code>CMSSW through CMSSW_20_0_0_patch2 contains an OS command injection vulnerability in the ECAL CondDB web application's plot.php via the run parameter. Unauthenticated attackers can inject shell metacharacters that reach popen() through get_rootplot_handle() unquoted, executing commands with web server privileges.
+</code>
+
+- [YonLiud/CVE-2026-157272](https://github.com/YonLiud/CVE-2026-157272)
 
 ### CVE-2026-157312 (2026-12-22)
 
@@ -41773,6 +41815,7 @@
 - [veniversum/cve-2025-43300](https://github.com/veniversum/cve-2025-43300)
 - [ticofookfook/CVE-2025-43300](https://github.com/ticofookfook/CVE-2025-43300)
 - [Dark-life944/CVE-2025](https://github.com/Dark-life944/CVE-2025)
+- [ice21415/WebKitShield](https://github.com/ice21415/WebKitShield)
 
 ### CVE-2025-43400 (2025-09-29)
 
@@ -106572,6 +106615,7 @@
 - [SelimcanG/security-home-lab](https://github.com/SelimcanG/security-home-lab)
 - [jamesudu/-DSA-Cybersecurity-Lab](https://github.com/jamesudu/-DSA-Cybersecurity-Lab)
 - [valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor](https://github.com/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor)
+- [Riden-alta/vsftpd-cve-2011-2523-pentest](https://github.com/Riden-alta/vsftpd-cve-2011-2523-pentest)
 
 ### CVE-2011-2553
 - [carlosrpastrana/cve-2011-2553](https://github.com/carlosrpastrana/cve-2011-2553)
