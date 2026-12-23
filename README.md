@@ -3574,13 +3574,6 @@
 
 - [Polosss/By-Poloss..-..CVE-2026-12432-PoC](https://github.com/Polosss/By-Poloss..-..CVE-2026-12432-PoC)
 
-### CVE-2026-12478 (2026-07-14)
-
-<code>The fix for CVE-2026-0716 (commit 6ff7ef0, libsoup 3.6.6) placed the integer overflow guard inside the if (masked) block, leaving unmasked server-to-client frames unprotected. A malicious WebSocket server can send a crafted unmasked frame with a payload length near UINT64_MAX to trigger an OOB read in a libsoup-based client when max_incoming_payload_size is set to 0.
-</code>
-
-- [Popy21/security-research](https://github.com/Popy21/security-research)
-
 ### CVE-2026-12485 (2026-06-24)
 
 <code>GV-I/O Box 4E is a smart embedded device with 4 input and 4 relays output that can be controlled over Ethernet and RS-485.\n\nDVRSearch is a service running by default on the IOBox listening for UDP messages on port 10001. Any user on the network can send messages to this service and interact with it. \n\n\n\nUpon receiving a UDP message,  the server reads at most 1460 bytes into a local buffer and a pointer to the buffer is stored in a global variable:\n\n\n#### IP field stack overflow\n\nThe following code is vulnerable to a stack overflow that is attacker-controlled:\n\n\n\n      v3 = strlen(g_network_config-&gt;ip_addr);\n\n      memcpy(&amp;reply_buf[36], g_network_config-&gt;ip_addr, v3);
@@ -12591,6 +12584,7 @@
 - [OpenZybTeam/T20Pro-v4.3.0-GhostLock](https://github.com/OpenZybTeam/T20Pro-v4.3.0-GhostLock)
 - [wudi-try/rne-al00-ghostlock-root](https://github.com/wudi-try/rne-al00-ghostlock-root)
 - [cat-huahua/honor30pro-dehuawei](https://github.com/cat-huahua/honor30pro-dehuawei)
+- [ssaasec-eng/GhostLock-PD1950](https://github.com/ssaasec-eng/GhostLock-PD1950)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -16952,6 +16946,13 @@
 
 - [4n4s4zi/tfo-connect-bypass](https://github.com/4n4s4zi/tfo-connect-bypass)
 
+### CVE-2026-64366 (2026-07-25)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nHID: wacom: fix slab-out-of-bounds write in wacom_wac_queue_insert\n\nwacom_wac_queue_insert() calls kfifo_skip() in a loop when the kfifo\ndoesn't have enough space for the incoming report. If the kfifo is\nempty, kfifo_skip() reads stale data left in the kmalloc'd buffer\nvia __kfifo_peek_n() and interprets it as a record length, advancing\nfifo-&gt;out by that garbage value. This corrupts the internal kfifo\nstate, causing kfifo_unused() to return a value much larger than the\nactual buffer size, which bypasses __kfifo_in_r()'s guard:\n\n  if (len + recsize &gt; kfifo_unused(fifo))\n      return 0;\n\nkfifo_copy_in() then performs an out-of-bounds memcpy, writing up to\n3842 bytes past the 256-byte buffer.\n\nAdd a !kfifo_is_empty() condition to the while loop so kfifo_skip()\nis never called on an empty fifo, and check the return value of\nkfifo_in() to reject reports that are too large for the fifo.
+</code>
+
+- [AwesomeHyper/CVE-2026-64366](https://github.com/AwesomeHyper/CVE-2026-64366)
+
 ### CVE-2026-64468 (2026-07-25)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nbinder: fix UAF in binder_free_transaction()\n\nIn binder_free_transaction(), the t-&gt;to_proc is read under the t-&gt;lock.\nHowever, once the t-&gt;lock is dropped, the to_proc can die in parallel.\nThis leads to a use-after-free error when we attempt to acquire its\ninner lock right afterwards:\n\n  ==================================================================\n  BUG: KASAN: slab-use-after-free in _raw_spin_lock+0xe4/0x1a0\n  Write of size 4 at addr ffff00001125da70 by task B/672\n\n  CPU: 20 UID: 0 PID: 672 Comm: B Not tainted 7.1.0-rc6-00284-g8e65320d91cd #4 PREEMPT\n  Hardware name: linux,dummy-virt (DT)\n  Call trace:\n   _raw_spin_lock+0xe4/0x1a0\n   binder_free_transaction+0x8c/0x320\n   binder_send_failed_reply+0x21c/0x2f8\n   binder_thread_release+0x488/0x7e0\n   binder_ioctl+0x12c0/0x29a0\n  [...]\n\n  Allocated by task 675:\n   __kmalloc_cache_noprof+0x174/0x444\n   binder_open+0x118/0xb70\n   do_dentry_open+0x374/0x1040\n   vfs_open+0x58/0x3bc\n  [...]\n\n  Freed by task 212:\n   __kasan_slab_free+0x58/0x80\n   kfree+0x1a0/0x4a4\n   binder_proc_dec_tmpref+0x32c/0x5e0\n   binder_deferred_func+0xc48/0x104c\n   process_one_work+0x53c/0xbc0\n  [...]\n  ==================================================================\n\nTo prevent this, pin the target thread (t-&gt;to_thread) to guarantee the\ntarget process remains alive. Undelivered transactions without a target\nthread are already safe, as the target process can only be the current\ncontext in those paths.
@@ -19794,6 +19795,7 @@
 
 - [Markakd/Container_escape](https://github.com/Markakd/Container_escape)
 - [rifkyards/Container_escape-CVE-2026-80521-CVE-2026-52910](https://github.com/rifkyards/Container_escape-CVE-2026-80521-CVE-2026-52910)
+- [AwesomeHyper/CVE-2026-80521](https://github.com/AwesomeHyper/CVE-2026-80521)
 
 ### CVE-2026-80587 (2026-08-26)
 
@@ -19808,6 +19810,13 @@
 </code>
 
 - [suruurism/cve-writeups-and-pocs](https://github.com/suruurism/cve-writeups-and-pocs)
+
+### CVE-2026-80770 (2026-09-04)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nHID: nintendo: stop device IO before hid_hw_stop on probe failure\n\nnintendo_hid_probe() calls hid_device_io_start() before joycon_init()\nand joycon_leds_create().  If either fails, the error path jumps to\nerr_close which calls hid_hw_close()/hid_hw_stop() without first calling\nhid_device_io_stop().\n\nhid_hw_stop() does not stop device IO, so hid_input_report() may still\nrun and access driver data that is being torn down, resulting in a\nuse-after-free.\n\nAdd an err_io_stop label that calls hid_device_io_stop() before\nhid_hw_close(), and point the two post-io_start error paths at it.
+</code>
+
+- [AwesomeHyper/CVE-2026-80770](https://github.com/AwesomeHyper/CVE-2026-80770)
 
 ### CVE-2026-80775 (2026-09-04)
 
@@ -21247,6 +21256,13 @@
 
 - [ylh440104/InfinityCore-Android-CVE-2026-89754](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-89754)
 
+### CVE-2026-90329 (2026-09-17)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nHID: synchronize input before cleaning up a failed probe\n\nhid_device_io_start() allows reports to run concurrently with probe. If\nthe probe subsequently fails, __hid_device_probe() releases driver\nresources and clears hdev-&gt;driver without first excluding those report\ncallbacks.\n\nFor example, a report may enter hidraw_report_event() while the failure\npath frees the associated hidraw object, leading to a use-after-free when\nthe report takes the object's list lock.\n\nStop input before performing failed-probe cleanup. This reacquires\ndriver_input_lock and waits for any report callback already in progress.
+</code>
+
+- [AwesomeHyper/CVE-2026-90329](https://github.com/AwesomeHyper/CVE-2026-90329)
+
 ### CVE-2026-90436 (2026-11-06)
 
 <code>** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP &lt;Fault&gt; carries a &lt;detail&gt;&lt;exceptionName&gt; element, Axis loads the named class and, if a String &lt;data&gt; element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class's static initializer. With a suitable class on the application's classpath this leads to remote code execution. The fault is parsed while the engine resolves the target service, before any per-service handler chain runs, so authentication handlers configured on a service do not protect against it. This affects all Apache Axis 1.x versions through 1.4.\n\n\n\nAs Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem.
@@ -22419,6 +22435,12 @@
 - [ahiamaduuche-sys/CVE-2026-97859-Cybersecurity-Analysis](https://github.com/ahiamaduuche-sys/CVE-2026-97859-Cybersecurity-Analysis)
 - [ahiamaduuche-sys/CVE-2026-97859-CYB-Analysis](https://github.com/ahiamaduuche-sys/CVE-2026-97859-CYB-Analysis)
 
+### CVE-2026-97935 (2026-09-25)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\ntracing: Set the trace clock before registering the histogram trigger\n\nhist_register_trigger() puts the trigger on the global named_triggers\nlist in cmd_ops-&gt;init(), and only then sets the trace clock:\n\n</code>
+
+- [AwesomeHyper/CVE-2026-97935](https://github.com/AwesomeHyper/CVE-2026-97935)
+
 ### CVE-2026-97941 (2026-09-25)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nmm/slab: take n-&gt;list_lock in __slab_try_return_freelist() to avoid race\n\nCommit ba7425312607 (&quot;mm, slab: add an optimistic\n__slab_try_return_freelist()&quot;) incorrectly assumed that nobody has freed\nan object to the slab as long as slab-&gt;freelist is NULL and cmpxchg\nsucceeds.\n\nHowever, as reported by Hyunwoo Kim [1], other CPUs might have freed\nan object to the slab, insert the slab to the partial list, then\nallocated an object from the slab, and be in the middle of removing\nthe slab from the list under n-&gt;list_lock.\n\nSince __refill_objects_node() puts the slab back on pc.slabs\noutside n-&gt;list_lock, it might insert the slab into that list while\nthe slab is concurrently being removed from n-&gt;partial.\nThis led to a list corruption [1]:\n\n  list_add corruption. next-&gt;prev should be prev\n  (ffff888100000248), but was dead000000000122.\n  (next=ffffea000416e410).\n  kernel BUG at lib/list_debug.c:29!\n  Oops: invalid opcode: 0000 [#1] SMP NOPTI\n  CPU: 1 UID: 65534 PID: 144 Comm: poc Not tainted\n  7.2.0-16172-gcf72cbb39da8-dirty #1 PREEMPT(lazy)\n  RIP: 0010:__list_add_valid_or_report+0x80/0xd0\n  ...\n  Call Trace:\n   alloc_from_new_slab+0x183/0x300\n   ___slab_alloc+0x31c/0x890\n   __kmalloc_noprof+0x3d4/0x800\n   lsm_blob_alloc+0x2d/0x50\n   security_msg_msg_alloc+0x26/0x90\n   load_msg+0x1aa/0x210\n   do_msgsnd+0x91/0x800\n   do_syscall_64+0x109/0x5d0\n   entry_SYSCALL_64_after_hwframe+0x77/0x7f\n  ...\n  Kernel panic - not syncing: Fatal exception\n\nThis is a classic ABA problem where cmpxchg succeeds but the state has\nchanged since __refill_objects_node() took the freelist from the slab.\n\nAs Vlastimil Babka mentioned [2], it should be rare to return more than\none slab (due to the racy read of slab-&gt;counters in\nget_partial_node_bulk()). Therefore, instead of introducing additional\ncomplexity, acquire and release n-&gt;list_lock twice in the worst case.\n\nReturn the slab directly to the partial list and hold n-&gt;list_lock\nacross the cmpxchg and add_partial(). This is similar to the initial\nversion of commit ba7425312607 [3]. This is enough to avoid the race as\nthe list manipulation is serialized by n-&gt;list_lock. While at it,\nbring back unlikely() hint now that the condition is unlikely.
@@ -22552,6 +22574,7 @@
 - [shunyungwang/Root-My-Galaxy-S25](https://github.com/shunyungwang/Root-My-Galaxy-S25)
 - [ohitsahmad/dzl1-gate-checker](https://github.com/ohitsahmad/dzl1-gate-checker)
 - [murordev/MuraByte](https://github.com/murordev/MuraByte)
+- [1745761934/yupei-temp-root-notes](https://github.com/1745761934/yupei-temp-root-notes)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -26413,6 +26436,7 @@
 - [Reukix/Reloc2](https://github.com/Reukix/Reloc2)
 - [huami1314/mloc](https://github.com/huami1314/mloc)
 - [ice21415/WebKitShield](https://github.com/ice21415/WebKitShield)
+- [Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork](https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -27345,13 +27369,6 @@
 
 - [omarkurt/CVE-2026-117635](https://github.com/omarkurt/CVE-2026-117635)
 
-### CVE-2026-117691 (2026-11-05)
-
-<code>A flaw was found in the SAML HTTP-Redirect binding implementation of Keycloak. The issue occurs because the server processes percent-encoded parameter names (like %53AMLResponse) while the signature verification logic only checks literal parameter names. An attacker can use this discrepancy to provide a crafted, unsigned SAML message that the server processes instead of a legitimately signed one, leading to full account takeover of federated users.
-</code>
-
-- [foxcornlab/keycloak-saml-scanner](https://github.com/foxcornlab/keycloak-saml-scanner)
-
 ### CVE-2026-118028 (2026-11-19)
 
 <code>Execution After Redirect (EAR) vulnerability in Apache Tomcat in RedirectValve affecting flags [F], [G] and [R].\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M18 through 11.0.27, from 10.1.20 through 10.1.61, from 9.0.87 through 9.0.123.\n\n\n\nThe following versions were EOL at the time the CVE was created but are known to be affected: 8.5.100. Other unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.29, 10.1.62, 9.0.124, which fixes the issue.\nNote: Tomcat 11.0.28 was not released
@@ -28054,6 +28071,13 @@
 </code>
 
 - [googlesky/CVE-2026-121653](https://github.com/googlesky/CVE-2026-121653)
+
+### CVE-2026-121669 (2026-11-10)
+
+<code>Insufficiently protected credentials in Microsoft PowerShell Core allows an unauthorized attacker to disclose information over a network.
+</code>
+
+- [Popy21/security-research](https://github.com/Popy21/security-research)
 
 ### CVE-2026-121684 (2026-11-17)
 
@@ -29417,6 +29441,7 @@
 <code>A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim's password or multi-factor authentication (MFA).
 </code>
 
+- [foxcornlab/keycloak-saml-scanner](https://github.com/foxcornlab/keycloak-saml-scanner)
 - [Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide)
 - [dinosn/CVE-2026-127227](https://github.com/dinosn/CVE-2026-127227)
 - [moldabekov/cve-2026-127227](https://github.com/moldabekov/cve-2026-127227)
@@ -33434,6 +33459,9 @@
 - [K3ysTr0K3R/NemesIIS-Scanner](https://github.com/K3ysTr0K3R/NemesIIS-Scanner)
 - [thiagosmith/CVE-2026-142748](https://github.com/thiagosmith/CVE-2026-142748)
 - [nemesiis-cve/nemesiis-cve-2026-142748-Patch](https://github.com/nemesiis-cve/nemesiis-cve-2026-142748-Patch)
+- [owencherry/NemesIIS-Shield](https://github.com/owencherry/NemesIIS-Shield)
+- [owencherry/ASPNET-CVE-2026-142748-Hardening](https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening)
+- [owencherry/CVE-2026-142748-Defender](https://github.com/owencherry/CVE-2026-142748-Defender)
 
 ### CVE-2026-143147 (2026-12-03)
 
@@ -33473,6 +33501,7 @@
 - [FuckYourAndroid/CVE-2026-143204](https://github.com/FuckYourAndroid/CVE-2026-143204)
 - [mingyu0401/CVE-2026-143204-WinPad](https://github.com/mingyu0401/CVE-2026-143204-WinPad)
 - [zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged)
+- [zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh)
 
 ### CVE-2026-143382 (2026-12-03)
 
@@ -33510,7 +33539,6 @@
 <code>A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A remote, unauthenticated attacker who can send JSON to an application, for example through a request body parsed with JSON.parse() or a framework JSON body parser, can crash the process and, as demonstrated to the project, execute arbitrary code. This vulnerability affects Node.js 26.x.
 </code>
 
-- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945)
 - [scriptssniper/CVE-2026-143945](https://github.com/scriptssniper/CVE-2026-143945)
 - [dringrayson/cve-2026-143945](https://github.com/dringrayson/cve-2026-143945)
@@ -33683,6 +33711,13 @@
 </code>
 
 - [spencerzach70-sketch/cve-2026-145441-appleavd](https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd)
+
+### CVE-2026-145459 (2026-12-21)
+
+<code>The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.
+</code>
+
+- [iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix)
 
 ### CVE-2026-145535 (2026-12-08)
 
@@ -34261,6 +34296,13 @@
 - [an00byss/php-CVE-2026-151070-checker](https://github.com/an00byss/php-CVE-2026-151070-checker)
 - [h0p3sf4ll/CVE-2026-151070-Remote-Check](https://github.com/h0p3sf4ll/CVE-2026-151070-Remote-Check)
 
+### CVE-2026-151084 (2026-12-13)
+
+<code>Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags.\n\nImage::ExifTool reads and writes meta information.\n\nGetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF tag 0x9999 (XiaomiSettings).\n\nSetNewValuesFromFile, which serves exiftool -tagsFromFile and tag redirections, enables Struct by default.\n\nAn attacker who supplies an image or JSON file can run arbitrary Perl code as the user who copies its tags or reads it with the Struct option.
+</code>
+
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
+
 ### CVE-2026-151113 (2026-12-17)
 
 <code>PHP Apache module use-after-free during internal redirects.\n\n\n\nPHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as a PHP-backed ErrorDocument 500, need a trigger in the application. PHP-FPM and PHP-CGI are not affected.\n\n\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.
@@ -34521,6 +34563,7 @@
 
 - [0x45dd/CVE-2026-156569](https://github.com/0x45dd/CVE-2026-156569)
 - [thehackerwire/CVE-2026-156569](https://github.com/thehackerwire/CVE-2026-156569)
+- [YuzuSa1t/CVE-2026-156569-webmin](https://github.com/YuzuSa1t/CVE-2026-156569-webmin)
 
 ### CVE-2026-156671 (2026-12-21)
 
@@ -34592,6 +34635,20 @@
 
 - [raikoit/proxmox-console-cve-2026-157312-check](https://github.com/raikoit/proxmox-console-cve-2026-157312-check)
 - [googlesky/CVE-2026-157312](https://github.com/googlesky/CVE-2026-157312)
+
+### CVE-2026-158251 (2026-12-22)
+
+<code>Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node.
+</code>
+
+- [googlesky/CVE-2026-158251](https://github.com/googlesky/CVE-2026-158251)
+
+### CVE-2026-158336 (2026-12-22)
+
+<code>Twenty before 2.74.0 contains an improper authentication vulnerability in workspace invitation handling that allows unauthenticated attackers to claim pending invitations by registering the invitee's email when email verification is not required. Attackers can obtain the personalInviteToken from signUp, signIn or currentUser responses and redeem it via signUpInWorkspace or password sign-in to join the workspace with the invitation's role.
+</code>
+
+- [googlesky/CVE-2026-158336](https://github.com/googlesky/CVE-2026-158336)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -52850,7 +52907,6 @@
 - [NingXin2002/HFS2.3_poc](https://github.com/NingXin2002/HFS2.3_poc)
 - [999gawkboyy/CVE-2024-23692_Exploit](https://github.com/999gawkboyy/CVE-2024-23692_Exploit)
 - [wgetnz/hfs2](https://github.com/wgetnz/hfs2)
-- [sandimfz/CVE-2024-23692](https://github.com/sandimfz/CVE-2024-23692)
 
 ### CVE-2024-23700
 - [canyie/CVE-2024-23700](https://github.com/canyie/CVE-2024-23700)
