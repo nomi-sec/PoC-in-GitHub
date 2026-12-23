@@ -9810,6 +9810,13 @@
 
 - [pl4tyz/CVE-2026-33701-Unsafe-Deserialization-in-OpenTelemetry-Java-Agent-RMI-Instrumentation](https://github.com/pl4tyz/CVE-2026-33701-Unsafe-Deserialization-in-OpenTelemetry-Java-Agent-RMI-Instrumentation)
 
+### CVE-2026-33704 (2026-04-10)
+
+<code>Chamilo LMS is a learning management system. Prior to 1.11.38, any authenticated user (including students) can write arbitrary content to files on the server via the BigUpload endpoint. The key parameter controls the filename and the raw POST body becomes the file content. While .php extensions are filtered to .phps, the .pht extension passes through unmodified. On Apache configurations where .pht is handled as PHP, this leads to Remote Code Execution. This vulnerability is fixed in 1.11.38.
+</code>
+
+- [duypt02/CVE-2026-33704-PoC](https://github.com/duypt02/CVE-2026-33704-PoC)
+
 ### CVE-2026-33712 (2026-05-22)
 
 <code>Typebot is a chatbot builder tool. In versions 3.15.2 and prior, the preview chat endpoint (POST /api/v1/typebots/{typebotId}/preview/startChat) allows unauthenticated users to achieve Server-Side Request Forgery (SSRF) by supplying a custom typebot definition with server-side code blocks. The fetch function exposed inside the isolated-vm sandbox calls Node.js native fetch without the SSRF validation (validateHttpReqUrl) that protects the HTTP Request block. This bypasses all SSRF mitigations added after GHSA-8gq9-rw7v-3jpr. Exploitation of this unauthenticated SSRF vulnerability can lead to cloud credential theft, internal network access and data exfiltration for any self-hosted Typebot deployments and hosted services. This issue has been fixed in version 3.16.0.
@@ -12585,6 +12592,7 @@
 - [wudi-try/rne-al00-ghostlock-root](https://github.com/wudi-try/rne-al00-ghostlock-root)
 - [cat-huahua/honor30pro-dehuawei](https://github.com/cat-huahua/honor30pro-dehuawei)
 - [ssaasec-eng/GhostLock-PD1950](https://github.com/ssaasec-eng/GhostLock-PD1950)
+- [Hakuin123/GhostLock-XYAO](https://github.com/Hakuin123/GhostLock-XYAO)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -16252,6 +16260,13 @@
 ### CVE-2026-59872
 - [pr0metheusunbound/basercms-conditions-probe](https://github.com/pr0metheusunbound/basercms-conditions-probe)
 
+### CVE-2026-59890 (2026-07-08)
+
+<code>setuptools is a package that allows users to download, build, install, upgrade, and uninstall Python packages. Prior to 83.0.0, FileList applied MANIFEST.in exclude, global-exclude, recursive-exclude, and prune directives by matching compiled glob patterns against on-disk file names without Unicode normalization, so on macOS APFS or HFS+ an NFD file name could bypass an NFC exclusion rule and be packed into a source distribution. This issue is fixed in version 83.0.0.
+</code>
+
+- [Quaerendir/cve-2026-59890-setuptools-audit](https://github.com/Quaerendir/cve-2026-59890-setuptools-audit)
+
 ### CVE-2026-59891 (2026-07-14)
 
 <code>sigstore-js provides JavaScript libraries for interacting with Sigstore services. Prior to 0.7.1, getRegistryCredentials() reads credentials from the Docker config file and selects an entry by checking whether any configured auth key contains the target registry string. Because this is a substring match rather than an exact host match, credentials configured for one registry can be selected for and transmitted to a different registry whose hostname has a substring relationship with a configured auth key. This issue is fixed in version 0.7.1.
@@ -18285,6 +18300,13 @@
 </code>
 
 - [Boreas37/CVE-2026-71963-PoC](https://github.com/Boreas37/CVE-2026-71963-PoC)
+
+### CVE-2026-71965 (2026-08-10)
+
+<code>CyberPanel 2.4.3, fixed in commit eca0c3c, contains an authenticated remote code execution vulnerability in the remote backup feature that allows authenticated attackers to gain root-level SSH access by supplying a malicious remote server address. Attackers can exploit the unverified SSH public key retrieval process to write an attacker-controlled public key directly to /root/.ssh/authorized_keys, granting persistent root access to the host system.
+</code>
+
+- [duypt02/CVE-2026-71965-PoC](https://github.com/duypt02/CVE-2026-71965-PoC)
 
 ### CVE-2026-71981 (2026-09-01)
 
@@ -20651,6 +20673,7 @@
 - [bahirul/cve-2026-86060](https://github.com/bahirul/cve-2026-86060)
 - [digiprosec/MicroTrick](https://github.com/digiprosec/MicroTrick)
 - [gagaltotal/CVE-2026-mikrotik-poc](https://github.com/gagaltotal/CVE-2026-mikrotik-poc)
+- [VictorAzariah/MikroTik-RouterOS-CVE-2026-86060-Checker](https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060-Checker)
 
 ### CVE-2026-86076 (2026-09-08)
 
@@ -20680,7 +20703,7 @@
 
 - [HORKimhab/CVE-2026-86218](https://github.com/HORKimhab/CVE-2026-86218)
 - [Udyz/CVE-2026-86218](https://github.com/Udyz/CVE-2026-86218)
-- [super-meuw/CVE-2026-86218](https://github.com/super-meuw/CVE-2026-86218)
+- [gray-deers/CVE-2026-86218](https://github.com/gray-deers/CVE-2026-86218)
 
 ### CVE-2026-86259 (2026-09-06)
 
@@ -22440,6 +22463,7 @@
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\ntracing: Set the trace clock before registering the histogram trigger\n\nhist_register_trigger() puts the trigger on the global named_triggers\nlist in cmd_ops-&gt;init(), and only then sets the trace clock:\n\n</code>
 
 - [AwesomeHyper/CVE-2026-97935](https://github.com/AwesomeHyper/CVE-2026-97935)
+- [fvhfn-ai/CVE-2026-97935](https://github.com/fvhfn-ai/CVE-2026-97935)
 
 ### CVE-2026-97941 (2026-09-25)
 
@@ -22542,7 +22566,7 @@
 - [Yunxi422/CVE-2026-98260-OPD2405](https://github.com/Yunxi422/CVE-2026-98260-OPD2405)
 - [idk12345-desigh/lapis-mt6878-root](https://github.com/idk12345-desigh/lapis-mt6878-root)
 - [aoxzh/cve-2026-98260-tb710fu](https://github.com/aoxzh/cve-2026-98260-tb710fu)
-- [aoxzh/cve-2026-98260-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-vivo-temproot)
+- [aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot)
 - [yxc0915/cve-2026-98260-ppg-an00](https://github.com/yxc0915/cve-2026-98260-ppg-an00)
 - [nestchao/redmi-pad-se-87-root](https://github.com/nestchao/redmi-pad-se-87-root)
 - [tiamo1990/shancha-kernel-workshop](https://github.com/tiamo1990/shancha-kernel-workshop)
@@ -26437,6 +26461,7 @@
 - [huami1314/mloc](https://github.com/huami1314/mloc)
 - [ice21415/WebKitShield](https://github.com/ice21415/WebKitShield)
 - [Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork](https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork)
+- [Mr-xn/mitmcap-CVE-2026-114015](https://github.com/Mr-xn/mitmcap-CVE-2026-114015)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -26925,13 +26950,6 @@
 </code>
 
 - [cveForge/CVE-2026-115899](https://github.com/cveForge/CVE-2026-115899)
-
-### CVE-2026-115904 (2026-10-28)
-
-<code>Topluyo is a social networking platform. A vulnerability exists in Topluyo Desktop for Linux prior to version 2026.9.2410 where user-controlled URLs are unsafely processed, leading to OS Command Injection via the `openExternalLinks()` routine in `utils.js`. An attacker who controls a target URL can execute arbitrary operating system commands with the privileges of the user running the application upon opening the link. Version 2026.9.2410 patches the issue.
-</code>
-
-- [VulnSVNC/CVE-2026-115904](https://github.com/VulnSVNC/CVE-2026-115904)
 
 ### CVE-2026-115905 (2026-10-26)
 
@@ -27913,6 +27931,13 @@
 - [LLCForge/CVE-2026-120681](https://github.com/LLCForge/CVE-2026-120681)
 - [cveForge/CVE-2026-120681](https://github.com/cveForge/CVE-2026-120681)
 
+### CVE-2026-120704 (2026-12-08)
+
+<code>GeoServer is an open source server that allows users to share and edit geospatial data. Prior to versions 2.27.7, 2.28.6, and 3.0.2, the JDBC user and group service, role service, and authentication provider accepted administrator-supplied connection URLs and absolute DML and DDL property-file paths without validation. AbstractJDBCService.initializeDSFromConfig() passed the driver and URL directly to the connection pool, while checkORCreateJDBCPropertyFile() accepted absolute paths, so selecting SQLite with the enable_load_extension=true connection parameter and a DML statement invoking load_extension could load an attacker-chosen native library into the GeoServer process. An administrator, or anyone with access to an administrator session, could thereby execute arbitrary code as the user running GeoServer. On Windows the DML file and library could be read from UNC paths on an SMB share, while other platforms required the files to be placed on the server. This issue is fixed in versions 2.27.7, 2.28.6, and 3.0.2.
+</code>
+
+- [rimuruA1/CVE-2026-120704](https://github.com/rimuruA1/CVE-2026-120704)
+
 ### CVE-2026-120705 (2026-11-30)
 
 <code>GeoServer is an open source server that allows users to share and edit geospatial data. Prior to &quot;org.geoserver:gs-wfs-core&quot; versions 2.27.7, 2.28.6, and 3.0.2 and prior to &quot;org.geotools:gt-metadata&quot; versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller's ID parameter into an XML template without escaping, then parsed the result without GeoServer's entity resolver. An unauthenticated caller could inject XML, including an xi:include, into the query. This issue has been patched in &quot;org.geoserver:gs-wfs-core&quot; versions 2.27.7, 2.28.6, and 3.0.2 and &quot;org.geotools:gt-metadata&quot; versions 33.7, 34.6, and 35.2.
@@ -28827,13 +28852,6 @@
 - [vatansingh677-a11y/Upload2shell](https://github.com/vatansingh677-a11y/Upload2shell)
 - [Luscious8/Upload2shell](https://github.com/Luscious8/Upload2shell)
 - [sweetpotatohack/CVE-2026-125396](https://github.com/sweetpotatohack/CVE-2026-125396)
-
-### CVE-2026-125399 (2026-11-09)
-
-<code>Fluxion before 6.39 contains an OS command injection vulnerability in the fluxion.sh target scanner, which decodes access point ESSIDs with eval after escaping only single quotes. Attackers within Wi-Fi range can broadcast an access point with a crafted SSID to execute commands as root when the operator scans or selects it.
-</code>
-
-- [VulnSVNC/CVE-2026-125399](https://github.com/VulnSVNC/CVE-2026-125399)
 
 ### CVE-2026-125423 (2026-11-15)
 
@@ -30188,6 +30206,7 @@
 - [MrMusaaa/cve-2026-131524-recon](https://github.com/MrMusaaa/cve-2026-131524-recon)
 - [foxcornlab/cisco-asa-ftd-scanner](https://github.com/foxcornlab/cisco-asa-ftd-scanner)
 - [donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook](https://github.com/donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook)
+- [H7m0ng/asav-9202-mirror](https://github.com/H7m0ng/asav-9202-mirror)
 
 ### CVE-2026-131530 (2026-12-09)
 
@@ -30455,12 +30474,26 @@
 
 - [oscerd/CVE-2026-132829](https://github.com/oscerd/CVE-2026-132829)
 
+### CVE-2026-132852 (2026-12-23)
+
+<code>Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Path Traversal.\n\nThis issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V.2.1.3.
+</code>
+
+- [st4inl3s5/CVE-2026-132852-Yordam-Medas-Path-Traversal](https://github.com/st4inl3s5/CVE-2026-132852-Yordam-Medas-Path-Traversal)
+
 ### CVE-2026-133005 (2026-12-03)
 
 <code>Deserialization of Untrusted Data vulnerability in Apache Camel Redis component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.\n\n\n\ncamel-redis RedisAggregationRepository.doStart() built its Redisson client without setting a codec, so Redisson installed Kryo5Codec with registration not required and a JavaSerializer registered for Throwable, and every value the repository read back from Redis (at route start-up, from the aggregation interval task, and during recovery) was deserialized through unrestricted Kryo instantiation and an unfiltered ObjectInputStream, even with useRecovery=false. An attacker able to write to the Redis store used as the aggregation repository could place a crafted serialized value that leads to remote code execution when a usable gadget chain is present on the classpath. The fixed releases apply a class allow-list to the codec and an ObjectInputFilter on the Java-serialization path.\n\n\n\nUpgrade to Apache Camel 4.24.0, which fixes the issue. Users on the 4.22.x LTS release stream should upgrade to 4.22.3. Users on the 4.18.x LTS release stream should upgrade to 4.18.6.
 </code>
 
 - [oscerd/CVE-2026-133005](https://github.com/oscerd/CVE-2026-133005)
+
+### CVE-2026-133008 (2026-12-23)
+
+<code>Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Upload a Web Shell to a Web Server.\n\nThis issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V.2.1.3.
+</code>
+
+- [st4inl3s5/CVE-2026-133008-Yordam-Medas-File-Upload-RCE](https://github.com/st4inl3s5/CVE-2026-133008-Yordam-Medas-File-Upload-RCE)
 
 ### CVE-2026-133112 (2026-11-19)
 
@@ -30640,20 +30673,6 @@
 
 - [googlesky/CVE-2026-133250](https://github.com/googlesky/CVE-2026-133250)
 
-### CVE-2026-133274 (2026-11-19)
-
-<code>THC-Hydra through 9.7 contains a stack buffer overflow vulnerability in analyze_server_response() of hydra-http-form.c that allows malicious HTTP servers to corrupt memory via crafted Set-Cookie headers. Attackers can send a Set-Cookie header with an extra leading space followed by a repeated cookie name, causing a negative strncpy length that overflows tmpcookie and crashes Hydra.
-</code>
-
-- [VulnSVNC/CVE-2026-133274](https://github.com/VulnSVNC/CVE-2026-133274)
-
-### CVE-2026-133305 (2026-11-19)
-
-<code>sqlmap before 1.10.11.89 contains a credential exposure vulnerability that allows attackers to capture user-supplied Cookie and Authorization headers by redirecting requests to another host. Attackers controlling the scanned target or abusing an open redirect can make RedirectHandler.http_error_302 forward session cookies or bearer tokens to an attacker-controlled host.
-</code>
-
-- [VulnSVNC/CVE-2026-133305](https://github.com/VulnSVNC/CVE-2026-133305)
-
 ### CVE-2026-133323 (2026-11-19)
 
 <code>A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864.
@@ -30795,6 +30814,13 @@
 </code>
 
 - [drbloop2000/BeamNG-Drive-RCE](https://github.com/drbloop2000/BeamNG-Drive-RCE)
+
+### CVE-2026-133614 (2026-12-23)
+
+<code>Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Using Unpublished Interfaces or Functionality.\n\nThis issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V.2.1.3.
+</code>
+
+- [st4inl3s5/CVE-2026-133614-Yordam-Medas-CWP-Bridge](https://github.com/st4inl3s5/CVE-2026-133614-Yordam-Medas-CWP-Bridge)
 
 ### CVE-2026-133620 (2026-11-20)
 
@@ -31129,16 +31155,8 @@
 <code>dsniff through 2.5a2 contains an integer underflow in decode_sniffer() in decode_sniffer.c that allows unauthenticated remote attackers to write past the global obuf buffer. Attackers can send a UDP datagram to port 2001 on a monitored segment with a 4096-byte string, disabling base64_pton bounds checks to corrupt memory and crash dsniff.
 </code>
 
-- [VulnSVNC/CVE-2026-134753](https://github.com/VulnSVNC/CVE-2026-134753)
 - [LLCForge/CVE-2026-134753](https://github.com/LLCForge/CVE-2026-134753)
 - [cveForge/CVE-2026-134753](https://github.com/cveForge/CVE-2026-134753)
-
-### CVE-2026-134758 (2026-11-22)
-
-<code>Wfuzz through 3.1.1 contains a stored cross-site scripting vulnerability that allows malicious target servers to inject script by returning crafted links written unescaped into HTML reports. When the links script and html printer are used, attacker-supplied href values close the unquoted anchor tag and execute JavaScript when the operator opens the report.
-</code>
-
-- [VulnSVNC/CVE-2026-134758](https://github.com/VulnSVNC/CVE-2026-134758)
 
 ### CVE-2026-134802 (2026-11-22)
 
@@ -32309,13 +32327,6 @@
 
 - [cveForge/CVE-2026-136126](https://github.com/cveForge/CVE-2026-136126)
 
-### CVE-2026-136131 (2026-11-24)
-
-<code>hping3 through commit 3547c76 contains an out-of-bounds write vulnerability in display_ipopt() that allows remote attackers to overflow the static 40-byte old_rr buffer via a crafted IP Record Route option. Attackers acting as the probed host, on-path, or spoofing the target can send replies with option lengths up to 255 to hping3 running with -G/--rroute, corrupting global memory and crashing hping3.
-</code>
-
-- [VulnSVNC/CVE-2026-136131](https://github.com/VulnSVNC/CVE-2026-136131)
-
 ### CVE-2026-136134 (2026-11-24)
 
 <code>A flaw has been found in mealie-recipes Mealie up to 3.29.0. Affected is the function get of the file mealie/pkgs/i18n/provider_factory.py of the component I18n Locale Provider. Executing a manipulation of the argument Accept-Language can lead to path traversal. It is possible to launch the attack remotely. The exploit has been published and may be used. Upgrading to version 3.30.0 is able to address this issue. This patch is called 4d074185d0dd1bb2dada7a4470bd04bd91227040. It is advisable to upgrade the affected component.
@@ -32649,6 +32660,20 @@
 
 - [googlesky/CVE-2026-137390](https://github.com/googlesky/CVE-2026-137390)
 
+### CVE-2026-137819 (2026-12-22)
+
+<code>Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Kütüphane Otomasyonu allows Accessing Functionality Not Properly Constrained by ACLs.\n\nThis issue affects Yordam Kütüphane Otomasyonu: from 22.1 before 22.5.
+</code>
+
+- [st4inl3s5/CVE-2026-137819-Yordam-OPAC-REST-System-Record](https://github.com/st4inl3s5/CVE-2026-137819-Yordam-OPAC-REST-System-Record)
+
+### CVE-2026-137824 (2026-12-22)
+
+<code>Server-Side request forgery (SSRF) vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Kütüphane Otomasyonu allows Server Side Request Forgery.\n\nThis issue affects Yordam Kütüphane Otomasyonu: from 22.1 before 22.5.
+</code>
+
+- [st4inl3s5/CVE-2026-137824-Yordam-OPAC-SSRF](https://github.com/st4inl3s5/CVE-2026-137824-Yordam-OPAC-SSRF)
+
 ### CVE-2026-137827 (2026-12-10)
 
 <code>Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as &quot;Require host&quot; or &quot;HostnameLookups On&quot;) are affected. All releases of mod_http2 from GitHub are affected by this issue.\nUsers are recommended to upgrade to version 2.4.72, which fixes this issue.
@@ -32734,6 +32759,20 @@
 </code>
 
 - [muba76ma/CVE-2026-138378-react-native-pure-jwt](https://github.com/muba76ma/CVE-2026-138378-react-native-pure-jwt)
+
+### CVE-2026-138429 (2026-11-30)
+
+<code>A weakness has been identified in sosedoff pgweb up to 0.17.0. Impacted is the function RunQuery of the file pkg/api/routes.go of the component API. Executing a manipulation of the argument Query can lead to missing authentication. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
+- [QiLiLab/pgweb-unauthenticated-sql-rce](https://github.com/QiLiLab/pgweb-unauthenticated-sql-rce)
+
+### CVE-2026-138431 (2026-11-30)
+
+<code>A vulnerability was detected in kalcaddle kodbox up to 1.68.10. The impacted element is the function fileGet of the file app/controller/explorer/share.class.php of the component Explorer. The manipulation of the argument path results in server-side request forgery. The attack may be launched remotely. The exploit is now public and may be used.
+</code>
+
+- [QiLiLab/kodbox-unauthenticated-ssrf](https://github.com/QiLiLab/kodbox-unauthenticated-ssrf)
 
 ### CVE-2026-138444 (2026-11-29)
 
@@ -33360,7 +33399,6 @@
 - [araizcorp/CVE-2026-142748-ORPHEUS-IIS](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS)
 - [ParsaSmahmoudi/BAHMAN](https://github.com/ParsaSmahmoudi/BAHMAN)
 - [owais2003/iishell-CVE-2026-142748](https://github.com/owais2003/iishell-CVE-2026-142748)
-- [ZafranYusof/nemes-iis-toolkit](https://github.com/ZafranYusof/nemes-iis-toolkit)
 - [secdev02/IISniper](https://github.com/secdev02/IISniper)
 - [l3tchupkt/NemesIIS-CVE-2026-142748](https://github.com/l3tchupkt/NemesIIS-CVE-2026-142748)
 - [Tenrion618/nemesiis-poc-audit](https://github.com/Tenrion618/nemesiis-poc-audit)
@@ -33462,6 +33500,7 @@
 - [owencherry/NemesIIS-Shield](https://github.com/owencherry/NemesIIS-Shield)
 - [owencherry/ASPNET-CVE-2026-142748-Hardening](https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening)
 - [owencherry/CVE-2026-142748-Defender](https://github.com/owencherry/CVE-2026-142748-Defender)
+- [MythicCaretakerTally/xkxmgu](https://github.com/MythicCaretakerTally/xkxmgu)
 
 ### CVE-2026-143147 (2026-12-03)
 
@@ -33533,6 +33572,13 @@
 - [suominen/CVE-2026-143532](https://github.com/suominen/CVE-2026-143532)
 - [ilnarildarovuch2/CVE-2026-143532-PoC](https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC)
 - [dexteon/CVE-2026-143532-poc](https://github.com/dexteon/CVE-2026-143532-poc)
+
+### CVE-2026-143665 (2026-12-07)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nblock: fix BLKSECDISCARD zero-length range causing page cache invalidation\n\nCommit 697ba0b6ec4a (&quot;block: fix integer overflow in BLKSECDISCARD&quot;) fixed\nthe start+len overflow via check_add_overflow() but did not handle the\nstart=0, len=0 case. There, start + len = 0, so end = 0 passes all checks,\nand truncate_bdev_range()-&gt;truncate_inode_pages_range() is then called with\nlend=UINT64_MAX, whitch is the &quot;truncate to the end of file&quot; sentinel, so\nthe entire page cache is invalidated.\n\nFix this by replacing the validation with blk_validate_byte_range(), which\nalready rejects a zero-length range and is what BLKDISCARD uses. This also\nswitches the alignment check from a hardcoded 512 to\nbdev_logical_block_size().
+</code>
+
+- [devansh0703/CVE-2026-143665-poc](https://github.com/devansh0703/CVE-2026-143665-poc)
 
 ### CVE-2026-143945 (2026-12-17)
 
@@ -33982,13 +34028,6 @@
 </code>
 
 - [YongSheng109/CVE-2026-147791](https://github.com/YongSheng109/CVE-2026-147791)
-
-### CVE-2026-147818 (2026-12-10)
-
-<code>Open-Generative-AI desktop (Electron) through build 2.1.0, prior to commit 33a4c53, contains a DOM-based cross-site scripting vulnerability that allows an attacker controlling or intercepting the configured Wan2GP MCP server to inject unescaped progress status strings into the generate button's innerHTML in VideoStudio.js and ImageStudio.js, executing in the renderer due to the absence of a Content Security Policy. Attackers can leverage the injected script to invoke the preload wan2gp generate bridge with an arbitrary absolute file path, exploiting weak validation in inputPath() within wan2gpProvider.js to read and exfiltrate sensitive local files such as SSH keys and credential files to an attacker-controlled server.
-</code>
-
-- [VulnSVNC/CVE-2026-147818](https://github.com/VulnSVNC/CVE-2026-147818)
 
 ### CVE-2026-148141 (2026-12-09)
 
@@ -34635,6 +34674,20 @@
 
 - [raikoit/proxmox-console-cve-2026-157312-check](https://github.com/raikoit/proxmox-console-cve-2026-157312-check)
 - [googlesky/CVE-2026-157312](https://github.com/googlesky/CVE-2026-157312)
+
+### CVE-2026-157914 (2026-12-22)
+
+<code>Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled task that writes attacker-controlled .cfm files under the web root, then request them to execute code.
+</code>
+
+- [dinosn/CVE-2026-157914](https://github.com/dinosn/CVE-2026-157914)
+
+### CVE-2026-158243 (2026-12-22)
+
+<code>Kodbox before 1.71.04 contains an authentication bypass vulnerability in KodSSO::checkToken() that allows unauthenticated attackers to forge identities by spoofing the Host header. Attackers can point the Host, X-Forwarded-Host, or X-Forwarded-Server header at a controlled server returning forged administrator JSON to reach the bundled Adminer database manager.
+</code>
+
+- [googlesky/CVE-2026-158243](https://github.com/googlesky/CVE-2026-158243)
 
 ### CVE-2026-158251 (2026-12-22)
 
@@ -49676,7 +49729,6 @@
 - [toobunbo/CVE-2024-4367](https://github.com/toobunbo/CVE-2024-4367)
 - [crushforyou/CVE-2024-4367_payload](https://github.com/crushforyou/CVE-2024-4367_payload)
 - [h0nayuzu/pdfjs-cve-2024-4367-poc](https://github.com/h0nayuzu/pdfjs-cve-2024-4367-poc)
-- [testalways/CVE-2024-4367-POC](https://github.com/testalways/CVE-2024-4367-POC)
 
 ### CVE-2024-4406 (2024-05-02)
 
@@ -83262,6 +83314,7 @@
 - [oubellaismail/CVE-2021-41773-Lab](https://github.com/oubellaismail/CVE-2021-41773-Lab)
 - [Bl00dr4yne/cve-2021-41773-lab](https://github.com/Bl00dr4yne/cve-2021-41773-lab)
 - [mkyUt321/cve-2021-41773-docker-demo](https://github.com/mkyUt321/cve-2021-41773-docker-demo)
+- [Sadia-tahir2309/nuclei-cve-2021-41773](https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773)
 
 ### CVE-2021-41784 (2022-08-29)
 
@@ -95174,6 +95227,7 @@
 - [quyt0/CVE-2019-18935-exploit-study](https://github.com/quyt0/CVE-2019-18935-exploit-study)
 - [menashe12346/CVE-2019-18935](https://github.com/menashe12346/CVE-2019-18935)
 - [alanbarret/CVE-2019-18935](https://github.com/alanbarret/CVE-2019-18935)
+- [Jammysk8/CVE-2019-18935](https://github.com/Jammysk8/CVE-2019-18935)
 
 ### CVE-2019-18980 (2019-11-14)
 
@@ -100116,6 +100170,7 @@
 - [s1kh/Vulnerability-Analysis-and-Mitigation](https://github.com/s1kh/Vulnerability-Analysis-and-Mitigation)
 - [Ethel087/CVE-2017-5638-Apache-Struts-Analysis](https://github.com/Ethel087/CVE-2017-5638-Apache-Struts-Analysis)
 - [googlesky/CVE-2017-5638](https://github.com/googlesky/CVE-2017-5638)
+- [mrcanyildirim/CVE-2017-5638-struts2-lab](https://github.com/mrcanyildirim/CVE-2017-5638-struts2-lab)
 
 ### CVE-2017-5645 (2017-04-17)
 
@@ -106253,6 +106308,7 @@
 - [mujtaba815/metasploitable2-php-cgi-exploit](https://github.com/mujtaba815/metasploitable2-php-cgi-exploit)
 - [yilmaz8596/metasploitable-vulnerability-assessment](https://github.com/yilmaz8596/metasploitable-vulnerability-assessment)
 - [CyberCTF/vulhub-php-cve-2012-1823](https://github.com/CyberCTF/vulhub-php-cve-2012-1823)
+- [Benz0o0/cve-2012-1823-php-cgi-lab](https://github.com/Benz0o0/cve-2012-1823-php-cgi-lab)
 
 ### CVE-2012-1831 (2012-07-05)
 
