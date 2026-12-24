@@ -129,6 +129,7 @@
 - [tushargurav28/CVE-2026-0257](https://github.com/tushargurav28/CVE-2026-0257)
 - [grayxploit/CVE-2026-0257](https://github.com/grayxploit/CVE-2026-0257)
 - [Ez4rd1x1/CVE-2026-0257](https://github.com/Ez4rd1x1/CVE-2026-0257)
+- [Keller-EC/CVE-2026-0257](https://github.com/Keller-EC/CVE-2026-0257)
 
 ### CVE-2026-0265 (2026-05-13)
 
@@ -2179,6 +2180,7 @@
 </code>
 
 - [stevejiang0509/zyxel-cve-2026-6952-model-scope](https://github.com/stevejiang0509/zyxel-cve-2026-6952-model-scope)
+- [ggottes/zyxel_ex3501-t0_root](https://github.com/ggottes/zyxel_ex3501-t0_root)
 
 ### CVE-2026-6992 (2026-04-25)
 
@@ -4088,6 +4090,7 @@
 - [MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check](https://github.com/MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check)
 - [tc4dy/CVE-2026-15409-15410-Framework](https://github.com/tc4dy/CVE-2026-15409-15410-Framework)
 - [Ch4120N/CVE-2026-15409](https://github.com/Ch4120N/CVE-2026-15409)
+- [Keller-EC/CVE-2026-15409](https://github.com/Keller-EC/CVE-2026-15409)
 
 ### CVE-2026-15410 (2026-07-14)
 
@@ -12341,6 +12344,7 @@
 - [fakehec/plex2shell-to-root](https://github.com/fakehec/plex2shell-to-root)
 - [nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup)
 - [lyu323/v2301a-one-tap-root](https://github.com/lyu323/v2301a-one-tap-root)
+- [HarshalR8/dfroot-s21-ultra-snapdragon](https://github.com/HarshalR8/dfroot-s21-ultra-snapdragon)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -12611,6 +12615,7 @@
 - [cat-huahua/honor30pro-dehuawei](https://github.com/cat-huahua/honor30pro-dehuawei)
 - [ssaasec-eng/GhostLock-PD1950](https://github.com/ssaasec-eng/GhostLock-PD1950)
 - [Hakuin123/GhostLock-XYAO](https://github.com/Hakuin123/GhostLock-XYAO)
+- [466pdx/JEF-Nova7-Exploit](https://github.com/466pdx/JEF-Nova7-Exploit)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -18120,7 +18125,6 @@
 </code>
 
 - [fj016/CVE-2026-69451-PoC](https://github.com/fj016/CVE-2026-69451-PoC)
-- [CreeperMPG/PasswordToolCVE](https://github.com/CreeperMPG/PasswordToolCVE)
 
 ### CVE-2026-69836 (2026-08-20)
 
@@ -20008,6 +20012,13 @@
 </code>
 
 - [FUNFACTOR1/CVE-2026-82090-18-Years-All-Versions-CVSS-9.2-CRITICAL-The-Pocket-Forever-Day](https://github.com/FUNFACTOR1/CVE-2026-82090-18-Years-All-Versions-CVSS-9.2-CRITICAL-The-Pocket-Forever-Day)
+
+### CVE-2026-82104 (2026-10-30)
+
+<code>In Teltonika Networks RUTOS devices running versions from 7.22 through 7.24.2 and TSWOS devices running versions 1.9 through 1.10, a vulnerability exists whereby an unauthenticated user can directly call LUA functions, bypassing validations that might be called under normal API requests. Due to those requests not following proper flows, this could lead to OS command execution.\n\n\n\nThis issue affects RUT: from 7.22 through 7.24.2; RUTX: from 7.22 through 7.24.2; RUTM: from 7.22 through 7.24.2; RUTC: from 7.22 through 7.24.2; ATRM: from 7.22 through 7.24.2; TAP: from 7.22 through 7.24.2; CAP: from 7.22 through 7.24.2; OXA: from 7.22 through 7.24.2; DAP: from 7.22 through 7.24.2; TRB: from 7.22 through 7.24.2; OTD: from 7.22 through 7.24.2; EBG: from 7.22 through 7.24.2; SWM: from 1.9 through 1.10; TSW: from 1.9 through 1.10.
+</code>
+
+- [Christbowel/CVE-2026-82104-POC](https://github.com/Christbowel/CVE-2026-82104-POC)
 
 ### CVE-2026-82216 (2026-11-24)
 
@@ -24572,13 +24583,6 @@
 
 - [pinebudweiser/CVE-2026-107821-PoC](https://github.com/pinebudweiser/CVE-2026-107821-PoC)
 
-### CVE-2026-107846 (2026-11-04)
-
-<code>bitcoinjs-lib is a JavaScript Bitcoin library for Node.js and browsers. From 2.3.0 until 5.2.1, 6.1.8, and 7.0.2, fastMerkleRoot pads odd Merkle-tree levels by hashing the final node with itself but does not report adjacent duplicate hashes. The affected block-root verifier was introduced as Block.checkMerkleRoot() alongside Block.calculateMerkleRoot(), while later versions expose validation through checkTxRoots() and __checkMerkleRoot; these validation paths can accept a recomputed root without checking for mutation. A peer can append duplicate transactions so a different transaction list retains the original Merkle root, block header, proof of work, and block identifier. Consumers that rely on block-root validation, including explorers, exchange indexers, or SPV clients, can process a duplicated transaction twice or blacklist the shared block hash and reject the honest block. This issue is fixed in versions 5.2.1, 6.1.8, and 7.0.2.
-</code>
-
-- [mashdivteam/bitcoinjs-merkle-poc](https://github.com/mashdivteam/bitcoinjs-merkle-poc)
-
 ### CVE-2026-107853 (2026-11-17)
 
 <code>tiny-secp256k1 is a tiny secp256k1 native/JS wrapper. From 2.1.0 until 2.2.5 for tiny-secp256k1 and from 2.2.2 until 2.2.5 for @bitcoin-js/tiny-secp256k1-asmjs, the three-argument xOnlyPointAddTweakCheck path ignores the backend failure return from xOnlyPointAddTweak when a tweak produces the point at infinity. The shared X_ONLY_PUBLIC_KEY_INPUT buffer then still contains the original point, so a caller-controlled resultToCheck equal to that point can make the stale-buffer comparison return true even though no tweaked key exists. Protocols that rely on this helper to validate caller-controlled internal keys, tweaks, and comparison values can accept an invalid derived key. This issue is fixed in version 2.2.5.
@@ -26512,6 +26516,7 @@
 - [0x24a/boringfail-checker](https://github.com/0x24a/boringfail-checker)
 - [Victor-Tau/cve-2026-114015-x-app-report](https://github.com/Victor-Tau/cve-2026-114015-x-app-report)
 - [Reukix/mitmhub](https://github.com/Reukix/mitmhub)
+- [AGame43/luci-app-mitmproxy](https://github.com/AGame43/luci-app-mitmproxy)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -29416,6 +29421,13 @@
 - [LLCForge/CVE-2026-126978](https://github.com/LLCForge/CVE-2026-126978)
 - [cveForge/CVE-2026-126978](https://github.com/cveForge/CVE-2026-126978)
 
+### CVE-2026-126983 (2026-12-11)
+
+<code>A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when the session is bound to another connection, while the binding exchange stays on the existing session's signing key. The server also signs the error reply to a session-setup request that carries an invalid signature, using the signing key of the session named in the request and the message id from that request. A network attacker or user who can intercept the traffic can collect two signatures under the same key and nonce, then forge signed requests and responses for that session. The attacker can read the files available to that user, which discloses those files, and can change them.
+</code>
+
+- [hasan-Adibara/CVE-2026-126983-SAMBA](https://github.com/hasan-Adibara/CVE-2026-126983-SAMBA)
+
 ### CVE-2026-126997 (2026-11-12)
 
 <code>A vulnerability was identified in JeecgBoot up to 3.9.6. This affects the function RestTemplate.exchange of the file org/jeecg/modules/airag/flow/c/a.class of the component flow-run Endpoint. The manipulation leads to server-side request forgery. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.
@@ -29991,6 +30003,7 @@
 - [Yanixos/APACHE-CVE-2026-129448](https://github.com/Yanixos/APACHE-CVE-2026-129448)
 - [foxcornlab/apache-roller-scanner](https://github.com/foxcornlab/apache-roller-scanner)
 - [evenomn/CVE-2026-129448](https://github.com/evenomn/CVE-2026-129448)
+- [psikoma/CVE-2026-129448-RCE-apache-xmlrpc](https://github.com/psikoma/CVE-2026-129448-RCE-apache-xmlrpc)
 - [cveForge/CVE-2026-129448](https://github.com/cveForge/CVE-2026-129448)
 
 ### CVE-2026-129474 (2026-11-19)
@@ -33221,6 +33234,13 @@
 
 - [googlesky/CVE-2026-142612](https://github.com/googlesky/CVE-2026-142612)
 
+### CVE-2026-142621 (2026-12-22)
+
+<code>A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process.\n\nSQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue.
+</code>
+
+- [Christbowel/CVE-2026-142621-POC](https://github.com/Christbowel/CVE-2026-142621-POC)
+
 ### CVE-2026-142640 (2026-12-05)
 
 <code>The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin &amp; Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the attacker-supplied `fallback_cb` attribute — which strips HTML tags but preserves bare WordPress function names — before passing the value directly to `wp_nav_menu()`, which invokes it via `call_user_func()` when no matching menu is found, with no capability check, allowlist, or callable validation applied at any point in the execution path. This makes it possible for unauthenticated attackers to gain control of an Administrator-level account by supplying arbitrary WordPress function names such as `wp_maybe_auto_update` or `edit_user` as the `fallback_cb` attribute value and chaining multiple shortcode invocations to load privileged administrative functions and modify account credentials. Exploitation requires `do_shortcode()` to process attacker-supplied text, which WordPress core does wherever it renders the core Search block: the search term is written into the block's markup before shortcodes in that markup are processed. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account. Exploitation by unauthenticated attackers requires that the core Search block is displayed in a widget area (one of the default widgets on classic themes) or in post or page content. Where no such Search block is displayed, the vulnerability requires attackers with contributor-level access and above, who can place the shortcode in a post.
@@ -33908,6 +33928,7 @@
 </code>
 
 - [dinosn/CVE-2026-145717](https://github.com/dinosn/CVE-2026-145717)
+- [CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717)
 
 ### CVE-2026-145783 (2026-12-10)
 
@@ -34560,6 +34581,13 @@
 
 - [googlesky/CVE-2026-154719](https://github.com/googlesky/CVE-2026-154719)
 
+### CVE-2026-154740 (2026-12-17)
+
+<code>SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow vulnerability in fts5MergePrefixLists() that allows attackers to write past buffer bounds by supplying crafted FTS5 indexes. Attackers can provide a malicious database file or execute SQL building a malformed index, then trigger a prefix MATCH query to achieve code execution in the host process.
+</code>
+
+- [3j27/sqlite2shell](https://github.com/3j27/sqlite2shell)
+
 ### CVE-2026-154815 (2026-12-17)
 
 <code>Incorrect Authorization vulnerability in Apache IoTDB MCP Server.\n\n\n\nThis issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0.\n\n\n\nUsers are recommended to upgrade to version 0.4.0, which fixes the issue.
@@ -34580,6 +34608,7 @@
 </code>
 
 - [Dannners/CVE-2026-155101_POC](https://github.com/Dannners/CVE-2026-155101_POC)
+- [Christbowel/CVE-2026-155101-POC](https://github.com/Christbowel/CVE-2026-155101-POC)
 
 ### CVE-2026-155121 (2026-12-18)
 
@@ -34594,6 +34623,13 @@
 </code>
 
 - [begzaad/CVE-2026-155420-poc](https://github.com/begzaad/CVE-2026-155420-poc)
+
+### CVE-2026-155421 (2026-12-21)
+
+<code>The AXWIO64.sys developed by Axiomtek has an Exposed IOCTL with Insufficient Access Control vulnerability. Authenticated local attackers can read and write arbitrary physical memory and I/O ports through the driver to read or modify kernel memory, escalate privileges, or cause a system crash.
+</code>
+
+- [TheMalwareGuardian/CVE-2026-155421](https://github.com/TheMalwareGuardian/CVE-2026-155421)
 
 ### CVE-2026-155441 (2026-12-19)
 
@@ -41254,6 +41290,7 @@
 - [2gu2gu/CVE-2025-32463-Chwoot](https://github.com/2gu2gu/CVE-2025-32463-Chwoot)
 - [chenceyang/cve-2025-32463-presentation](https://github.com/chenceyang/cve-2025-32463-presentation)
 - [jonathan-k05/CVE-2025-32463](https://github.com/jonathan-k05/CVE-2025-32463)
+- [DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.](https://github.com/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.)
 
 ### CVE-2025-32579 (2025-04-11)
 
@@ -70352,7 +70389,7 @@
 
 - [killvxk/CVE-2022-1040](https://github.com/killvxk/CVE-2022-1040)
 - [jam620/Sophos-Vulnerability](https://github.com/jam620/Sophos-Vulnerability)
-- [Keith-amateur/cve-2022-1040](https://github.com/Keith-amateur/cve-2022-1040)
+- [kebpf/cve-2022-1040](https://github.com/kebpf/cve-2022-1040)
 - [jackson5sec/CVE-2022-1040](https://github.com/jackson5sec/CVE-2022-1040)
 - [michealadams30/CVE-2022-1040](https://github.com/michealadams30/CVE-2022-1040)
 - [Cyb3rEnthusiast/CVE-2022-1040](https://github.com/Cyb3rEnthusiast/CVE-2022-1040)
@@ -93755,6 +93792,7 @@
 - [k3vinlusec/WhatsApp-Double-Free-Vulnerability_CVE-2019-11932](https://github.com/k3vinlusec/WhatsApp-Double-Free-Vulnerability_CVE-2019-11932)
 - [Tabni/https-github.com-awakened1712-CVE-2019-11932](https://github.com/Tabni/https-github.com-awakened1712-CVE-2019-11932)
 - [0759104103/cd-CVE-2019-11932](https://github.com/0759104103/cd-CVE-2019-11932)
+- [Ahm1t/cve-2019-11932-lab](https://github.com/Ahm1t/cve-2019-11932-lab)
 
 ### CVE-2019-11933 (2019-10-23)
 
@@ -102762,7 +102800,6 @@
 - [vonderchild/CVE-2016-3088](https://github.com/vonderchild/CVE-2016-3088)
 - [cl4ym0re/CVE-2016-3088](https://github.com/cl4ym0re/CVE-2016-3088)
 - [YutuSec/ActiveMQ_Crack](https://github.com/YutuSec/ActiveMQ_Crack)
-- [HeArtE4t3r/CVE-2016-3088](https://github.com/HeArtE4t3r/CVE-2016-3088)
 - [Catherines77/ActiveMQ-EXPtools](https://github.com/Catherines77/ActiveMQ-EXPtools)
 - [CyberCTF/vulhub-activemq-cve-2016-3088](https://github.com/CyberCTF/vulhub-activemq-cve-2016-3088)
 
