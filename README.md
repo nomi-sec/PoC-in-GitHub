@@ -1820,13 +1820,6 @@
 
 - [tibrn/CVE-2026-5724](https://github.com/tibrn/CVE-2026-5724)
 
-### CVE-2026-5747 (2026-04-07)
-
-<code>An out-of-bounds write issue in the virtio PCI transport in Firecracker 1.13.0 through 1.14.3 and 1.15.0 on x86_64 and aarch64 might allow a local guest user with root privileges to crash the Firecracker VMM process or potentially execute arbitrary code on the host via modification of virtio queue configuration registers after device activation. Achieving code execution on the host requires additional preconditions, such as the use of a custom guest kernel or specific snapshot configurations.\n\nTo remediate this, users should upgrade to Firecracker 1.14.4 or 1.15.1 and later.
-</code>
-
-- [qyz-pi/cve-2026-5747-arm64](https://github.com/qyz-pi/cve-2026-5747-arm64)
-
 ### CVE-2026-5760 (2026-04-20)
 
 <code>SGLang's reranking endpoint (/v1/rerank) achieves Remote Code Execution (RCE) when a model file containing a malcious tokenizer.chat_template is loaded, as the Jinja2 chat templates are rendered using an unsandboxed jinja2.Environment().
@@ -10487,6 +10480,13 @@
 - [wa6n3r/CVE-2026-35616](https://github.com/wa6n3r/CVE-2026-35616)
 - [HORKimhab/CVE-2026-35616](https://github.com/HORKimhab/CVE-2026-35616)
 
+### CVE-2026-35628 (2026-04-09)
+
+<code>OpenClaw before 2026.3.25 contains a missing rate limiting vulnerability in Telegram webhook authentication that allows attackers to brute-force weak webhook secrets. The vulnerability enables repeated authentication guesses without throttling, permitting attackers to systematically guess webhook secrets through brute-force attacks.
+</code>
+
+- [Halimovku/CVE-2026-35628-Demon-Atack](https://github.com/Halimovku/CVE-2026-35628-Demon-Atack)
+
 ### CVE-2026-35678
 - [sharma19d/CVE-2026-35678](https://github.com/sharma19d/CVE-2026-35678)
 
@@ -12593,7 +12593,6 @@
 - [caodaxian007/zybaibangos-ghostlock](https://github.com/caodaxian007/zybaibangos-ghostlock)
 - [threegod3/ALN-AL00-43499](https://github.com/threegod3/ALN-AL00-43499)
 - [saberafk/CarRoot-IMX8QM](https://github.com/saberafk/CarRoot-IMX8QM)
-- [xccb666/tb322fc-kernel](https://github.com/xccb666/tb322fc-kernel)
 - [67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot](https://github.com/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot)
 - [jejhssy/redmi-k60-510-root](https://github.com/jejhssy/redmi-k60-510-root)
 - [kknong/KernelSU-WLZ-AN00](https://github.com/kknong/KernelSU-WLZ-AN00)
@@ -14848,6 +14847,7 @@
 - [yolkfull/cve-2026-52910-poc](https://github.com/yolkfull/cve-2026-52910-poc)
 - [seguridadentrerios/CVE-2026-52910](https://github.com/seguridadentrerios/CVE-2026-52910)
 - [hashgraph-online/cve-2026-52910-linux-kernel-kev](https://github.com/hashgraph-online/cve-2026-52910-linux-kernel-kev)
+- [FuckYourAndroid/CVE-2026-52910](https://github.com/FuckYourAndroid/CVE-2026-52910)
 
 ### CVE-2026-52923 (2026-06-24)
 
@@ -22726,6 +22726,7 @@
 - [CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432](https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432)
 - [wzjwzjsd/cve-2026-98432-tcp-uaf](https://github.com/wzjwzjsd/cve-2026-98432-tcp-uaf)
 - [cyberpanda/CVE-2026-98432-checker](https://github.com/cyberpanda/CVE-2026-98432-checker)
+- [Jamlee/oppo_r17pro_su](https://github.com/Jamlee/oppo_r17pro_su)
 
 ### CVE-2026-98499 (2026-10-18)
 
@@ -22905,6 +22906,7 @@
 - [mense/S24U-99491-RootTimer](https://github.com/mense/S24U-99491-RootTimer)
 - [aeroheaven/cve-2026-99491-kernel-elevate](https://github.com/aeroheaven/cve-2026-99491-kernel-elevate)
 - [lyu323/x100spro-pd2324j-one-tap-root](https://github.com/lyu323/x100spro-pd2324j-one-tap-root)
+- [RXHrxh520/honor-pad-ndlw09-root](https://github.com/RXHrxh520/honor-pad-ndlw09-root)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -24569,6 +24571,13 @@
 </code>
 
 - [pinebudweiser/CVE-2026-107821-PoC](https://github.com/pinebudweiser/CVE-2026-107821-PoC)
+
+### CVE-2026-107846 (2026-11-04)
+
+<code>bitcoinjs-lib is a JavaScript Bitcoin library for Node.js and browsers. From 2.3.0 until 5.2.1, 6.1.8, and 7.0.2, fastMerkleRoot pads odd Merkle-tree levels by hashing the final node with itself but does not report adjacent duplicate hashes. The affected block-root verifier was introduced as Block.checkMerkleRoot() alongside Block.calculateMerkleRoot(), while later versions expose validation through checkTxRoots() and __checkMerkleRoot; these validation paths can accept a recomputed root without checking for mutation. A peer can append duplicate transactions so a different transaction list retains the original Merkle root, block header, proof of work, and block identifier. Consumers that rely on block-root validation, including explorers, exchange indexers, or SPV clients, can process a duplicated transaction twice or blacklist the shared block hash and reject the honest block. This issue is fixed in versions 5.2.1, 6.1.8, and 7.0.2.
+</code>
+
+- [mashdivteam/bitcoinjs-merkle-poc](https://github.com/mashdivteam/bitcoinjs-merkle-poc)
 
 ### CVE-2026-107853 (2026-11-17)
 
@@ -28934,7 +28943,6 @@
 <code>Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.
 </code>
 
-- [foxcornlab/movabletype-scanner](https://github.com/foxcornlab/movabletype-scanner)
 - [Augmaster/POC-CVE-2026-125615](https://github.com/Augmaster/POC-CVE-2026-125615)
 
 ### CVE-2026-125632 (2026-12-22)
@@ -30248,6 +30256,7 @@
 - [foxcornlab/cisco-asa-ftd-scanner](https://github.com/foxcornlab/cisco-asa-ftd-scanner)
 - [donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook](https://github.com/donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook)
 - [H7m0ng/asav-9202-mirror](https://github.com/H7m0ng/asav-9202-mirror)
+- [abbishal/cve-2026-131524](https://github.com/abbishal/cve-2026-131524)
 
 ### CVE-2026-131530 (2026-12-09)
 
@@ -32862,6 +32871,13 @@
 
 - [Xeyalm/CVE-2026-139877](https://github.com/Xeyalm/CVE-2026-139877)
 
+### CVE-2026-139968 (2026-12-23)
+
+<code>Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.
+</code>
+
+- [foxcornlab/movabletype-scanner](https://github.com/foxcornlab/movabletype-scanner)
+
 ### CVE-2026-139978 (2026-12-01)
 
 <code>A vulnerability was determined in Statamic CMS up to 5.74.7/6.44.2. This issue affects the function Upload of the file src/Http/Controllers/CP/Fieldtypes/FilesFieldtypeController.php of the component Extension Handler. This manipulation causes unrestricted upload. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 5.74.8 and 6.44.3 is capable of addressing this issue. Patch name: caa9114f4ca3ed3e9437c26d6b2d0afe1acf221a. Upgrading the affected component is advised.
@@ -33591,6 +33607,7 @@
 - [zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged)
 - [zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh)
 - [aeroheaven/uar-elevate](https://github.com/aeroheaven/uar-elevate)
+- [misavv/BingsuQuest3sRoot](https://github.com/misavv/BingsuQuest3sRoot)
 
 ### CVE-2026-143210 (2026-12-03)
 
@@ -34511,6 +34528,13 @@
 
 - [krishnakushwah0310/My-CVE](https://github.com/krishnakushwah0310/My-CVE)
 
+### CVE-2026-153512 (2026-12-23)
+
+<code>A Cross-Site Scripting (XSS) vulnerability has been discovered in Redactror JS 4 and prior versions in the WYSIWYG editor library. The library fails to sanitize tags, attributes, and event handlers, which allows JavaScript execution within the editor.
+</code>
+
+- [7Ragnarok7/CVE-2026-153512](https://github.com/7Ragnarok7/CVE-2026-153512)
+
 ### CVE-2026-154161 (2026-12-16)
 
 <code>Valve Source SDK 2013 before commit f7095e3 contains an incorrect authorization vulnerability in the CC_Ent_Create handler that lets unprivileged players apply arbitrary keyvalues to spawned entities. On servers with sv_cheats 1, attackers can create a logic_auto entity whose OnMapSpawn output runs VScript to spawn point_servercommand, set rcon_password, and take over the server console.
@@ -34784,12 +34808,26 @@
 
 - [googlesky/CVE-2026-158813](https://github.com/googlesky/CVE-2026-158813)
 
+### CVE-2026-158826 (2026-12-23)
+
+<code>Flextype CMS through 1.0.0-alpha.3 contains an incorrect authorization vulnerability in the Entries REST API that allows API token holders to access the tokens collection. Attackers can fetch tokens entries to read hashed access tokens, or PATCH another token's hashed_access_token to authenticate as that token, bypassing the Tokens API.
+</code>
+
+- [jennofrie/cve-2026-158826](https://github.com/jennofrie/cve-2026-158826)
+
 ### CVE-2026-158941 (2026-12-23)
 
 <code>Janus WebRTC Server before 0.16.6 and 1.0.0 before 1.4.6 contains a heap-based buffer overflow in janus_audiobridge_participant_denoise() in the AudioBridge plugin when built with RNNoise. Remote participants joining a sub-48 kHz room with denoise enabled can send a 60 ms or 120 ms Opus packet to write up to 7680 bytes past scratch buffers, crashing Janus.
 </code>
 
 - [D7EAD/CVE-2026-158941](https://github.com/D7EAD/CVE-2026-158941)
+
+### CVE-2026-159159 (2026-12-23)
+
+<code>libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest path matching because the radix tree lookupRecursive() compares escaped path segments without percent-decoding. Unauthenticated attackers can send percent-encoded paths that validate against public parameterized operations while Go routers dispatch them to handlers requiring authentication.
+</code>
+
+- [googlesky/CVE-2026-159159](https://github.com/googlesky/CVE-2026-159159)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -37509,6 +37547,13 @@
 </code>
 
 - [ryanmroth/Orbit-Fox_SSRF_CVE-2025-10874](https://github.com/ryanmroth/Orbit-Fox_SSRF_CVE-2025-10874)
+
+### CVE-2025-10890 (2025-09-24)
+
+<code>Side-channel information leakage in V8 in Google Chrome prior to 140.0.7339.207 allowed a remote attacker to leak cross-origin data via a crafted HTML page. (Chromium security severity: High)
+</code>
+
+- [SpiralBL0CK/CVE-2025-10890-lab](https://github.com/SpiralBL0CK/CVE-2025-10890-lab)
 
 ### CVE-2025-10891 (2025-09-24)
 
@@ -40425,7 +40470,7 @@
 - [0xb1lal/CVE-2025-29927](https://github.com/0xb1lal/CVE-2025-29927)
 - [JOOJIII/CVE-2025-29927](https://github.com/JOOJIII/CVE-2025-29927)
 - [Naveen-005/Next.Js-middleware-bypass-vulnerability-CVE-2025-29927](https://github.com/Naveen-005/Next.Js-middleware-bypass-vulnerability-CVE-2025-29927)
-- [Gokul-Krishnan-V-R/cve-2025-29927](https://github.com/Gokul-Krishnan-V-R/cve-2025-29927)
+- [Fr35aaa/cve-2025-29927](https://github.com/Fr35aaa/cve-2025-29927)
 - [fahimalshihab/NextBypass](https://github.com/fahimalshihab/NextBypass)
 - [all3njk/NextJS_CVE-2025-29927](https://github.com/all3njk/NextJS_CVE-2025-29927)
 - [Balajih4kr/cve-2025-29927](https://github.com/Balajih4kr/cve-2025-29927)
@@ -59328,7 +59373,7 @@
 <code>Mongoose before 8.8.3 can improperly use $where in match, leading to search injection.
 </code>
 
-- [Gokul-Krishnan-V-R/CVE-2024-53900](https://github.com/Gokul-Krishnan-V-R/CVE-2024-53900)
+- [Fr35aaa/CVE-2024-53900](https://github.com/Fr35aaa/CVE-2024-53900)
 - [www-spam/CVE-2024-53900](https://github.com/www-spam/CVE-2024-53900)
 
 ### CVE-2024-53924 (2025-04-17)
@@ -98418,6 +98463,7 @@
 - [TheMalwareGuardian/CVE-2018-14847](https://github.com/TheMalwareGuardian/CVE-2018-14847)
 - [mourafuseti/VULNERAVEL-CVE-2018-14847---CREDENCIAIS-EXTRAIDAS](https://github.com/mourafuseti/VULNERAVEL-CVE-2018-14847---CREDENCIAIS-EXTRAIDAS)
 - [luel-4013/misfortune-cookie](https://github.com/luel-4013/misfortune-cookie)
+- [VictorAzariah/MikroTik-RouterOS-CVE-2024-54772](https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2024-54772)
 
 ### CVE-2018-14879 (2019-10-03)
 
@@ -101268,6 +101314,13 @@
 
 ### CVE-2017-10797
 - [n4xh4ck5/CVE-2017-10797](https://github.com/n4xh4ck5/CVE-2017-10797)
+
+### CVE-2017-10951 (2017-08-29)
+
+<code>This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Foxit Reader 8.3.0.14878. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within app.launchURL method. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code under the context of the current process. Was ZDI-CAN-4724.
+</code>
+
+- [SpiralBL0CK/CVE-2017-10951](https://github.com/SpiralBL0CK/CVE-2017-10951)
 
 ### CVE-2017-10952 (2017-08-29)
 
