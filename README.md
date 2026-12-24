@@ -7938,6 +7938,13 @@
 - [BimaBalance/Cve-2026-27944-Tools-Exploit](https://github.com/BimaBalance/Cve-2026-27944-Tools-Exploit)
 - [diamorphine666/CVE-2026-27944](https://github.com/diamorphine666/CVE-2026-27944)
 
+### CVE-2026-27946 (2026-02-26)
+
+<code>ZITADEL is an open source identity management platform. Prior to versions 4.11.1 and 3.4.7, a vulnerability in Zitadel's self-management capability allowed users to mark their email and phone as verified without going through an actual verification process. The patch in versions 4.11.1 and 3.4.7 resolves the issue by requiring the correct permission in case the verification flag is provided and only allows self-management of the email address and/or phone number itself. If an upgrade is not possible, an action (v2) could be used to prevent setting the verification flag on the own user.
+</code>
+
+- [MhdAsfan/cve-hall-of-fame](https://github.com/MhdAsfan/cve-hall-of-fame)
+
 ### CVE-2026-27959 (2026-02-26)
 
 <code>Koa is middleware for Node.js using ES2017 async functions. Prior to versions 3.1.2 and 2.16.4, Koa's `ctx.hostname` API performs naive parsing of the HTTP Host header, extracting everything before the first colon without validating the input conforms to RFC 3986 hostname syntax. When a malformed Host header containing a `@` symbol is received, `ctx.hostname` returns `evil[.]com` - an attacker-controlled value. Applications using `ctx.hostname` for URL generation, password reset links, email verification URLs, or routing decisions are vulnerable to Host header injection attacks. Versions 3.1.2 and 2.16.4 fix the issue.
@@ -9091,6 +9098,7 @@
 - [momokii/shirudo-poc](https://github.com/momokii/shirudo-poc)
 - [Skynoxk/Copy-Fail-CVE-2026-31431](https://github.com/Skynoxk/Copy-Fail-CVE-2026-31431)
 - [OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE](https://github.com/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE)
+- [yora1928/afalg-pagecache-write-CVE-2026-31431](https://github.com/yora1928/afalg-pagecache-write-CVE-2026-31431)
 
 ### CVE-2026-31525 (2026-04-22)
 
@@ -12616,6 +12624,7 @@
 - [ssaasec-eng/GhostLock-PD1950](https://github.com/ssaasec-eng/GhostLock-PD1950)
 - [Hakuin123/GhostLock-XYAO](https://github.com/Hakuin123/GhostLock-XYAO)
 - [466pdx/JEF-Nova7-Exploit](https://github.com/466pdx/JEF-Nova7-Exploit)
+- [ddrfj5696/mi10-jailbreak-umi](https://github.com/ddrfj5696/mi10-jailbreak-umi)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -21317,6 +21326,13 @@
 
 - [ylh440104/InfinityCore-Android-CVE-2026-89754](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-89754)
 
+### CVE-2026-89791 (2026-09-16)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nperf: Fix use-after-free when perf mmap() revival races with the last munmap()\n\nperf_mmap_close() drops rb-&gt;mmap_count *without* holding\nevent-&gt;mmap_mutex (the refcount_dec_and_test() right before the\nrefcount_dec_and_mutex_lock() of event-&gt;mmap_count). A concurrent\nperf_mmap_rb() can slot its entire &quot;revival&quot; path into that window\n(perf_mmap holds event-&gt;mmap_mutex for its whole duration, including\nrb_alloc):\n\n  munmap side (perf_mmap_close)          mmap side (perf_mmap_rb)\n  -----------------------------------    --------------------------------\n  rb-&gt;mmap_count 1 -&gt; 0   (no lock)      (holds event-&gt;mmap_mutex)\n                                         inc_not_zero(rb-&gt;mmap_count) fails\n                                         ring_buffer_attach(event, NULL)\n                                         rb_alloc() + attach new rb\n                                         refcount_set(&amp;event-&gt;mmap_count, 1)\n  lock; event-&gt;mmap_count 1 -&gt; 0\n  ring_buffer_attach(event, NULL)\n  ring_buffer_put() -&gt; frees the *new* rb\n\nThe revival's refcount_set(&amp;event-&gt;mmap_count, 1) is an invisible\n1 -&gt; 1 write: the close frees the just-revived buffer although the\nother process still has it mapped -- a page-level use-after-free\nallowing local privilege escalation to root by any unprivileged user\n(default kernel.perf_event_paranoid=2).\n\nSwap the order of the two counter updates: event-&gt;mmap_count is\ndropped first via refcount_dec_and_mutex_lock(), so its 1 -&gt; 0\ntransition and the ring_buffer_attach() stay serialized with\nperf_mmap(). rb-&gt;mmap_count == 0 then implies every event using the\nbuffer is detached already, so the result of the rb-&gt;mmap_count drop\ncan gate the remaining teardown directly and detach_rest is no longer\nneeded.\n\nAn earlier fix for this race from Kyle Zeng and David Lee takes\nevent-&gt;mmap_mutex around both counter updates [0]; here the not-last\nclose stays lockless.
+</code>
+
+- [FuckYourAndroid/CVE-2026-89791](https://github.com/FuckYourAndroid/CVE-2026-89791)
+
 ### CVE-2026-90329 (2026-09-17)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nHID: synchronize input before cleaning up a failed probe\n\nhid_device_io_start() allows reports to run concurrently with probe. If\nthe probe subsequently fails, __hid_device_probe() releases driver\nresources and clears hdev-&gt;driver without first excluding those report\ncallbacks.\n\nFor example, a report may enter hidraw_report_event() while the failure\npath frees the associated hidraw object, leading to a use-after-free when\nthe report takes the object's list lock.\n\nStop input before performing failed-probe cleanup. This reacquires\ndriver_input_lock and waits for any report callback already in progress.
@@ -21738,7 +21754,7 @@
 <code>The NP Quote Request for WooCommerce WordPress plugin before 2.4.16 does not verify order ownership before rendering an order's details, allowing unauthenticated attackers to view another customer's order using the order's key.
 </code>
 
-- [VulnX0/CVE-2026-93528](https://github.com/VulnX0/CVE-2026-93528)
+- [Murad-Islamzada/CVE-2026-93528](https://github.com/Murad-Islamzada/CVE-2026-93528)
 
 ### CVE-2026-93603 (2026-09-18)
 
@@ -29427,6 +29443,7 @@
 </code>
 
 - [hasan-Adibara/CVE-2026-126983-SAMBA](https://github.com/hasan-Adibara/CVE-2026-126983-SAMBA)
+- [dinosn/CVE-2026-126983](https://github.com/dinosn/CVE-2026-126983)
 
 ### CVE-2026-126997 (2026-11-12)
 
@@ -34009,6 +34026,13 @@
 - [xiaoyi954/aln80-timerroot-bakasu](https://github.com/xiaoyi954/aln80-timerroot-bakasu)
 - [ChrishSec/DirtyWrap](https://github.com/ChrishSec/DirtyWrap)
 
+### CVE-2026-146388 (2026-12-22)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\ntun: clear the socket file pointer on release to fix a struct file UAF\n\ntun_chr_open() stores the file in the socket embedded in the tun_file,\nand nothing clears it when the file is released. A packet written to\nthe fd is charged to that socket and keeps it alive, so the socket can\noutlive the file. For a packet that is still in the stack after\nclose(), sk-&gt;sk_socket-&gt;file points to a freed struct file.\n\nxt_owner, nft_meta, nfnetlink_log, nfnetlink_queue, nf_log_syslog and\ncls_flow follow that pointer to read file-&gt;f_cred, a use-after-free:\n\n  BUG: KASAN: slab-use-after-free in __nfqnl_enqueue_packet+0x33d0/0x38c0\n  Read of size 8 at addr ff11000010d09930 by task tun_nfqueue_uaf/270\n\nAn unprivileged user can trigger this from a user and network\nnamespace, by queueing the frames of a bridged tun device (IFF_TAP) to\nnfnetlink_queue with NFQA_CFG_F_UID_GID, closing the fd and requeueing\na frame with NF_REPEAT. nfnetlink_queue reports the fsuid and fsgid it\nfinds through f_cred, so once the freed memory has been reused for data\nthe user controls, f_cred is an address of the user's choosing and the\neight bytes stored there are returned: an arbitrary kernel memory read.\n\n__tun_detach() used to clear the pointer. Commit 66d1b9263a37 (&quot;tun:\ndon't zeroize sock-&gt;file on detach&quot;) removed that in favour of\nsock_release(), which already skipped the tun socket by then and which\ntun no longer calls.\n\nFix this by clearing the pointer in tun_chr_close(), as\n__sock_release() does for other sockets. vhost-net also uses the\npointer, but only while it holds a reference to the file.\n\nTrees before v7.1 need the clear to be done under sk_callback_lock,\nwhich the netfilter readers still take there.
+</code>
+
+- [Quaerendir/cve-2026-146388-146391-tuntap-audit](https://github.com/Quaerendir/cve-2026-146388-146391-tuntap-audit)
+
 ### CVE-2026-146431 (2026-12-09)
 
 <code>Dropbear SSH before 2026.95 allows rapid extraction of private keys over a network, in part because ECDSA signing in libtomcrypt leaks information through timing. This can allow extracting host private keys or user authentication keys, by making a number of connections and observing timing differences. On 32-bit systems about 1500 connections are required, and on 64-bit systems about 1.5 million, for nistp256. The timing difference is feasible to observe over a network. (If Dropbear SSH is linked against libtomcrypt from an OS, then a patched libtomcrypt is required to address this issue.)
@@ -34135,7 +34159,7 @@
 - [hashgraph-online/cve-2026-148141-pydantic-ai-harness-browser-ssrf](https://github.com/hashgraph-online/cve-2026-148141-pydantic-ai-harness-browser-ssrf)
 
 ### CVE-2026-148826
-- [hossamradwaneg87-max/cve-2026-148826](https://github.com/hossamradwaneg87-max/cve-2026-148826)
+- [hossam-issa/cve-2026-148826](https://github.com/hossam-issa/cve-2026-148826)
 
 ### CVE-2026-148830 (2026-12-09)
 
@@ -34645,6 +34669,13 @@
 
 - [googlesky/CVE-2026-155645](https://github.com/googlesky/CVE-2026-155645)
 
+### CVE-2026-155801 (2026-12-23)
+
+<code>A flaw was found in Emacs. When opening a spreadsheet in Simple Emacs Spreadsheet (SES) mode, non-standard cell names are processed without proper input validation. An attacker could trick a user into opening a specially crafted spreadsheet file, resulting in arbitrary code execution with the privileges of the victim user.
+</code>
+
+- [banshpalharsh/emacs-ses-etags-rce-poc](https://github.com/banshpalharsh/emacs-ses-etags-rce-poc)
+
 ### CVE-2026-155815 (2026-12-21)
 
 <code>mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python to eval() and exec() in the server process with full builtins. When the HTTP transport is enabled, as it is by default in the project's Dockerfile with DNS rebinding protection disabled, any unauthenticated network client can complete the MCP handshake and call run_python_code to execute arbitrary code with the privileges of the server process.
@@ -34809,6 +34840,12 @@
 - [raikoit/proxmox-console-cve-2026-157312-check](https://github.com/raikoit/proxmox-console-cve-2026-157312-check)
 - [googlesky/CVE-2026-157312](https://github.com/googlesky/CVE-2026-157312)
 
+### CVE-2026-157425 (2026-12-22)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: target: iscsi: Queue login_work under sk_callback_lock\n\niscsi_target_sk_state_change() drops sk_callback_lock before queueing\nconn-&gt;login_work:\n\n</code>
+
+- [Quaerendir/cve-2026-157425-iscsi-target-audit](https://github.com/Quaerendir/cve-2026-157425-iscsi-target-audit)
+
 ### CVE-2026-157914 (2026-12-22)
 
 <code>Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled task that writes attacker-controlled .cfm files under the web root, then request them to execute code.
@@ -34864,6 +34901,13 @@
 </code>
 
 - [googlesky/CVE-2026-159159](https://github.com/googlesky/CVE-2026-159159)
+
+### CVE-2026-159417 (2026-12-24)
+
+<code>Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attackers can submit a victim's email alongside their own phone number to sign in as the victim, or mark arbitrary phone numbers as verified on their own account.
+</code>
+
+- [googlesky/CVE-2026-159417](https://github.com/googlesky/CVE-2026-159417)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -38655,6 +38699,7 @@
 
 - [SpiritualMachines/buds-audit](https://github.com/SpiritualMachines/buds-audit)
 - [srioo10/budcheck](https://github.com/srioo10/budcheck)
+- [srioo10/earshot](https://github.com/srioo10/earshot)
 
 ### CVE-2025-20701 (2025-08-04)
 
@@ -43113,6 +43158,7 @@
 - [mooder1/CVE-2025-49113](https://github.com/mooder1/CVE-2025-49113)
 - [rippsec/CVE-2025-49113-Roundcube-RCE](https://github.com/rippsec/CVE-2025-49113-Roundcube-RCE)
 - [rank03031/CVE-2025-49113-CTF](https://github.com/rank03031/CVE-2025-49113-CTF)
+- [overgrowncarrot1/CVE-2025-49113_RoundCube_ReverseShell](https://github.com/overgrowncarrot1/CVE-2025-49113_RoundCube_ReverseShell)
 
 ### CVE-2025-49125 (2025-06-16)
 
@@ -46883,14 +46929,14 @@
 <code>A privilege escalation (PE) vulnerability in the Tencent iOA app thru 210.9.28693.621001 on Windows devices enables a local user to execute programs with elevated privileges. However, execution requires that the local user is able to successfully exploit a race condition.
 </code>
 
-- [alexlee820/CVE-2025-63945-Tencent-iOA-EoP](https://github.com/alexlee820/CVE-2025-63945-Tencent-iOA-EoP)
+- [snape820/CVE-2025-63945-Tencent-iOA-EoP](https://github.com/snape820/CVE-2025-63945-Tencent-iOA-EoP)
 
 ### CVE-2025-63946 (2026-02-23)
 
 <code>A privilege escalation (PE) vulnerability in the Tencent PC Manager app thru 17.10.28554.205 on Windows devices enables a local user to execute programs with elevated privileges. However, execution requires that the local user is able to successfully exploit a race condition.
 </code>
 
-- [alexlee820/CVE-2025-63946-Tencent-PC-Manager-EoP](https://github.com/alexlee820/CVE-2025-63946-Tencent-PC-Manager-EoP)
+- [snape820/CVE-2025-63946-Tencent-PC-Manager-EoP](https://github.com/snape820/CVE-2025-63946-Tencent-PC-Manager-EoP)
 
 ### CVE-2025-64027 (2025-11-20)
 
@@ -58428,9 +58474,6 @@
 
 - [mutkus/Microsoft-2024-December-Update-Control](https://github.com/mutkus/Microsoft-2024-December-Update-Control)
 
-### CVE-2024-49133
-- [overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell](https://github.com/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell)
-
 ### CVE-2024-49138 (2024-12-10)
 
 <code>Windows Common Log File System Driver Elevation of Privilege Vulnerability
@@ -61596,6 +61639,13 @@
 </code>
 
 - [Cappricio-Securities/CVE-2023-5089](https://github.com/Cappricio-Securities/CVE-2023-5089)
+
+### CVE-2023-5139 (2023-10-26)
+
+<code>Potential buffer overflow vulnerability at the following location in the Zephyr STM32 Crypto driver
+</code>
+
+- [SpiralBL0CK/CVE-2023-5139](https://github.com/SpiralBL0CK/CVE-2023-5139)
 
 ### CVE-2023-5142 (2023-09-24)
 
@@ -78259,6 +78309,7 @@
 - [Gonvar/movistar-home-root](https://github.com/Gonvar/movistar-home-root)
 - [jxfyouxiang/Redmi-note-7-root](https://github.com/jxfyouxiang/Redmi-note-7-root)
 - [kaislate/lg-g7-thinq-root](https://github.com/kaislate/lg-g7-thinq-root)
+- [HarcicYang/miwatch-baiji-rescue](https://github.com/HarcicYang/miwatch-baiji-rescue)
 
 ### CVE-2021-1931 (2021-07-13)
 
@@ -85052,6 +85103,13 @@
 - [fany0r/CVE-2021-45232-RCE](https://github.com/fany0r/CVE-2021-45232-RCE)
 - [yggcwhat/CVE-2021-45232](https://github.com/yggcwhat/CVE-2021-45232)
 - [YutuSec/Apisix_Crack](https://github.com/YutuSec/Apisix_Crack)
+
+### CVE-2021-45346 (2022-02-14)
+
+<code>A Memory Leak vulnerability exists in SQLite Project SQLite3 3.35.1 and 3.37.0 via maliciously crafted SQL Queries (made via editing the Database File), it is possible to query a record, and leak subsequent bytes of memory that extend beyond the record, which could let a malicious user obtain sensitive information. NOTE: The developer disputes this as a vulnerability stating that If you give SQLite a corrupted database file and submit a query against the database, it might read parts of the database that you did not intend or expect.
+</code>
+
+- [SpiralBL0CK/CVE-2021-45346](https://github.com/SpiralBL0CK/CVE-2021-45346)
 
 ### CVE-2021-45416 (2022-02-01)
 
@@ -105666,9 +105724,9 @@
 <code>OleAut32.dll in OLE in Microsoft Windows Server 2003 SP2, Windows Vista SP2, Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8, Windows 8.1, Windows Server 2012 Gold and R2, and Windows RT Gold and 8.1 allows remote attackers to execute arbitrary code via a crafted web site, as demonstrated by an array-redimensioning attempt that triggers improper handling of a size value in the SafeArrayDimen function, aka &quot;Windows OLE Automation Array Remote Code Execution Vulnerability.&quot;
 </code>
 
-- [MarkoArmitage/metasploit-framework](https://github.com/MarkoArmitage/metasploit-framework)
 - [tjjh89017/cve-2014-6332](https://github.com/tjjh89017/cve-2014-6332)
 - [mourr/CVE-2014-6332](https://github.com/mourr/CVE-2014-6332)
+- [MichaNice/metasploit-framework](https://github.com/MichaNice/metasploit-framework)
 
 ### CVE-2014-6577 (2015-01-21)
 
@@ -107788,6 +107846,7 @@
 - [xsmorl/samba-usermap-script-exploit](https://github.com/xsmorl/samba-usermap-script-exploit)
 - [JamariTorian/Samba-Vulnerability-Assessment-and-Security-Remediation-CVE-2007-2447](https://github.com/JamariTorian/Samba-Vulnerability-Assessment-and-Security-Remediation-CVE-2007-2447)
 - [BrunoCoelho-dev/lab-samba-metasploitable2](https://github.com/BrunoCoelho-dev/lab-samba-metasploitable2)
+- [titlir729-glitch/metasploitable2-samba-pentest](https://github.com/titlir729-glitch/metasploitable2-samba-pentest)
 
 ### CVE-2007-3280 (2007-06-19)
 
