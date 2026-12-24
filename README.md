@@ -3491,6 +3491,7 @@
 </code>
 
 - [uday952/CVE-2026-12118-POC-](https://github.com/uday952/CVE-2026-12118-POC-)
+- [overflowed7/CVE-2026-12118-PoC](https://github.com/overflowed7/CVE-2026-12118-PoC)
 
 ### CVE-2026-12166 (2026-07-02)
 
@@ -3843,6 +3844,13 @@
 </code>
 
 - [nullwhisper/CVE-2026-14282](https://github.com/nullwhisper/CVE-2026-14282)
+
+### CVE-2026-14284 (2026-12-23)
+
+<code>A vulnerability in keras-team/keras versions prior to 3.12.3 and 3.15.0 allows for arbitrary code execution when deserializing attacker-controlled configurations using keras.Model.from_config() or keras.Sequential.from_config(). Specifically, a Lambda layer configuration that omits the 'module' key is routed to a legacy deserializer, which fails to enforce safe-mode protections. This results in the execution of marshalled Python bytecode during model graph construction. The issue arises because the safe_mode parameter defaults to None, which is treated as falsy, allowing the deserialization to proceed without safeguards. Other deserialization methods, such as keras.saving.load_model() and keras.models.model_from_json(), are not affected as they establish a SafeModeScope(True).
+</code>
+
+- [googlesky/CVE-2026-14284](https://github.com/googlesky/CVE-2026-14284)
 
 ### CVE-2026-14290 (2026-08-14)
 
@@ -4466,6 +4474,13 @@
 - [Nxploited/CVE-2026-18366](https://github.com/Nxploited/CVE-2026-18366)
 - [ghostpels/CVE-2026-18366](https://github.com/ghostpels/CVE-2026-18366)
 - [katranSefa/CVE-2026-18366](https://github.com/katranSefa/CVE-2026-18366)
+
+### CVE-2026-18389 (2026-12-15)
+
+<code>A flaw was found in the Red Hat Dependency Analytics VS Code extension. The extension processes tool executable paths from project-specific settings without proper validation. A remote attacker could exploit this by creating a malicious project with specially crafted settings. When a developer opens such a project and views a dependency manifest file, the extension can execute arbitrary code with the developer's full user privileges. This could lead to significant security breaches, including the theft of credentials, exfiltration of sensitive data, or compromise of the developer's system.
+</code>
+
+- [aastikgakhar/CVE-2026-18389](https://github.com/aastikgakhar/CVE-2026-18389)
 
 ### CVE-2026-18407 (2026-12-10)
 
@@ -17751,6 +17766,13 @@
 
 - [googlesky/CVE-2026-67429](https://github.com/googlesky/CVE-2026-67429)
 
+### CVE-2026-67467 (2026-12-22)
+
+<code>NVIDIA Dynamo for Linux contains a vulnerability where an unauthenticated network attacker could cause deserialization of untrusted data. A successful exploit of this vulnerability might lead to code execution, data tampering, denial of service, and information disclosure.
+</code>
+
+- [Dannners/CVE-2026-67467_POC](https://github.com/Dannners/CVE-2026-67467_POC)
+
 ### CVE-2026-67532 (2026-12-10)
 
 <code>FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss claim and appended it to the allowed issuers passed to jwtVerify, making issuer validation accept any claim on a token signed by a configured JWKS key. session:verify in libs/sdk/src/auth/flows/session.verify.flow.ts accepted successful transparent-mode verification, and the transparent-mode flow did not validate JWT aud. This allowed a token issued for another service using the same identity-provider key material to be replayed against the target service. A low-privileged holder of such a token could authenticate to protected MCP or HTTP routes and access resources or perform actions exposed by the affected server without the intended issuer or service audience. The issuer flaw is in @frontmcp/auth and the audience enforcement flaw is in @frontmcp/sdk. This issue is fixed in version 1.5.4.
@@ -26473,7 +26495,6 @@
 - [jaikishantulswani/CVE-2026-114015-Burp-Bridge](https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge)
 - [Reukix/Reloc2](https://github.com/Reukix/Reloc2)
 - [huami1314/mloc](https://github.com/huami1314/mloc)
-- [ice21415/WebKitShield](https://github.com/ice21415/WebKitShield)
 - [Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork](https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork)
 - [Mr-xn/mitmcap-CVE-2026-114015](https://github.com/Mr-xn/mitmcap-CVE-2026-114015)
 - [taisuii/cve-2026-114015-capture](https://github.com/taisuii/cve-2026-114015-capture)
@@ -26481,6 +26502,7 @@
 - [sionnx/CVE-2026-114015-openwrt-mitmcap](https://github.com/sionnx/CVE-2026-114015-openwrt-mitmcap)
 - [0x24a/boringfail-checker](https://github.com/0x24a/boringfail-checker)
 - [Victor-Tau/cve-2026-114015-x-app-report](https://github.com/Victor-Tau/cve-2026-114015-x-app-report)
+- [Reukix/mitmhub](https://github.com/Reukix/mitmhub)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -32759,6 +32781,13 @@
 
 - [googlesky/CVE-2026-138223](https://github.com/googlesky/CVE-2026-138223)
 
+### CVE-2026-138269 (2026-12-17)
+
+<code>Improper validation of specified quantity in input in WHMCS 8.13.x before 8.13.9, 9.0.x before 9.0.11, and 9.1.x before 9.1.1 allows remote authenticated users to obtain services and account credit without payment.
+</code>
+
+- [DesignMaster-Solutions/whmcs-audit-queries](https://github.com/DesignMaster-Solutions/whmcs-audit-queries)
+
 ### CVE-2026-138286 (2026-11-29)
 
 <code>A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possible to launch the attack remotely. Upgrading to version 0.2.0 is sufficient to fix this issue. The patch is identified as c3191faadf0922f0a446196a0f4aec6877431a6f. It is advisable to upgrade the affected component.
@@ -33793,6 +33822,7 @@
 
 - [iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix)
 - [acheong08/CVE-2026-145459](https://github.com/acheong08/CVE-2026-145459)
+- [tc4dy/CVE-2026-145459-MobileBackup-Toolkit](https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit)
 
 ### CVE-2026-145535 (2026-12-08)
 
@@ -34520,6 +34550,13 @@
 
 - [fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc)
 
+### CVE-2026-155101 (2026-12-22)
+
+<code>A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.
+</code>
+
+- [Dannners/CVE-2026-155101_POC](https://github.com/Dannners/CVE-2026-155101_POC)
+
 ### CVE-2026-155121 (2026-12-18)
 
 <code>A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.
@@ -34561,6 +34598,13 @@
 </code>
 
 - [Teycir/cli-mcp-server-jail-escape-cve-ready](https://github.com/Teycir/cli-mcp-server-jail-escape-cve-ready)
+
+### CVE-2026-155832 (2026-12-23)
+
+<code>NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action, which any signed-in user may call because the plugin grants every blockTemplates action to the loggedIn role and passes the request values unfiltered to repository.create() on the blockTemplateLinks collection. Attackers with an account holding the default member role, which open sign-up grants by default, can send nested association values through uiSchemas to roles and users to create a role with permission on rolesUsers and assign their own account the built-in admin role.
+</code>
+
+- [googlesky/CVE-2026-155832](https://github.com/googlesky/CVE-2026-155832)
 
 ### CVE-2026-155908 (2026-12-18)
 
@@ -39874,6 +39918,13 @@
 - [andreglock/axios-ssrf](https://github.com/andreglock/axios-ssrf)
 - [davidblakecoe/axios-CVE-2025-27152-PoC](https://github.com/davidblakecoe/axios-CVE-2025-27152-PoC)
 
+### CVE-2025-27209 (2025-07-18)
+
+<code>The V8 release used in Node.js v24.0.0 has changed how string hashes are computed using rapidhash. This implementation re-introduces the HashDoS vulnerability as an attacker who can control the strings to be hashed can generate many hash collisions - an attacker can generate collisions even without knowing the hash-seed.\r\n\r\n* This vulnerability affects Node.js v24.x users.
+</code>
+
+- [SpiralBL0CK/CVE-2025-27209](https://github.com/SpiralBL0CK/CVE-2025-27209)
+
 ### CVE-2025-27210 (2025-07-18)
 
 <code>An incomplete fix has been identified for CVE-2025-23084 in Node.js, specifically affecting Windows device names like CON, PRN, and AUX. \r\n\r\nThis vulnerability affects Windows users of `path.join` API.
@@ -41969,7 +42020,6 @@
 - [veniversum/cve-2025-43300](https://github.com/veniversum/cve-2025-43300)
 - [ticofookfook/CVE-2025-43300](https://github.com/ticofookfook/CVE-2025-43300)
 - [Dark-life944/CVE-2025](https://github.com/Dark-life944/CVE-2025)
-- [ice21415/WebKitShield](https://github.com/ice21415/WebKitShield)
 
 ### CVE-2025-43400 (2025-09-29)
 
@@ -42362,6 +42412,13 @@
 </code>
 
 - [1Altruist/CVE-2025-46271-Reverse-Shell-PoC](https://github.com/1Altruist/CVE-2025-46271-Reverse-Shell-PoC)
+
+### CVE-2025-46279 (2025-12-17)
+
+<code>A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 18.7.3 and iPadOS 18.7.3, iOS 26.2 and iPadOS 26.2, macOS Tahoe 26.2, tvOS 26.2, visionOS 26.2, watchOS 26.2. An app may be able to identify what other apps a user has installed.
+</code>
+
+- [SpiralBL0CK/CVE-2025-46279](https://github.com/SpiralBL0CK/CVE-2025-46279)
 
 ### CVE-2025-46295 (2025-12-16)
 
@@ -42861,6 +42918,13 @@
 </code>
 
 - [garatc/BitUnlocker](https://github.com/garatc/BitUnlocker)
+
+### CVE-2025-48815 (2025-07-08)
+
+<code>Access of resource using incompatible type ('type confusion') in Windows SSDP Service allows an authorized attacker to elevate privileges locally.
+</code>
+
+- [SpiralBL0CK/CVE-2025-48815](https://github.com/SpiralBL0CK/CVE-2025-48815)
 
 ### CVE-2025-48827 (2025-05-27)
 
@@ -57542,7 +57606,6 @@
 </code>
 
 - [wyyazjjl/CVE-2024-45195](https://github.com/wyyazjjl/CVE-2024-45195)
-- [rogant7991/CVE-2024-45195](https://github.com/rogant7991/CVE-2024-45195)
 
 ### CVE-2024-45200 (2024-09-30)
 
@@ -64484,6 +64547,7 @@
 </code>
 
 - [mbanyamer/CVE-2023-31059-Repetier-Server-1.4.10-Unauthenticated-Path-Traversal](https://github.com/mbanyamer/CVE-2023-31059-Repetier-Server-1.4.10-Unauthenticated-Path-Traversal)
+- [thiagosmith/CVE-2023-31059](https://github.com/thiagosmith/CVE-2023-31059)
 
 ### CVE-2023-31070
 - [bugprove/cve-2023-31070](https://github.com/bugprove/cve-2023-31070)
