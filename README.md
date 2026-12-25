@@ -7048,6 +7048,7 @@
 - [shurikgo/cve-2026-25262-sm8450-research](https://github.com/shurikgo/cve-2026-25262-sm8450-research)
 - [Starry2233/cve-2026-25262-poc](https://github.com/Starry2233/cve-2026-25262-poc)
 - [shuumaku/programmers](https://github.com/shuumaku/programmers)
+- [Amir1453/sh-03l-cve-2026-25262](https://github.com/Amir1453/sh-03l-cve-2026-25262)
 
 ### CVE-2026-25512 (2026-02-04)
 
@@ -12625,6 +12626,7 @@
 - [Hakuin123/GhostLock-XYAO](https://github.com/Hakuin123/GhostLock-XYAO)
 - [466pdx/JEF-Nova7-Exploit](https://github.com/466pdx/JEF-Nova7-Exploit)
 - [ddrfj5696/mi10-jailbreak-umi](https://github.com/ddrfj5696/mi10-jailbreak-umi)
+- [zz1231me/ghostlock-a54x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-CVE-2026-43499)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -16767,6 +16769,7 @@
 - [noxcrypt-x/CVE-2026-63030](https://github.com/noxcrypt-x/CVE-2026-63030)
 - [SanWRoot/wp2shell-LAB-POC](https://github.com/SanWRoot/wp2shell-LAB-POC)
 - [sweetpotatohack/CVE-2026-63030](https://github.com/sweetpotatohack/CVE-2026-63030)
+- [mghayti/Wp2shell_DFIR](https://github.com/mghayti/Wp2shell_DFIR)
 
 ### CVE-2026-63039 (2026-08-20)
 
@@ -20368,7 +20371,7 @@
 <code>An authorization issue was addressed with improved state management. This issue is fixed in iOS 27 and iPadOS 27, macOS Golden Gate 27, tvOS 27, visionOS 27, watchOS 27. A malicious shortcut may be able to send messages without user confirmation.
 </code>
 
-- [OwenPawl/CVE-2026-84600](https://github.com/OwenPawl/CVE-2026-84600)
+- [OwenPawling/CVE-2026-84600](https://github.com/OwenPawling/CVE-2026-84600)
 
 ### CVE-2026-84612 (2026-09-14)
 
@@ -21807,11 +21810,7 @@
 - [rmhowe425/POC-CVE-2026-93680](https://github.com/rmhowe425/POC-CVE-2026-93680)
 - [foxcornlab/langflow-scanner](https://github.com/foxcornlab/langflow-scanner)
 
-### CVE-2026-93687 (2026-09-18)
-
-<code>braces through 3.0.3 contains a stack overflow vulnerability in the recursive AST walkers that lack depth guards. Attackers can supply deeply nested brace patterns under the character limit to exhaust the call stack and terminate the Node.js process with an uncaught RangeError.
-</code>
-
+### CVE-2026-93687
 - [scastillo-jp/braces-fork](https://github.com/scastillo-jp/braces-fork)
 - [BernydotJar/braces-security-backport](https://github.com/BernydotJar/braces-security-backport)
 - [canmenzo/cve-2026-93687-braces](https://github.com/canmenzo/cve-2026-93687-braces)
@@ -25634,6 +25633,7 @@
 - [sweetpotatohack/CVE-2026-109618](https://github.com/sweetpotatohack/CVE-2026-109618)
 - [Abin-Sec/PHP2Shell-Security-Checker](https://github.com/Abin-Sec/PHP2Shell-Security-Checker)
 - [hazartaspinar/PHP-Exploit-Pack](https://github.com/hazartaspinar/PHP-Exploit-Pack)
+- [jakeloai/jlf-php2shell](https://github.com/jakeloai/jlf-php2shell)
 
 ### CVE-2026-109619 (2026-10-21)
 
@@ -34902,12 +34902,26 @@
 
 - [googlesky/CVE-2026-159159](https://github.com/googlesky/CVE-2026-159159)
 
+### CVE-2026-159278 (2026-12-24)
+
+<code>PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an improper access control vulnerability in its route interception logic. The library uses Playwright route handlers to block access to local files (file:// URLs) and local network resources during page capture. However, these route handlers were registered on individual pages via page.route() rather than on the browser context via page.context.route(). When a submitted HTML document opens a new window (e.g., via window.open()), the new window is a separate page that does not inherit the page-level route interception, allowing it to access local files such as /etc/passwd or configuration files containing credentials (e.g., config/generic.json with admin passwords in plain text). The captured content, including the file contents, is recorded in the HAR archive and made available for download by the submitting user via the export endpoint. This affects Lookyloo deployments that accept anonymous document submissions, as the vulnerability requires no authentication to exploit. The same bypass also allows new windows to reach web services on the internal network.
+</code>
+
+- [googlesky/CVE-2026-159278](https://github.com/googlesky/CVE-2026-159278)
+
 ### CVE-2026-159417 (2026-12-24)
 
 <code>Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attackers can submit a victim's email alongside their own phone number to sign in as the victim, or mark arbitrary phone numbers as verified on their own account.
 </code>
 
 - [googlesky/CVE-2026-159417](https://github.com/googlesky/CVE-2026-159417)
+
+### CVE-2026-159651 (2026-12-24)
+
+<code>anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.
+</code>
+
+- [ul0gic/anacron-check](https://github.com/ul0gic/anacron-check)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -103007,6 +103021,13 @@
 </code>
 
 - [amit-raut/CVE-2016-4117-Report](https://github.com/amit-raut/CVE-2016-4117-Report)
+
+### CVE-2016-4323 (2017-01-06)
+
+<code>A directory traversal exists in the handling of the MXIT protocol in Pidgin. Specially crafted MXIT data sent from the server could potentially result in an overwrite of files. A malicious server or someone with access to the network traffic can provide an invalid filename for a splash image triggering the vulnerability.
+</code>
+
+- [SpiralBL0CK/CVE-2016-4323](https://github.com/SpiralBL0CK/CVE-2016-4323)
 
 ### CVE-2016-4437 (2016-06-07)
 
