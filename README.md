@@ -9717,6 +9717,7 @@
 - [stapat1245/CVE-2026-33439_poc](https://github.com/stapat1245/CVE-2026-33439_poc)
 - [duohnson/CVE-2026-33439-PoC](https://github.com/duohnson/CVE-2026-33439-PoC)
 - [RockKingdom/CVE-2026-33439-Python-PoC](https://github.com/RockKingdom/CVE-2026-33439-Python-PoC)
+- [waelswaid/CVE-2026-33439](https://github.com/waelswaid/CVE-2026-33439)
 
 ### CVE-2026-33453 (2026-04-27)
 
@@ -12636,6 +12637,9 @@
 - [ddrfj5696/mi10-jailbreak-umi](https://github.com/ddrfj5696/mi10-jailbreak-umi)
 - [zz1231me/ghostlock-a54x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-CVE-2026-43499)
 - [djakh564/CVE-2026-43499-FullRoot-Chain](https://github.com/djakh564/CVE-2026-43499-FullRoot-Chain)
+- [SinoKiwi/HW-ELS-AN00-KSU](https://github.com/SinoKiwi/HW-ELS-AN00-KSU)
+- [DeveshTone/vivo-y75-v2117-temp-root](https://github.com/DeveshTone/vivo-y75-v2117-temp-root)
+- [EliasGabr/ghostlock54-OPPO-Find-X3-Pro-CPH2173](https://github.com/EliasGabr/ghostlock54-OPPO-Find-X3-Pro-CPH2173)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -19891,7 +19895,6 @@
 </code>
 
 - [AwesomeHyper/CVE-2026-80770](https://github.com/AwesomeHyper/CVE-2026-80770)
-- [zxcvbnm23333/CVE-2026-80770-honor-6.6.139](https://github.com/zxcvbnm23333/CVE-2026-80770-honor-6.6.139)
 
 ### CVE-2026-80775 (2026-09-04)
 
@@ -21079,6 +21082,9 @@
 - [wa6n3r/CVE-2026-88235](https://github.com/wa6n3r/CVE-2026-88235)
 - [araizcorp/CVE-2026-88235-DAEDALUS-CBS](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS)
 - [godylockz/CVE-2026-88235](https://github.com/godylockz/CVE-2026-88235)
+
+### CVE-2026-88464
+- [BinopsyAI/Mikrotik-CVE-2026-88464](https://github.com/BinopsyAI/Mikrotik-CVE-2026-88464)
 
 ### CVE-2026-88533
 - [HEMLOCK-LYK/CVE-2026-88533](https://github.com/HEMLOCK-LYK/CVE-2026-88533)
@@ -22527,6 +22533,7 @@
 
 - [AwesomeHyper/CVE-2026-97935](https://github.com/AwesomeHyper/CVE-2026-97935)
 - [fvhfn-ai/CVE-2026-97935](https://github.com/fvhfn-ai/CVE-2026-97935)
+- [wmdhs12138/CVE-2026-97935-vivo-5.15.197](https://github.com/wmdhs12138/CVE-2026-97935-vivo-5.15.197)
 
 ### CVE-2026-97941 (2026-09-25)
 
@@ -22663,6 +22670,7 @@
 - [murordev/MuraByte](https://github.com/murordev/MuraByte)
 - [1745761934/yupei-temp-root-notes](https://github.com/1745761934/yupei-temp-root-notes)
 - [sofa7320/CVE-2026-98260-for-nova6](https://github.com/sofa7320/CVE-2026-98260-for-nova6)
+- [p0rt39/98260AutoBreacher](https://github.com/p0rt39/98260AutoBreacher)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -23112,6 +23120,7 @@
 </code>
 
 - [code-raisan/CVE-2026-101107-PoC-SBA6RCE-SAFETY](https://github.com/code-raisan/CVE-2026-101107-PoC-SBA6RCE-SAFETY)
+- [ogatomo21/CVE-2026-101107](https://github.com/ogatomo21/CVE-2026-101107)
 
 ### CVE-2026-101108 (2026-09-28)
 
@@ -26546,6 +26555,8 @@
 - [123xiao/cve-2026-114015-hotspot](https://github.com/123xiao/cve-2026-114015-hotspot)
 - [hackersden09/CVE-2026-114015-openwrt-mitmcap](https://github.com/hackersden09/CVE-2026-114015-openwrt-mitmcap)
 - [Conan924/BoringLoc](https://github.com/Conan924/BoringLoc)
+- [xiki45/airdrop-ios-cve-2026-114015](https://github.com/xiki45/airdrop-ios-cve-2026-114015)
+- [stevenyu113228/cve-2026-114015-unifi-mitm](https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -33646,8 +33657,8 @@
 - [caodaxian007/uar-419](https://github.com/caodaxian007/uar-419)
 - [muling0721/CVE-2026-143204-kernel4.19](https://github.com/muling0721/CVE-2026-143204-kernel4.19)
 - [Type010/CVE-2026-143204-vivo](https://github.com/Type010/CVE-2026-143204-vivo)
-- [CrystalXYN/cve-2026-143204](https://github.com/CrystalXYN/cve-2026-143204)
 - [Mrqjj/uar-CVE-2026-143204](https://github.com/Mrqjj/uar-CVE-2026-143204)
+- [imeiplus/cve-2026-143204](https://github.com/imeiplus/cve-2026-143204)
 - [evnrowa/vivo-x500-lpe](https://github.com/evnrowa/vivo-x500-lpe)
 - [Ki123e/143204](https://github.com/Ki123e/143204)
 - [lzg134679/IQOO11Pro-root-unlock_bl](https://github.com/lzg134679/IQOO11Pro-root-unlock_bl)
@@ -33686,6 +33697,7 @@
 - [mingyu0401/CVE-2026-143466-6.12.81](https://github.com/mingyu0401/CVE-2026-143466-6.12.81)
 - [AwesomeHyper/CVE-2026-143466](https://github.com/AwesomeHyper/CVE-2026-143466)
 - [xplicit-dev/CVE-2026-143466-UAR-Android](https://github.com/xplicit-dev/CVE-2026-143466-UAR-Android)
+- [NanalyCollins/cve-2026-143466-sukisu-nova](https://github.com/NanalyCollins/cve-2026-143466-sukisu-nova)
 
 ### CVE-2026-143532 (2026-12-07)
 
@@ -34645,6 +34657,7 @@
 
 - [Dannners/CVE-2026-155101_POC](https://github.com/Dannners/CVE-2026-155101_POC)
 - [Christbowel/CVE-2026-155101-POC](https://github.com/Christbowel/CVE-2026-155101-POC)
+- [gagaltotal/CVE-2026-155101-poc](https://github.com/gagaltotal/CVE-2026-155101-poc)
 
 ### CVE-2026-155121 (2026-12-18)
 
@@ -34753,7 +34766,7 @@
 
 ### CVE-2026-156317 (2026-12-20)
 
-<code>Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an absolute host path in Code.S3Key to bind-mount it at /var/task, reading host files and writing them before 2.2.0.
+<code>Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an absolute host path in Code.S3Key to bind-mount it at /var/task, reading host files and, in versions before 2.2.0, also writing them.
 </code>
 
 - [googlesky/CVE-2026-156317](https://github.com/googlesky/CVE-2026-156317)
@@ -34943,12 +34956,20 @@
 
 - [googlesky/CVE-2026-159580](https://github.com/googlesky/CVE-2026-159580)
 
+### CVE-2026-159626 (2026-12-25)
+
+<code>HAProxy 3.5.0 before 3.5.2 contains a heap-based buffer overflow in ssl_ocsp_create_request_details() that serializes OCSP requests into a fixed-size buffer without length checks. Remote attackers can present a client certificate with an oversized serialNumber to a TLS frontend running do-ocsp-request, overflowing the heap and crashing the worker process.
+</code>
+
+- [superslop/CVE-2026-159626](https://github.com/superslop/CVE-2026-159626)
+
 ### CVE-2026-159640 (2026-12-25)
 
 <code>Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or patch.saveFileAsPatch containing command substitution or ../ sequences to execute commands or modify files outside the code directory during deployment.
 </code>
 
 - [googlesky/CVE-2026-159640](https://github.com/googlesky/CVE-2026-159640)
+- [superslop/CVE-2026-159640](https://github.com/superslop/CVE-2026-159640)
 
 ### CVE-2026-159651 (2026-12-24)
 
@@ -34956,6 +34977,18 @@
 </code>
 
 - [ul0gic/anacron-check](https://github.com/ul0gic/anacron-check)
+- [williamdocarmo/lab-porta-na-mensagem](https://github.com/williamdocarmo/lab-porta-na-mensagem)
+- [superslop/CVE-2026-159651](https://github.com/superslop/CVE-2026-159651)
+- [nhh/anacron-backdoor-research](https://github.com/nhh/anacron-backdoor-research)
+- [XsanFlip/anacron-cve-2026-159651-checker](https://github.com/XsanFlip/anacron-cve-2026-159651-checker)
+- [sweetpotatohack/CVE-2026-159651](https://github.com/sweetpotatohack/CVE-2026-159651)
+
+### CVE-2026-159710 (2026-12-25)
+
+<code>An authorization bypass in the getNotes WebSocket command handler (meshuser.js) in MeshCentral before 1.3.3 allows a remote authenticated user who has the &quot;Manage Users&quot; permission and is restricted to specific user groups to read the notes of users outside those groups, including full administrators, by sending a getNotes request with the target user's ID. The setNotes handler enforced this group restriction, but getNotes did not. Notes may contain sensitive information such as credentials.
+</code>
+
+- [tarxtuga/CVE-2026-159710](https://github.com/tarxtuga/CVE-2026-159710)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
