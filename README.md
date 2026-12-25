@@ -3846,6 +3846,7 @@
 </code>
 
 - [googlesky/CVE-2026-14284](https://github.com/googlesky/CVE-2026-14284)
+- [Nxploited/CVE-2026-14284](https://github.com/Nxploited/CVE-2026-14284)
 
 ### CVE-2026-14290 (2026-08-14)
 
@@ -10037,6 +10038,13 @@
 
 - [romain-deperne/CVE-2026-34160](https://github.com/romain-deperne/CVE-2026-34160)
 
+### CVE-2026-34182 (2026-06-09)
+
+<code>Issue Summary: Cryptographic Message Services (CMS) processing fails to perform\nsufficient input validation on the cipher and tag length fields of\nAuthEnvelopedData containers, leading to various potential compromises.\n\nImpact Summary: Attackers making use of these vulnerabilities may achieve\nkey-equivalent functionality for a given CMS recipient and/or bypass integrity\nvalidation for a given message.\n\nIn one use case, an attacker may send a CMS message containing\nAuthEnvelopedData with the cipher specified as a non-AEAD cipher.  OpenSSL\nerroneously allows this selection, and attempts to decrypt and validate the\nmessage.\n\nAn on-path attacker who captures one legitimate AES-GCM AuthEnvelopedData\naddressed to the victim can re-emit it with the recipientInfos set left\nbyte-for-byte intact, so the victim's private key still unwraps the genuine CEK\n(the content-encryption key), but with the inner OID rewritten to AES-256-OFB\n(Output Feedback Mode, an unauthenticated keystream mode) and with an\nattacker-chosen IV and ciphertext. The victim initializes AES-256-OFB under the\nreal CEK, never consults the MAC field, and CMS_decrypt() returns success.\n\nIf the application under attack responds to the attacker with any indicator\nshowing success or failure of the decryption effort, it is possible for the\nattacker to use this as an oracle to obtain key equivalent functionality for the\nCEK used for the chosen recipient of the message.\n\nIn another use case, an attacker can reduce the tag length of the chosen AEAD\ncipher for a given AuthEnvelopedData container to be a single byte long,\nallowing an attacker to brute force CMS decryption, producing an integrity\nbypass for applications that trust CMS_decrypt() to reject modified content.\n\nThe FIPS modules are not affected by this issue.
+</code>
+
+- [kutumin/CVE-2026-34182-cms-authenvelopeddata-poc](https://github.com/kutumin/CVE-2026-34182-cms-authenvelopeddata-poc)
+
 ### CVE-2026-34197 (2026-04-07)
 
 <code>Improper Input Validation, Improper Control of Generation of Code ('Code Injection') vulnerability in Apache ActiveMQ Broker, Apache ActiveMQ.\n\nApache ActiveMQ Classic exposes the Jolokia JMX-HTTP bridge at /api/jolokia/ on the web console. The default Jolokia access policy permits exec operations on all ActiveMQ MBeans (org.apache.activemq:*), including\nBrokerService.addNetworkConnector(String) and BrokerService.addConnector(String).\n\nAn authenticated attacker can invoke these operations with a crafted discovery URI that triggers the VM transport's brokerConfig parameter to load a remote Spring XML application context using ResourceXmlApplicationContext.\nBecause Spring's ResourceXmlApplicationContext instantiates all singleton beans before the BrokerService validates the configuration, arbitrary code execution occurs on the broker's JVM through bean factory methods such as Runtime.exec().\n\n\n\nThis issue affects Apache ActiveMQ Broker: before 5.19.4, from 6.0.0 before 6.2.3; Apache ActiveMQ All: before 5.19.4, from 6.0.0 before 6.2.3; Apache ActiveMQ: before 5.19.4, from 6.0.0 before 6.2.3.\n\n\n\nUsers are recommended to upgrade to version 5.19.4 or 6.2.3, which fixes the issue
@@ -12627,6 +12635,7 @@
 - [466pdx/JEF-Nova7-Exploit](https://github.com/466pdx/JEF-Nova7-Exploit)
 - [ddrfj5696/mi10-jailbreak-umi](https://github.com/ddrfj5696/mi10-jailbreak-umi)
 - [zz1231me/ghostlock-a54x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-CVE-2026-43499)
+- [djakh564/CVE-2026-43499-FullRoot-Chain](https://github.com/djakh564/CVE-2026-43499-FullRoot-Chain)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -19882,6 +19891,7 @@
 </code>
 
 - [AwesomeHyper/CVE-2026-80770](https://github.com/AwesomeHyper/CVE-2026-80770)
+- [zxcvbnm23333/CVE-2026-80770-honor-6.6.139](https://github.com/zxcvbnm23333/CVE-2026-80770-honor-6.6.139)
 
 ### CVE-2026-80775 (2026-09-04)
 
@@ -26533,6 +26543,9 @@
 - [Victor-Tau/cve-2026-114015-x-app-report](https://github.com/Victor-Tau/cve-2026-114015-x-app-report)
 - [Reukix/mitmhub](https://github.com/Reukix/mitmhub)
 - [AGame43/luci-app-mitmproxy](https://github.com/AGame43/luci-app-mitmproxy)
+- [123xiao/cve-2026-114015-hotspot](https://github.com/123xiao/cve-2026-114015-hotspot)
+- [hackersden09/CVE-2026-114015-openwrt-mitmcap](https://github.com/hackersden09/CVE-2026-114015-openwrt-mitmcap)
+- [Conan924/BoringLoc](https://github.com/Conan924/BoringLoc)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -29544,6 +29557,7 @@
 - [techdevfun/brokerreach](https://github.com/techdevfun/brokerreach)
 - [Dancan254/keycloak-cve-2026-127227](https://github.com/Dancan254/keycloak-cve-2026-127227)
 - [BlackHatExploitation/CVE-2026-127227](https://github.com/BlackHatExploitation/CVE-2026-127227)
+- [Th4n9H04n9/CVE-2026-127227-poc](https://github.com/Th4n9H04n9/CVE-2026-127227-poc)
 
 ### CVE-2026-127507 (2026-12-15)
 
@@ -32862,6 +32876,13 @@
 
 - [QiLiLab/kodbox-unauthenticated-ssrf](https://github.com/QiLiLab/kodbox-unauthenticated-ssrf)
 
+### CVE-2026-138442 (2026-12-17)
+
+<code>ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.
+</code>
+
+- [foxcornlab/servicenow-scanner](https://github.com/foxcornlab/servicenow-scanner)
+
 ### CVE-2026-138444 (2026-11-29)
 
 <code>CHGNet through 0.4.2 contains an insecure deserialization vulnerability that allows attackers to execute code because CHGNet.from_file() calls torch.load() with weights_only=False. Attackers can supply a crafted .pth.tar model file containing a pickle __reduce__ gadget to execute code with the privileges of the user loading it.
@@ -33603,15 +33624,6 @@
 - [owencherry/ASPNET-CVE-2026-142748-Hardening](https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening)
 - [owencherry/CVE-2026-142748-Defender](https://github.com/owencherry/CVE-2026-142748-Defender)
 - [MythicCaretakerTally/xkxmgu](https://github.com/MythicCaretakerTally/xkxmgu)
-
-### CVE-2026-143147 (2026-12-03)
-
-<code>In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: keep XFRM headers out of corked skb lengths\n\n__ip_append_data() allocates space for dst.header_len in the first skb,\nbut includes that space in skb-&gt;len until __ip_make_skb() pulls it.\nFragment accounting uses an MTU that already excludes the XFRM headers.\nAs a result, the next skb can have a fraggap larger than its capped\ndatalen, and skb_copy_and_csum_bits() can overwrite its shared info.\n\nFor example, five AH tunnel states can reserve 500 bytes while leaving\nan effective MTU of 348. With 40 bytes of IPv4 options, the second skb\nhas room for 288 bytes of fragment data but receives a 500-byte gap\ncopy. The overwritten shared info is subsequently consumed by the skb\nrelease paths.\n\nReserve the XFRM headers together with the link-layer headroom instead.\nThis keeps skb-&gt;len, the gap-copy offsets and the trim lengths relative\nto the IPv4 packet throughout corking. The network and transport header\naddresses and the headroom available to XFRM at output are unchanged.\nBoth paged and linear allocations, including subsequent corked appends,\nuse the corrected accounting.
-</code>
-
-- [tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1](https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1)
-- [tsalulsatou/CVE-2026-143147-PoC-pagecache](https://github.com/tsalulsatou/CVE-2026-143147-PoC-pagecache)
-- [tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2](https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -34768,6 +34780,7 @@
 - [0x45dd/CVE-2026-156569](https://github.com/0x45dd/CVE-2026-156569)
 - [thehackerwire/CVE-2026-156569](https://github.com/thehackerwire/CVE-2026-156569)
 - [YuzuSa1t/CVE-2026-156569-webmin](https://github.com/YuzuSa1t/CVE-2026-156569-webmin)
+- [Nxploited/CVE-2026-156569](https://github.com/Nxploited/CVE-2026-156569)
 
 ### CVE-2026-156671 (2026-12-21)
 
@@ -34915,6 +34928,27 @@
 </code>
 
 - [googlesky/CVE-2026-159417](https://github.com/googlesky/CVE-2026-159417)
+
+### CVE-2026-159430 (2026-12-24)
+
+<code>phpRedisAdmin through 1.29.0 contains a command injection vulnerability in export_redis() in export.php that escapes exported keys and values only with addslashes(), leaving newline characters intact. Attackers who can store keys or values in Redis can embed newlines followed by Redis commands that execute when an administrator replays the export with redis-cli.
+</code>
+
+- [yora1928/CVE-2026-159430-phpRedisAdmin-Export-Injection](https://github.com/yora1928/CVE-2026-159430-phpRedisAdmin-Export-Injection)
+
+### CVE-2026-159580 (2026-12-24)
+
+<code>Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for Bitbucket Cloud and Azure DevOps pull request generators. Non-admin users who can manage ApplicationSets can point generators at attacker-controlled hosts with a tokenRef to leak secrets like argocd-secret and mint admin tokens.
+</code>
+
+- [googlesky/CVE-2026-159580](https://github.com/googlesky/CVE-2026-159580)
+
+### CVE-2026-159640 (2026-12-25)
+
+<code>Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or patch.saveFileAsPatch containing command substitution or ../ sequences to execute commands or modify files outside the code directory during deployment.
+</code>
+
+- [googlesky/CVE-2026-159640](https://github.com/googlesky/CVE-2026-159640)
 
 ### CVE-2026-159651 (2026-12-24)
 
@@ -40504,6 +40538,13 @@
 - [zmkeh/CVE-2025-29824-CLFS-Local-privilege-escalation](https://github.com/zmkeh/CVE-2025-29824-CLFS-Local-privilege-escalation)
 - [uname1able/CVE-2025-29824](https://github.com/uname1able/CVE-2025-29824)
 
+### CVE-2025-29891 (2025-03-12)
+
+<code>Bypass/Injection vulnerability in Apache Camel.\n\nThis issue affects Apache Camel: from 4.10.0 before 4.10.2, from 4.8.0 before 4.8.5, from 3.10.0 before 3.22.4.\n\nUsers are recommended to upgrade to version 4.10.2 for 4.10.x LTS, 4.8.5 for 4.8.x LTS and 3.22.4 for 3.x releases.\n\nThis vulnerability is present in Camel's default incoming header filter, that allows an attacker to include Camel specific headers that for some Camel components can alter the behaviours such as the camel-bean component, or the camel-exec component.\n\nIf you have Camel applications that are directly connected to the internet via HTTP, then an attacker could include parameters in the HTTP requests that are sent to the Camel application that get translated into headers. \n\nThe headers could be both provided as request parameters for an HTTP methods invocation or as part of the payload of the HTTP methods invocation.\n\nAll the known Camel HTTP component such as camel-servlet, camel-jetty, camel-undertow, camel-platform-http, and camel-netty-http would be vulnerable out of the box.\n\nThis CVE is related to the CVE-2025-27636: while they have the same root cause and are fixed with the same fix, CVE-2025-27636 was assumed to only be exploitable if an attacker could add malicious HTTP headers, while we have now determined that it is also exploitable via HTTP parameters. Like in CVE-2025-27636, exploitation is only possible if the Camel route uses particular vulnerable components.
+</code>
+
+- [DilshanAberathna/offsec-CVE-2025-29891](https://github.com/DilshanAberathna/offsec-CVE-2025-29891)
+
 ### CVE-2025-29927 (2025-03-21)
 
 <code>Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a safe version is infeasible, it is recommend that you prevent external user requests which contain the x-middleware-subrequest header from reaching your Next.js application. This vulnerability is fixed in 12.3.5, 13.5.9, 14.2.25, and 15.2.3.
@@ -43204,7 +43245,6 @@
 - [str1keboo/CVE-2025-49132](https://github.com/str1keboo/CVE-2025-49132)
 - [malw0re/CVE-2025-49132-Mods](https://github.com/malw0re/CVE-2025-49132-Mods)
 - [YoyoChaud/CVE-2025-49132](https://github.com/YoyoChaud/CVE-2025-49132)
-- [ramzihafiz/CVE-2025-49132](https://github.com/ramzihafiz/CVE-2025-49132)
 - [kerburenthusiasm/CVE-2025-49132-PoC](https://github.com/kerburenthusiasm/CVE-2025-49132-PoC)
 - [symphony2colour/HTB-Pterodactyl-RCE-CVE-2025-49132](https://github.com/symphony2colour/HTB-Pterodactyl-RCE-CVE-2025-49132)
 - [matesz44/CVE-2025-49132](https://github.com/matesz44/CVE-2025-49132)
@@ -92906,6 +92946,7 @@
 </code>
 
 - [adindrabkin/llama_facts](https://github.com/adindrabkin/llama_facts)
+- [xunjiangze/med-monitor](https://github.com/xunjiangze/med-monitor)
 
 ### CVE-2019-8389 (2019-02-17)
 
