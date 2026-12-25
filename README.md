@@ -12377,6 +12377,7 @@
 </code>
 
 - [suominen/pintheft](https://github.com/suominen/pintheft)
+- [Koshmare-Blossom/PinTheft-go](https://github.com/Koshmare-Blossom/PinTheft-go)
 - [ashrafzaryouh/CVE-2026-43494](https://github.com/ashrafzaryouh/CVE-2026-43494)
 - [Kagantua/PinTheft-go](https://github.com/Kagantua/PinTheft-go)
 - [jayhutajulu1/CVE-2026-43494-PinTheft-PoC](https://github.com/jayhutajulu1/CVE-2026-43494-PinTheft-PoC)
@@ -12607,7 +12608,6 @@
 - [caoyang202245-ui/jad-al80-research](https://github.com/caoyang202245-ui/jad-al80-research)
 - [haruka-30/HLK-AL10---CVE-2026-43499](https://github.com/haruka-30/HLK-AL10---CVE-2026-43499)
 - [bxffhss/iqoo-z6-temp-root](https://github.com/bxffhss/iqoo-z6-temp-root)
-- [Angelkawaii2/byd-dilink3-root](https://github.com/Angelkawaii2/byd-dilink3-root)
 - [seele0019/CVE-2026-43499-HBN-AL10-KernelSU](https://github.com/seele0019/CVE-2026-43499-HBN-AL10-KernelSU)
 - [ZhengWill/GhostLock-HonorFne](https://github.com/ZhengWill/GhostLock-HonorFne)
 - [BaicaiD/Sharp_R3_SH_04L-Root](https://github.com/BaicaiD/Sharp_R3_SH_04L-Root)
@@ -12640,6 +12640,8 @@
 - [SinoKiwi/HW-ELS-AN00-KSU](https://github.com/SinoKiwi/HW-ELS-AN00-KSU)
 - [DeveshTone/vivo-y75-v2117-temp-root](https://github.com/DeveshTone/vivo-y75-v2117-temp-root)
 - [EliasGabr/ghostlock54-OPPO-Find-X3-Pro-CPH2173](https://github.com/EliasGabr/ghostlock54-OPPO-Find-X3-Pro-CPH2173)
+- [av1acp/CVE-2026-43499-root-KernelSU-nabu](https://github.com/av1acp/CVE-2026-43499-root-KernelSU-nabu)
+- [Sasni/ghostlock-z3s](https://github.com/Sasni/ghostlock-z3s)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -16136,7 +16138,7 @@
 <code>VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. A malicious actor with network access to vCenter may exploit this issue to bypass authentication and gain unauthorized access to the system.
 </code>
 
-- [nullbyter19/vcenter-vmdir-srp-bypass](https://github.com/nullbyter19/vcenter-vmdir-srp-bypass)
+- [nullbyter19/CVE-2026-59309](https://github.com/nullbyter19/CVE-2026-59309)
 - [JHenryArcaneCipher/CVE-2026-59309-PoC](https://github.com/JHenryArcaneCipher/CVE-2026-59309-PoC)
 - [BanroxArt/vcenter-sso-audit](https://github.com/BanroxArt/vcenter-sso-audit)
 
@@ -16811,6 +16813,7 @@
 - [basesixtythree/B63-POC-CVE-2026-63077](https://github.com/basesixtythree/B63-POC-CVE-2026-63077)
 - [Zwique/CVE-2026-63077](https://github.com/Zwique/CVE-2026-63077)
 - [araizcorp/CVE-2026-63077-HADES-TC](https://github.com/araizcorp/CVE-2026-63077-HADES-TC)
+- [estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC](https://github.com/estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC)
 
 ### CVE-2026-63129 (2026-11-18)
 
@@ -21781,6 +21784,7 @@
 </code>
 
 - [googlesky/CVE-2026-93603](https://github.com/googlesky/CVE-2026-93603)
+- [olise-j/CVE-2026-93603](https://github.com/olise-j/CVE-2026-93603)
 
 ### CVE-2026-93616 (2026-09-22)
 
@@ -22912,6 +22916,7 @@
 - [mlc727/CVE-2026-99490](https://github.com/mlc727/CVE-2026-99490)
 - [fvhfn-ai/CVE-2026-99490-credload-route](https://github.com/fvhfn-ai/CVE-2026-99490-credload-route)
 - [lcx266/xiaojing-root](https://github.com/lcx266/xiaojing-root)
+- [sofa7320/CVE-2026-99490-for-nova6](https://github.com/sofa7320/CVE-2026-99490-for-nova6)
 
 ### CVE-2026-99491 (2026-11-19)
 
@@ -22951,6 +22956,7 @@
 - [aeroheaven/cve-2026-99491-kernel-elevate](https://github.com/aeroheaven/cve-2026-99491-kernel-elevate)
 - [lyu323/x100spro-pd2324j-one-tap-root](https://github.com/lyu323/x100spro-pd2324j-one-tap-root)
 - [RXHrxh520/honor-pad-ndlw09-root](https://github.com/RXHrxh520/honor-pad-ndlw09-root)
+- [R0rt1z2/CVE-2026-99491](https://github.com/R0rt1z2/CVE-2026-99491)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -25630,7 +25636,6 @@
 - [JAvito-GC/php2shell-check](https://github.com/JAvito-GC/php2shell-check)
 - [Cybersecly-LLC/php2shell-lab](https://github.com/Cybersecly-LLC/php2shell-lab)
 - [0xnoobsec/PHP2SHELL](https://github.com/0xnoobsec/PHP2SHELL)
-- [nullbyter19/php2shell](https://github.com/nullbyter19/php2shell)
 - [PVY-Smit/php2shell-defender](https://github.com/PVY-Smit/php2shell-defender)
 - [Prxnxv26/php2shell-cve-analysis](https://github.com/Prxnxv26/php2shell-cve-analysis)
 - [genaforvena/php2sec](https://github.com/genaforvena/php2sec)
@@ -25690,6 +25695,7 @@
 - [MarceloAstudillo13/Tryhackme-PHP2Shell](https://github.com/MarceloAstudillo13/Tryhackme-PHP2Shell)
 - [Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI](https://github.com/Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI)
 - [luckythandel/archivist-vm](https://github.com/luckythandel/archivist-vm)
+- [nullbyter19/CVE-2026-109619-PHP2Shell](https://github.com/nullbyter19/CVE-2026-109619-PHP2Shell)
 - [NewbieMt/php2shell-header-amplification-poc](https://github.com/NewbieMt/php2shell-header-amplification-poc)
 - [iosif2/CVE-2026-109619-Cross-Request-UAF-Reproduction](https://github.com/iosif2/CVE-2026-109619-Cross-Request-UAF-Reproduction)
 - [sweetpotatohack/CVE-2026-109619](https://github.com/sweetpotatohack/CVE-2026-109619)
@@ -27602,6 +27608,13 @@
 </code>
 
 - [yuwkaaa/CVE-2026-118570](https://github.com/yuwkaaa/CVE-2026-118570)
+
+### CVE-2026-118633 (2026-10-28)
+
+<code>A path traversal vulnerability allows a remote unauthenticated attacker to execute arbitrary code as root in Sophos UTM (all versions) after winning a race condition by sustaining repeated attacks for a few minutes when the email proxy is used with scanning enabled. Sophos UTM is end-of-life and the patch must be installed manually.
+</code>
+
+- [jjjeanmax/cve-2026-118633](https://github.com/jjjeanmax/cve-2026-118633)
 
 ### CVE-2026-118650 (2026-10-28)
 
@@ -33668,6 +33681,7 @@
 - [zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh)
 - [aeroheaven/uar-elevate](https://github.com/aeroheaven/uar-elevate)
 - [misavv/BingsuQuest3sRoot](https://github.com/misavv/BingsuQuest3sRoot)
+- [lingling1145145/K90Max-Dimensity-Root](https://github.com/lingling1145145/K90Max-Dimensity-Root)
 
 ### CVE-2026-143210 (2026-12-03)
 
@@ -34049,6 +34063,7 @@
 - [Cubiaa/CVE-2026-145930-go](https://github.com/Cubiaa/CVE-2026-145930-go)
 - [xiaoyi954/aln80-timerroot-bakasu](https://github.com/xiaoyi954/aln80-timerroot-bakasu)
 - [ChrishSec/DirtyWrap](https://github.com/ChrishSec/DirtyWrap)
+- [Koshmare-Blossom/DirtyWrap-go](https://github.com/Koshmare-Blossom/DirtyWrap-go)
 
 ### CVE-2026-146388 (2026-12-22)
 
@@ -34167,6 +34182,13 @@
 
 - [Teycir/agent-infra-sandbox-auth-bypass](https://github.com/Teycir/agent-infra-sandbox-auth-bypass)
 - [numoru-ia/aio-sandbox-gateway-check](https://github.com/numoru-ia/aio-sandbox-gateway-check)
+
+### CVE-2026-147724 (2026-12-22)
+
+<code>The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading to Remote Code Execution in all versions up to, and including, 4.1.0. Bricksforge's 3D Model element registers an 'add_attachment' hook that, for any newly created attachment ending in .zip, extracts the archive server-side with ZipArchive::extractTo() into the web-served directory wp-content/uploads/bricksforge/models/{attachment_id}/ (which has no .htaccess or index.php guard). The plugin only CHECKS that one archive entry name contains '.glb'/'.gltf'; it then extracts ALL entries - arbitrary .php files included - without validating entry names or extensions. Separately, the Pro Forms upload routes /wp-json/bricksforge/v1/form_file_upload and /form_submit are gated only by a wp_rest nonce, which is exposed to unauthenticated visitors. Chaining both, an unauthenticated attacker submits a crafted ZIP (a dummy .glb plus a PHP webshell) through a public Pro Form whose file field accepts the 'zip' type; the file is added to the Media Library, add_attachment fires, unzip_model() extracts the webshell to a publicly reachable path, and requesting it yields remote code execution in the web-server context.
+</code>
+
+- [im0xfay/CVE-2026-147724](https://github.com/im0xfay/CVE-2026-147724)
 
 ### CVE-2026-147791 (2026-12-09)
 
@@ -64031,13 +64053,6 @@
 
 - [happy0717/CVE-2023-27704](https://github.com/happy0717/CVE-2023-27704)
 
-### CVE-2023-27742 (2023-05-16)
-
-<code>IDURAR ERP/CRM v1 was discovered to contain a SQL injection vulnerability via the component /api/login.
-</code>
-
-- [G37SYS73M/CVE-2023-27742](https://github.com/G37SYS73M/CVE-2023-27742)
-
 ### CVE-2023-27746 (2023-04-13)
 
 <code>BlackVue DR750-2CH LTE v.1.012_2022.10.26 was discovered to contain a weak default passphrase which can be easily cracked via a brute force attack if the WPA2 handshake is intercepted.
@@ -65327,6 +65342,7 @@
 - [264312431/picohaxx](https://github.com/264312431/picohaxx)
 - [miyoubi/Fracture](https://github.com/miyoubi/Fracture)
 - [TaTrap/Pixel4XL_GPU_TempRoot](https://github.com/TaTrap/Pixel4XL_GPU_TempRoot)
+- [Angelkawaii2/byd-dilink3-root](https://github.com/Angelkawaii2/byd-dilink3-root)
 - [lokey0905/nokia34-cve-2023-33107](https://github.com/lokey0905/nokia34-cve-2023-33107)
 - [Lenoired/RootMyA52S](https://github.com/Lenoired/RootMyA52S)
 
@@ -72292,6 +72308,7 @@
 - [nhattanhh/CVE-2022-22965](https://github.com/nhattanhh/CVE-2022-22965)
 - [Shakur1314/CVE-2022-22965-Spring4Shell-Security-Operations-Analysis](https://github.com/Shakur1314/CVE-2022-22965-Spring4Shell-Security-Operations-Analysis)
 - [suyash-R-K/dfir-malware-investigation](https://github.com/suyash-R-K/dfir-malware-investigation)
+- [amal-antony-alex/Telstra-AU-Cybersecurity-Job](https://github.com/amal-antony-alex/Telstra-AU-Cybersecurity-Job)
 - [aditidutta696-dev/Spring4Shell-CVE-2022-22965-Exploitation-Attempt](https://github.com/aditidutta696-dev/Spring4Shell-CVE-2022-22965-Exploitation-Attempt)
 - [ashrafzaryouh/CVE-2022-22965](https://github.com/ashrafzaryouh/CVE-2022-22965)
 - [felisha-elmer/Sandbox-Challenge-Spring4Shell-CVE-2022-22965-](https://github.com/felisha-elmer/Sandbox-Challenge-Spring4Shell-CVE-2022-22965-)
@@ -75627,13 +75644,6 @@
 ### CVE-2022-36163
 - [MaherAzzouzi/CVE-2022-36163](https://github.com/MaherAzzouzi/CVE-2022-36163)
 
-### CVE-2022-36193 (2022-11-28)
-
-<code>SQL injection in School Management System 1.0 allows remote attackers to modify or delete data, causing persistent changes to the application's content or behavior by using malicious SQL queries.
-</code>
-
-- [G37SYS73M/CVE-2022-36193](https://github.com/G37SYS73M/CVE-2022-36193)
-
 ### CVE-2022-36200 (2022-08-29)
 
 <code>In FiberHome VDSL2 Modem HG150-Ub_V3.0, Credentials of Admin are submitted in URL, which can be logged/sniffed.
@@ -77372,13 +77382,6 @@
 
 - [yerodin/CVE-2022-46080](https://github.com/yerodin/CVE-2022-46080)
 - [geniuszly/CVE-2022-46080](https://github.com/geniuszly/CVE-2022-46080)
-
-### CVE-2022-46087 (2023-01-30)
-
-<code>CloudSchool v3.0.1 is vulnerable to Cross Site Scripting (XSS). A normal user can steal session cookies of the admin users through notification received by the admin user.
-</code>
-
-- [G37SYS73M/CVE-2022-46087](https://github.com/G37SYS73M/CVE-2022-46087)
 
 ### CVE-2022-46104
 - [NurSec747/CVE-2022-46104---POC](https://github.com/NurSec747/CVE-2022-46104---POC)
@@ -82308,6 +82311,13 @@
 
 - [tcbutler320/CVE-2021-35956](https://github.com/tcbutler320/CVE-2021-35956)
 
+### CVE-2021-36050 (2021-09-01)
+
+<code>XMP Toolkit SDK version 2020.1 (and earlier) is affected by a buffer overflow vulnerability potentially resulting in arbitrary code execution in the context of the current user. Exploitation requires user interaction in that a victim must open a crafted file.
+</code>
+
+- [phishdestroy/taylor-wessing-data-breach-toolkit](https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit)
+
 ### CVE-2021-36260 (2021-09-22)
 
 <code>A command injection vulnerability in the web server of some Hikvision product. Due to the insufficient input validation, attacker can exploit the vulnerability to launch a command injection attack by sending some messages with malicious commands.
@@ -84962,6 +84972,7 @@
 - [johnyProDev/CVE-2021-44228-Study](https://github.com/johnyProDev/CVE-2021-44228-Study)
 - [Sardrji/HTB-Threat-Hunting-DNS](https://github.com/Sardrji/HTB-Threat-Hunting-DNS)
 - [khongminh1996/CVE-Security-Research](https://github.com/khongminh1996/CVE-Security-Research)
+- [ihussainb/log4shell-cybersecurity-case-study](https://github.com/ihussainb/log4shell-cybersecurity-case-study)
 
 ### CVE-2021-44255 (2022-01-31)
 
@@ -98110,7 +98121,7 @@
 - [bidaoui4905/CVE-2018-10933](https://github.com/bidaoui4905/CVE-2018-10933)
 - [opsifiz/CVE-2018-10933](https://github.com/opsifiz/CVE-2018-10933)
 - [K3ysTr0K3R/CVE-2018-10933](https://github.com/K3ysTr0K3R/CVE-2018-10933)
-- [nullbyter19/cve-2018-10933](https://github.com/nullbyter19/cve-2018-10933)
+- [nullbyter19/CVE-2018-10933](https://github.com/nullbyter19/CVE-2018-10933)
 - [CyberCTF/vulhub-libssh-cve-2018-10933](https://github.com/CyberCTF/vulhub-libssh-cve-2018-10933)
 - [AVA-CEO/CVE-2018-10933-Assessment-](https://github.com/AVA-CEO/CVE-2018-10933-Assessment-)
 
@@ -99645,6 +99656,7 @@
 - [rasinfosec/CVE-2018-25031](https://github.com/rasinfosec/CVE-2018-25031)
 - [RelicHunt3r/swagger-ui](https://github.com/RelicHunt3r/swagger-ui)
 - [labeebSabbah/CVE-2018-25031](https://github.com/labeebSabbah/CVE-2018-25031)
+- [sp1r1tt/swagger-CVE-2018-25031](https://github.com/sp1r1tt/swagger-CVE-2018-25031)
 
 ### CVE-2018-25032 (2022-03-25)
 
@@ -102590,7 +102602,7 @@
 <code>IBM i Access 7.1 on Windows allows local users to discover registry passwords via unspecified vectors.
 </code>
 
-- [nullbyter19/cve-2016-0287](https://github.com/nullbyter19/cve-2016-0287)
+- [nullbyter19/CVE-2016-0287](https://github.com/nullbyter19/CVE-2016-0287)
 
 ### CVE-2016-0451 (2016-01-21)
 
@@ -107076,6 +107088,7 @@
 - [jamesudu/-DSA-Cybersecurity-Lab](https://github.com/jamesudu/-DSA-Cybersecurity-Lab)
 - [valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor](https://github.com/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor)
 - [Riden-alta/vsftpd-cve-2011-2523-pentest](https://github.com/Riden-alta/vsftpd-cve-2011-2523-pentest)
+- [Panchakarla-Manideep/metasploitable2-vulnerability-assessment](https://github.com/Panchakarla-Manideep/metasploitable2-vulnerability-assessment)
 
 ### CVE-2011-2553
 - [carlosrpastrana/cve-2011-2553](https://github.com/carlosrpastrana/cve-2011-2553)
@@ -107282,6 +107295,7 @@
 - [rhimavanth32-max/Metasploitable2-Reconnaissance-and-UnrealIRCd-Backdoor-Exploitation](https://github.com/rhimavanth32-max/Metasploitable2-Reconnaissance-and-UnrealIRCd-Backdoor-Exploitation)
 - [zales2004/sunset-noontide-pentesting](https://github.com/zales2004/sunset-noontide-pentesting)
 - [rushikesh-a-bhujbal/CVE-2010-2075](https://github.com/rushikesh-a-bhujbal/CVE-2010-2075)
+- [Panchakarla-Manideep/metasploitable2-vulnerability-assessment](https://github.com/Panchakarla-Manideep/metasploitable2-vulnerability-assessment)
 
 ### CVE-2010-2333 (2010-06-18)
 
