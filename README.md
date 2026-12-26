@@ -10506,7 +10506,7 @@
 <code>OpenClaw before 2026.3.25 contains a missing rate limiting vulnerability in Telegram webhook authentication that allows attackers to brute-force weak webhook secrets. The vulnerability enables repeated authentication guesses without throttling, permitting attackers to systematically guess webhook secrets through brute-force attacks.
 </code>
 
-- [Halimovku/CVE-2026-35628-Demon-Atack](https://github.com/Halimovku/CVE-2026-35628-Demon-Atack)
+- [GaelzinLucky/CVE-2026-35628-Demon-Atack](https://github.com/GaelzinLucky/CVE-2026-35628-Demon-Atack)
 
 ### CVE-2026-35678
 - [sharma19d/CVE-2026-35678](https://github.com/sharma19d/CVE-2026-35678)
@@ -12642,6 +12642,8 @@
 - [EliasGabr/ghostlock54-OPPO-Find-X3-Pro-CPH2173](https://github.com/EliasGabr/ghostlock54-OPPO-Find-X3-Pro-CPH2173)
 - [av1acp/CVE-2026-43499-root-KernelSU-nabu](https://github.com/av1acp/CVE-2026-43499-root-KernelSU-nabu)
 - [Sasni/ghostlock-z3s](https://github.com/Sasni/ghostlock-z3s)
+- [asp345/pd1981-jailbreak](https://github.com/asp345/pd1981-jailbreak)
+- [67833672/LIO-AN00-KernelSU](https://github.com/67833672/LIO-AN00-KernelSU)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -21625,6 +21627,13 @@
 
 - [aymencdm/cve-2026-92424-content-egg-stored-xss-](https://github.com/aymencdm/cve-2026-92424-content-egg-stored-xss-)
 
+### CVE-2026-92543 (2026-10-07)
+
+<code>Docker Engine classifies a registry hostname as insecure using an any-match DNS check. loadInsecureRegistries() injects 127.0.0.0/8 and ::1/128 as insecure CIDRs by default. isCIDRMatch resolves all of the hostname's addresses and returns true if a single address is in the insecure CIDR list. Because the transport re-dials the hostname rather than the CIDR-matching address, a DNS answer set of one loopback IP plus a non-loopback attacker IP disables certificate verification and enables HTTP fallback for the registry connection.
+</code>
+
+- [joomo-enterprises/docker-engine-cve-2026-92543](https://github.com/joomo-enterprises/docker-engine-cve-2026-92543)
+
 ### CVE-2026-92555 (2026-10-08)
 
 <code>Insertion of sensitive information into sent data vulnerability in AKIN Software Computer Import-Export Industry and Trade Co. Ltd. AKINSOFT WOLVOX Control Panel allows Pull Data from System Resources.\n\nThis issue affects AKINSOFT WOLVOX Control Panel: from 26.02.25 before 26.02.26.
@@ -22917,6 +22926,7 @@
 - [fvhfn-ai/CVE-2026-99490-credload-route](https://github.com/fvhfn-ai/CVE-2026-99490-credload-route)
 - [lcx266/xiaojing-root](https://github.com/lcx266/xiaojing-root)
 - [sofa7320/CVE-2026-99490-for-nova6](https://github.com/sofa7320/CVE-2026-99490-for-nova6)
+- [carry1173567519/honor-ptp-rootone-three-channel](https://github.com/carry1173567519/honor-ptp-rootone-three-channel)
 
 ### CVE-2026-99491 (2026-11-19)
 
@@ -26006,7 +26016,11 @@
 
 - [Syscallh00k/CVE-2026-111389](https://github.com/Syscallh00k/CVE-2026-111389)
 
-### CVE-2026-111437
+### CVE-2026-111437 (2026-12-26)
+
+<code>IntegerWidget.clean() in import_export/widgets.py in django-import-export 2.7.0 through 4.x before 4.4.3 processes numeric cell values via int(Decimal(sanitize_separators(value))) without validating length or exponent limits. An authenticated staff user with import permissions can supply a crafted numeric string with a large exponent (e.g., 1e1000000), forcing an unbounded decimal-to-integer conversion that causes CPU resource exhaustion and leads to a Denial of Service (DoS) on server worker processes.
+</code>
+
 - [ulvigulmaliyev/CVE-2026-111437-Denial-of-Service-Advisory-Technical-Report](https://github.com/ulvigulmaliyev/CVE-2026-111437-Denial-of-Service-Advisory-Technical-Report)
 
 ### CVE-2026-111444 (2026-10-16)
@@ -26570,6 +26584,7 @@
 - [Conan924/BoringLoc](https://github.com/Conan924/BoringLoc)
 - [xiki45/airdrop-ios-cve-2026-114015](https://github.com/xiki45/airdrop-ios-cve-2026-114015)
 - [stevenyu113228/cve-2026-114015-unifi-mitm](https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm)
+- [viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64](https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -27502,6 +27517,7 @@
 
 - [LLCForge/CVE-2026-118028](https://github.com/LLCForge/CVE-2026-118028)
 - [cveForge/CVE-2026-118028](https://github.com/cveForge/CVE-2026-118028)
+- [Dannners/CVE-2026-118028_POC](https://github.com/Dannners/CVE-2026-118028_POC)
 
 ### CVE-2026-118049 (2026-11-21)
 
@@ -29632,6 +29648,13 @@
 </code>
 
 - [googlesky/CVE-2026-128046](https://github.com/googlesky/CVE-2026-128046)
+
+### CVE-2026-128050 (2026-12-01)
+
+<code>If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine.
+</code>
+
+- [foxcornlab/mirth-connect-scanner](https://github.com/foxcornlab/mirth-connect-scanner)
 
 ### CVE-2026-128064 (2026-11-19)
 
@@ -32973,6 +32996,7 @@
 <code>Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.
 </code>
 
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [foxcornlab/movabletype-scanner](https://github.com/foxcornlab/movabletype-scanner)
 
 ### CVE-2026-139978 (2026-12-01)
@@ -33323,7 +33347,6 @@
 <code>A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process.\n\nSQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue.
 </code>
 
-- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [Christbowel/CVE-2026-142621-POC](https://github.com/Christbowel/CVE-2026-142621-POC)
 
 ### CVE-2026-142640 (2026-12-05)
@@ -33673,6 +33696,13 @@
 - [MythicCaretakerTally/xkxmgu](https://github.com/MythicCaretakerTally/xkxmgu)
 - [Keller-EC/CVE-2026-142748](https://github.com/Keller-EC/CVE-2026-142748)
 
+### CVE-2026-143147 (2026-12-03)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: keep XFRM headers out of corked skb lengths\n\n__ip_append_data() allocates space for dst.header_len in the first skb,\nbut includes that space in skb-&gt;len until __ip_make_skb() pulls it.\nFragment accounting uses an MTU that already excludes the XFRM headers.\nAs a result, the next skb can have a fraggap larger than its capped\ndatalen, and skb_copy_and_csum_bits() can overwrite its shared info.\n\nFor example, five AH tunnel states can reserve 500 bytes while leaving\nan effective MTU of 348. With 40 bytes of IPv4 options, the second skb\nhas room for 288 bytes of fragment data but receives a 500-byte gap\ncopy. The overwritten shared info is subsequently consumed by the skb\nrelease paths.\n\nReserve the XFRM headers together with the link-layer headroom instead.\nThis keeps skb-&gt;len, the gap-copy offsets and the trim lengths relative\nto the IPv4 packet throughout corking. The network and transport header\naddresses and the headroom available to XFRM at output are unchanged.\nBoth paged and linear allocations, including subsequent corked appends,\nuse the corrected accounting.
+</code>
+
+- [tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1](https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1)
+
 ### CVE-2026-143152 (2026-12-03)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: do not coalesce segments after FIN\n\nA FIN consumes a sequence number. If another FIN segment is coalesced\ninto an skb that already carries FIN, end_seq advances to account for\nthe additional FIN, but tcp_flags still contains only one FIN bit.\n\nWhen the preceding gap is filled and tcp_ofo_queue() processes the\ncoalesced skb, rcv_nxt advances to the skb's end_seq. When the receive\npath consumes all data in the skb, copied_seq advances by the data\nlength and one sequence number for FIN. If three or more FIN segments\nhave been coalesced into one skb, tcp_inq() can still return a positive\nvalue after the receive queue becomes empty and the SOCK_DONE adjustment\nis applied.\n\nTCP_ZEROCOPY_RECEIVE is another consumer affected by this state.\ntcp_zerocopy_receive() takes its length from tcp_inq() and follows\nskb-&gt;next without checking for the end of the receive queue.\n\nSoftware kTLS receive is one consumer affected by this state. When\nstrp-&gt;copy_mode is false, tls_strp_msg_consume() calls the TCP helper\ntcp_read_done() to consume the current TLS record. In the reproducer,\ntcp_read_done() consumed the record data and one FIN before freeing the\nreceive skb.\n\nWhen kTLS looked for the next record, tcp_inq() reported at least\nTLS_HEADER_SIZE bytes even though the receive queue was empty.\ntcp_recv_skb() returned NULL, so tls_strp_load_anchor_with_queue() hit\nWARN_ON_ONCE() and returned without updating the anchor.\n\nSince tcp_inq() had reported at least TLS_HEADER_SIZE,\ntls_strp_read_sock() proceeded to tls_strp_check_queue_ok().\nskb_shinfo(strp-&gt;anchor)-&gt;frag_list still pointed to the freed receive\nskb. tls_strp_check_queue_ok() then read TCP_SKB_CB(first)-&gt;seq through\nthe stale pointer, causing a use-after-free.\n\nThe reproducer followed this call path:\n\n  tls_rx_rec_done()\n    tls_strp_msg_consume()\n      tcp_read_done()                       // frees the receive skb\n    tls_strp_check_rcv()\n      tls_strp_read_sock()\n        tls_strp_load_anchor_with_queue()   // returns after WARN_ON_ONCE()\n          tcp_recv_skb() == NULL\n        tls_strp_check_queue_ok()\n          TCP_SKB_CB(first)-&gt;seq            // reads the freed receive skb\n\nKASAN reported:\n\n  BUG: KASAN: slab-use-after-free in tls_strp_check_queue_ok.isra.0+0x5f/0x100\n  Read of size 4 at addr ffff888103169ca8 by task ktls-server/71\n  ...\n  Call Trace:\n   &lt;TASK&gt;\n   ...\n   tls_strp_check_queue_ok.isra.0+0x5f/0x100\n   tls_strp_check_rcv+0x2a9/0x400\n   ...\n   tls_sw_recvmsg+0x3ce/0xa10\n   ...\n   sock_recvmsg+0xea/0x100\n   __sys_recvfrom+0x142/0x1f0\n   ...\n   __x64_sys_recvfrom+0x76/0x90\n   do_syscall_64+0xdd/0x4a0\n   entry_SYSCALL_64_after_hwframe+0x77/0x7f\n   ...\n   &lt;/TASK&gt;\n  ...\n  Freed by task 71:\n   ...\n   napi_skb_cache_put+0x24/0xf0\n   skb_attempt_defer_free+0x183/0x3b0\n   tcp_read_done+0x2d4/0x340\n   tls_strp_msg_consume+0x45/0x80\n   tls_sw_recvmsg+0x3c4/0xa10\n   ...\n\nIn tcp_try_coalesce(), skip coalescing when the destination skb already\ncarries FIN. tcp_add_backlog() calls skb_try_coalesce() directly instead\nof using this helper, so add the same check there. Since both paths check\nonly the destination skb, a final segment carrying data and FIN can still\nbe coalesced into an skb without FIN when the other coalescing checks pass.
@@ -33939,6 +33969,7 @@
 - [iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix)
 - [acheong08/CVE-2026-145459](https://github.com/acheong08/CVE-2026-145459)
 - [tc4dy/CVE-2026-145459-MobileBackup-Toolkit](https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit)
+- [joomo-enterprises/ios-cve-2026-145459](https://github.com/joomo-enterprises/ios-cve-2026-145459)
 
 ### CVE-2026-145535 (2026-12-08)
 
@@ -34088,6 +34119,13 @@
 - [xiaoyi954/aln80-timerroot-bakasu](https://github.com/xiaoyi954/aln80-timerroot-bakasu)
 - [ChrishSec/DirtyWrap](https://github.com/ChrishSec/DirtyWrap)
 - [Koshmare-Blossom/DirtyWrap-go](https://github.com/Koshmare-Blossom/DirtyWrap-go)
+
+### CVE-2026-146294 (2026-12-22)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nperf/core: Fix UAF from remove_on_exec with perf_event_open()\n\nperf_event_open() installs the event into the target context and then\ndrops the target's exec_update_lock before linking event-&gt;owner_entry\ninto current-&gt;perf_event_list. This leaves a window in which the\ntarget can exec() while the event is live in its context but not yet\non the owner's list.\n\nIf the event has attr.remove_on_exec set, perf_event_remove_on_exec()\ndetaches it in that window through perf_remove_from_owner(), which\ndoes list_del_init(&amp;event-&gt;owner_entry) on the not-yet-linked entry\nand clears event-&gt;owner. perf_event_open() then continues and adds\nthe now ownerless event to current-&gt;perf_event_list:\n\n  CPU 0: perf_event_open()          CPU 1: target task exec()\n  ------------------------          -------------------------\n  perf_install_in_context(event)\n  event-&gt;owner = current\n  up_read(exec_update_lock)\n                                    down_write(exec_update_lock)\n                                    perf_event_remove_on_exec()\n                                      perf_remove_from_owner(event)\n                                        list_del_init(&amp;event-&gt;owner_entry)\n                                        event-&gt;owner = NULL\n                                    up_write(exec_update_lock)\n  list_add_tail(&amp;event-&gt;owner_entry,\n                &amp;current-&gt;perf_event_list)\n\nWhen the event fd is closed, perf_release() sees event-&gt;owner == NULL,\nskips unlinking owner_entry and frees the event, leaving a dangling\nentry on the opener's perf_event_list. The next walk of that list,\ne.g. perf_event_exit_task() or PR_TASK_PERF_EVENTS_{EN,DIS}ABLE,\nis a use-after-free.\n\nFix this by linking the event into current-&gt;perf_event_list before\nreleasing exec_update_lock, so exec() cannot observe the event until\nit is fully published. Lock order is exec_update_lock -&gt;\nperf_event_mutex, the same as perf_event_exit_task() called from\nexec, so no new dependency is introduced.
+</code>
+
+- [tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF](https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF)
 
 ### CVE-2026-146388 (2026-12-22)
 
@@ -35021,6 +35059,7 @@
 - [nhh/anacron-backdoor-research](https://github.com/nhh/anacron-backdoor-research)
 - [XsanFlip/anacron-cve-2026-159651-checker](https://github.com/XsanFlip/anacron-cve-2026-159651-checker)
 - [sweetpotatohack/CVE-2026-159651](https://github.com/sweetpotatohack/CVE-2026-159651)
+- [joomo-enterprises/anacron-cve-2026-159651](https://github.com/joomo-enterprises/anacron-cve-2026-159651)
 
 ### CVE-2026-159710 (2026-12-25)
 
@@ -35028,6 +35067,13 @@
 </code>
 
 - [tarxtuga/CVE-2026-159710](https://github.com/tarxtuga/CVE-2026-159710)
+
+### CVE-2026-160087 (2026-12-26)
+
+<code>authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in OAuth2 federated JWT handling that matches users only by username. Attackers who get a federated OIDC source to issue a JWT with a chosen username can obtain tokens as that existing user and convert the account into a service account.
+</code>
+
+- [googlesky/CVE-2026-160087](https://github.com/googlesky/CVE-2026-160087)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -41515,7 +41561,7 @@
 - [TreRB/markdown-exfil-tester](https://github.com/TreRB/markdown-exfil-tester)
 - [Danielossai12/aisecplus-week01-danielossai](https://github.com/Danielossai12/aisecplus-week01-danielossai)
 - [vikasudasi/exfil-scan](https://github.com/vikasudasi/exfil-scan)
-- [Danielle-Respes/Threat-Hunt-EchoLeak-Copilot-Prompt-Injection-Sentinel-KQL-Oct-2026](https://github.com/Danielle-Respes/Threat-Hunt-EchoLeak-Copilot-Prompt-Injection-Sentinel-KQL-Oct-2026)
+- [Danielle-Respes/Threat-Hunt-EchoLeak](https://github.com/Danielle-Respes/Threat-Hunt-EchoLeak)
 
 ### CVE-2025-32756 (2025-05-13)
 
@@ -61976,6 +62022,7 @@
 - [s1204IT/CVE-2023-6241](https://github.com/s1204IT/CVE-2023-6241)
 - [ilGobbo00/CVE-2023-6241-Pixel7_Adaptation](https://github.com/ilGobbo00/CVE-2023-6241-Pixel7_Adaptation)
 - [R0rt1z2/CVE-2023-6241-JM](https://github.com/R0rt1z2/CVE-2023-6241-JM)
+- [CommandPrompt-Wang/JITBreak-Huawei-Nova5](https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5)
 
 ### CVE-2023-6246 (2024-01-31)
 
@@ -70090,6 +70137,13 @@
 - [a0www/CVE-2023-54391-RCE](https://github.com/a0www/CVE-2023-54391-RCE)
 - [Lewis1766/CVE-2023-54391-POC](https://github.com/Lewis1766/CVE-2023-54391-POC)
 
+### CVE-2023-54429 (2026-12-25)
+
+<code>http-proxy 0.5.10 through 1.18.1 contains an uncaught exception vulnerability in setupOutgoing() in lib/http-proxy/common.js that copies the Trailer header into non-chunked outgoing requests. Remote unauthenticated attackers can send one HTTP request with a Trailer header to trigger ERR_HTTP_TRAILER_INVALID and crash the proxying Node.js process.
+</code>
+
+- [zebbernCVE/CVE-2023-54429](https://github.com/zebbernCVE/CVE-2023-54429)
+
 
 ## 2022
 ### CVE-2022-0001 (2022-03-11)
@@ -77766,6 +77820,13 @@
 </code>
 
 - [iamdarshana/cve-2022-49186-research](https://github.com/iamdarshana/cve-2022-49186-research)
+
+### CVE-2022-51037 (2026-12-25)
+
+<code>node-fetch 3.0.0 through 3.3.2 and 4.0.0-beta.1 through 4.0.0-beta.4 contains an uncaught exception vulnerability in the fetch() redirect response listener in src/index.js. Attackers controlling a server or redirect target can send a redirect with credentials in the Location URL, or chain redirects, to crash the Node.js process.
+</code>
+
+- [zebbernCVE/CVE-2022-51037](https://github.com/zebbernCVE/CVE-2022-51037)
 
 
 ## 2021
