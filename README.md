@@ -114,6 +114,13 @@
 
 - [George0Papasotiriou/CVE-2026-0101-BLE-Address-Spoofing-via-Weak-Resolvable-Private-Address](https://github.com/George0Papasotiriou/CVE-2026-0101-BLE-Address-Spoofing-via-Weak-Resolvable-Private-Address)
 
+### CVE-2026-0124 (2026-03-10)
+
+<code>There is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.
+</code>
+
+- [z905888415-beep/pixel8pro-arb-unbrick-guide](https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide)
+
 ### CVE-2026-01443
 - [gduma-phData/patch-CVE-2026-01443](https://github.com/gduma-phData/patch-CVE-2026-01443)
 
@@ -4106,6 +4113,13 @@
 </code>
 
 - [BlackSnufkin/AxHunter](https://github.com/BlackSnufkin/AxHunter)
+
+### CVE-2026-15459 (2026-08-06)
+
+<code>The WPMU DEV Dashboard plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 5.0.0. On sites not yet connected to the WPMU DEV Hub — the default state after installation — the site API key that keys the WDP-AUTH request signature is empty, making the signature verified by validate_hash() trivially forgeable; version 5.0.0 additionally removed the replay check in validate_nonce(), and the remote handler is bound to the public init hook with no capability check. This makes it possible for unauthenticated attackers to invoke privileged Hub actions — including installing and activating a plugin from an attacker-supplied URL (resulting in remote code execution), deleting plugins and themes, upgrading WordPress core, or logging in as an administrator via SSO. Sites connected to a WPMU DEV account, which have a non-empty 64-character API key, are not affected.
+</code>
+
+- [SomratChandraRoy/CVE-2026-15459-shell-zip](https://github.com/SomratChandraRoy/CVE-2026-15459-shell-zip)
 
 ### CVE-2026-15469 (2026-08-24)
 
@@ -12644,6 +12658,7 @@
 - [Sasni/ghostlock-z3s](https://github.com/Sasni/ghostlock-z3s)
 - [asp345/pd1981-jailbreak](https://github.com/asp345/pd1981-jailbreak)
 - [67833672/LIO-AN00-KernelSU](https://github.com/67833672/LIO-AN00-KernelSU)
+- [LinkCo-null/ghostlock-rmx2051](https://github.com/LinkCo-null/ghostlock-rmx2051)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -29641,6 +29656,13 @@
 - [l3tchupkt/Oracle24Shell-CVE-2026-127507](https://github.com/l3tchupkt/Oracle24Shell-CVE-2026-127507)
 - [Skidware-osint-dc/CVE-2026-127507](https://github.com/Skidware-osint-dc/CVE-2026-127507)
 
+### CVE-2026-127584 (2026-12-15)
+
+<code>Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core).   The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Oracle VM VirtualBox executes to compromise Oracle VM VirtualBox.  Successful attacks require human interaction from a person other than the attacker. Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of Oracle VM VirtualBox. CVSS 3.1 Base Score 5.5 (Availability impacts).  CVSS Vector: (CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H).
+</code>
+
+- [gatekeeperrr/CVE-2026-127584](https://github.com/gatekeeperrr/CVE-2026-127584)
+
 ### CVE-2026-127750
 - [protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750)
 
@@ -33702,7 +33724,7 @@
 - [Orideum-Inc/VULDEC202026SCAN](https://github.com/Orideum-Inc/VULDEC202026SCAN)
 - [a1ohadance/nemesiis-scanner](https://github.com/a1ohadance/nemesiis-scanner)
 - [ClaudeStabile/nemesiis_ip](https://github.com/ClaudeStabile/nemesiis_ip)
-- [cicinauramaya/NemesIIS-Mitigation](https://github.com/cicinauramaya/NemesIIS-Mitigation)
+- [IroncladSec/NemesIIS-Mitigation](https://github.com/IroncladSec/NemesIIS-Mitigation)
 - [K3ysTr0K3R/NemesIIS-Scanner](https://github.com/K3ysTr0K3R/NemesIIS-Scanner)
 - [thiagosmith/CVE-2026-142748](https://github.com/thiagosmith/CVE-2026-142748)
 - [nemesiis-cve/nemesiis-cve-2026-142748-Patch](https://github.com/nemesiis-cve/nemesiis-cve-2026-142748-Patch)
@@ -33711,6 +33733,7 @@
 - [owencherry/CVE-2026-142748-Defender](https://github.com/owencherry/CVE-2026-142748-Defender)
 - [MythicCaretakerTally/xkxmgu](https://github.com/MythicCaretakerTally/xkxmgu)
 - [Keller-EC/CVE-2026-142748](https://github.com/Keller-EC/CVE-2026-142748)
+- [estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE](https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE)
 
 ### CVE-2026-143147 (2026-12-03)
 
@@ -34135,6 +34158,7 @@
 - [xiaoyi954/aln80-timerroot-bakasu](https://github.com/xiaoyi954/aln80-timerroot-bakasu)
 - [ChrishSec/DirtyWrap](https://github.com/ChrishSec/DirtyWrap)
 - [Koshmare-Blossom/DirtyWrap-go](https://github.com/Koshmare-Blossom/DirtyWrap-go)
+- [Luscious8/-CVE-2026-145930](https://github.com/Luscious8/-CVE-2026-145930)
 
 ### CVE-2026-146294 (2026-12-22)
 
@@ -35067,7 +35091,7 @@
 
 ### CVE-2026-159651 (2026-12-24)
 
-<code>anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.
+<code>anacron 2.3-46 through 2.3-53, including 2.3 before 2.3-50ubuntu1.1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executed by default, as root, in a current production non-LTS Linux desktop distribution (on initial release; later patched). A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.
 </code>
 
 - [ul0gic/anacron-check](https://github.com/ul0gic/anacron-check)
@@ -35091,6 +35115,7 @@
 </code>
 
 - [superslop/CVE-2026-160082](https://github.com/superslop/CVE-2026-160082)
+- [googlesky/CVE-2026-160082](https://github.com/googlesky/CVE-2026-160082)
 
 ### CVE-2026-160086 (2026-12-26)
 
@@ -35127,6 +35152,20 @@
 </code>
 
 - [superslop/CVE-2026-160093](https://github.com/superslop/CVE-2026-160093)
+
+### CVE-2026-160203 (2026-12-26)
+
+<code>The Indie Stone Project Zomboid before Build 42.23 contains a path traversal vulnerability in ServerSettings.saveSpawnPointsFile that allows malicious Lua mods to write files outside the server settings folder. Attackers can supply a ../ relative path and newline-injected profession names to write attacker-controlled lines into the Windows Startup folder, achieving code execution outside the Lua sandbox.
+</code>
+
+- [drbloop2000/Project-Zomboid-RCE](https://github.com/drbloop2000/Project-Zomboid-RCE)
+
+### CVE-2026-160212 (2026-12-26)
+
+<code>MySqlConnector 2.4.0 before 3.1.0 contains an improper certificate validation vulnerability in ServerSession that accepts any TLS certificate before authentication with SslMode=VerifyCA or VerifyFull. Network-positioned attackers can present any certificate, relay the server scramble and replay the client response to obtain authenticated database sessions as the application's account.
+</code>
+
+- [superslop/CVE-2026-160212](https://github.com/superslop/CVE-2026-160212)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -70387,6 +70426,13 @@
 
 - [im-hanzou/FC3er](https://github.com/im-hanzou/FC3er)
 
+### CVE-2022-0594 (2022-07-25)
+
+<code>The Professional Social Sharing Buttons, Icons &amp; Related Posts WordPress plugin before 9.7.6 does not have proper authorisation check in one of the AJAX action, available to unauthenticated (in v &lt; 9.7.5) and author+ (in v9.7.5) users, allowing them to call it and retrieve various information such as the list of active plugins, various version like PHP, cURL, WP etc.
+</code>
+
+- [noctasecurity/NL-2026-002](https://github.com/noctasecurity/NL-2026-002)
+
 ### CVE-2022-0725 (2022-03-07)
 
 <code>A flaw was found in keepass. The vulnerability occurs due to logging the plain text passwords in system log and leads to an Information Exposure vulnerability. This flaw allows an attacker to interact and read sensitive passwords and logs.
@@ -75309,6 +75355,13 @@
 - [Muirey03/CVE-2022-32832](https://github.com/Muirey03/CVE-2022-32832)
 - [AkbarTrilaksana/CVE-2022-32832](https://github.com/AkbarTrilaksana/CVE-2022-32832)
 
+### CVE-2022-32845 (2022-09-23)
+
+<code>This issue was addressed with improved checks. This issue is fixed in watchOS 8.7, iOS 15.6 and iPadOS 15.6, macOS Monterey 12.5. An app may be able to break out of its sandbox.
+</code>
+
+- [ghh-jb/anedPathTraversalFix](https://github.com/ghh-jb/anedPathTraversalFix)
+
 ### CVE-2022-32862 (2022-11-01)
 
 <code>This issue was addressed with improved data protection. This issue is fixed in macOS Big Sur 11.7.1, macOS Ventura 13, macOS Monterey 12.6.1. An app with root privileges may be able to access private information.
@@ -79318,7 +79371,6 @@
 - [RakhithJK/CVE-2021-4034-new](https://github.com/RakhithJK/CVE-2021-4034-new)
 - [Pixailz/CVE-2021-4034](https://github.com/Pixailz/CVE-2021-4034)
 - [toecesws/CVE-2021-4034](https://github.com/toecesws/CVE-2021-4034)
-- [tachote/CVE-2021-4034](https://github.com/tachote/CVE-2021-4034)
 - [fei9747/CVE-2021-4034](https://github.com/fei9747/CVE-2021-4034)
 - [pyhrr0/pwnkit](https://github.com/pyhrr0/pwnkit)
 - [mutur4/CVE-2021-4034](https://github.com/mutur4/CVE-2021-4034)
@@ -101786,7 +101838,6 @@
 - [jadeapar/Dragonfish-s-Malware-Cyber-Analysis](https://github.com/jadeapar/Dragonfish-s-Malware-Cyber-Analysis)
 - [pixelofapicture/001-Malware-Analysis-CVE-2017-11882](https://github.com/pixelofapicture/001-Malware-Analysis-CVE-2017-11882)
 - [xdrake1010/CVE-2017-11882-Preventer](https://github.com/xdrake1010/CVE-2017-11882-Preventer)
-- [DONKEY0xSHOT/CVE-2017-11882-Blocker](https://github.com/DONKEY0xSHOT/CVE-2017-11882-Blocker)
 - [Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis](https://github.com/Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis)
 - [SyedaQuratulain098/factura-malware-analysis-lab](https://github.com/SyedaQuratulain098/factura-malware-analysis-lab)
 - [danielakin417/CVE-2017-11882-analysis](https://github.com/danielakin417/CVE-2017-11882-analysis)
