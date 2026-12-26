@@ -14881,6 +14881,7 @@
 - [seguridadentrerios/CVE-2026-52910](https://github.com/seguridadentrerios/CVE-2026-52910)
 - [hashgraph-online/cve-2026-52910-linux-kernel-kev](https://github.com/hashgraph-online/cve-2026-52910-linux-kernel-kev)
 - [FuckYourAndroid/CVE-2026-52910](https://github.com/FuckYourAndroid/CVE-2026-52910)
+- [stripesvr/quest3s-root-4183210031400610](https://github.com/stripesvr/quest3s-root-4183210031400610)
 
 ### CVE-2026-52923 (2026-06-24)
 
@@ -24619,6 +24620,13 @@
 
 - [googlesky/CVE-2026-107784](https://github.com/googlesky/CVE-2026-107784)
 
+### CVE-2026-107803 (2026-10-09)
+
+<code>ProcessMaker is an open source workflow management software suite. Prior to 2026.14.3, the `GET /api/1.0/tasks` endpoint in ProcessMaker is vulnerable to SQL injection through the order_by parameter because `ProcessMaker\Traits\TaskControllerIndexMethods::applyColumnOrdering()` concatenates a user-controlled process_requests column name into a DB::raw() SQL subquery without validation or parameter binding. Any authenticated user can use blind, time-based queries to infer and extract data accessible to the ProcessMaker database account. This issue is fixed in version 2026.14.3.
+</code>
+
+- [TurkiTheCreator/CVE-2026-107803](https://github.com/TurkiTheCreator/CVE-2026-107803)
+
 ### CVE-2026-107806 (2026-10-09)
 
 <code>Nginx UI is a web user interface for the Nginx web server. From 2.3.8 until 2.5.0, an authenticated administrator with an active secure session can submit attacker-controlled portable backup key material and a matching manifest to POST /api/restore. The restore flow trusts the supplied key, decrypts attacker-controlled contents, and replaces the live app.ini, including protected nginx command settings such as TestConfigCmd. Triggering POST /api/nginx/test then executes the restored command in the Nginx UI runtime context, affecting confidentiality, integrity, and availability. This issue is fixed in version 2.5.0.
@@ -24632,6 +24640,13 @@
 </code>
 
 - [pinebudweiser/CVE-2026-107821-PoC](https://github.com/pinebudweiser/CVE-2026-107821-PoC)
+
+### CVE-2026-107846 (2026-11-04)
+
+<code>bitcoinjs-lib is a JavaScript Bitcoin library for Node.js and browsers. From 2.3.0 until 5.2.1, 6.1.8, and 7.0.2, fastMerkleRoot pads odd Merkle-tree levels by hashing the final node with itself but does not report adjacent duplicate hashes. The affected block-root verifier was introduced as Block.checkMerkleRoot() alongside Block.calculateMerkleRoot(), while later versions expose validation through checkTxRoots() and __checkMerkleRoot; these validation paths can accept a recomputed root without checking for mutation. A peer can append duplicate transactions so a different transaction list retains the original Merkle root, block header, proof of work, and block identifier. Consumers that rely on block-root validation, including explorers, exchange indexers, or SPV clients, can process a duplicated transaction twice or blacklist the shared block hash and reject the honest block. This issue is fixed in versions 5.2.1, 6.1.8, and 7.0.2.
+</code>
+
+- [0xgn-stack/bitcoinjs-merkle-poc](https://github.com/0xgn-stack/bitcoinjs-merkle-poc)
 
 ### CVE-2026-107853 (2026-11-17)
 
@@ -26578,6 +26593,7 @@
 - [0x24a/boringfail-checker](https://github.com/0x24a/boringfail-checker)
 - [Victor-Tau/cve-2026-114015-x-app-report](https://github.com/Victor-Tau/cve-2026-114015-x-app-report)
 - [Reukix/mitmhub](https://github.com/Reukix/mitmhub)
+- [HuJK/BoringSuccessVPN](https://github.com/HuJK/BoringSuccessVPN)
 - [AGame43/luci-app-mitmproxy](https://github.com/AGame43/luci-app-mitmproxy)
 - [123xiao/cve-2026-114015-hotspot](https://github.com/123xiao/cve-2026-114015-hotspot)
 - [hackersden09/CVE-2026-114015-openwrt-mitmcap](https://github.com/hackersden09/CVE-2026-114015-openwrt-mitmcap)
@@ -34942,6 +34958,7 @@
 
 - [raikoit/proxmox-console-cve-2026-157312-check](https://github.com/raikoit/proxmox-console-cve-2026-157312-check)
 - [googlesky/CVE-2026-157312](https://github.com/googlesky/CVE-2026-157312)
+- [momika233/CVE-2026-157312](https://github.com/momika233/CVE-2026-157312)
 
 ### CVE-2026-157425 (2026-12-22)
 
@@ -35068,12 +35085,48 @@
 
 - [tarxtuga/CVE-2026-159710](https://github.com/tarxtuga/CVE-2026-159710)
 
+### CVE-2026-160082 (2026-12-26)
+
+<code>jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS() in pgconn/config.go when sslmode=verify-ca is used without a root certificate. Network attackers holding any publicly trusted certificate can impersonate the PostgreSQL server to capture client passwords and read or alter query traffic.
+</code>
+
+- [superslop/CVE-2026-160082](https://github.com/superslop/CVE-2026-160082)
+
+### CVE-2026-160086 (2026-12-26)
+
+<code>authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers can send crafted paths beginning with /outpost.goauthentik.io containing encoded traversal sequences, which nginx resolves to protected upstream resources, gaining anonymous read and write access to protected applications.
+</code>
+
+- [superslop/CVE-2026-160086](https://github.com/superslop/CVE-2026-160086)
+
 ### CVE-2026-160087 (2026-12-26)
 
 <code>authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in OAuth2 federated JWT handling that matches users only by username. Attackers who get a federated OIDC source to issue a JWT with a chosen username can obtain tokens as that existing user and convert the account into a service account.
 </code>
 
 - [googlesky/CVE-2026-160087](https://github.com/googlesky/CVE-2026-160087)
+- [superslop/CVE-2026-160087](https://github.com/superslop/CVE-2026-160087)
+
+### CVE-2026-160088 (2026-12-26)
+
+<code>Teable before 2026-11-26T23-38-15Z.4093 contains an improper authentication vulnerability in AppleStrategy.readProfile() that trusts the unsigned user email field in the Apple callback. Unauthenticated attackers can omit the email scope and submit a victim's email to POST /api/auth/apple/callback, taking over any account including the admin.
+</code>
+
+- [superslop/CVE-2026-160088](https://github.com/superslop/CVE-2026-160088)
+
+### CVE-2026-160089 (2026-12-26)
+
+<code>CharLS 1.0 before 2.4.6 contains a heap buffer over-read in jls_codec_factory::create_codec() that selects a single-component codec for sample-interleaved scans with non-default RESET values. Remote attackers can supply crafted JPEG-LS files to read past heap line buffers on every row, leaking heap memory as pixel data while decoding reports success.
+</code>
+
+- [D7EAD/CVE-2026-160089](https://github.com/D7EAD/CVE-2026-160089)
+
+### CVE-2026-160093 (2026-12-26)
+
+<code>OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Parse application ID can write a chosen code via the Parse REST API, then call AuthLoginAsMail to obtain the victim's session token.
+</code>
+
+- [superslop/CVE-2026-160093](https://github.com/superslop/CVE-2026-160093)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -41561,7 +41614,6 @@
 - [TreRB/markdown-exfil-tester](https://github.com/TreRB/markdown-exfil-tester)
 - [Danielossai12/aisecplus-week01-danielossai](https://github.com/Danielossai12/aisecplus-week01-danielossai)
 - [vikasudasi/exfil-scan](https://github.com/vikasudasi/exfil-scan)
-- [Danielle-Respes/Threat-Hunt-EchoLeak](https://github.com/Danielle-Respes/Threat-Hunt-EchoLeak)
 
 ### CVE-2025-32756 (2025-05-13)
 
@@ -62022,7 +62074,7 @@
 - [s1204IT/CVE-2023-6241](https://github.com/s1204IT/CVE-2023-6241)
 - [ilGobbo00/CVE-2023-6241-Pixel7_Adaptation](https://github.com/ilGobbo00/CVE-2023-6241-Pixel7_Adaptation)
 - [R0rt1z2/CVE-2023-6241-JM](https://github.com/R0rt1z2/CVE-2023-6241-JM)
-- [CommandPrompt-Wang/JITBreak-Huawei-Nova5](https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5)
+- [CommandPrompt-Wang/JITBreak](https://github.com/CommandPrompt-Wang/JITBreak)
 
 ### CVE-2023-6246 (2024-01-31)
 
@@ -76186,6 +76238,7 @@
 - [sriramsrangan/itel-a05s-a663lc](https://github.com/sriramsrangan/itel-a05s-a663lc)
 - [MissMudan/e5u-root-notes](https://github.com/MissMudan/e5u-root-notes)
 - [DazBot13-boopt/sc9863a-flash-free](https://github.com/DazBot13-boopt/sc9863a-flash-free)
+- [FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock](https://github.com/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock)
 
 ### CVE-2022-38725 (2023-01-23)
 
@@ -84423,6 +84476,7 @@
 - [str1keboo/CVE-2021-43798](https://github.com/str1keboo/CVE-2021-43798)
 - [Wobomba/grafana-decrypt](https://github.com/Wobomba/grafana-decrypt)
 - [airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC](https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC)
+- [sideswipeishacking/dotdot-grafana](https://github.com/sideswipeishacking/dotdot-grafana)
 
 ### CVE-2021-43799 (2022-01-25)
 
