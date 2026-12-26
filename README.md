@@ -16138,7 +16138,6 @@
 <code>VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. A malicious actor with network access to vCenter may exploit this issue to bypass authentication and gain unauthorized access to the system.
 </code>
 
-- [nullbyter19/CVE-2026-59309](https://github.com/nullbyter19/CVE-2026-59309)
 - [JHenryArcaneCipher/CVE-2026-59309-PoC](https://github.com/JHenryArcaneCipher/CVE-2026-59309-PoC)
 - [BanroxArt/vcenter-sso-audit](https://github.com/BanroxArt/vcenter-sso-audit)
 
@@ -22675,6 +22674,7 @@
 - [1745761934/yupei-temp-root-notes](https://github.com/1745761934/yupei-temp-root-notes)
 - [sofa7320/CVE-2026-98260-for-nova6](https://github.com/sofa7320/CVE-2026-98260-for-nova6)
 - [p0rt39/98260AutoBreacher](https://github.com/p0rt39/98260AutoBreacher)
+- [GetLogBy/HNMTN-Q-Jailbreak](https://github.com/GetLogBy/HNMTN-Q-Jailbreak)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -25658,6 +25658,7 @@
 - [Abin-Sec/PHP2Shell-Security-Checker](https://github.com/Abin-Sec/PHP2Shell-Security-Checker)
 - [hazartaspinar/PHP-Exploit-Pack](https://github.com/hazartaspinar/PHP-Exploit-Pack)
 - [jakeloai/jlf-php2shell](https://github.com/jakeloai/jlf-php2shell)
+- [sedat0kara/php2shell-defense-toolkit](https://github.com/sedat0kara/php2shell-defense-toolkit)
 
 ### CVE-2026-109619 (2026-10-21)
 
@@ -25695,7 +25696,6 @@
 - [MarceloAstudillo13/Tryhackme-PHP2Shell](https://github.com/MarceloAstudillo13/Tryhackme-PHP2Shell)
 - [Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI](https://github.com/Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI)
 - [luckythandel/archivist-vm](https://github.com/luckythandel/archivist-vm)
-- [nullbyter19/CVE-2026-109619-PHP2Shell](https://github.com/nullbyter19/CVE-2026-109619-PHP2Shell)
 - [NewbieMt/php2shell-header-amplification-poc](https://github.com/NewbieMt/php2shell-header-amplification-poc)
 - [iosif2/CVE-2026-109619-Cross-Request-UAF-Reproduction](https://github.com/iosif2/CVE-2026-109619-Cross-Request-UAF-Reproduction)
 - [sweetpotatohack/CVE-2026-109619](https://github.com/sweetpotatohack/CVE-2026-109619)
@@ -26375,6 +26375,13 @@
 - [hkl1593246852-del/CVE-2026-112611](https://github.com/hkl1593246852-del/CVE-2026-112611)
 - [marksvia/CVE-2026-112611-oob](https://github.com/marksvia/CVE-2026-112611-oob)
 - [SKVLENT/CVE-2026-112611](https://github.com/SKVLENT/CVE-2026-112611)
+
+### CVE-2026-112615 (2026-10-26)
+
+<code>A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing maliciously crafted web content may lead to an unexpected process termination.
+</code>
+
+- [3j27/sl0pra1n](https://github.com/3j27/sl0pra1n)
 
 ### CVE-2026-112621 (2026-10-26)
 
@@ -29600,6 +29607,7 @@
 - [turturikaboy87/ORACLE24SHELL](https://github.com/turturikaboy87/ORACLE24SHELL)
 - [shanon00/CVE-2026-127507-oracle19c-lab](https://github.com/shanon00/CVE-2026-127507-oracle19c-lab)
 - [l3tchupkt/Oracle24Shell-CVE-2026-127507](https://github.com/l3tchupkt/Oracle24Shell-CVE-2026-127507)
+- [Skidware-osint-dc/CVE-2026-127507](https://github.com/Skidware-osint-dc/CVE-2026-127507)
 
 ### CVE-2026-127750
 - [protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750)
@@ -30500,6 +30508,20 @@
 
 - [ecc521/CVE-2026-132412](https://github.com/ecc521/CVE-2026-132412)
 - [liyansum/probe10](https://github.com/liyansum/probe10)
+
+### CVE-2026-132450 (2026-12-14)
+
+<code>An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. A shortcut may be able to use sensitive data with certain actions without prompting the user.
+</code>
+
+- [OwenPawling/CVE-2026-132450](https://github.com/OwenPawling/CVE-2026-132450)
+
+### CVE-2026-132470 (2026-12-14)
+
+<code>A memory initialization issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to disclose kernel memory.
+</code>
+
+- [ecc521/CVE-2026-132470](https://github.com/ecc521/CVE-2026-132470)
 
 ### CVE-2026-132658 (2026-11-20)
 
@@ -33301,6 +33323,7 @@
 <code>A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process.\n\nSQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue.
 </code>
 
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [Christbowel/CVE-2026-142621-POC](https://github.com/Christbowel/CVE-2026-142621-POC)
 
 ### CVE-2026-142640 (2026-12-05)
@@ -33648,6 +33671,7 @@
 - [owencherry/ASPNET-CVE-2026-142748-Hardening](https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening)
 - [owencherry/CVE-2026-142748-Defender](https://github.com/owencherry/CVE-2026-142748-Defender)
 - [MythicCaretakerTally/xkxmgu](https://github.com/MythicCaretakerTally/xkxmgu)
+- [Keller-EC/CVE-2026-142748](https://github.com/Keller-EC/CVE-2026-142748)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -34502,13 +34526,6 @@
 - [0xVyper/CVE-2026-151070-PoC](https://github.com/0xVyper/CVE-2026-151070-PoC)
 - [an00byss/php-CVE-2026-151070-checker](https://github.com/an00byss/php-CVE-2026-151070-checker)
 - [h0p3sf4ll/CVE-2026-151070-Remote-Check](https://github.com/h0p3sf4ll/CVE-2026-151070-Remote-Check)
-
-### CVE-2026-151084 (2026-12-13)
-
-<code>Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags.\n\nImage::ExifTool reads and writes meta information.\n\nGetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF tag 0x9999 (XiaomiSettings).\n\nSetNewValuesFromFile, which serves exiftool -tagsFromFile and tag redirections, enables Struct by default.\n\nAn attacker who supplies an image or JSON file can run arbitrary Perl code as the user who copies its tags or reads it with the Struct option.
-</code>
-
-- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 
 ### CVE-2026-151113 (2026-12-17)
 
@@ -93220,6 +93237,7 @@
 - [quliyevresul7777/CVE-2019-9053](https://github.com/quliyevresul7777/CVE-2019-9053)
 - [fantasmakm4/LAB-014-SIMPLE-CTF](https://github.com/fantasmakm4/LAB-014-SIMPLE-CTF)
 - [RootedByVivek/simple-ctf-thm-writeup](https://github.com/RootedByVivek/simple-ctf-thm-writeup)
+- [Wingleszy/THM-Simple-CTF-walkthrough](https://github.com/Wingleszy/THM-Simple-CTF-walkthrough)
 
 ### CVE-2019-9081
 - [nth347/CVE-2019-9081_PoC](https://github.com/nth347/CVE-2019-9081_PoC)
@@ -98121,7 +98139,6 @@
 - [bidaoui4905/CVE-2018-10933](https://github.com/bidaoui4905/CVE-2018-10933)
 - [opsifiz/CVE-2018-10933](https://github.com/opsifiz/CVE-2018-10933)
 - [K3ysTr0K3R/CVE-2018-10933](https://github.com/K3ysTr0K3R/CVE-2018-10933)
-- [nullbyter19/CVE-2018-10933](https://github.com/nullbyter19/CVE-2018-10933)
 - [CyberCTF/vulhub-libssh-cve-2018-10933](https://github.com/CyberCTF/vulhub-libssh-cve-2018-10933)
 - [AVA-CEO/CVE-2018-10933-Assessment-](https://github.com/AVA-CEO/CVE-2018-10933-Assessment-)
 
@@ -102597,13 +102614,6 @@
 
 - [LeoonZHANG/CVE-2016-0199](https://github.com/LeoonZHANG/CVE-2016-0199)
 
-### CVE-2016-0287 (2016-07-08)
-
-<code>IBM i Access 7.1 on Windows allows local users to discover registry passwords via unspecified vectors.
-</code>
-
-- [nullbyter19/CVE-2016-0287](https://github.com/nullbyter19/CVE-2016-0287)
-
 ### CVE-2016-0451 (2016-01-21)
 
 <code>Unspecified vulnerability in the Oracle GoldenGate component in Oracle GoldenGate 11.2 and 12.1.2 allows remote attackers to affect confidentiality, integrity, and availability via unknown vectors, a different vulnerability than CVE-2016-0452.
@@ -103314,6 +103324,7 @@
 - [federiconbaez/cortex9-dirtycow-gup-cow-state-model](https://github.com/federiconbaez/cortex9-dirtycow-gup-cow-state-model)
 - [mlucianoeze/linux-backport-CVE-2016-5195](https://github.com/mlucianoeze/linux-backport-CVE-2016-5195)
 - [googlesky/CVE-2016-5195](https://github.com/googlesky/CVE-2016-5195)
+- [Snat87-M/sm-t210-dirtycow-root](https://github.com/Snat87-M/sm-t210-dirtycow-root)
 
 ### CVE-2016-5345 (2018-01-23)
 
