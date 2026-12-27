@@ -136,7 +136,6 @@
 - [tushargurav28/CVE-2026-0257](https://github.com/tushargurav28/CVE-2026-0257)
 - [grayxploit/CVE-2026-0257](https://github.com/grayxploit/CVE-2026-0257)
 - [Ez4rd1x1/CVE-2026-0257](https://github.com/Ez4rd1x1/CVE-2026-0257)
-- [Keller-EC/CVE-2026-0257](https://github.com/Keller-EC/CVE-2026-0257)
 
 ### CVE-2026-0265 (2026-05-13)
 
@@ -1172,7 +1171,7 @@
 <code>In MariaDB server version through 11.8.5, when server audit plugin is enabled with server_audit_events variable configured with QUERY_DCL, QUERY_DDL, or QUERY_DML filtering, if an authenticated database user invokes a SQL statement prefixed with double-hyphen (—) or hash (#) style comments, the statement is not logged.
 </code>
 
-- [Kelnor/CVE-2026-3494_Verfication](https://github.com/Kelnor/CVE-2026-3494_Verfication)
+- [Kelnor/CVE-2026-3494_Verification](https://github.com/Kelnor/CVE-2026-3494_Verification)
 
 ### CVE-2026-3502 (2026-03-30)
 
@@ -4098,7 +4097,7 @@
 - [MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check](https://github.com/MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check)
 - [tc4dy/CVE-2026-15409-15410-Framework](https://github.com/tc4dy/CVE-2026-15409-15410-Framework)
 - [Ch4120N/CVE-2026-15409](https://github.com/Ch4120N/CVE-2026-15409)
-- [Keller-EC/CVE-2026-15409](https://github.com/Keller-EC/CVE-2026-15409)
+- [Keller-EC/SMA-15409](https://github.com/Keller-EC/SMA-15409)
 
 ### CVE-2026-15410 (2026-07-14)
 
@@ -11927,7 +11926,7 @@
 - [0xgh057r3c0n/CVE-2026-41940](https://github.com/0xgh057r3c0n/CVE-2026-41940)
 - [Xrzmodz444/cve-2026-41940-PoC-Linux](https://github.com/Xrzmodz444/cve-2026-41940-PoC-Linux)
 - [cveForge/CVE-2026-41940](https://github.com/cveForge/CVE-2026-41940)
-- [Keller-EC/CVE-2026-41940](https://github.com/Keller-EC/CVE-2026-41940)
+- [Keller-EC/CP-41940](https://github.com/Keller-EC/CP-41940)
 
 ### CVE-2026-42016 (2026-07-27)
 
@@ -12659,6 +12658,7 @@
 - [asp345/pd1981-jailbreak](https://github.com/asp345/pd1981-jailbreak)
 - [67833672/LIO-AN00-KernelSU](https://github.com/67833672/LIO-AN00-KernelSU)
 - [LinkCo-null/ghostlock-rmx2051](https://github.com/LinkCo-null/ghostlock-rmx2051)
+- [sallybean/FireKernel](https://github.com/sallybean/FireKernel)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -14896,7 +14896,6 @@
 - [seguridadentrerios/CVE-2026-52910](https://github.com/seguridadentrerios/CVE-2026-52910)
 - [hashgraph-online/cve-2026-52910-linux-kernel-kev](https://github.com/hashgraph-online/cve-2026-52910-linux-kernel-kev)
 - [FuckYourAndroid/CVE-2026-52910](https://github.com/FuckYourAndroid/CVE-2026-52910)
-- [stripesvr/quest3s-root-4183210031400610](https://github.com/stripesvr/quest3s-root-4183210031400610)
 
 ### CVE-2026-52923 (2026-06-24)
 
@@ -14993,6 +14992,7 @@
 - [sol4ce503/cve-2026-53362-ipv6-frag-escape](https://github.com/sol4ce503/cve-2026-53362-ipv6-frag-escape)
 - [fax77829yz/CVE-2026-53362_ipv6_frag_escape](https://github.com/fax77829yz/CVE-2026-53362_ipv6_frag_escape)
 - [matesz44/CVE-2026-53362](https://github.com/matesz44/CVE-2026-53362)
+- [aix567/ipv6-fraggap-lab](https://github.com/aix567/ipv6-fraggap-lab)
 
 ### CVE-2026-53365 (2026-07-13)
 
@@ -22943,6 +22943,7 @@
 - [lcx266/xiaojing-root](https://github.com/lcx266/xiaojing-root)
 - [sofa7320/CVE-2026-99490-for-nova6](https://github.com/sofa7320/CVE-2026-99490-for-nova6)
 - [carry1173567519/honor-ptp-rootone-three-channel](https://github.com/carry1173567519/honor-ptp-rootone-three-channel)
+- [bili2233-bili/cve-2026-99490-shizuku-root](https://github.com/bili2233-bili/cve-2026-99490-shizuku-root)
 
 ### CVE-2026-99491 (2026-11-19)
 
@@ -28882,6 +28883,13 @@
 
 - [cveForge/CVE-2026-124216](https://github.com/cveForge/CVE-2026-124216)
 
+### CVE-2026-124237 (2026-12-08)
+
+<code>Out-of-bounds write in SQL Server allows an authorized attacker to elevate privileges over a network.
+</code>
+
+- [Dannners/CVE-2026-124237_POC](https://github.com/Dannners/CVE-2026-124237_POC)
+
 ### CVE-2026-124286 (2026-11-24)
 
 <code>Improper Verification of Cryptographic Signature vulnerability in Erlang OTP ssl (ssl_handshake module) allows an on-path attacker to impersonate any server to a TLS 1.2 or DTLS client.\n\nWhen a server sends no Certificate message and a ServerKeyExchange without a signature, ssl_handshake:decode_server_key/3 reports the signature algorithm as anon, and ssl_handshake:verify_signature/5 returns true for anon without a public key. The client does not require a certificate for a certificate-authenticated key exchange, so the handshake completes for the ecdhe_rsa, ecdhe_ecdsa, dhe_rsa and dhe_dss key exchanges with a cipher suite the client offered. Certificate path validation, verify_fun and the hostname check do not run, and ssl:connect/3 returns {ok, Socket} with {verify, verify_peer} set. The TLS 1.3 client is not affected.\n\nThis issue affects OTP from OTP 17.0 before OTP 27.3.4.14, OTP 28.5.0.9, and OTP 29.0.3, corresponding to ssl from 5.3.4 before 11.2.12.10, 11.6.0.8, and 11.7.3.
@@ -30583,6 +30591,13 @@
 </code>
 
 - [ecc521/CVE-2026-132470](https://github.com/ecc521/CVE-2026-132470)
+
+### CVE-2026-132566 (2026-12-08)
+
+<code>Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.
+</code>
+
+- [Dannners/CVE-2026-132566_POC](https://github.com/Dannners/CVE-2026-132566_POC)
 
 ### CVE-2026-132658 (2026-11-20)
 
@@ -33732,8 +33747,9 @@
 - [owencherry/ASPNET-CVE-2026-142748-Hardening](https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening)
 - [owencherry/CVE-2026-142748-Defender](https://github.com/owencherry/CVE-2026-142748-Defender)
 - [MythicCaretakerTally/xkxmgu](https://github.com/MythicCaretakerTally/xkxmgu)
-- [Keller-EC/CVE-2026-142748](https://github.com/Keller-EC/CVE-2026-142748)
 - [estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE](https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE)
+- [shakiba-cp/CVE-2026-142748](https://github.com/shakiba-cp/CVE-2026-142748)
+- [Keller-EC/NemesIIS](https://github.com/Keller-EC/NemesIIS)
 
 ### CVE-2026-143147 (2026-12-03)
 
@@ -41179,6 +41195,7 @@
 
 - [iCrazeiOS/AppEnumFix](https://github.com/iCrazeiOS/AppEnumFix)
 - [kolbicz/AppEnumGuard](https://github.com/kolbicz/AppEnumGuard)
+- [jsjsjwieje658-spec/AppEnumGuard](https://github.com/jsjsjwieje658-spec/AppEnumGuard)
 
 ### CVE-2025-31258 (2025-05-12)
 
@@ -62114,6 +62131,7 @@
 - [ilGobbo00/CVE-2023-6241-Pixel7_Adaptation](https://github.com/ilGobbo00/CVE-2023-6241-Pixel7_Adaptation)
 - [R0rt1z2/CVE-2023-6241-JM](https://github.com/R0rt1z2/CVE-2023-6241-JM)
 - [CommandPrompt-Wang/JITBreak](https://github.com/CommandPrompt-Wang/JITBreak)
+- [XSlimeWazReal/mali-root-termux](https://github.com/XSlimeWazReal/mali-root-termux)
 
 ### CVE-2023-6246 (2024-01-31)
 
@@ -79428,6 +79446,7 @@
 - [vukma25/CVE-2021-4034](https://github.com/vukma25/CVE-2021-4034)
 - [googlesky/CVE-2021-4034](https://github.com/googlesky/CVE-2021-4034)
 - [MarcelloMorettoni/CVE-2021-4034](https://github.com/MarcelloMorettoni/CVE-2021-4034)
+- [Kelnor/CVE-2021-4034_Verification](https://github.com/Kelnor/CVE-2021-4034_Verification)
 
 ### CVE-2021-4043 (2022-02-04)
 
@@ -94792,6 +94811,7 @@
 - [HivinManjuSri/ubuntu-cve-2019-14287-patch-manager](https://github.com/HivinManjuSri/ubuntu-cve-2019-14287-patch-manager)
 - [NyxRecon/Sudo-Agent-CTF-](https://github.com/NyxRecon/Sudo-Agent-CTF-)
 - [fantasmakm4/LAB-010-AGENT-SUDO](https://github.com/fantasmakm4/LAB-010-AGENT-SUDO)
+- [Wingleszy/THM-Agent-Sudo-walkthrough](https://github.com/Wingleszy/THM-Agent-Sudo-walkthrough)
 
 ### CVE-2019-14314 (2019-08-27)
 
