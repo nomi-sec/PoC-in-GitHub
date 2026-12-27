@@ -12639,6 +12639,8 @@
 - [67833672/LIO-AN00-KernelSU](https://github.com/67833672/LIO-AN00-KernelSU)
 - [LinkCo-null/ghostlock-rmx2051](https://github.com/LinkCo-null/ghostlock-rmx2051)
 - [sallybean/FireKernel](https://github.com/sallybean/FireKernel)
+- [sosukigara/oppo-a5-root](https://github.com/sosukigara/oppo-a5-root)
+- [llllllllqpwo/quest2-v66-ghostlock](https://github.com/llllllllqpwo/quest2-v66-ghostlock)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -17231,6 +17233,13 @@
 </code>
 
 - [googlesky/CVE-2026-64855](https://github.com/googlesky/CVE-2026-64855)
+
+### CVE-2026-64865 (2026-08-17)
+
+<code>New API is a large language mode (LLM) gateway and artificial intelligence (AI) asset management system. Prior to 1.0.0-rc.16, repeated PUT /api/user/self requests that update language or sidebar_modules can race relay billing because controller/user.go calls User.Update and updateUserCache performs a full RedisHSetObj write to user:.Quota, overwriting concurrent HINCRBY deductions and allowing an authenticated user to keep cached quota artificially high. This issue is fixed in version 1.0.0-rc.16.
+</code>
+
+- [TerryHank/newapi-quota-cve-kit](https://github.com/TerryHank/newapi-quota-cve-kit)
 
 ### CVE-2026-64883 (2026-12-04)
 
@@ -26598,6 +26607,7 @@
 - [xiki45/airdrop-ios-cve-2026-114015](https://github.com/xiki45/airdrop-ios-cve-2026-114015)
 - [stevenyu113228/cve-2026-114015-unifi-mitm](https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm)
 - [viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64](https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64)
+- [qq8144812/mloc](https://github.com/qq8144812/mloc)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -33794,6 +33804,7 @@
 - [misavv/BingsuQuest3sRoot](https://github.com/misavv/BingsuQuest3sRoot)
 - [lingling1145145/K90Max-Dimensity-Root](https://github.com/lingling1145145/K90Max-Dimensity-Root)
 - [KeruxNeo/CVE-2026-143204-UAR-APP](https://github.com/KeruxNeo/CVE-2026-143204-UAR-APP)
+- [u3211426934-ui/iqoo16-cve-2026-143204](https://github.com/u3211426934-ui/iqoo16-cve-2026-143204)
 
 ### CVE-2026-143210 (2026-12-03)
 
@@ -34012,6 +34023,13 @@
 
 - [speedyfriend433/CVE-2026-145404-PoC](https://github.com/speedyfriend433/CVE-2026-145404-PoC)
 
+### CVE-2026-145420 (2026-12-14)
+
+<code>An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3. An app may be able to cause unexpected process termination or disclose process memory.
+</code>
+
+- [SpyGdev/CVE-2026-145420](https://github.com/SpyGdev/CVE-2026-145420)
+
 ### CVE-2026-145441 (2026-12-14)
 
 <code>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to memory corruption.
@@ -34049,6 +34067,13 @@
 </code>
 
 - [markmini1234/CVE-2026-145672-poc](https://github.com/markmini1234/CVE-2026-145672-poc)
+
+### CVE-2026-145683 (2026-12-16)
+
+<code>In transaction and statement pooling mode, PgBouncer before 1.26.2 can release a server connection back to the pool while its client is still forwarding a packet to it. The rest of that packet is then sent to whichever server connection next reuses the same slot, including one in another pool authenticated as a different user. An authenticated client can use this to execute SQL as another user, in another database.
+</code>
+
+- [Dannners/CVE-2026-145683_POC](https://github.com/Dannners/CVE-2026-145683_POC)
 
 ### CVE-2026-145693 (2026-12-07)
 
@@ -34097,6 +34122,7 @@
 
 - [dinosn/CVE-2026-145717](https://github.com/dinosn/CVE-2026-145717)
 - [CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717)
+- [ashrafzaryouh/CVE-2026-145717](https://github.com/ashrafzaryouh/CVE-2026-145717)
 
 ### CVE-2026-145783 (2026-12-10)
 
@@ -35207,6 +35233,34 @@
 </code>
 
 - [googlesky/CVE-2026-160417](https://github.com/googlesky/CVE-2026-160417)
+
+### CVE-2026-160567 (2026-12-27)
+
+<code>OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote attackers to dispatch MCP tool calls on /mcp, /sse and /messages without authenticating. Attackers reaching the 0.0.0.0 listener or public tunnel can call read_file and write_file to read and overwrite workspace files, and abuse /ui/api to read configuration and generate team invites.
+</code>
+
+- [googlesky/CVE-2026-160567](https://github.com/googlesky/CVE-2026-160567)
+
+### CVE-2026-160569 (2026-12-27)
+
+<code>ESPnet before 202609.post2 contains an unsafe deserialization vulnerability in ParallelWaveGANPretrainedVocoder, which parses vocoder config.yml with yaml.load() and the full yaml.Loader. Attackers can supply a crafted ParallelWaveGAN vocoder bundle containing Python object tags to execute code when victims load it through Text2Speech.
+</code>
+
+- [superslop/CVE-2026-160569](https://github.com/superslop/CVE-2026-160569)
+
+### CVE-2026-160577 (2026-12-27)
+
+<code>Lektor through 3.3.14 and 3.4.0b15 contains a path traversal vulnerability that allows unauthenticated attackers to write files outside the output directory via '..' segments in child slugs. Attackers can create records through the admin API with crafted titles to write a Jinja template into the templates directory, achieving remote code execution on the next build.
+</code>
+
+- [zapstiko/CVE-2026-160577](https://github.com/zapstiko/CVE-2026-160577)
+
+### CVE-2026-160584 (2026-12-27)
+
+<code>ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in scripts/hooks/mcp-health-check.js that allows attackers to run shell commands via unsanitized MCP server names. Attackers using prompt injection can trigger a failing MCP call whose server name contains shell metacharacters, which reconnectCommand() inserts into ECC_MCP_RECONNECT_COMMAND for spawnSync execution as the user.
+</code>
+
+- [superslop/CVE-2026-160584](https://github.com/superslop/CVE-2026-160584)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -43335,6 +43389,7 @@
 
 - [git-akki/cso-vibecheck](https://github.com/git-akki/cso-vibecheck)
 - [boxed-dev/vibe-coding-security](https://github.com/boxed-dev/vibe-coding-security)
+- [hazephoenix/agent-gate](https://github.com/hazephoenix/agent-gate)
 
 ### CVE-2025-48799 (2025-07-08)
 
@@ -43523,9 +43578,6 @@
 - [timsonner/CVE-2025-49144-Research](https://github.com/timsonner/CVE-2025-49144-Research)
 - [GiZcesi/HJregsvr32](https://github.com/GiZcesi/HJregsvr32)
 - [havertz2110/CVE-2025-49144-PoC](https://github.com/havertz2110/CVE-2025-49144-PoC)
-
-### CVE-2025-49173
-- [aliyabuz25/CVE-2025-49173](https://github.com/aliyabuz25/CVE-2025-49173)
 
 ### CVE-2025-49223 (2025-06-04)
 
@@ -49057,13 +49109,6 @@
 
 - [Cappricio-Securities/CVE-2024-0235](https://github.com/Cappricio-Securities/CVE-2024-0235)
 - [Nxploited/CVE-2024-0235-PoC](https://github.com/Nxploited/CVE-2024-0235-PoC)
-
-### CVE-2024-0258 (2024-03-08)
-
-<code>The issue was addressed with improved memory handling. This issue is fixed in iOS 17.4 and iPadOS 17.4, macOS Sonoma 14.4, tvOS 17.4, watchOS 10.4. An app may be able to execute arbitrary code out of its sandbox or with certain elevated privileges.
-</code>
-
-- [aliyabuz25/CVE-2024-0258](https://github.com/aliyabuz25/CVE-2024-0258)
 
 ### CVE-2024-0264 (2024-01-07)
 
@@ -88525,13 +88570,6 @@
 
 - [lnversed/CVE-2020-10882](https://github.com/lnversed/CVE-2020-10882)
 
-### CVE-2020-10915 (2020-04-22)
-
-<code>This vulnerability allows remote attackers to execute arbitrary code on affected installations of VEEAM One Agent 9.5.4.4587. Authentication is not required to exploit this vulnerability. The specific flaw exists within the HandshakeResult method. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-10401.
-</code>
-
-- [Cinnamon1212/Modified-CVE-2020-10915-MsfModule](https://github.com/Cinnamon1212/Modified-CVE-2020-10915-MsfModule)
-
 ### CVE-2020-10963 (2020-03-25)
 
 <code>FrozenNode Laravel-Administrator through 5.0.12 allows unrestricted file upload (and consequently Remote Code Execution) via admin/tips_image/image/file_upload image upload with PHP content within a GIF image that has the .php extension. NOTE: this product is discontinued.
@@ -88575,6 +88613,7 @@
 - [0xAJ2K/CVE-2020-11022-CVE-2020-11023](https://github.com/0xAJ2K/CVE-2020-11022-CVE-2020-11023)
 - [Snorlyd/https-nj.gov---CVE-2020-11022](https://github.com/Snorlyd/https-nj.gov---CVE-2020-11022)
 - [okni2k/HW-Pyton-10](https://github.com/okni2k/HW-Pyton-10)
+- [DilaraIleri/jquery-xss-cve-2020-11022](https://github.com/DilaraIleri/jquery-xss-cve-2020-11022)
 
 ### CVE-2020-11023 (2020-04-29)
 
@@ -99056,7 +99095,6 @@
 </code>
 
 - [cved-sources/cve-2018-15877](https://github.com/cved-sources/cve-2018-15877)
-- [Cinnamon1212/CVE-2018-15877-RCE](https://github.com/Cinnamon1212/CVE-2018-15877-RCE)
 - [firasotoom85-droid/wp-plainview-auth-RCE-broken-cookie-to-session-fix](https://github.com/firasotoom85-droid/wp-plainview-auth-RCE-broken-cookie-to-session-fix)
 
 ### CVE-2018-15912 (2018-08-29)
@@ -107315,6 +107353,7 @@
 - [valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor](https://github.com/valentina-hayajneh/CVE-2011-2523-vsftpd-2.3.4-Backdoor)
 - [Riden-alta/vsftpd-cve-2011-2523-pentest](https://github.com/Riden-alta/vsftpd-cve-2011-2523-pentest)
 - [Panchakarla-Manideep/metasploitable2-vulnerability-assessment](https://github.com/Panchakarla-Manideep/metasploitable2-vulnerability-assessment)
+- [abdallahallham1/2.-metasploitable-vsftpd-234-lab](https://github.com/abdallahallham1/2.-metasploitable-vsftpd-234-lab)
 
 ### CVE-2011-2553
 - [carlosrpastrana/cve-2011-2553](https://github.com/carlosrpastrana/cve-2011-2553)
