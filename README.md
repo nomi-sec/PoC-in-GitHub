@@ -12648,7 +12648,7 @@
 - [Hakuin123/GhostLock-XYAO](https://github.com/Hakuin123/GhostLock-XYAO)
 - [466pdx/JEF-Nova7-Exploit](https://github.com/466pdx/JEF-Nova7-Exploit)
 - [ddrfj5696/mi10-jailbreak-umi](https://github.com/ddrfj5696/mi10-jailbreak-umi)
-- [zz1231me/ghostlock-a54x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-CVE-2026-43499)
+- [zz1231me/ghostlock-a54x-a55x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499)
 - [djakh564/CVE-2026-43499-FullRoot-Chain](https://github.com/djakh564/CVE-2026-43499-FullRoot-Chain)
 - [SinoKiwi/HW-ELS-AN00-KSU](https://github.com/SinoKiwi/HW-ELS-AN00-KSU)
 - [DeveshTone/vivo-y75-v2117-temp-root](https://github.com/DeveshTone/vivo-y75-v2117-temp-root)
@@ -22984,6 +22984,7 @@
 - [lyu323/x100spro-pd2324j-one-tap-root](https://github.com/lyu323/x100spro-pd2324j-one-tap-root)
 - [RXHrxh520/honor-pad-ndlw09-root](https://github.com/RXHrxh520/honor-pad-ndlw09-root)
 - [R0rt1z2/CVE-2026-99491](https://github.com/R0rt1z2/CVE-2026-99491)
+- [SuTeCH007/DirtyVivo](https://github.com/SuTeCH007/DirtyVivo)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -26986,6 +26987,13 @@
 </code>
 
 - [foxcornlab/mcp-toolbox-scanner](https://github.com/foxcornlab/mcp-toolbox-scanner)
+
+### CVE-2026-115547 (2026-10-23)
+
+<code>An input validation issue in the Okta Access Gateway (OAG) Admin Console allows the processing of specially formatted configuration values. An authenticated administrator can leverage this to execute system commands within the context of the OAG service account.
+</code>
+
+- [CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone](https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone)
 
 ### CVE-2026-115560 (2026-11-19)
 
@@ -33248,6 +33256,13 @@
 
 - [googlesky/CVE-2026-140252](https://github.com/googlesky/CVE-2026-140252)
 
+### CVE-2026-140281 (2026-11-30)
+
+<code>GPT-SoVITS through 20250606v2pro contains an unsafe deserialization vulnerability in the api.py /set_model endpoint that allows unauthenticated attackers to load arbitrary model checkpoints. Attackers can set gpt_model_path or sovits_model_path to a crafted pickle file readable by the server, triggering torch.load with weights_only=False to execute code as the server process user.
+</code>
+
+- [BlueRoseMike/CVE2](https://github.com/BlueRoseMike/CVE2)
+
 ### CVE-2026-141047 (2026-12-05)
 
 <code>Deserialization of Untrusted Data vulnerability in Tribulant Software Newsletters newsletters-lite allows Object Injection.This issue affects Newsletters: from n/a before 4.18.3.
@@ -35062,6 +35077,13 @@
 
 - [googlesky/CVE-2026-159159](https://github.com/googlesky/CVE-2026-159159)
 
+### CVE-2026-159194 (2026-12-24)
+
+<code>Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in December 2026.
+</code>
+
+- [foxcornlab/forgejo-scanner](https://github.com/foxcornlab/forgejo-scanner)
+
 ### CVE-2026-159278 (2026-12-24)
 
 <code>PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an improper access control vulnerability in its route interception logic. The library uses Playwright route handlers to block access to local files (file:// URLs) and local network resources during page capture. However, these route handlers were registered on individual pages via page.route() rather than on the browser context via page.context.route(). When a submitted HTML document opens a new window (e.g., via window.open()), the new window is a separate page that does not inherit the page-level route interception, allowing it to access local files such as /etc/passwd or configuration files containing credentials (e.g., config/generic.json with admin passwords in plain text). The captured content, including the file contents, is recorded in the HAR archive and made available for download by the submitting user via the export endpoint. This affects Lookyloo deployments that accept anonymous document submissions, as the vulnerability requires no authentication to exploit. The same bypass also allows new windows to reach web services on the internal network.
@@ -35139,6 +35161,7 @@
 </code>
 
 - [superslop/CVE-2026-160086](https://github.com/superslop/CVE-2026-160086)
+- [Dannners/CVE-2026-160086_POC](https://github.com/Dannners/CVE-2026-160086_POC)
 
 ### CVE-2026-160087 (2026-12-26)
 
@@ -35182,6 +35205,20 @@
 </code>
 
 - [superslop/CVE-2026-160212](https://github.com/superslop/CVE-2026-160212)
+
+### CVE-2026-160415 (2026-12-26)
+
+<code>Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject shell commands into methods like setTimezone() or setHostname(), executing them via execSync as the volumio user or as root.
+</code>
+
+- [googlesky/CVE-2026-160415](https://github.com/googlesky/CVE-2026-160415)
+
+### CVE-2026-160417 (2026-12-26)
+
+<code>xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verification vulnerability in XMLSecurityKey::verifySignature() that accepts empty or unset HMAC-SHA1 keys. Unauthenticated attackers can compute a valid HMAC with the publicly known empty key to have forged XML, such as authentication assertions, accepted as signed.
+</code>
+
+- [googlesky/CVE-2026-160417](https://github.com/googlesky/CVE-2026-160417)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -62321,6 +62358,7 @@
 - [Yutori-Natsu/cve-2023-6931-pipa](https://github.com/Yutori-Natsu/cve-2023-6931-pipa)
 - [koast18/cve-2023-6931-hitv205n](https://github.com/koast18/cve-2023-6931-hitv205n)
 - [salvere002/sony-tv-root](https://github.com/salvere002/sony-tv-root)
+- [R0rt1z2/CVE-2023-6931](https://github.com/R0rt1z2/CVE-2023-6931)
 
 ### CVE-2023-6933 (2024-02-05)
 
@@ -89527,6 +89565,7 @@
 
 - [robidev/CVE-2020-14871-Exploit](https://github.com/robidev/CVE-2020-14871-Exploit)
 - [FromPartsUnknown/EvilSunCheck](https://github.com/FromPartsUnknown/EvilSunCheck)
+- [SeanBurford/cve-2020-14871](https://github.com/SeanBurford/cve-2020-14871)
 
 ### CVE-2020-14882 (2020-10-21)
 
