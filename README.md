@@ -567,7 +567,7 @@
 - [halilkirazkaya/CVE-2026-1357](https://github.com/halilkirazkaya/CVE-2026-1357)
 - [cybertechajju/CVE-2026-1357-POC](https://github.com/cybertechajju/CVE-2026-1357-POC)
 - [rootdirective-sec/CVE-2026-1357-Lab](https://github.com/rootdirective-sec/CVE-2026-1357-Lab)
-- [CVEs-Labs/CVE-2026-1357](https://github.com/CVEs-Labs/CVE-2026-1357)
+- [renadg0/CVE-2026-1357](https://github.com/renadg0/CVE-2026-1357)
 - [Nxploited/CVE-2026-1357](https://github.com/Nxploited/CVE-2026-1357)
 - [ashrafzaryouh/CVE-2026-1357](https://github.com/ashrafzaryouh/CVE-2026-1357)
 - [masterwok/PoC-CVE-2026-1357](https://github.com/masterwok/PoC-CVE-2026-1357)
@@ -995,13 +995,6 @@
 
 - [aykhan32/CVE-2026-2898-FunAdmin-Deserialization](https://github.com/aykhan32/CVE-2026-2898-FunAdmin-Deserialization)
 
-### CVE-2026-2931 (2026-03-26)
-
-<code>The Amelia Booking plugin for WordPress is vulnerable to Insecure Direct Object References in versions up to, and including, 9.1.2. This is due to the plugin providing user-controlled access to objects, letting a user bypass authorization and access system resources. This makes it possible for authenticated attackers with customer-level permissions or above to change user passwords and potentially take over administrator accounts. The vulnerability is in the pro plugin, which has the same slug.
-</code>
-
-- [htrxuan/hdwebmobile-booking-appointments](https://github.com/htrxuan/hdwebmobile-booking-appointments)
-
 ### CVE-2026-2964 (2026-02-23)
 
 <code>A vulnerability was identified in higuma web-audio-recorder-js 0.1/0.1.1. Impacted is the function extend in the library lib/WebAudioRecorder.js of the component Dynamic Config Handling. Such manipulation leads to improperly controlled modification of object prototype attributes. It is possible to launch the attack remotely. Attacks of this nature are highly complex. The exploitability is considered difficult. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.
@@ -1323,13 +1316,6 @@
 </code>
 
 - [5o1z/CVE-2026-3910](https://github.com/5o1z/CVE-2026-3910)
-
-### CVE-2026-4001 (2026-03-23)
-
-<code>The Woocommerce Custom Product Addons Pro plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 5.4.1 via the custom pricing formula eval() in the process_custom_formula() function within includes/process/price.php. This is due to insufficient sanitization and validation of user-submitted field values before passing them to PHP's eval() function. The sanitize_values() method strips HTML tags but does not escape single quotes or prevent PHP code injection. This makes it possible for unauthenticated attackers to execute arbitrary code on the server by submitting a crafted value to a WCPA text field configured with custom pricing formula (pricingType: &quot;custom&quot; with {this.value}).
-</code>
-
-- [htrxuan/hdwebmobile-formula-pricing](https://github.com/htrxuan/hdwebmobile-formula-pricing)
 
 ### CVE-2026-4020 (2026-03-31)
 
@@ -3611,13 +3597,6 @@
 
 - [googlesky/CVE-2026-12664](https://github.com/googlesky/CVE-2026-12664)
 
-### CVE-2026-12684 (2026-07-16)
-
-<code>The Customer Reviews for WooCommerce WordPress plugin before 5.113.0 does not perform authentication, capability, or nonce checks on one of its media upload AJAX actions when the review media attachment feature is enabled, allowing unauthenticated users to upload media files (bounded to an image and video allowlist) to the Media Library and create attachment posts, leading to media library pollution and disk space exhaustion.
-</code>
-
-- [htrxuan/hdwebmobile-photo-video-reviews](https://github.com/htrxuan/hdwebmobile-photo-video-reviews)
-
 ### CVE-2026-12793 (2026-09-16)
 
 <code>The JetFormBuilder — Dynamic Blocks Form Builder plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 3.6.2. This is due to the plugin not validating that a submitted form ID belongs to a JetFormBuilder form before parsing the referenced post's content as form schema and executing an Advanced Validation server-side callback. This makes it possible for unauthenticated attackers to create a new administrator-level user account.
@@ -5650,7 +5629,7 @@
 </code>
 
 - [Mefhika120/CVE-2026-21876](https://github.com/Mefhika120/CVE-2026-21876)
-- [CVEs-Labs/CVE-2026-21876](https://github.com/CVEs-Labs/CVE-2026-21876)
+- [renadg0/CVE-2026-21876](https://github.com/renadg0/CVE-2026-21876)
 - [daytriftnewgen/CVE-2026-21876](https://github.com/daytriftnewgen/CVE-2026-21876)
 
 ### CVE-2026-21877 (2026-01-08)
@@ -5658,7 +5637,7 @@
 <code>n8n is an open source workflow automation platform. In versions 0.121.2 and below, an authenticated attacker may be able to execute malicious code using the n8n service. This could result in full compromise and can impact both self-hosted and n8n Cloud instances. This issue is fixed in version 1.121.3. Administrators can reduce exposure by disabling the Git node and limiting access for untrusted users, but upgrading to the latest version is recommended.
 </code>
 
-- [CVEs-Labs/CVE-2026-21877](https://github.com/CVEs-Labs/CVE-2026-21877)
+- [renadg0/CVE-2026-21877](https://github.com/renadg0/CVE-2026-21877)
 - [monkeontheroof/cve-2026-21877-rce](https://github.com/monkeontheroof/cve-2026-21877-rce)
 
 ### CVE-2026-21902 (2026-02-25)
@@ -5879,7 +5858,7 @@
 </code>
 
 - [Ashifcoder/CVE-2026-22241](https://github.com/Ashifcoder/CVE-2026-22241)
-- [CVEs-Labs/CVE-2026-22241](https://github.com/CVEs-Labs/CVE-2026-22241)
+- [renadg0/CVE-2026-22241](https://github.com/renadg0/CVE-2026-22241)
 - [ashrafzaryouh/CVE-2026-22241](https://github.com/ashrafzaryouh/CVE-2026-22241)
 
 ### CVE-2026-22243 (2026-01-28)
@@ -11341,6 +11320,7 @@
 - [0xv01d/CVE-2026-39987](https://github.com/0xv01d/CVE-2026-39987)
 - [Arnau029/CVE-2026-39987-PoC](https://github.com/Arnau029/CVE-2026-39987-PoC)
 - [RockKingdom/Marimo-CVE-2026-39987](https://github.com/RockKingdom/Marimo-CVE-2026-39987)
+- [TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE](https://github.com/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE)
 
 ### CVE-2026-40000 (2026-07-27)
 
@@ -33353,6 +33333,13 @@
 
 - [im0xfay/CVE-2026-142142](https://github.com/im0xfay/CVE-2026-142142)
 
+### CVE-2026-142202 (2026-12-02)
+
+<code>PHPOffice PHPWord through 1.4.0 contains a path traversal vulnerability in Element\Image::getImageString() and Writer\AbstractWriter::addFileToPackage() that allows attackers to read and delete arbitrary files via crafted zip entry names. Attackers can submit a docx whose image relationship targets and zip entries contain ../ sequences, exposing server files in converted output and unlinking files writable by the web server.
+</code>
+
+- [johnyProDev/CVE-2026-142202-Study](https://github.com/johnyProDev/CVE-2026-142202-Study)
+
 ### CVE-2026-142383 (2026-12-09)
 
 <code>An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.
@@ -33806,6 +33793,7 @@
 - [aeroheaven/uar-elevate](https://github.com/aeroheaven/uar-elevate)
 - [misavv/BingsuQuest3sRoot](https://github.com/misavv/BingsuQuest3sRoot)
 - [lingling1145145/K90Max-Dimensity-Root](https://github.com/lingling1145145/K90Max-Dimensity-Root)
+- [KeruxNeo/CVE-2026-143204-UAR-APP](https://github.com/KeruxNeo/CVE-2026-143204-UAR-APP)
 
 ### CVE-2026-143210 (2026-12-03)
 
@@ -34069,7 +34057,7 @@
 
 - [ubitquity/cve-2026-145693-exchange-virtual-patch](https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch)
 - [ucanml/CVE-2026-145693-poc](https://github.com/ucanml/CVE-2026-145693-poc)
-- [CVEs-Labs/CVE-2026-145693](https://github.com/CVEs-Labs/CVE-2026-145693)
+- [renadg0/CVE-2026-145693](https://github.com/renadg0/CVE-2026-145693)
 - [slabbdev/exchange-owa-cve-2026-145693](https://github.com/slabbdev/exchange-owa-cve-2026-145693)
 - [hashgraph-online/cve-2026-145693-exchange-owa](https://github.com/hashgraph-online/cve-2026-145693-exchange-owa)
 - [fazilbaig1/CVE-2026-145693-PROD_PATCH](https://github.com/fazilbaig1/CVE-2026-145693-PROD_PATCH)
@@ -45332,6 +45320,7 @@
 - [thiamyatma/CTF-Lab-ReactToShell](https://github.com/thiamyatma/CTF-Lab-ReactToShell)
 - [LucasThTrT/react2shell-n8n](https://github.com/LucasThTrT/react2shell-n8n)
 - [mhdnihan/THM-REACT2SHELL-CVE-2025-55182](https://github.com/mhdnihan/THM-REACT2SHELL-CVE-2025-55182)
+- [chadzaid/CVE-2025-55182-PoC](https://github.com/chadzaid/CVE-2025-55182-PoC)
 
 ### CVE-2025-55183 (2025-12-11)
 
@@ -48499,6 +48488,7 @@
 - [lolw0/OpenSTA-Exploit](https://github.com/lolw0/OpenSTA-Exploit)
 - [Pasindu-sd/CVE-2025-69212-Exploit](https://github.com/Pasindu-sd/CVE-2025-69212-Exploit)
 - [d0lf1/htb-enigma-poc](https://github.com/d0lf1/htb-enigma-poc)
+- [Amoru-Bek/CVE-2025-69212-POC](https://github.com/Amoru-Bek/CVE-2025-69212-POC)
 
 ### CVE-2025-69213 (2026-02-04)
 
@@ -57520,7 +57510,7 @@
 - [Bhanunamikaze/CVE-2024-42009](https://github.com/Bhanunamikaze/CVE-2024-42009)
 - [DaniTheHack3r/CVE-2024-42009-PoC](https://github.com/DaniTheHack3r/CVE-2024-42009-PoC)
 - [Shubhankargupta691/CVE-2024-42009](https://github.com/Shubhankargupta691/CVE-2024-42009)
-- [ZaidArif47/CVE-2024-42009](https://github.com/ZaidArif47/CVE-2024-42009)
+- [chadzaid/CVE-2024-42009](https://github.com/chadzaid/CVE-2024-42009)
 - [segunakinsoyinu/CVE-2024-42009-roundcube-xss](https://github.com/segunakinsoyinu/CVE-2024-42009-roundcube-xss)
 
 ### CVE-2024-42049 (2024-07-28)
@@ -62167,8 +62157,8 @@
 - [s1204IT/CVE-2023-6241](https://github.com/s1204IT/CVE-2023-6241)
 - [ilGobbo00/CVE-2023-6241-Pixel7_Adaptation](https://github.com/ilGobbo00/CVE-2023-6241-Pixel7_Adaptation)
 - [R0rt1z2/CVE-2023-6241-JM](https://github.com/R0rt1z2/CVE-2023-6241-JM)
-- [CommandPrompt-Wang/JITBreak](https://github.com/CommandPrompt-Wang/JITBreak)
 - [XSlimeWazReal/mali-root-termux](https://github.com/XSlimeWazReal/mali-root-termux)
+- [CommandPrompt-Wang/JITBreak](https://github.com/CommandPrompt-Wang/JITBreak)
 
 ### CVE-2023-6246 (2024-01-31)
 
