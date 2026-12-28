@@ -7803,6 +7803,7 @@
 - [Cobrastrike62/CVE-2026-27626-POC](https://github.com/Cobrastrike62/CVE-2026-27626-POC)
 - [abdelhakimgaferNetworkSec/Enigm-Writeup](https://github.com/abdelhakimgaferNetworkSec/Enigm-Writeup)
 - [Shisones/CVE-2026-27626](https://github.com/Shisones/CVE-2026-27626)
+- [Amoru-Bek/CVE-2026-27626-POC](https://github.com/Amoru-Bek/CVE-2026-27626-POC)
 
 ### CVE-2026-27636 (2026-02-25)
 
@@ -13374,6 +13375,13 @@
 - [bluedragonsecurity/CVE-2026-46215-EXPLOIT](https://github.com/bluedragonsecurity/CVE-2026-46215-EXPLOIT)
 - [bluedragonsecurity/CVE-2026-46215-exploit-linux-7.0-uaf-stable](https://github.com/bluedragonsecurity/CVE-2026-46215-exploit-linux-7.0-uaf-stable)
 
+### CVE-2026-46227 (2026-05-28)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nsctp: revalidate list cursor after sctp_sendmsg_to_asoc() in SCTP_SENDALL\n\nThe SCTP_SENDALL path in sctp_sendmsg() iterates ep-&gt;asocs with\nlist_for_each_entry_safe(), which caches the next entry in @tmp before\nthe loop body runs.  The body calls sctp_sendmsg_to_asoc(), which may\ndrop the socket lock inside sctp_wait_for_sndbuf().\n\nWhile the lock is dropped, another thread can SCTP_SOCKOPT_PEELOFF the\nassociation cached in @tmp, migrating it to a new endpoint via\nsctp_sock_migrate() (list_del_init() + list_add_tail() to\nnewep-&gt;asocs), and optionally close the new socket which frees the\nassociation via kfree_rcu().  The cached @tmp can also be freed by a\nnetwork ABORT for that association, processed in softirq while the\nlock is dropped.\n\nsctp_wait_for_sndbuf() revalidates @asoc (the current entry) on re-lock\nvia the &quot;sk != asoc-&gt;base.sk&quot; and &quot;asoc-&gt;base.dead&quot; checks, but nothing\nrevalidates @tmp.  After a successful return, the iterator advances to\nthe stale @tmp, yielding either a use-after-free (if the peeled socket\nwas closed) or a list-walk onto the new endpoint's list head (type\nconfusion of &amp;newep-&gt;asocs as a struct sctp_association *).\n\nBoth are reachable from CapEff=0; the type-confusion path gives\ncontrolled indirect call via the outqueue.sched-&gt;init_sid pointer.\n\nFix by re-deriving @tmp from @asoc after sctp_sendmsg_to_asoc()\nreturns.  @asoc is known to still be on ep-&gt;asocs at that point: the\nonly callers that list_del an association from ep-&gt;asocs are\nsctp_association_free() (which sets asoc-&gt;base.dead) and\nsctp_assoc_migrate() (which changes asoc-&gt;base.sk), and\nsctp_wait_for_sndbuf() checks both under the lock before any\nsuccessful return; a tripped check propagates as err &lt; 0 and the loop\nbails before the re-derive.\n\nThe SCTP_ABORT path in sctp_sendmsg_check_sflags() returns 0 and the\nloop hits 'continue' before sctp_sendmsg_to_asoc() is ever called, so\nthe @tmp cached by list_for_each_entry_safe() still covers the\nlock-held free that ba59fb027307 (&quot;sctp: walk the list of asoc\nsafely&quot;) was added for.
+</code>
+
+- [xaocx-poc/le_grind_CVE-2026-46227](https://github.com/xaocx-poc/le_grind_CVE-2026-46227)
+
 ### CVE-2026-46242 (2026-05-30)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\neventpoll: fix ep_remove struct eventpoll / struct file UAF\n\nep_remove() (via ep_remove_file()) cleared file-&gt;f_ep under\nfile-&gt;f_lock but then kept using @file inside the critical section\n(is_file_epoll(), hlist_del_rcu() through the head, spin_unlock).\nA concurrent __fput() taking the eventpoll_release() fastpath in\nthat window observed the transient NULL, skipped\neventpoll_release_file() and ran to f_op-&gt;release / file_free().\n\nFor the epoll-watches-epoll case, f_op-&gt;release is\nep_eventpoll_release() -&gt; ep_clear_and_put() -&gt; ep_free(), which\nkfree()s the watched struct eventpoll. Its embedded -&gt;refs\nhlist_head is exactly where epi-&gt;fllink.pprev points, so the\nsubsequent hlist_del_rcu()'s &quot;*pprev = next&quot; scribbles into freed\nkmalloc-192 memory.\n\nIn addition, struct file is SLAB_TYPESAFE_BY_RCU, so the slot\nbacking @file could be recycled by alloc_empty_file() --\nreinitializing f_lock and f_ep -- while ep_remove() is still\nnominally inside that lock. The upshot is an attacker-controllable\nkmem_cache_free() against the wrong slab cache.\n\nPin @file via epi_fget() at the top of ep_remove() and gate the\ncritical section on the pin succeeding. With the pin held @file\ncannot reach refcount zero, which holds __fput() off and\ntransitively keeps the watched struct eventpoll alive across the\nhlist_del_rcu() and the f_lock use, closing both UAFs.\n\nIf the pin fails @file has already reached refcount zero and its\n__fput() is in flight. Because we bailed before clearing f_ep,\nthat path takes the eventpoll_release() slow path into\neventpoll_release_file() and blocks on ep-&gt;mtx until the waiter\nside's ep_clear_and_put() drops it. The bailed epi's share of\nep-&gt;refcount stays intact, so the trailing ep_refcount_dec_and_test()\nin ep_clear_and_put() cannot free the eventpoll out from under\neventpoll_release_file(); the orphaned epi is then cleaned up\nthere.\n\nA successful pin also proves we are not racing\neventpoll_release_file() on this epi, so drop the now-redundant\nre-check of epi-&gt;dying under f_lock. The cheap lockless\nREAD_ONCE(epi-&gt;dying) fast-path bailout stays.
@@ -14999,6 +15007,7 @@
 - [fax77829yz/CVE-2026-53362_ipv6_frag_escape](https://github.com/fax77829yz/CVE-2026-53362_ipv6_frag_escape)
 - [matesz44/CVE-2026-53362](https://github.com/matesz44/CVE-2026-53362)
 - [aix567/ipv6-fraggap-lab](https://github.com/aix567/ipv6-fraggap-lab)
+- [AwesomeHyper/CVE-2026-53362](https://github.com/AwesomeHyper/CVE-2026-53362)
 
 ### CVE-2026-53365 (2026-07-13)
 
@@ -15612,6 +15621,13 @@
 </code>
 
 - [danarhirany300-ctrl/CVE-2026-56190-Full-RCE-Chainn](https://github.com/danarhirany300-ctrl/CVE-2026-56190-Full-RCE-Chainn)
+
+### CVE-2026-56286 (2026-06-30)
+
+<code>Capgo before 12.128.2 contains an authentication bypass vulnerability in the account deletion endpoint that allows deletion without password re-authentication or secondary verification. Attackers can delete user accounts via session hijacking, CSRF attacks, or parameter tampering, resulting in unauthorized account deletion, data loss, and denial-of-service.
+</code>
+
+- [SaikiranJourney/SaikiranJourney](https://github.com/SaikiranJourney/SaikiranJourney)
 
 ### CVE-2026-56290 (2026-06-29)
 
@@ -22847,7 +22863,6 @@
 - [CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432](https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432)
 - [wzjwzjsd/cve-2026-98432-tcp-uaf](https://github.com/wzjwzjsd/cve-2026-98432-tcp-uaf)
 - [cyberpanda/CVE-2026-98432-checker](https://github.com/cyberpanda/CVE-2026-98432-checker)
-- [Jamlee/oppo_r17pro_su](https://github.com/Jamlee/oppo_r17pro_su)
 
 ### CVE-2026-98499 (2026-10-18)
 
@@ -23037,6 +23052,7 @@
 - [RXHrxh520/honor-pad-ndlw09-root](https://github.com/RXHrxh520/honor-pad-ndlw09-root)
 - [R0rt1z2/CVE-2026-99491](https://github.com/R0rt1z2/CVE-2026-99491)
 - [SuTeCH007/DirtyVivo](https://github.com/SuTeCH007/DirtyVivo)
+- [zhaoxuya520/JANUS-KSU-kaixin-yili](https://github.com/zhaoxuya520/JANUS-KSU-kaixin-yili)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -23044,6 +23060,13 @@
 </code>
 
 - [Rat5ak/CVE-2026-99567-ASSOC_ARRAY_SHORTCUT-CHAIN-EoP](https://github.com/Rat5ak/CVE-2026-99567-ASSOC_ARRAY_SHORTCUT-CHAIN-EoP)
+
+### CVE-2026-99730 (2026-11-20)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nmm/filemap: finish fault cleanup before dropping the fault lock\n\nOn a retried fault, a fatal signal interrupting the folio lock wait\nmakes lock_folio_maybe_drop_mmap() drop the fault lock without pinning\nthe file. However, filemap_fault() may still need to release\nmapping-&gt;invalidate_lock. A concurrent munmap() can release the last\nfile reference and free the mapping before that unlock.\n\nDefer dropping the fault lock to filemap_fault()'s retry cleanup, after\nreleasing invalidate_lock. If the fault lock was already dropped for\nI/O, release the existing file reference instead. Keep the fault lock\nheld for FAULT_FLAG_RETRY_NOWAIT as before.
+</code>
+
+- [xaocx-poc/le_grind_CVE-2026-99730](https://github.com/xaocx-poc/le_grind_CVE-2026-99730)
 
 ### CVE-2026-99999 (2026-10-15)
 
@@ -25755,6 +25778,7 @@
 - [hazartaspinar/PHP-Exploit-Pack](https://github.com/hazartaspinar/PHP-Exploit-Pack)
 - [jakeloai/jlf-php2shell](https://github.com/jakeloai/jlf-php2shell)
 - [sedat0kara/php2shell-defense-toolkit](https://github.com/sedat0kara/php2shell-defense-toolkit)
+- [Yordanosmelaku/php2shell-hunter](https://github.com/Yordanosmelaku/php2shell-hunter)
 
 ### CVE-2026-109619 (2026-10-21)
 
@@ -28723,6 +28747,7 @@
 - [araizcorp/CVE-2026-123158-SALTPHANTOM-SSH](https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH)
 - [Fland0ru/CVE-2026-123158-Exploit](https://github.com/Fland0ru/CVE-2026-123158-Exploit)
 - [Nexalyx/CVE-2026-123158_SSHole_PoC](https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC)
+- [d0t0toxin/cve-2026-123158-poc](https://github.com/d0t0toxin/cve-2026-123158-poc)
 
 ### CVE-2026-123210 (2026-11-24)
 
@@ -29015,6 +29040,7 @@
 - [Christbowel/CVE-2026-124827-POC](https://github.com/Christbowel/CVE-2026-124827-POC)
 - [Luscious8/Django4shell](https://github.com/Luscious8/Django4shell)
 - [flexEST/django4shell-checker](https://github.com/flexEST/django4shell-checker)
+- [Yordanosmelaku/django4shell-checker](https://github.com/Yordanosmelaku/django4shell-checker)
 
 ### CVE-2026-124851 (2026-11-23)
 
@@ -33930,6 +33956,13 @@
 - [ilnarildarovuch2/CVE-2026-143532-PoC](https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC)
 - [dexteon/CVE-2026-143532-poc](https://github.com/dexteon/CVE-2026-143532-poc)
 
+### CVE-2026-143568 (2026-12-07)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nmm/filemap: stop fault-around when the walk steps back\n\nfilemap_map_pages() can dereference a PTE pointer outside the page table\nit locked.  KASAN has reported this as a use-after-free read [1].  The\nsame path can also write out of bounds.  When the stray entry reads as\nnone, the fault-around loop maps a page there with set_pte_range().\n\nIts fault-around loop walks the page cache and moves vmf-&gt;pte by the\nchange in index.  A lower index moves it back.  xas_find() can step back\nto a lower index when a multi-index entry is split during the walk.\n\n[1] fixes xas_find(), but the loop still relies on the walk never stepping\nback.  Stop the fault-around when the walk steps back.  -&gt;fault() maps the\nfaulting page if the loop did not.
+</code>
+
+- [xaocx-poc/le_grind_CVE-2026-143568](https://github.com/xaocx-poc/le_grind_CVE-2026-143568)
+
 ### CVE-2026-143665 (2026-12-07)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nblock: fix BLKSECDISCARD zero-length range causing page cache invalidation\n\nCommit 697ba0b6ec4a (&quot;block: fix integer overflow in BLKSECDISCARD&quot;) fixed\nthe start+len overflow via check_add_overflow() but did not handle the\nstart=0, len=0 case. There, start + len = 0, so end = 0 passes all checks,\nand truncate_bdev_range()-&gt;truncate_inode_pages_range() is then called with\nlend=UINT64_MAX, whitch is the &quot;truncate to the end of file&quot; sentinel, so\nthe entire page cache is invalidated.\n\nFix this by replacing the validation with blk_validate_byte_range(), which\nalready rejects a zero-length range and is what BLKDISCARD uses. This also\nswitches the alignment check from a hardcoded 512 to\nbdev_logical_block_size().
@@ -34293,6 +34326,7 @@
 - [MrDreamReal/Dirty-Wrap-CVE-2026-145930](https://github.com/MrDreamReal/Dirty-Wrap-CVE-2026-145930)
 - [sofa7320/CVE-2026-145930-for-nova6](https://github.com/sofa7320/CVE-2026-145930-for-nova6)
 - [imzlh/CVE-2026-145930-PLQ110](https://github.com/imzlh/CVE-2026-145930-PLQ110)
+- [hylivibecoder/6.12.96-altlinux-temp-root](https://github.com/hylivibecoder/6.12.96-altlinux-temp-root)
 
 ### CVE-2026-145931 (2026-12-16)
 
@@ -34694,6 +34728,13 @@
 
 - [Attack-Phantom/php-cve-2026-150630-150691-repro](https://github.com/Attack-Phantom/php-cve-2026-150630-150691-repro)
 
+### CVE-2026-150638 (2026-12-12)
+
+<code>changedetection.io before 0.60.3 contains a cross-site request forgery vulnerability because state-changing actions such as /delete, /settings/reset-api-key and /tags/delete_all are registered as GET routes without CSRF token or Origin checks. Attackers can lure a logged-in operator to a page navigating to these URLs to delete all watches, pause monitoring, mute notifications, regenerate API tokens, or remove backups.
+</code>
+
+- [ashrexon/CVE-2026-150638](https://github.com/ashrexon/CVE-2026-150638)
+
 ### CVE-2026-150648 (2026-12-12)
 
 <code>SGLang 0.5.9 through 1.0.0 with the Mori disaggregation backend contains a missing authentication vulnerability in MoriKVManager's bootstrap worker, which accepts REGISTER and TRANSFER messages from any peer. Network-adjacent attackers can read the ZMQ socket address from the bootstrap /route endpoint and send uncapped registration frames to exhaust prefill memory or forge transfer entries.
@@ -34861,6 +34902,13 @@
 </code>
 
 - [neerazz/mcp-login-check](https://github.com/neerazz/mcp-login-check)
+
+### CVE-2026-153129 (2026-12-15)
+
+<code>Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)
+</code>
+
+- [xaocx-poc/le_grind_CVE-2026-153129](https://github.com/xaocx-poc/le_grind_CVE-2026-153129)
 
 ### CVE-2026-153343 (2026-12-16)
 
@@ -35374,7 +35422,7 @@
 
 ### CVE-2026-160584 (2026-12-27)
 
-<code>ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in scripts/hooks/mcp-health-check.js that allows attackers to run shell commands via unsanitized MCP server names. Attackers using prompt injection can trigger a failing MCP call whose server name contains shell metacharacters, which reconnectCommand() inserts into ECC_MCP_RECONNECT_COMMAND for spawnSync execution as the user.
+<code>ECC (ecc-universal) 1.9.0 before 2.2.2 contains an OS command injection vulnerability in scripts/hooks/mcp-health-check.js that allows attackers to run shell commands via unsanitized MCP server names. Attackers using prompt injection can trigger a failing MCP call whose server name contains shell metacharacters, which reconnectCommand() inserts into ECC_MCP_RECONNECT_COMMAND for spawnSync execution as the user.
 </code>
 
 - [superslop/CVE-2026-160584](https://github.com/superslop/CVE-2026-160584)
@@ -41501,9 +41549,6 @@
 ### CVE-2025-31336
 - [coleleavitt/AAMVA-PDF417-Vulnerability-Research](https://github.com/coleleavitt/AAMVA-PDF417-Vulnerability-Research)
 
-### CVE-2025-31337
-- [1numak1/CVE-2025-31337](https://github.com/1numak1/CVE-2025-31337)
-
 ### CVE-2025-31486 (2025-04-03)
 
 <code>Vite is a frontend tooling framework for javascript. The contents of arbitrary files can be returned to the browser. By adding ?.svg with ?.wasm?init or with sec-fetch-dest: script header, the server.fs.deny restriction was able to bypass. This bypass is only possible if the file is smaller than build.assetsInlineLimit (default: 4kB) and when using Vite 6.0+. Only apps explicitly exposing the Vite dev server to the network (using --host or server.host config option) are affected. This vulnerability is fixed in 4.5.12, 5.4.17, 6.0.14, 6.1.4, and 6.2.5.
@@ -41876,6 +41921,7 @@
 - [chenceyang/cve-2025-32463-presentation](https://github.com/chenceyang/cve-2025-32463-presentation)
 - [jonathan-k05/CVE-2025-32463](https://github.com/jonathan-k05/CVE-2025-32463)
 - [DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.](https://github.com/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.)
+- [exploitcartel/top-of-the-stairs-sudo-chroot-privesc-writeup](https://github.com/exploitcartel/top-of-the-stairs-sudo-chroot-privesc-writeup)
 
 ### CVE-2025-32579 (2025-04-11)
 
@@ -42053,6 +42099,13 @@
 </code>
 
 - [cppghoul/CVE-2025-34071](https://github.com/cppghoul/CVE-2025-34071)
+
+### CVE-2025-34073 (2025-07-02)
+
+<code>An unauthenticated command injection vulnerability exists in stamparm/maltrail (Maltrail) versions &lt;=0.54. A remote attacker can execute arbitrary operating system commands via the username parameter in a POST request to the /login endpoint. This occurs due to unsafe handling of user-supplied input passed to subprocess.check_output() in core/http.py, allowing injection of shell metacharacters. Exploitation does not require authentication and commands are executed with the privileges of the Maltrail process.
+</code>
+
+- [Anirudh958/CVE-2025-34073](https://github.com/Anirudh958/CVE-2025-34073)
 
 ### CVE-2025-34077 (2025-07-09)
 
