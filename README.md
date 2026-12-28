@@ -119,7 +119,7 @@
 <code>There is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.
 </code>
 
-- [z905888415-beep/pixel8pro-arb-unbrick-guide](https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide)
+- [tiezhuSeek/pixel8pro-arb-unbrick-guide](https://github.com/tiezhuSeek/pixel8pro-arb-unbrick-guide)
 
 ### CVE-2026-01443
 - [gduma-phData/patch-CVE-2026-01443](https://github.com/gduma-phData/patch-CVE-2026-01443)
@@ -17959,6 +17959,13 @@
 
 - [aramosf/CVE-2026-68398](https://github.com/aramosf/CVE-2026-68398)
 
+### CVE-2026-68458 (2026-08-15)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nbinder: cache secctx size before release zeroes it\n\nbinder_transaction() bounds the scatter-gather buffer area with\nsg_buf_end_offset and subtracts the aligned LSM context size because\nthe secctx is written at the tail of that area.  The subtraction reads\nlsmctx.len, but that field has already been cleared by the time the\nline runs:\n\n    security_secid_to_secctx(secid, &amp;lsmctx)   /* lsmctx.len set */\n    lsmctx_aligned_size = ALIGN(lsmctx.len, sizeof(u64))\n    extra_buffers_size += lsmctx_aligned_size\n    ...\n    security_release_secctx(&amp;lsmctx)            /* memset zeroes len */\n    ...\n    sg_buf_end_offset = sg_buf_offset + extra_buffers_size\n                        - ALIGN(lsmctx.len, sizeof(u64)) /* ALIGN(0,8) */\n\nsecurity_release_secctx() does memset(cp, 0, sizeof(*cp)), so lsmctx.len\nreads back as 0 and the subtraction contributes nothing, leaving\nsg_buf_end_offset too large by the aligned secctx size on every\ntransaction to a txn_security_ctx node.\n\nEach BINDER_TYPE_PTR object then derives buf_left = sg_buf_end_offset -\nsg_buf_offset as the sole upper bound on its copy, so the inflated end\noffset lets the copy run into the bytes that already hold the secctx.\n\nThe aligned size must therefore be cached before release rather than\nre-read from the now-cleared field.  Fix by caching it in\nlsmctx_aligned_size at function scope when it is first computed and\nsubtracting lsmctx_aligned_size instead of re-reading lsmctx.len after\nrelease.  Reuse the same value for the earlier buf_offset computation.
+</code>
+
+- [AwesomeHyper/CVE-2026-68458](https://github.com/AwesomeHyper/CVE-2026-68458)
+
 ### CVE-2026-68524 (2026-11-05)
 
 <code>An unauthenticated attacker can exploit temporary-file handling, access an open file descriptor, and inject a &quot;file:&quot; URI to cause OFBiz to load an attacker-controlled Screen definition.\n\n\n\nThe described vulnerability was discovered independantly twice, with each having a CVE assigned. See References.\n\n\n\nThis issue affects Apache OFBiz: before 24.09.08.\n\n\n\nUsers are recommended to upgrade to version 24.09.08, which fixes the issue.
@@ -19921,6 +19928,13 @@
 
 - [ylh440104/InfinityCore-Android-CVE-2026-80775](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-80775)
 - [AwesomeHyper/CVE-2026-80775](https://github.com/AwesomeHyper/CVE-2026-80775)
+
+### CVE-2026-80778 (2026-09-04)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nfutex/pi: Reject cross-mm private futex owners\n\nA private futex key borrows the waiter's mm without taking an mm_users\nreference. Nevertheless, attach_to_pi_owner() currently accepts an owner\nfrom a different address space and copies the private key into the owner's\nPI state.\n\nWhen that owner exits, exit_pi_state_list() uses the saved key to find the\nhash bucket and acquires a reference to the waiter's private hash. If the\nlast user of the waiter's mm exits concurrently, futex_hash_free() frees\nthe hash while the owner still uses its bucket and reference.\n\nPrevent this by validating in attach_to_pi_owner() that, for private\nfutexes, the owner mm and waiter mm are the same. Perform the check with\nthe owner's pi_lock held and after validating owner::futex::state to\nserialize against a concurrent PI-state exit cleanup.\n\n[ tglx: Amended comment ]
+</code>
+
+- [AwesomeHyper/CVE-2026-80778](https://github.com/AwesomeHyper/CVE-2026-80778)
 
 ### CVE-2026-80844 (2026-09-04)
 
@@ -22805,6 +22819,7 @@
 
 - [woshigenm/CVE-2026-98499](https://github.com/woshigenm/CVE-2026-98499)
 - [Cast131/uhidroot](https://github.com/Cast131/uhidroot)
+- [AwesomeHyper/CVE-2026-98499-ext](https://github.com/AwesomeHyper/CVE-2026-98499-ext)
 
 ### CVE-2026-98937 (2026-10-23)
 
@@ -22812,6 +22827,7 @@
 </code>
 
 - [woshigenm/CVE-2026-98937](https://github.com/woshigenm/CVE-2026-98937)
+- [AwesomeHyper/CVE-2026-98937](https://github.com/AwesomeHyper/CVE-2026-98937)
 
 ### CVE-2026-99163 (2026-10-28)
 
@@ -24158,6 +24174,9 @@
 </code>
 
 - [CompleteTech-Security/docker-hub-ghostpat-check](https://github.com/CompleteTech-Security/docker-hub-ghostpat-check)
+
+### CVE-2026-105478
+- [suce0155/CVE-2026-105478](https://github.com/suce0155/CVE-2026-105478)
 
 ### CVE-2026-105481 (2026-10-23)
 
@@ -26902,6 +26921,7 @@
 - [Oviainc/java4shell-check-ovia-inc](https://github.com/Oviainc/java4shell-check-ovia-inc)
 - [sg-demo/java4shell-advisory](https://github.com/sg-demo/java4shell-advisory)
 - [sweetpotatohack/CVE-2026-114938](https://github.com/sweetpotatohack/CVE-2026-114938)
+- [shanon00/CVE-2026-114938-poc](https://github.com/shanon00/CVE-2026-114938-poc)
 
 ### CVE-2026-114952 (2026-11-17)
 
@@ -33819,6 +33839,7 @@
 - [lingling1145145/K90Max-Dimensity-Root](https://github.com/lingling1145145/K90Max-Dimensity-Root)
 - [KeruxNeo/CVE-2026-143204-UAR-APP](https://github.com/KeruxNeo/CVE-2026-143204-UAR-APP)
 - [u3211426934-ui/iqoo16-cve-2026-143204](https://github.com/u3211426934-ui/iqoo16-cve-2026-143204)
+- [xkou/Pixel4XL-CVE143204](https://github.com/xkou/Pixel4XL-CVE143204)
 
 ### CVE-2026-143210 (2026-12-03)
 
@@ -34135,7 +34156,7 @@
 </code>
 
 - [dinosn/CVE-2026-145717](https://github.com/dinosn/CVE-2026-145717)
-- [CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717)
+- [GoubaLab/BIG-IP-F5-CVE-2026-145717](https://github.com/GoubaLab/BIG-IP-F5-CVE-2026-145717)
 - [ashrafzaryouh/CVE-2026-145717](https://github.com/ashrafzaryouh/CVE-2026-145717)
 
 ### CVE-2026-145783 (2026-12-10)
@@ -34218,6 +34239,16 @@
 - [ChrishSec/DirtyWrap](https://github.com/ChrishSec/DirtyWrap)
 - [Koshmare-Blossom/DirtyWrap-go](https://github.com/Koshmare-Blossom/DirtyWrap-go)
 - [Luscious8/-CVE-2026-145930](https://github.com/Luscious8/-CVE-2026-145930)
+- [Quaerendir/cve-2026-145930-dirtywrap-ktls-audit](https://github.com/Quaerendir/cve-2026-145930-dirtywrap-ktls-audit)
+- [MrDreamReal/Dirty-Wrap-CVE-2026-145930](https://github.com/MrDreamReal/Dirty-Wrap-CVE-2026-145930)
+- [sofa7320/CVE-2026-145930-for-nova6](https://github.com/sofa7320/CVE-2026-145930-for-nova6)
+
+### CVE-2026-145931 (2026-12-16)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nntfs3: fix OOB write in attr_wof_frame_info()\n\nIn attr_wof_frame_info(), the offset-table read range for a nonresident\nWofCompressedData stream is:\n\n    u64 from = vbo[i] &amp; ~(u64)(PAGE_SIZE - 1);\n    u64 to   = min(from + PAGE_SIZE, wof_size);\n    ...\n    ntfs_read_run(sbi, run, addr, from, to - from);\n\nA crafted image sets WofCompressedData.nres.data_size to 0xfff while the\nfile is large enough to request frame 1024 (offset 0x400000). This gives\nfrom=0x1000, to=0xfff. The unsigned (to - from) wraps to 0xffffffffffffffff\nand ntfs_read_write_run() overflows the single-page offs_folio via memcpy.\n\nTriggered by pread() on a mounted NTFS image. Depending on adjacent\nmemory layout at the time of the overflow, KASAN reports this as\nslab-out-of-bounds, use-after-free, or slab-use-after-free all at\nntfs_read_write_run(). Secondary corruption/panic paths were also observed.\n\nReject the read when the offset-table page is outside the stream.
+</code>
+
+- [akiyamatsiyuki/CVE-2026-145931](https://github.com/akiyamatsiyuki/CVE-2026-145931)
 
 ### CVE-2026-146294 (2026-12-22)
 
@@ -34225,6 +34256,13 @@
 </code>
 
 - [tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF](https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF)
+
+### CVE-2026-146299 (2026-12-22)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nperf/core: Check perf_allow_kernel() in PERF_EVENT_IOC_SET_FILTER\n\nUnder perf_event_paranoid = 2, an unprivileged caller can open a\ntask-scoped counting trace event (including tracepoints and tracefs\nuprobes) with attr.exclude_kernel = 1 and attach trace event filters via\nPERF_EVENT_IOC_SET_FILTER without passing perf_allow_kernel(). Trace\nevent filter predicates are parsed by create_filter() and support kernel\nsymbol and address matching (such as the .function modifier), exposing\nkernel address information to callers that are not allowed kernel\nprofiling.\n\nRequire perf_allow_kernel() before applying trace event filters in\nperf_event_set_filter().
+</code>
+
+- [AwesomeHyper/CVE-2026-146299](https://github.com/AwesomeHyper/CVE-2026-146299)
 
 ### CVE-2026-146388 (2026-12-22)
 
@@ -35282,6 +35320,41 @@
 </code>
 
 - [superslop/CVE-2026-160591](https://github.com/superslop/CVE-2026-160591)
+
+### CVE-2026-160603 (2026-12-28)
+
+<code>A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the component dms. The manipulation results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.
+</code>
+
+- [xiaobai718-ab/CVE-2026-160603](https://github.com/xiaobai718-ab/CVE-2026-160603)
+
+### CVE-2026-160639 (2026-12-27)
+
+<code>Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious &lt;cluster&gt;-kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials.
+</code>
+
+- [googlesky/CVE-2026-160639](https://github.com/googlesky/CVE-2026-160639)
+
+### CVE-2026-160651 (2026-12-28)
+
+<code>sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.
+</code>
+
+- [googlesky/CVE-2026-160651](https://github.com/googlesky/CVE-2026-160651)
+
+### CVE-2026-160661 (2026-12-28)
+
+<code>TREK 5.0.0 before 5.2.0 contains an authentication bypass vulnerability because the email_self_asserted backfill migration skips admin-created accounts, letting the OIDC login guard link SSO identities by email. Authenticated members who changed their email to a colleague's before upgrading can capture the colleague's next SSO login, read their data, and potentially gain admin privileges.
+</code>
+
+- [superslop/CVE-2026-160661](https://github.com/superslop/CVE-2026-160661)
+
+### CVE-2026-160662 (2026-12-28)
+
+<code>Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCommandString() that allows attackers to execute commands by embedding shell metacharacters in repository names. Attackers who can name a Bitbucket Server project or Azure DevOps repository can run commands via sh -c as the Atlantis process, steal credentials, and forge allowlist output to bypass apply policy.
+</code>
+
+- [superslop/CVE-2026-160662](https://github.com/superslop/CVE-2026-160662)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -72488,7 +72561,6 @@
 - [randallbanner/Spring-Cloud-Function-Vulnerability-CVE-2022-22963-RCE](https://github.com/randallbanner/Spring-Cloud-Function-Vulnerability-CVE-2022-22963-RCE)
 - [gunzf0x/CVE-2022-22963](https://github.com/gunzf0x/CVE-2022-22963)
 - [nikn0laty/RCE-in-Spring-Cloud-CVE-2022-22963](https://github.com/nikn0laty/RCE-in-Spring-Cloud-CVE-2022-22963)
-- [xmqaq/CVE-2022-22963](https://github.com/xmqaq/CVE-2022-22963)
 - [jrbH4CK/CVE-2022-22963](https://github.com/jrbH4CK/CVE-2022-22963)
 - [Shayz614/CVE-2022-22963](https://github.com/Shayz614/CVE-2022-22963)
 - [808rsec/CVE-2022-22963](https://github.com/808rsec/CVE-2022-22963)
@@ -76406,6 +76478,7 @@
 - [MissMudan/e5u-root-notes](https://github.com/MissMudan/e5u-root-notes)
 - [DazBot13-boopt/sc9863a-flash-free](https://github.com/DazBot13-boopt/sc9863a-flash-free)
 - [FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock](https://github.com/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock)
+- [GensOsOfc/oem-unlock](https://github.com/GensOsOfc/oem-unlock)
 
 ### CVE-2022-38725 (2023-01-23)
 
@@ -89129,6 +89202,7 @@
 
 - [b4ny4n/CVE-2020-13151](https://github.com/b4ny4n/CVE-2020-13151)
 - [ByteMe1001/CVE-2020-13151-POC-Aerospike-Server-Host-Command-Execution-RCE-](https://github.com/ByteMe1001/CVE-2020-13151-POC-Aerospike-Server-Host-Command-Execution-RCE-)
+- [muhammadhendro/CVE-2020-13151-](https://github.com/muhammadhendro/CVE-2020-13151-)
 
 ### CVE-2020-13158 (2020-06-22)
 
@@ -105482,6 +105556,7 @@
 - [Bri2327/vulnerables](https://github.com/Bri2327/vulnerables)
 - [gigirahamaa/heartbleed-project-](https://github.com/gigirahamaa/heartbleed-project-)
 - [googlesky/CVE-2014-0160](https://github.com/googlesky/CVE-2014-0160)
+- [Sinclair-293/CVE-2014-0160-Heart-Bleed](https://github.com/Sinclair-293/CVE-2014-0160-Heart-Bleed)
 
 ### CVE-2014-0166 (2014-04-09)
 
@@ -106094,6 +106169,7 @@
 - [Industri4l-H3ll-Xpl0it3rs/CVE-2014-6271-Shellshock](https://github.com/Industri4l-H3ll-Xpl0it3rs/CVE-2014-6271-Shellshock)
 - [ItzSteve04/shellshock-linux-host-hardening-lab](https://github.com/ItzSteve04/shellshock-linux-host-hardening-lab)
 - [edyekomu/CVE-2014-6271-PoC](https://github.com/edyekomu/CVE-2014-6271-PoC)
+- [Sinclair-293/CVE_2014_6271-Shell-shock](https://github.com/Sinclair-293/CVE_2014_6271-Shell-shock)
 
 ### CVE-2014-6287 (2014-10-07)
 
