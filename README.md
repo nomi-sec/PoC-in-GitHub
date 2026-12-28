@@ -4076,7 +4076,6 @@
 - [MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check](https://github.com/MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check)
 - [tc4dy/CVE-2026-15409-15410-Framework](https://github.com/tc4dy/CVE-2026-15409-15410-Framework)
 - [Ch4120N/CVE-2026-15409](https://github.com/Ch4120N/CVE-2026-15409)
-- [Keller-EC/SMA-15409](https://github.com/Keller-EC/SMA-15409)
 
 ### CVE-2026-15410 (2026-07-14)
 
@@ -7042,6 +7041,13 @@
 - [Starry2233/cve-2026-25262-poc](https://github.com/Starry2233/cve-2026-25262-poc)
 - [shuumaku/programmers](https://github.com/shuumaku/programmers)
 - [Amir1453/sh-03l-cve-2026-25262](https://github.com/Amir1453/sh-03l-cve-2026-25262)
+
+### CVE-2026-25302 (2026-10-06)
+
+<code>Cryptographic Issue when processing non-ELF partitions, authentication and signature checks are bypassed, allowing unsigned or corrupted images to be mounted and processed.
+</code>
+
+- [plomens/fold6-toolsfv-unlock](https://github.com/plomens/fold6-toolsfv-unlock)
 
 ### CVE-2026-25512 (2026-02-04)
 
@@ -10500,7 +10506,11 @@
 
 - [GaelzinLucky/CVE-2026-35628-Demon-Atack](https://github.com/GaelzinLucky/CVE-2026-35628-Demon-Atack)
 
-### CVE-2026-35678
+### CVE-2026-35678 (2026-12-27)
+
+<code>EduplusCampus EduplusCollege through 2026-04-06 allows Insecure Direct Object Reference (IDOR) via the ExamForm/viewSubmitExamForm formid parameter, for reading the email addresses of students and the names of their exam forms (e.g., B.Tech).
+</code>
+
 - [sharma19d/CVE-2026-35678](https://github.com/sharma19d/CVE-2026-35678)
 
 ### CVE-2026-35904 (2026-06-04)
@@ -11906,7 +11916,6 @@
 - [0xgh057r3c0n/CVE-2026-41940](https://github.com/0xgh057r3c0n/CVE-2026-41940)
 - [Xrzmodz444/cve-2026-41940-PoC-Linux](https://github.com/Xrzmodz444/cve-2026-41940-PoC-Linux)
 - [cveForge/CVE-2026-41940](https://github.com/cveForge/CVE-2026-41940)
-- [Keller-EC/CP-41940](https://github.com/Keller-EC/CP-41940)
 
 ### CVE-2026-42016 (2026-07-27)
 
@@ -14458,7 +14467,7 @@
 </code>
 
 - [zero-trace7/CVE-2026-50229](https://github.com/zero-trace7/CVE-2026-50229)
-- [qsuv/CVE-2026-50229](https://github.com/qsuv/CVE-2026-50229)
+- [l2z2c/CVE-2026-50229](https://github.com/l2z2c/CVE-2026-50229)
 
 ### CVE-2026-50338 (2026-07-14)
 
@@ -22839,6 +22848,7 @@
 - [xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12)
 - [MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra)
 - [xiaohainb666/railgun-app](https://github.com/xiaohainb666/railgun-app)
+- [jejhssy/redmi15-creek-515-root](https://github.com/jejhssy/redmi15-creek-515-root)
 
 ### CVE-2026-99273 (2026-11-07)
 
@@ -26606,8 +26616,8 @@
 - [Conan924/BoringLoc](https://github.com/Conan924/BoringLoc)
 - [xiki45/airdrop-ios-cve-2026-114015](https://github.com/xiki45/airdrop-ios-cve-2026-114015)
 - [stevenyu113228/cve-2026-114015-unifi-mitm](https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm)
+- [asisamko/cve-2026-114015-bruce](https://github.com/asisamko/cve-2026-114015-bruce)
 - [viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64](https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64)
-- [qq8144812/mloc](https://github.com/qq8144812/mloc)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -30590,6 +30600,13 @@
 
 - [ecc521/CVE-2026-132470](https://github.com/ecc521/CVE-2026-132470)
 
+### CVE-2026-132519 (2026-12-14)
+
+<code>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.
+</code>
+
+- [0xbadbeeef/Safari-27.2.1-arw](https://github.com/0xbadbeeef/Safari-27.2.1-arw)
+
 ### CVE-2026-132566 (2026-12-08)
 
 <code>Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.
@@ -33598,7 +33615,6 @@
 - [arkmarta/NemesIIS](https://github.com/arkmarta/NemesIIS)
 - [Vinay-LazyButSecure/NemesIIS-Detect.ps1](https://github.com/Vinay-LazyButSecure/NemesIIS-Detect.ps1)
 - [sysangel/nemesiis-fleetcheck](https://github.com/sysangel/nemesiis-fleetcheck)
-- [ga85134/nemesiis-scanner](https://github.com/ga85134/nemesiis-scanner)
 - [mr-r3b00t/Assess-NemesIIS_CVE-2026-142748](https://github.com/mr-r3b00t/Assess-NemesIIS_CVE-2026-142748)
 - [Dface1221/NemesIIS-sniper](https://github.com/Dface1221/NemesIIS-sniper)
 - [valystrum/Valystrum-NemesIIS-Hunt](https://github.com/valystrum/Valystrum-NemesIIS-Hunt)
@@ -33758,10 +33774,8 @@
 - [owencherry/NemesIIS-Shield](https://github.com/owencherry/NemesIIS-Shield)
 - [owencherry/ASPNET-CVE-2026-142748-Hardening](https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening)
 - [owencherry/CVE-2026-142748-Defender](https://github.com/owencherry/CVE-2026-142748-Defender)
-- [MythicCaretakerTally/xkxmgu](https://github.com/MythicCaretakerTally/xkxmgu)
 - [estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE](https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE)
 - [shakiba-cp/CVE-2026-142748](https://github.com/shakiba-cp/CVE-2026-142748)
-- [Keller-EC/NemesIIS](https://github.com/Keller-EC/NemesIIS)
 
 ### CVE-2026-143147 (2026-12-03)
 
@@ -35261,6 +35275,13 @@
 </code>
 
 - [superslop/CVE-2026-160584](https://github.com/superslop/CVE-2026-160584)
+
+### CVE-2026-160591 (2026-12-27)
+
+<code>Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a &lt;key&gt; name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened.
+</code>
+
+- [superslop/CVE-2026-160591](https://github.com/superslop/CVE-2026-160591)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -43692,6 +43713,7 @@
 </code>
 
 - [encrypter15/CVE-2025-50165-x64-Exploit](https://github.com/encrypter15/CVE-2025-50165-x64-Exploit)
+- [yaalph/CVE-2025-50165-analysis](https://github.com/yaalph/CVE-2025-50165-analysis)
 
 ### CVE-2025-50168 (2025-08-12)
 
@@ -65591,6 +65613,7 @@
 - [Angelkawaii2/byd-dilink3-root](https://github.com/Angelkawaii2/byd-dilink3-root)
 - [lokey0905/nokia34-cve-2023-33107](https://github.com/lokey0905/nokia34-cve-2023-33107)
 - [Lenoired/RootMyA52S](https://github.com/Lenoired/RootMyA52S)
+- [MocaRanOfficial/cve-2023-33107-4.19-research-preview](https://github.com/MocaRanOfficial/cve-2023-33107-4.19-research-preview)
 
 ### CVE-2023-33177 (2023-05-30)
 
@@ -83931,6 +83954,7 @@
 - [Bl00dr4yne/cve-2021-41773-lab](https://github.com/Bl00dr4yne/cve-2021-41773-lab)
 - [mkyUt321/cve-2021-41773-docker-demo](https://github.com/mkyUt321/cve-2021-41773-docker-demo)
 - [Sadia-tahir2309/nuclei-cve-2021-41773](https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773)
+- [Fadiminuru05/apache-cve-2021-41773-lab](https://github.com/Fadiminuru05/apache-cve-2021-41773-lab)
 
 ### CVE-2021-41784 (2022-08-29)
 
@@ -92412,6 +92436,7 @@
 - [wzjwzjsd/cve-2019-2215-sagit-temp-root](https://github.com/wzjwzjsd/cve-2019-2215-sagit-temp-root)
 - [cnwc/lg-g6-h870s-temp-root](https://github.com/cnwc/lg-g6-h870s-temp-root)
 - [lyzyyds66/mi-max2-cve-2019-2215](https://github.com/lyzyyds66/mi-max2-cve-2019-2215)
+- [marinkovicPavle/w204-ch007-root](https://github.com/marinkovicPavle/w204-ch007-root)
 
 ### CVE-2019-2525 (2019-01-16)
 
@@ -94153,6 +94178,7 @@
 </code>
 
 - [kosmokato/bad-dicom](https://github.com/kosmokato/bad-dicom)
+- [Daividdi/dicom-security-anonymizer](https://github.com/Daividdi/dicom-security-anonymizer)
 
 ### CVE-2019-11707 (2019-07-23)
 
