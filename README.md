@@ -3478,7 +3478,6 @@
 </code>
 
 - [uday952/CVE-2026-12118-POC-](https://github.com/uday952/CVE-2026-12118-POC-)
-- [overflowed7/CVE-2026-12118-PoC](https://github.com/overflowed7/CVE-2026-12118-PoC)
 
 ### CVE-2026-12166 (2026-07-02)
 
@@ -4555,6 +4554,13 @@
 
 - [LindHunt/CVE-2026-18741](https://github.com/LindHunt/CVE-2026-18741)
 
+### CVE-2026-18768 (2026-11-11)
+
+<code>A local low privileged attacker can access arbitrary physical memory or define its mapping via TcRouter.sys because of exposed IOCTL function calls resulting in a full compromise of the affected devices.
+</code>
+
+- [sethshultz/tcrouter-cve-2026-18768-analysis](https://github.com/sethshultz/tcrouter-cve-2026-18768-analysis)
+
 ### CVE-2026-18782 (2026-09-30)
 
 <code>Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Trex Digital Smart Manufacturing Systems Inc. Trex MES allows Command Line Execution through SQL Injection.\n\nThis issue affects Trex MES: through 2026-09-29.
@@ -5615,7 +5621,7 @@
 - [ashrafzaryouh/CVE-2026-21858](https://github.com/ashrafzaryouh/CVE-2026-21858)
 - [kaleth4/CVE-2026-21858](https://github.com/kaleth4/CVE-2026-21858)
 - [masterwok/PoC-CVE-2026-21858](https://github.com/masterwok/PoC-CVE-2026-21858)
-- [Bannt08/Research-CVE-2026-21858](https://github.com/Bannt08/Research-CVE-2026-21858)
+- [b4nnt/Research-CVE-2026-21858](https://github.com/b4nnt/Research-CVE-2026-21858)
 - [Fomovet/cve-2026-21858](https://github.com/Fomovet/cve-2026-21858)
 - [qianlijaingshan/n8n-cve-2026-21858](https://github.com/qianlijaingshan/n8n-cve-2026-21858)
 - [Giangdurian/CVE-2026-21858-and-CVE-2025-68613](https://github.com/Giangdurian/CVE-2026-21858-and-CVE-2025-68613)
@@ -12653,6 +12659,7 @@
 - [llllllllqpwo/quest2-v66-ghostlock](https://github.com/llllllllqpwo/quest2-v66-ghostlock)
 - [sofa7320/CVE-2026-43499-for-nova6](https://github.com/sofa7320/CVE-2026-43499-for-nova6)
 - [janewas/vivo-z3i-ghostlock-temproot](https://github.com/janewas/vivo-z3i-ghostlock-temproot)
+- [NaOH3326/IQOO3-IQOONeo6SE-ROOT](https://github.com/NaOH3326/IQOO3-IQOONeo6SE-ROOT)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -24744,13 +24751,6 @@
 
 - [pinebudweiser/CVE-2026-107821-PoC](https://github.com/pinebudweiser/CVE-2026-107821-PoC)
 
-### CVE-2026-107846 (2026-11-04)
-
-<code>bitcoinjs-lib is a JavaScript Bitcoin library for Node.js and browsers. From 2.3.0 until 5.2.1, 6.1.8, and 7.0.2, fastMerkleRoot pads odd Merkle-tree levels by hashing the final node with itself but does not report adjacent duplicate hashes. The affected block-root verifier was introduced as Block.checkMerkleRoot() alongside Block.calculateMerkleRoot(), while later versions expose validation through checkTxRoots() and __checkMerkleRoot; these validation paths can accept a recomputed root without checking for mutation. A peer can append duplicate transactions so a different transaction list retains the original Merkle root, block header, proof of work, and block identifier. Consumers that rely on block-root validation, including explorers, exchange indexers, or SPV clients, can process a duplicated transaction twice or blacklist the shared block hash and reject the honest block. This issue is fixed in versions 5.2.1, 6.1.8, and 7.0.2.
-</code>
-
-- [0xgn-stack/bitcoinjs-merkle-poc](https://github.com/0xgn-stack/bitcoinjs-merkle-poc)
-
 ### CVE-2026-107853 (2026-11-17)
 
 <code>tiny-secp256k1 is a tiny secp256k1 native/JS wrapper. From 2.1.0 until 2.2.5 for tiny-secp256k1 and from 2.2.2 until 2.2.5 for @bitcoin-js/tiny-secp256k1-asmjs, the three-argument xOnlyPointAddTweakCheck path ignores the backend failure return from xOnlyPointAddTweak when a tweak produces the point at infinity. The shared X_ONLY_PUBLIC_KEY_INPUT buffer then still contains the original point, so a caller-controlled resultToCheck equal to that point can make the stale-buffer comparison return true even though no tweaked key exists. Protocols that rely on this helper to validate caller-controlled internal keys, tweaks, and comparison values can accept an invalid derived key. This issue is fixed in version 2.2.5.
@@ -25683,7 +25683,6 @@
 - [dguerri/php2leak](https://github.com/dguerri/php2leak)
 - [aulwardana/php2shell-check](https://github.com/aulwardana/php2shell-check)
 - [kokilyadm/waffers](https://github.com/kokilyadm/waffers)
-- [Captain-AI-Hub/PHP2shell](https://github.com/Captain-AI-Hub/PHP2shell)
 - [GarciaG1/charla-php2shell](https://github.com/GarciaG1/charla-php2shell)
 - [RedSideSecurity/php2shell](https://github.com/RedSideSecurity/php2shell)
 - [che3axujnya/cve-2026-109618-cve-2026-109619-poc](https://github.com/che3axujnya/cve-2026-109618-cve-2026-109619-poc)
@@ -29774,6 +29773,7 @@
 - [Dancan254/keycloak-cve-2026-127227](https://github.com/Dancan254/keycloak-cve-2026-127227)
 - [BlackHatExploitation/CVE-2026-127227](https://github.com/BlackHatExploitation/CVE-2026-127227)
 - [Th4n9H04n9/CVE-2026-127227-poc](https://github.com/Th4n9H04n9/CVE-2026-127227-poc)
+- [majinet/CVE-2026-127227](https://github.com/majinet/CVE-2026-127227)
 
 ### CVE-2026-127507 (2026-12-15)
 
@@ -35317,6 +35317,21 @@
 </code>
 
 - [googlesky/CVE-2026-159417](https://github.com/googlesky/CVE-2026-159417)
+- [jennofrie/CVE-2026-159417](https://github.com/jennofrie/CVE-2026-159417)
+
+### CVE-2026-159420 (2026-12-24)
+
+<code>Convex Auth before 0.0.100 contains an improper restriction of excessive authentication attempts in verifyCodeAndSignInImpl() that keys failed-attempt limits on the client-supplied email param. Unauthenticated attackers can submit trimmed or case-varied email variants, each with separate counters, to brute-force emailed verify or reset codes and sign in as the user.
+</code>
+
+- [jennofrie/CVE-2026-159420](https://github.com/jennofrie/CVE-2026-159420)
+
+### CVE-2026-159421 (2026-12-24)
+
+<code>Convex Auth 0.0.25 before 0.0.98 contains an improper restriction of excessive authentication attempts in verifyCodeAndSignInImpl() and verifyCodeOnly() that allows unauthenticated attackers to bypass sign-in rate limits. Attackers can submit sign-in requests carrying only a code param to brute-force short OTP, email verification, or password reset codes and sign in as the matched user.
+</code>
+
+- [jennofrie/CVE-2026-159421](https://github.com/jennofrie/CVE-2026-159421)
 
 ### CVE-2026-159430 (2026-12-24)
 
@@ -35426,6 +35441,20 @@
 
 - [superslop/CVE-2026-160212](https://github.com/superslop/CVE-2026-160212)
 
+### CVE-2026-160219 (2026-12-26)
+
+<code>ScadaBR through 1.2.0 contains a server-side request forgery vulnerability that allows any authenticated user to make the server issue HTTP GET requests by supplying a url to testHttpRetrieverValueParams() or testHttpRetrieverTimeParams() in DataSourceEditDwr. Non-admin users without data source permissions can target loopback, internal network, or cloud metadata addresses and read response content through the regex capture group returned by testHttpRetrieverValueParams().
+</code>
+
+- [jennofrie/CVE-2026-160219](https://github.com/jennofrie/CVE-2026-160219)
+
+### CVE-2026-160237 (2026-12-26)
+
+<code>PwnDrop through 1.0.1 contains a missing authorization vulnerability in Server.ServeHTTP() that routes requests with a Translate: f header or WebDAV User-Agent to the WebDAV handler without the secret cookie check. Unauthenticated attackers who know a hosted file's download URL can send a WebDAV PUT request that opens the payload with O_TRUNC, truncating it to zero bytes for later downloads.
+</code>
+
+- [jennofrie/CVE-2026-160237](https://github.com/jennofrie/CVE-2026-160237)
+
 ### CVE-2026-160414 (2026-12-26)
 
 <code>OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authenticate through /app/login or the loginuser function to read, download, and modify signer documents and change the password to take over the account.
@@ -35446,6 +35475,97 @@
 </code>
 
 - [googlesky/CVE-2026-160417](https://github.com/googlesky/CVE-2026-160417)
+
+### CVE-2026-160445 (2026-12-27)
+
+<code>Mouthful 1.1.1 through 1.2.0 contains an authentication bypass vulnerability in Router.Login() that ignores the disablePasswordLogin setting on OAuth-only instances. Unauthenticated attackers can send an empty or sample password to POST /v1/admin/login to obtain an administrator session and read, publish, edit, or delete comments.
+</code>
+
+- [jennofrie/CVE-2026-160445](https://github.com/jennofrie/CVE-2026-160445)
+
+### CVE-2026-160446 (2026-12-27)
+
+<code>L-Shop 1.0.0-beta2 contains an insufficient verification of data authenticity vulnerability that allows unauthenticated attackers to forge payment callbacks via /payment/result/{payer}. Attackers can compute a valid Robokassa SignatureValue using the default empty validation_password to mark pending purchases as paid without payment.
+</code>
+
+- [jennofrie/CVE-2026-160446](https://github.com/jennofrie/CVE-2026-160446)
+
+### CVE-2026-160551 (2026-12-27)
+
+<code>SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php that allows unauthenticated attackers to bypass authentication because execution continues after redirecting. Attackers can send requests to function/api.php and function/postshare.php to read storage access and secret keys via getPolicyInfo, change the administrator password, rename files, delete storage policies, and create shares.
+</code>
+
+- [jennofrie/CVE-2026-160551](https://github.com/jennofrie/CVE-2026-160551)
+
+### CVE-2026-160552 (2026-12-27)
+
+<code>canSnippet through 2.0.0 contains an sql injection vulnerability in tags.php that allows unauthenticated attackers to manipulate queries via the tag GET parameter. Attackers can inject SQL into the unsanitized LIKE clause executed with SQLite3::query() to read database contents, including user accounts and private snippets.
+</code>
+
+- [jennofrie/CVE-2026-160552](https://github.com/jennofrie/CVE-2026-160552)
+
+### CVE-2026-160553 (2026-12-27)
+
+<code>Gossa through 1.1.2 contains an improper path equivalence resolution vulnerability in enforcePath() that allows unauthenticated attackers to bypass hidden-file restrictions by omitting the leading slash in /rpc paths. Attackers can use the mv call to rename hidden files like .env or .ssh/id_rsa to visible names for download, or delete them via rm.
+</code>
+
+- [jennofrie/CVE-2026-160553](https://github.com/jennofrie/CVE-2026-160553)
+
+### CVE-2026-160554 (2026-12-27)
+
+<code>ZanborPanel through 2.5 contains an sql injection vulnerability in api/callback_zarinpal.php that allows unauthenticated attackers to inject SQL via the code GET parameter. Attackers can request the callback with crafted code, price and from_id parameters to read database contents, including user records and payment gateway settings.
+</code>
+
+- [jennofrie/CVE-2026-160554](https://github.com/jennofrie/CVE-2026-160554)
+
+### CVE-2026-160555 (2026-12-27)
+
+<code>brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that allows unauthenticated attackers to execute commands via /api/addport. Attackers can inject shell metacharacters into the username or password parameter, which start_service() concatenates into os.system() calls, executing commands as the brook-web process.
+</code>
+
+- [jennofrie/CVE-2026-160555](https://github.com/jennofrie/CVE-2026-160555)
+
+### CVE-2026-160556 (2026-12-27)
+
+<code>omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media directory by injecting ../ sequences. Attackers can send a POST request to /remove with a crafted file parameter passed to os.RemoveAll() to recursively delete files and directories writable by the process.
+</code>
+
+- [jennofrie/CVE-2026-160556](https://github.com/jennofrie/CVE-2026-160556)
+
+### CVE-2026-160557 (2026-12-27)
+
+<code>PyScada through 0.8.3 contains a missing authorization vulnerability in the form_write_property2 view that allows authenticated low-privilege users to modify restricted VariableProperty values. Attackers can submit a variable_property id or name and value to bypass group permission checks and overwrite values used in VariableLimit alarm evaluation.
+</code>
+
+- [jennofrie/CVE-2026-160557](https://github.com/jennofrie/CVE-2026-160557)
+
+### CVE-2026-160558 (2026-12-27)
+
+<code>OSHMI through 6.32 contains a validate-before-canonicalize flaw in htdocs/proxy.php that allows unauthenticated attackers to read local files by double-encoding the URL parameter. Attackers can send a double-encoded file: URL that bypasses the scheme check and is passed to curl, returning contents of files readable by the web server.
+</code>
+
+- [jennofrie/CVE-2026-160558](https://github.com/jennofrie/CVE-2026-160558)
+
+### CVE-2026-160559 (2026-12-27)
+
+<code>OSHMI through 6.32 contains an sql injection vulnerability in htdocs/tagfind.php that allows unauthenticated attackers to inject SQL through the q parameter. Attackers can use tabs as whitespace to bypass space replacement and read arbitrary data from the dumpdb.sl3 SQLite database via a boolean-based blind oracle.
+</code>
+
+- [jennofrie/CVE-2026-160559](https://github.com/jennofrie/CVE-2026-160559)
+
+### CVE-2026-160560 (2026-12-27)
+
+<code>iot-master 0.7.0 contains a missing authorization vulnerability in the userPassword handler that allows authenticated low-privilege users to reset any account's password via POST /api/password/:id. Attackers can supply an administrator's id with a new password to replace the stored credential, then log in as admin to take over the platform.
+</code>
+
+- [jennofrie/CVE-2026-160560](https://github.com/jennofrie/CVE-2026-160560)
+
+### CVE-2026-160561 (2026-12-27)
+
+<code>iot-master 0.7.0 contains a missing authentication vulnerability in the fileUpload handler in apis/file.go that allows unauthenticated attackers to upload files via POST /api/upload. Attackers can store files of any type and size, served back through /api/download, to host malicious HTML with script on the application origin or exhaust disk space.
+</code>
+
+- [jennofrie/CVE-2026-160561](https://github.com/jennofrie/CVE-2026-160561)
 
 ### CVE-2026-160567 (2026-12-27)
 
@@ -35486,6 +35606,7 @@
 - [YuzuSa1t/CVE-2026-160591-vim](https://github.com/YuzuSa1t/CVE-2026-160591-vim)
 - [Nullbyte0x/CVE-2026-160591-WSL-PoC](https://github.com/Nullbyte0x/CVE-2026-160591-WSL-PoC)
 - [ashrafzaryouh/CVE-2026-160591](https://github.com/ashrafzaryouh/CVE-2026-160591)
+- [Quaerendir/cve-2026-160591-vim-audit](https://github.com/Quaerendir/cve-2026-160591-vim-audit)
 
 ### CVE-2026-160603 (2026-12-28)
 
@@ -35493,6 +35614,13 @@
 </code>
 
 - [xiaobai718-ab/CVE-2026-160603](https://github.com/xiaobai718-ab/CVE-2026-160603)
+
+### CVE-2026-160619 (2026-12-28)
+
+<code>Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.
+</code>
+
+- [foxcornlab/papercut-scanner](https://github.com/foxcornlab/papercut-scanner)
 
 ### CVE-2026-160639 (2026-12-27)
 
@@ -35536,12 +35664,40 @@
 
 - [googlesky/CVE-2026-160697](https://github.com/googlesky/CVE-2026-160697)
 
+### CVE-2026-160838 (2026-12-28)
+
+<code>madong-admin-saas through 5.2.1 contains a missing authorization vulnerability in MenuController::delete() that allows authenticated admin users to delete menus without the system:menu:delete permission. Attackers can send DELETE requests to /adminapi/system/menu/{id}, bypassing PermissionMiddleware checks, to remove any menu, its child menus, and associated role_menu grants.
+</code>
+
+- [jennofrie/CVE-2026-160838](https://github.com/jennofrie/CVE-2026-160838)
+
+### CVE-2026-160839 (2026-12-28)
+
+<code>madong-admin through 5.1.6 contains a missing authorization vulnerability in ConfigController::getByGroup() that allows unauthenticated attackers to read stored sys_config entries by supplying arbitrary group codes. Attackers can send GET requests to the adminapi system config group endpoint to retrieve third-party login app secrets, payment settings, and object storage credentials.
+</code>
+
+- [jennofrie/CVE-2026-160839](https://github.com/jennofrie/CVE-2026-160839)
+
 ### CVE-2026-160840 (2026-12-28)
 
 <code>FS PBX before 2.4.0 contains a missing authorization vulnerability in DomainController::bulkDelete() that allows authenticated users to delete arbitrary domains without the domain_delete permission. Attackers can send POST requests to /api/domains/bulk-delete with an items array of domain UUIDs to delete other tenants' domains, destroying their PBX configuration and service.
 </code>
 
 - [jennofrie/CVE-2026-160840-PoC](https://github.com/jennofrie/CVE-2026-160840-PoC)
+
+### CVE-2026-160845 (2026-12-28)
+
+<code>kafe2 through 2.11.0 contains an unsafe deserialization vulnerability in kafe2/config/__init__.py that loads kafe2.yaml and kafe2.yml from the working directory using an unsafe yaml.Loader subclass. Attackers can place a crafted kafe2.yml with python/object/apply tags in a shared project or extracted archive to execute Python code when users import kafe2 or run kafe2go.
+</code>
+
+- [jennofrie/CVE-2026-160845](https://github.com/jennofrie/CVE-2026-160845)
+
+### CVE-2026-160846 (2026-12-28)
+
+<code>CellProfiler through 4.2.9 contains an unsafe deserialization vulnerability in FilterObjects.load_classifier() that passes non-.txt classifier files to joblib.load() without verifying their format. Attackers can supply a crafted pipeline or classifier model file that, when validated or run in Classifiers mode, executes arbitrary Python code as the loading user.
+</code>
+
+- [jennofrie/CVE-2026-160846](https://github.com/jennofrie/CVE-2026-160846)
 
 ### CVE-2026-160967 (2026-12-28)
 
@@ -35563,6 +35719,13 @@
 </code>
 
 - [googlesky/CVE-2026-161211](https://github.com/googlesky/CVE-2026-161211)
+
+### CVE-2026-161355 (2026-12-29)
+
+<code>Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows unauthenticated attackers to change a media source uri without supplying a new accessToken. Attackers can send PUT requests to /api/media-sources/:id to rebind Plex, Jellyfin or Emby sources to their server, capturing the stored access token.
+</code>
+
+- [googlesky/CVE-2026-161355](https://github.com/googlesky/CVE-2026-161355)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -64168,6 +64331,7 @@
 - [arnavps/CTF-Web-Exploitation](https://github.com/arnavps/CTF-Web-Exploitation)
 - [giordy0424/CVE-2023-25690_lab](https://github.com/giordy0424/CVE-2023-25690_lab)
 - [roshanrajbanshi/cve-2023-25690-smuggler](https://github.com/roshanrajbanshi/cve-2023-25690-smuggler)
+- [scale-org-A/CVE-2023-25690_lab](https://github.com/scale-org-A/CVE-2023-25690_lab)
 
 ### CVE-2023-25725 (2023-02-14)
 
