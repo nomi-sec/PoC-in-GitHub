@@ -12365,6 +12365,7 @@
 - [nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup)
 - [lyu323/v2301a-one-tap-root](https://github.com/lyu323/v2301a-one-tap-root)
 - [HarshalR8/dfroot-s21-ultra-snapdragon](https://github.com/HarshalR8/dfroot-s21-ultra-snapdragon)
+- [shini159/vivo-iqoo-root-kernel-lt-6.6.138](https://github.com/shini159/vivo-iqoo-root-kernel-lt-6.6.138)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -20369,6 +20370,14 @@
 
 - [oscerd/CVE-2026-84181](https://github.com/oscerd/CVE-2026-84181)
 
+### CVE-2026-84255 (2026-12-28)
+
+<code>The PrivateContent Free WordPress plugin before 1.6.0, Private Content WordPress plugin before 9.11.0 do not correctly validate a token before issuing an authentication cookie for a user identifier taken from the request, allowing unauthenticated attackers to obtain a session as any user, including administrators.
+</code>
+
+- [Mushr00w/CVE-2026-84255](https://github.com/Mushr00w/CVE-2026-84255)
+- [dan-codeScript/CVE-2026-84255](https://github.com/dan-codeScript/CVE-2026-84255)
+
 ### CVE-2026-84295 (2026-10-29)
 
 <code>Improper authentication in Progress Software WS_FTP Server versions prior to 2024.0.6 and 2025.0.3 on Windows could allow an unauthenticated remote attacker to access sensitive information, including administrative credentials.
@@ -24307,7 +24316,7 @@
 
 ### CVE-2026-105642 (2026-10-05)
 
-<code>Ghost is a Node.js content management system. From 6.56.0 until 6.67.0, an image processing library bundled with Ghost contained a vulnerability in its SVG handling. Any staff user, including Contributors, could create a bookmark card for an attacker-controlled website, resulting in arbitrary commands being run on the Ghost server. This issue is fixed in version 6.67.0.
+<code>Ghost is a Node.js content management system. From 6.56.0 through 6.65.0, an image processing library bundled with Ghost contained a vulnerability in its SVG handling. Any staff user, including Contributors, could create a bookmark card for an attacker-controlled website, resulting in arbitrary commands being run on the Ghost server. This issue is fixed in version 6.66.0 in the GitHub repo and version 6.67.0 on npm.
 </code>
 
 - [fixedbyreboot/CVE-2026-105642-POC](https://github.com/fixedbyreboot/CVE-2026-105642-POC)
@@ -25779,6 +25788,7 @@
 - [jakeloai/jlf-php2shell](https://github.com/jakeloai/jlf-php2shell)
 - [sedat0kara/php2shell-defense-toolkit](https://github.com/sedat0kara/php2shell-defense-toolkit)
 - [Yordanosmelaku/php2shell-hunter](https://github.com/Yordanosmelaku/php2shell-hunter)
+- [CG-Security/php2shell-audit-tools](https://github.com/CG-Security/php2shell-audit-tools)
 
 ### CVE-2026-109619 (2026-10-21)
 
@@ -26641,6 +26651,7 @@
 </code>
 
 - [cveForge/CVE-2026-113824](https://github.com/cveForge/CVE-2026-113824)
+- [marciomendes-cmd/CVE-2026-113824-microsoft-clarity](https://github.com/marciomendes-cmd/CVE-2026-113824-microsoft-clarity)
 
 ### CVE-2026-113872 (2026-10-22)
 
@@ -26982,6 +26993,7 @@
 - [sg-demo/java4shell-advisory](https://github.com/sg-demo/java4shell-advisory)
 - [sweetpotatohack/CVE-2026-114938](https://github.com/sweetpotatohack/CVE-2026-114938)
 - [shanon00/CVE-2026-114938-poc](https://github.com/shanon00/CVE-2026-114938-poc)
+- [CG-Security/java4shell-audit-tools](https://github.com/CG-Security/java4shell-audit-tools)
 
 ### CVE-2026-114952 (2026-11-17)
 
@@ -28008,6 +28020,20 @@
 </code>
 
 - [Hassham1/CVE-2026-120019-w3tc-mfunc-comment-xss-poc](https://github.com/Hassham1/CVE-2026-120019-w3tc-mfunc-comment-xss-poc)
+
+### CVE-2026-120028 (2026-12-28)
+
+<code>The eSPI syscall verification handlers in drivers/espi/espi_handlers.c copied the caller's packet structure into a kernel-side snapshot but range-checked the buf/data and len fields by re-reading them from the live user-space structure. In addition, z_vrfy_espi_read_flash() passed the original user pointer, not the validated snapshot, to z_impl_espi_read_flash(), so the driver dereferenced a structure still under user-mode control.\n\nWith CONFIG_USERSPACE enabled, a user-mode thread that has been granted access to an eSPI device can race a second thread against the syscall. In espi_read_flash(), drivers such as espi_xec_flash_read() and espi_npcx_flash_read() block waiting for the flash completion, then re-read pckt-&gt;buf (and, for Microchip XEC, pckt-&gt;len) from user memory before copying the received data. Rewriting those fields during the sleep redirects the kernel-mode write to an arbitrary address and length. The remaining verifiers (espi_receive_oob(), espi_send_oob(), espi_write_flash(), espi_flash_erase(), espi_write_request()) have a narrower double-fetch window between the snapshot and the check.\n\nSuccessful exploitation lets an unprivileged user thread write attacker-chosen kernel memory, or for the read-direction calls disclose kernel memory over the eSPI bus. This defeats the userspace isolation boundary and can lead to full kernel compromise. Builds without CONFIG_USERSPACE are not affected.
+</code>
+
+- [superslop/CVE-2026-120028](https://github.com/superslop/CVE-2026-120028)
+
+### CVE-2026-120029 (2026-12-28)
+
+<code>The k_pipe_init() system call verifier z_vrfy_k_pipe_init() in kernel/pipe.c checks only that the calling thread can write the supplied buffer. It does not limit buffer_size to RING_BUFFER_MAX_SIZE. The value goes to ring_buf_init(), whose only size check is an __ASSERT that is compiled out in production builds. In the header-only ring buffer introduced for v4.5.0, read and write indices are 16-bit by default (without CONFIG_RING_BUFFER_LARGE) and run over [0, 2N). A pipe capacity N between 32769 and 65535 therefore makes the index arithmetic wrap.\n\nA user-mode thread on a CONFIG_USERSPACE system can trigger this if it has access to an uninitialized k_pipe object (granted to it, or allocated with k_object_alloc()) and at least 32 KiB of its own writable memory. It initializes the pipe with an oversized buffer, then issues a short sequence of k_pipe_write() and k_pipe_read() calls. After the wrap, ring_buf_put_ptr() and ring_buf_get_ptr() return available lengths that reach past the end of the pipe buffer. The kernel then runs memcpy() beyond the buffer in supervisor mode.\n\nThe write path copies attacker-controlled data past the end of the user-supplied buffer, which the attacker can place at the edge of its memory domain. This corrupts kernel or other-domain memory and can lead to privilege escalation out of the userspace sandbox. The read path copies memory beyond the buffer into the caller's buffer, disclosing kernel memory. The fix rejects buffer_size values above RING_BUFFER_MAX_SIZE in the verifier.
+</code>
+
+- [superslop/CVE-2026-120029](https://github.com/superslop/CVE-2026-120029)
 
 ### CVE-2026-120201 (2026-10-31)
 
@@ -33403,6 +33429,13 @@
 
 - [ex-cal1bur/CVE-2026-141275](https://github.com/ex-cal1bur/CVE-2026-141275)
 
+### CVE-2026-141323 (2026-12-01)
+
+<code>better-auth 1.2.6-beta.8 before 1.7.16 contains an authentication bypass vulnerability in the phone-number plugin that allows unauthenticated attackers to verify arbitrary records by using caller-supplied phoneNumber values as shared verification table keys. Attackers can submit a predictable siwe-prefixed SIWE nonce key as phoneNumber and its nonce as code to create verified accounts and sessions, or exhaust attempts to cancel victims' sign-in codes.
+</code>
+
+- [Sirbu-Boeti-Eduard/better-auth-cve-2026-141323-poc](https://github.com/Sirbu-Boeti-Eduard/better-auth-cve-2026-141323-poc)
+
 ### CVE-2026-141380
 - [L3V3C0/Scan_CVE-2026-141380](https://github.com/L3V3C0/Scan_CVE-2026-141380)
 
@@ -34327,6 +34360,7 @@
 - [sofa7320/CVE-2026-145930-for-nova6](https://github.com/sofa7320/CVE-2026-145930-for-nova6)
 - [imzlh/CVE-2026-145930-PLQ110](https://github.com/imzlh/CVE-2026-145930-PLQ110)
 - [hylivibecoder/6.12.96-altlinux-temp-root](https://github.com/hylivibecoder/6.12.96-altlinux-temp-root)
+- [K3ysTr0K3R/CVE-2026-145930](https://github.com/K3ysTr0K3R/CVE-2026-145930)
 
 ### CVE-2026-145931 (2026-12-16)
 
@@ -34963,6 +34997,13 @@
 
 - [ManoelVictorD/somente-leitura-mcp](https://github.com/ManoelVictorD/somente-leitura-mcp)
 
+### CVE-2026-154827 (2026-12-17)
+
+<code>Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote attackers to run arbitrary SQL via the query_sql parameter. Attackers can supply crafted SQL that executes unparameterized without project_id scoping to read logs, spans, metrics, and other data of every tenant.
+</code>
+
+- [Keller-EC/CVE-2026-154827](https://github.com/Keller-EC/CVE-2026-154827)
+
 ### CVE-2026-154878 (2026-12-17)
 
 <code>A weakness has been identified in Dennis Bush UFTP up to 4.10.2/5.0.4. Affected by this issue is the function get_naks of the file client_transfer.c. Executing a manipulation of the argument section can lead to out-of-bounds write. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. Upgrading to version 4.10.3 and 5.0.5 can resolve this issue. Upgrading the affected component is recommended. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product.
@@ -35242,6 +35283,13 @@
 
 - [D7EAD/CVE-2026-158941](https://github.com/D7EAD/CVE-2026-158941)
 
+### CVE-2026-159153 (2026-12-23)
+
+<code>Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/&lt;path&gt; route that allows attackers to read files by bypassing an unnormalized startswith() check. Attackers can send ..%2f sequences to read config.yaml and main.db, then replay plaintext session tokens on /execute with shell.exec to run commands.
+</code>
+
+- [Keller-EC/CVE-2026-159153](https://github.com/Keller-EC/CVE-2026-159153)
+
 ### CVE-2026-159159 (2026-12-23)
 
 <code>libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest path matching because the radix tree lookupRecursive() compares escaped path segments without percent-decoding. Unauthenticated attackers can send percent-encoded paths that validate against public parameterized operations while Go routers dispatch them to handlers requiring authentication.
@@ -35487,6 +35535,34 @@
 </code>
 
 - [googlesky/CVE-2026-160697](https://github.com/googlesky/CVE-2026-160697)
+
+### CVE-2026-160840 (2026-12-28)
+
+<code>FS PBX before 2.4.0 contains a missing authorization vulnerability in DomainController::bulkDelete() that allows authenticated users to delete arbitrary domains without the domain_delete permission. Attackers can send POST requests to /api/domains/bulk-delete with an items array of domain UUIDs to delete other tenants' domains, destroying their PBX configuration and service.
+</code>
+
+- [jennofrie/CVE-2026-160840-PoC](https://github.com/jennofrie/CVE-2026-160840-PoC)
+
+### CVE-2026-160967 (2026-12-28)
+
+<code>TestLink version 1.9.20 and prior contains an unauthenticated code injection vulnerability in install/installNewDB.php that allows remote attackers to execute arbitrary PHP code. The installer remains reachable after installation and writes the tl_loginpassword value unescaped into the DB_PASS definition in config_db.inc.php, which is included on every page. Attackers can point the installer at a database server they control and supply a password containing a single quote to inject PHP code. This is an incomplete fix of CVE-2018-7466.
+</code>
+
+- [googlesky/CVE-2026-160967](https://github.com/googlesky/CVE-2026-160967)
+
+### CVE-2026-161174 (2026-12-28)
+
+<code>InvenTree is an Open Source Inventory Management System. Prior to 1.5.3, the generic metadata endpoint allows a caller to select both the target model and lookup_field, then passes the lookup field to Django REST Framework object lookup before object-level authorization, allowing a low-privileged authenticated user to use distinguishable lookup outcomes as an oracle over sensitive model fields. This can expose raw API token values for other users, and active recovered tokens can be replayed with the token owner's privileges; the same mechanism can also expose password hashes. This issue is fixed in versions 1.5.3 and 1.6.0.
+</code>
+
+- [ph0neh0me/CVE-2026-161174](https://github.com/ph0neh0me/CVE-2026-161174)
+
+### CVE-2026-161211 (2026-12-28)
+
+<code>The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.
+</code>
+
+- [googlesky/CVE-2026-161211](https://github.com/googlesky/CVE-2026-161211)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -39806,6 +39882,7 @@
 - [buffertrychar/CVE-2025-24071-POC](https://github.com/buffertrychar/CVE-2025-24071-POC)
 - [Fomovet/cve-2025-24071](https://github.com/Fomovet/cve-2025-24071)
 - [BardLaudian/CVE-2025-24071](https://github.com/BardLaudian/CVE-2025-24071)
+- [00x777/CVE-2025-24071](https://github.com/00x777/CVE-2025-24071)
 
 ### CVE-2025-24076 (2025-03-11)
 
@@ -45607,6 +45684,7 @@
 - [mhdnihan/THM-REACT2SHELL-CVE-2025-55182](https://github.com/mhdnihan/THM-REACT2SHELL-CVE-2025-55182)
 - [chadzaid/CVE-2025-55182-PoC](https://github.com/chadzaid/CVE-2025-55182-PoC)
 - [securityhamzariaz/React2Shell-CVE-2025-55182](https://github.com/securityhamzariaz/React2Shell-CVE-2025-55182)
+- [Yordanosmelaku/react2shell-detector](https://github.com/Yordanosmelaku/react2shell-detector)
 
 ### CVE-2025-55183 (2025-12-11)
 
@@ -49295,6 +49373,7 @@
 - [HoyoenKim/CVE-2024-0044_PoC](https://github.com/HoyoenKim/CVE-2024-0044_PoC)
 - [JackTekno/Chrome-Forensic_CVE-2024-0044](https://github.com/JackTekno/Chrome-Forensic_CVE-2024-0044)
 - [bfurkanyildiz/Android-rce-analizi](https://github.com/bfurkanyildiz/Android-rce-analizi)
+- [founder4/cve-2024-0044-coloros](https://github.com/founder4/cve-2024-0044-coloros)
 
 ### CVE-2024-0132 (2024-09-26)
 
@@ -53122,7 +53201,7 @@
 - [yfelipecruvinel/tryhackme-moniker-link](https://github.com/yfelipecruvinel/tryhackme-moniker-link)
 - [shauryarathore357-hub/thm-Moniker-Link-cve-2024-21413-writeup](https://github.com/shauryarathore357-hub/thm-Moniker-Link-cve-2024-21413-writeup)
 - [PCzBuilds/monikerlink-cve-2024-21413-writeup](https://github.com/PCzBuilds/monikerlink-cve-2024-21413-writeup)
-- [NuhHozar/Moniker-Link-CVE-2024-21413-TRYHACKME-WALKTROUGH-](https://github.com/NuhHozar/Moniker-Link-CVE-2024-21413-TRYHACKME-WALKTROUGH-)
+- [NuhHozar/Moniker-Link-CVE-2024-21413-TryHackMe-Walkthrough](https://github.com/NuhHozar/Moniker-Link-CVE-2024-21413-TryHackMe-Walkthrough)
 
 ### CVE-2024-21490 (2024-02-10)
 
@@ -78911,6 +78990,7 @@
 - [jxfyouxiang/Redmi-note-7-root](https://github.com/jxfyouxiang/Redmi-note-7-root)
 - [kaislate/lg-g7-thinq-root](https://github.com/kaislate/lg-g7-thinq-root)
 - [HarcicYang/miwatch-baiji-rescue](https://github.com/HarcicYang/miwatch-baiji-rescue)
+- [Zaffox/GalaxyS7-KGSL-Tempoary-root-shell](https://github.com/Zaffox/GalaxyS7-KGSL-Tempoary-root-shell)
 
 ### CVE-2021-1931 (2021-07-13)
 
@@ -91557,6 +91637,7 @@
 </code>
 
 - [ruppde/scan_CVE-2020-29583](https://github.com/ruppde/scan_CVE-2020-29583)
+- [rajshevde-01/appliance-sentinel-core-](https://github.com/rajshevde-01/appliance-sentinel-core-)
 
 ### CVE-2020-29599 (2020-12-07)
 
@@ -93509,6 +93590,13 @@
 </code>
 
 - [shawarkhanethicalhacker/CVE-2019-8389](https://github.com/shawarkhanethicalhacker/CVE-2019-8389)
+
+### CVE-2019-8394 (2019-02-17)
+
+<code>Zoho ManageEngine ServiceDesk Plus (SDP) before 10.0 build 10012 allows remote attackers to upload arbitrary files via login page customization.
+</code>
+
+- [rajshevde-01/appliance-sentinel-core-](https://github.com/rajshevde-01/appliance-sentinel-core-)
 
 ### CVE-2019-8449 (2019-09-11)
 
@@ -108108,6 +108196,7 @@
 - [afifudinmtop/CVE-2009-3103](https://github.com/afifudinmtop/CVE-2009-3103)
 - [bytejmp/MS09-050](https://github.com/bytejmp/MS09-050)
 - [Zhaoyi-Fan/ms09-050-smb2-manual](https://github.com/Zhaoyi-Fan/ms09-050-smb2-manual)
+- [Exript/MS09-050-CVE-2009-3103-exploit-](https://github.com/Exript/MS09-050-CVE-2009-3103-exploit-)
 
 ### CVE-2009-3555 (2009-11-09)
 
