@@ -7053,7 +7053,7 @@
 <code>Cryptographic Issue when processing non-ELF partitions, authentication and signature checks are bypassed, allowing unsigned or corrupted images to be mounted and processed.
 </code>
 
-- [plomens/fold6-toolsfv-unlock](https://github.com/plomens/fold6-toolsfv-unlock)
+- [InformatiquePro/Unlock_Samsung](https://github.com/InformatiquePro/Unlock_Samsung)
 
 ### CVE-2026-25512 (2026-02-04)
 
@@ -10062,7 +10062,6 @@
 - [PRODEVCORP/CVE-2026-34197](https://github.com/PRODEVCORP/CVE-2026-34197)
 - [keraattin/CVE-2026-34197](https://github.com/keraattin/CVE-2026-34197)
 - [xshysjhq/CVE-2026-34197-payload-Apache-ActiveMQ-](https://github.com/xshysjhq/CVE-2026-34197-payload-Apache-ActiveMQ-)
-- [Catherines77/ActiveMQ-EXPtools](https://github.com/Catherines77/ActiveMQ-EXPtools)
 - [rootdirective-sec/CVE-2026-34197-Lab](https://github.com/rootdirective-sec/CVE-2026-34197-Lab)
 - [LAT-06/CVE-2026-34197](https://github.com/LAT-06/CVE-2026-34197)
 - [asdasddqwdq29-a11y/CVE-2026-34197](https://github.com/asdasddqwdq29-a11y/CVE-2026-34197)
@@ -12660,6 +12659,8 @@
 - [sofa7320/CVE-2026-43499-for-nova6](https://github.com/sofa7320/CVE-2026-43499-for-nova6)
 - [janewas/vivo-z3i-ghostlock-temproot](https://github.com/janewas/vivo-z3i-ghostlock-temproot)
 - [NaOH3326/IQOO3-IQOONeo6SE-ROOT](https://github.com/NaOH3326/IQOO3-IQOONeo6SE-ROOT)
+- [moepr/ghostlock-n981u](https://github.com/moepr/ghostlock-n981u)
+- [xulubin/ghostlock-research](https://github.com/xulubin/ghostlock-research)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -13382,13 +13383,6 @@
 - [0xCyberstan/CVE-2026-46215-POC](https://github.com/0xCyberstan/CVE-2026-46215-POC)
 - [bluedragonsecurity/CVE-2026-46215-EXPLOIT](https://github.com/bluedragonsecurity/CVE-2026-46215-EXPLOIT)
 - [bluedragonsecurity/CVE-2026-46215-exploit-linux-7.0-uaf-stable](https://github.com/bluedragonsecurity/CVE-2026-46215-exploit-linux-7.0-uaf-stable)
-
-### CVE-2026-46227 (2026-05-28)
-
-<code>In the Linux kernel, the following vulnerability has been resolved:\n\nsctp: revalidate list cursor after sctp_sendmsg_to_asoc() in SCTP_SENDALL\n\nThe SCTP_SENDALL path in sctp_sendmsg() iterates ep-&gt;asocs with\nlist_for_each_entry_safe(), which caches the next entry in @tmp before\nthe loop body runs.  The body calls sctp_sendmsg_to_asoc(), which may\ndrop the socket lock inside sctp_wait_for_sndbuf().\n\nWhile the lock is dropped, another thread can SCTP_SOCKOPT_PEELOFF the\nassociation cached in @tmp, migrating it to a new endpoint via\nsctp_sock_migrate() (list_del_init() + list_add_tail() to\nnewep-&gt;asocs), and optionally close the new socket which frees the\nassociation via kfree_rcu().  The cached @tmp can also be freed by a\nnetwork ABORT for that association, processed in softirq while the\nlock is dropped.\n\nsctp_wait_for_sndbuf() revalidates @asoc (the current entry) on re-lock\nvia the &quot;sk != asoc-&gt;base.sk&quot; and &quot;asoc-&gt;base.dead&quot; checks, but nothing\nrevalidates @tmp.  After a successful return, the iterator advances to\nthe stale @tmp, yielding either a use-after-free (if the peeled socket\nwas closed) or a list-walk onto the new endpoint's list head (type\nconfusion of &amp;newep-&gt;asocs as a struct sctp_association *).\n\nBoth are reachable from CapEff=0; the type-confusion path gives\ncontrolled indirect call via the outqueue.sched-&gt;init_sid pointer.\n\nFix by re-deriving @tmp from @asoc after sctp_sendmsg_to_asoc()\nreturns.  @asoc is known to still be on ep-&gt;asocs at that point: the\nonly callers that list_del an association from ep-&gt;asocs are\nsctp_association_free() (which sets asoc-&gt;base.dead) and\nsctp_assoc_migrate() (which changes asoc-&gt;base.sk), and\nsctp_wait_for_sndbuf() checks both under the lock before any\nsuccessful return; a tripped check propagates as err &lt; 0 and the loop\nbails before the re-derive.\n\nThe SCTP_ABORT path in sctp_sendmsg_check_sflags() returns 0 and the\nloop hits 'continue' before sctp_sendmsg_to_asoc() is ever called, so\nthe @tmp cached by list_for_each_entry_safe() still covers the\nlock-held free that ba59fb027307 (&quot;sctp: walk the list of asoc\nsafely&quot;) was added for.
-</code>
-
-- [xaocx-poc/le_grind_CVE-2026-46227](https://github.com/xaocx-poc/le_grind_CVE-2026-46227)
 
 ### CVE-2026-46242 (2026-05-30)
 
@@ -17199,6 +17193,7 @@
 - [tc4dy/CVE-2026-64638-PoC-Exploit](https://github.com/tc4dy/CVE-2026-64638-PoC-Exploit)
 - [mohwahyudi/poc-CVE-2026-64638-](https://github.com/mohwahyudi/poc-CVE-2026-64638-)
 - [Dungsocool/CVE-2026-64638](https://github.com/Dungsocool/CVE-2026-64638)
+- [MR-LeonardoGomes/XSS2Shell-CVE-2026-64638](https://github.com/MR-LeonardoGomes/XSS2Shell-CVE-2026-64638)
 - [jendmaoul/XSS2Shell-CVE-2026-64638](https://github.com/jendmaoul/XSS2Shell-CVE-2026-64638)
 - [g0d150ne/XSS2Shell](https://github.com/g0d150ne/XSS2Shell)
 - [eh-amish/CVE-2026-64638-XSS-to-Shell-PoC](https://github.com/eh-amish/CVE-2026-64638-XSS-to-Shell-PoC)
@@ -21379,6 +21374,7 @@
 
 - [im-hanzou/CVE-2026-89026](https://github.com/im-hanzou/CVE-2026-89026)
 - [AranFarzami/CVE-2026-89026](https://github.com/AranFarzami/CVE-2026-89026)
+- [engr-shahriar/Issabel-CVE-2026-89026-Inspect-and-Protect](https://github.com/engr-shahriar/Issabel-CVE-2026-89026-Inspect-and-Protect)
 
 ### CVE-2026-89052 (2026-10-21)
 
@@ -22642,6 +22638,7 @@
 - [AwesomeHyper/CVE-2026-97935](https://github.com/AwesomeHyper/CVE-2026-97935)
 - [fvhfn-ai/CVE-2026-97935](https://github.com/fvhfn-ai/CVE-2026-97935)
 - [wmdhs12138/CVE-2026-97935-vivo-5.15.197](https://github.com/wmdhs12138/CVE-2026-97935-vivo-5.15.197)
+- [lingchunxu/vivo-anti-root-doc](https://github.com/lingchunxu/vivo-anti-root-doc)
 
 ### CVE-2026-97941 (2026-09-25)
 
@@ -22741,7 +22738,6 @@
 - [linux-tools/Shark-Root-Folk_for_VIVO_Y500i](https://github.com/linux-tools/Shark-Root-Folk_for_VIVO_Y500i)
 - [mrlihx/galaxy-s24-root](https://github.com/mrlihx/galaxy-s24-root)
 - [BKV0369/CVE-2026-98260-Motorola](https://github.com/BKV0369/CVE-2026-98260-Motorola)
-- [Yunxi422/CVE-2026-98260-OPD2405](https://github.com/Yunxi422/CVE-2026-98260-OPD2405)
 - [idk12345-desigh/lapis-mt6878-root](https://github.com/idk12345-desigh/lapis-mt6878-root)
 - [aoxzh/cve-2026-98260-tb710fu](https://github.com/aoxzh/cve-2026-98260-tb710fu)
 - [aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot)
@@ -23027,6 +23023,7 @@
 - [sofa7320/CVE-2026-99490-for-nova6](https://github.com/sofa7320/CVE-2026-99490-for-nova6)
 - [carry1173567519/honor-ptp-rootone-three-channel](https://github.com/carry1173567519/honor-ptp-rootone-three-channel)
 - [bili2233-bili/cve-2026-99490-shizuku-root](https://github.com/bili2233-bili/cve-2026-99490-shizuku-root)
+- [AnisJiang/Shark-Neo](https://github.com/AnisJiang/Shark-Neo)
 
 ### CVE-2026-99491 (2026-11-19)
 
@@ -23076,13 +23073,6 @@
 </code>
 
 - [Rat5ak/CVE-2026-99567-ASSOC_ARRAY_SHORTCUT-CHAIN-EoP](https://github.com/Rat5ak/CVE-2026-99567-ASSOC_ARRAY_SHORTCUT-CHAIN-EoP)
-
-### CVE-2026-99730 (2026-11-20)
-
-<code>In the Linux kernel, the following vulnerability has been resolved:\n\nmm/filemap: finish fault cleanup before dropping the fault lock\n\nOn a retried fault, a fatal signal interrupting the folio lock wait\nmakes lock_folio_maybe_drop_mmap() drop the fault lock without pinning\nthe file. However, filemap_fault() may still need to release\nmapping-&gt;invalidate_lock. A concurrent munmap() can release the last\nfile reference and free the mapping before that unlock.\n\nDefer dropping the fault lock to filemap_fault()'s retry cleanup, after\nreleasing invalidate_lock. If the fault lock was already dropped for\nI/O, release the existing file reference instead. Keep the fault lock\nheld for FAULT_FLAG_RETRY_NOWAIT as before.
-</code>
-
-- [xaocx-poc/le_grind_CVE-2026-99730](https://github.com/xaocx-poc/le_grind_CVE-2026-99730)
 
 ### CVE-2026-99999 (2026-10-15)
 
@@ -26099,6 +26089,7 @@
 - [hashgraph-online/orjson-unpatched-rce](https://github.com/hashgraph-online/orjson-unpatched-rce)
 - [dexteon/CVE-2026-111182-poc](https://github.com/dexteon/CVE-2026-111182-poc)
 - [dexteon/cve-2026-111182-orjson-poc](https://github.com/dexteon/cve-2026-111182-orjson-poc)
+- [Kirill89/orjson-cve-2026-111182-lab](https://github.com/Kirill89/orjson-cve-2026-111182-lab)
 
 ### CVE-2026-111183 (2026-10-21)
 
@@ -26679,6 +26670,7 @@
 </code>
 
 - [leos733/CVE-2026-113929](https://github.com/leos733/CVE-2026-113929)
+- [dragonkeep/CVE-2026-113929](https://github.com/dragonkeep/CVE-2026-113929)
 
 ### CVE-2026-114015 (2026-12-21)
 
@@ -26707,6 +26699,7 @@
 - [stevenyu113228/cve-2026-114015-unifi-mitm](https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm)
 - [asisamko/cve-2026-114015-bruce](https://github.com/asisamko/cve-2026-114015-bruce)
 - [viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64](https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64)
+- [nhutHao05/mdm-mitm-windows-assets](https://github.com/nhutHao05/mdm-mitm-windows-assets)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -29193,6 +29186,7 @@
 </code>
 
 - [Augmaster/POC-CVE-2026-125615](https://github.com/Augmaster/POC-CVE-2026-125615)
+- [Christbowel/movabletype2shell](https://github.com/Christbowel/movabletype2shell)
 
 ### CVE-2026-125632 (2026-12-22)
 
@@ -33459,6 +33453,7 @@
 </code>
 
 - [dquangpt/CVE-2026-141600-CyberPanel-AI-Scanner-Command-Injection](https://github.com/dquangpt/CVE-2026-141600-CyberPanel-AI-Scanner-Command-Injection)
+- [shalithamadhuwantha/CVE-2026-141600](https://github.com/shalithamadhuwantha/CVE-2026-141600)
 
 ### CVE-2026-142029 (2026-12-02)
 
@@ -33510,6 +33505,7 @@
 - [gagaltotal/CVE-2026-142383-poc](https://github.com/gagaltotal/CVE-2026-142383-poc)
 - [raikoit/CVE-2026-142383-fortiweb-admin-audit](https://github.com/raikoit/CVE-2026-142383-fortiweb-admin-audit)
 - [0x45dd/CVE-2026-142383](https://github.com/0x45dd/CVE-2026-142383)
+- [Christbowel/fortiweb2admin](https://github.com/Christbowel/fortiweb2admin)
 
 ### CVE-2026-142505 (2026-12-02)
 
@@ -33891,7 +33887,6 @@
 - [rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH](https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH)
 - [cybernerddd/NemesIIS-CVE-2026-142748-Exploit](https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit)
 - [Thorarin/RotateMachineKeys](https://github.com/Thorarin/RotateMachineKeys)
-- [Fiendglerejuvenate/sftynx](https://github.com/Fiendglerejuvenate/sftynx)
 - [MrDreamReal/NemesIIS-Ultima](https://github.com/MrDreamReal/NemesIIS-Ultima)
 - [Orideum-Inc/VULDEC202026SCAN](https://github.com/Orideum-Inc/VULDEC202026SCAN)
 - [a1ohadance/nemesiis-scanner](https://github.com/a1ohadance/nemesiis-scanner)
@@ -33957,6 +33952,13 @@
 
 - [FuckYourAndroid/CVE-2026-143210](https://github.com/FuckYourAndroid/CVE-2026-143210)
 
+### CVE-2026-143222 (2026-12-03)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\naf_unix: Remove gc_in_progress check in unix_peek_fpl().\n\nunix_vertex_dead() and unix_peek_fpl() are synchronised\nwith unix_peek_seq to prevent GC from purging a live\nsocket's recvq.\n\nunix_peek_fpl() skips the synchronisation if gc_in_progress\nis false.\n\nHowever, on weakly ordered arch, GC might have already\nstarted working while the write to gc_in_progress is\nbuffered.\n\nThis does not occur on x86.\n\nThis is an unlikely path that happens only when AF_UNIX\nfd is peeked so not worth complicating.\n\nInstead of adding memory barriers in unix_gc() and\nunix_peek_fpl(), let's simply remove the broken short-circuit.
+</code>
+
+- [AwesomeHyper/CVE-2026-143222](https://github.com/AwesomeHyper/CVE-2026-143222)
+
 ### CVE-2026-143382 (2026-12-03)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nseg6: fix transport header for inner IPv4 with IP options\n\nThe End.DT4, End.DT46 (its IPv4 path only) and End.DX4 behaviors set the\ntransport header of the decapsulated IPv4 packet at a fixed 20 bytes, the\nsize of an IPv4 header without options. They do not validate the header\nlength either. With options, the transport header points at the first\noption byte. The effects include:\n- ping -R sends an echo request with a 60-byte IPv4 header to a local\n  address through an End.DT4 or an End.DX4 SID. Since icmp_rcv()\n  computes the ICMP checksum from the first option byte, the request\n  fails the check and is counted in IcmpInCsumErrors.\n- A UDP datagram can reach a port that an iptables rule drops. The rule\n  checks the UDP header after the full IPv4 header, while the socket\n  lookup reads it at the fixed 20-byte offset.\n- With an inbound AH state, ah_input() reads the AH header at the fixed\n  20-byte offset, but copies the IPv4 header over it with the length in\n  the IHL field. A packet shorter than that length can make ah_input()\n  write past the end of the data, into skb_shared_info when the skb has\n  no tailroom.\n\nValidate the inner IPv4 header length with the new helper\nseg6_validate_iphdr_len() and set the transport header at that length. A\npacket that is not IPv4, whose header length field is below 5, or whose\nheader is truncated, is dropped with a drop reason. The fix is limited to\nthe header length, which the transport header relies on. Other checks done\non IPv4 input, such as the header checksum, the total length and the IP\noptions, are not addressed here.\n\nFound by code inspection while reviewing commit 44930446dde4 (&quot;ipv6: seg6:\nclear IPv4 control block on IPIP decapsulation&quot;), as a pre-existing issue\nthat Sashiko also reported on v2 of that patch. Without this patch, a\nbpftrace probe on ah_input() shows the reporter's reproducer packet\nwritten into skb_shared_info. With it, that packet is dropped before\nah_input(), ping -R no longer fails the ICMP checksum, the UDP datagram\nreaches its real port, and the SRv6 selftests still pass. These effects\nreproduce on an unmodified kernel, without error injection.
@@ -33988,13 +33990,6 @@
 - [suominen/CVE-2026-143532](https://github.com/suominen/CVE-2026-143532)
 - [ilnarildarovuch2/CVE-2026-143532-PoC](https://github.com/ilnarildarovuch2/CVE-2026-143532-PoC)
 - [dexteon/CVE-2026-143532-poc](https://github.com/dexteon/CVE-2026-143532-poc)
-
-### CVE-2026-143568 (2026-12-07)
-
-<code>In the Linux kernel, the following vulnerability has been resolved:\n\nmm/filemap: stop fault-around when the walk steps back\n\nfilemap_map_pages() can dereference a PTE pointer outside the page table\nit locked.  KASAN has reported this as a use-after-free read [1].  The\nsame path can also write out of bounds.  When the stray entry reads as\nnone, the fault-around loop maps a page there with set_pte_range().\n\nIts fault-around loop walks the page cache and moves vmf-&gt;pte by the\nchange in index.  A lower index moves it back.  xas_find() can step back\nto a lower index when a multi-index entry is split during the walk.\n\n[1] fixes xas_find(), but the loop still relies on the walk never stepping\nback.  Stop the fault-around when the walk steps back.  -&gt;fault() maps the\nfaulting page if the loop did not.
-</code>
-
-- [xaocx-poc/le_grind_CVE-2026-143568](https://github.com/xaocx-poc/le_grind_CVE-2026-143568)
 
 ### CVE-2026-143665 (2026-12-07)
 
@@ -34937,13 +34932,6 @@
 
 - [neerazz/mcp-login-check](https://github.com/neerazz/mcp-login-check)
 
-### CVE-2026-153129 (2026-12-15)
-
-<code>Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)
-</code>
-
-- [xaocx-poc/le_grind_CVE-2026-153129](https://github.com/xaocx-poc/le_grind_CVE-2026-153129)
-
 ### CVE-2026-153343 (2026-12-16)
 
 <code>A vulnerability has been found in code-projects Hospital Management System 1.0. The affected element is an unknown function of the file receptionist.php of the component Employee Panel. Such manipulation leads to missing authorization. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.
@@ -35699,6 +35687,20 @@
 
 - [jennofrie/CVE-2026-160846](https://github.com/jennofrie/CVE-2026-160846)
 
+### CVE-2026-160850 (2026-12-28)
+
+<code>phpxmlrpc before 4.11.8 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource() that allows malicious XML-RPC servers to inject code via unescaped method signature types. Attackers can return system.methodSignature type strings containing the */ sequence to close generated doc comments, executing PHP in the client when return_source wrapper code is loaded.
+</code>
+
+- [im0xfay/CVE-2026-160850](https://github.com/im0xfay/CVE-2026-160850)
+
+### CVE-2026-160887 (2026-12-28)
+
+<code>Pangolin 1.0.0-beta.9 before 1.26.0 contains an authentication bypass vulnerability in verifyResourceSession() that caches validated sessions by token alone, skipping resource binding checks on cache hits. Attackers holding a password, PIN, or email-whitelist session for any resource can reuse it within 5 seconds to access another organization's protected resource.
+</code>
+
+- [googlesky/CVE-2026-160887](https://github.com/googlesky/CVE-2026-160887)
+
 ### CVE-2026-160967 (2026-12-28)
 
 <code>TestLink version 1.9.20 and prior contains an unauthenticated code injection vulnerability in install/installNewDB.php that allows remote attackers to execute arbitrary PHP code. The installer remains reachable after installation and writes the tl_loginpassword value unescaped into the DB_PASS definition in config_db.inc.php, which is included on every page. Attackers can point the installer at a database server they control and supply a password containing a single quote to inject PHP code. This is an incomplete fix of CVE-2018-7466.
@@ -35726,6 +35728,12 @@
 </code>
 
 - [googlesky/CVE-2026-161355](https://github.com/googlesky/CVE-2026-161355)
+
+### CVE-2026-161581
+- [xiaobai718-ab/CVE-2026-161581](https://github.com/xiaobai718-ab/CVE-2026-161581)
+
+### CVE-2026-161582
+- [xiaobai718-ab/CVE-2026-161582](https://github.com/xiaobai718-ab/CVE-2026-161582)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -42736,6 +42744,7 @@
 
 - [n1k0oowang/CVE-2025-39964_EXP](https://github.com/n1k0oowang/CVE-2025-39964_EXP)
 - [suominen/CVE-2025-39964](https://github.com/suominen/CVE-2025-39964)
+- [daodaoshao/CVE-2025-39964-centos7-escape](https://github.com/daodaoshao/CVE-2025-39964-centos7-escape)
 
 ### CVE-2025-39965 (2025-10-13)
 
@@ -45987,7 +45996,6 @@
 </code>
 
 - [y637F9QQ2x/ioctl-amm-pairing](https://github.com/y637F9QQ2x/ioctl-amm-pairing)
-- [y637F9QQ2x/double-fetch-userbuffer](https://github.com/y637F9QQ2x/double-fetch-userbuffer)
 
 ### CVE-2025-55746 (2025-08-20)
 
@@ -50481,6 +50489,7 @@
 - [razureink/cve-2024-3400-panos_rce_reproduction](https://github.com/razureink/cve-2024-3400-panos_rce_reproduction)
 - [Onosetalease/CVE-2024-3400-Vulnerability-Analysis](https://github.com/Onosetalease/CVE-2024-3400-Vulnerability-Analysis)
 - [khaidoan04/CVE-2024-3400-Wazuh-ML-Detection](https://github.com/khaidoan04/CVE-2024-3400-Wazuh-ML-Detection)
+- [FixMyFox/cve-2024-3400-quiz](https://github.com/FixMyFox/cve-2024-3400-quiz)
 
 ### CVE-2024-3408 (2024-06-06)
 
@@ -56027,13 +56036,6 @@
 - [YongYe-Security/CVE-2024-32113](https://github.com/YongYe-Security/CVE-2024-32113)
 - [guinea-offensive-security/Ofbiz-RCE](https://github.com/guinea-offensive-security/Ofbiz-RCE)
 - [luizgaf/CVE-2024-32113-Exploit](https://github.com/luizgaf/CVE-2024-32113-Exploit)
-
-### CVE-2024-32114 (2024-05-02)
-
-<code>In Apache ActiveMQ 6.x, the default configuration doesn't secure the API web context (where the Jolokia JMX REST API and the Message REST API are located).\nIt means that anyone can use these layers without any required authentication. Potentially, anyone can interact with the broker (using Jolokia JMX REST API) and/or produce/consume messages or purge/delete destinations (using the Message REST API).\n\nTo mitigate, users can update the default conf/jetty.xml configuration file to add authentication requirement:\n&lt;bean id=&quot;securityConstraintMapping&quot; class=&quot;org.eclipse.jetty.security.ConstraintMapping&quot;&gt;\n  &lt;property name=&quot;constraint&quot; ref=&quot;securityConstraint&quot; /&gt;\n  &lt;property name=&quot;pathSpec&quot; value=&quot;/&quot; /&gt;\n&lt;/bean&gt;\n\nOr we encourage users to upgrade to Apache ActiveMQ 6.1.2 where the default configuration has been updated with authentication by default.\n
-</code>
-
-- [Catherines77/ActiveMQ-EXPtools](https://github.com/Catherines77/ActiveMQ-EXPtools)
 
 ### CVE-2024-32136 (2024-04-15)
 
@@ -69578,7 +69580,6 @@
 - [Bhavya2-4/Detection-rules-SOC](https://github.com/Bhavya2-4/Detection-rules-SOC)
 - [sangrok-jeon/CVE-2023-46604-Analysis](https://github.com/sangrok-jeon/CVE-2023-46604-Analysis)
 - [mkdemir/activemq-lockbit-analysis](https://github.com/mkdemir/activemq-lockbit-analysis)
-- [Catherines77/ActiveMQ-EXPtools](https://github.com/Catherines77/ActiveMQ-EXPtools)
 - [Navya240/intel471-threat-hunting-cve-2023-46604](https://github.com/Navya240/intel471-threat-hunting-cve-2023-46604)
 - [KlaasStessens/CVE-2023-46604](https://github.com/KlaasStessens/CVE-2023-46604)
 - [trnguyen03/activemq-ids-ips-lab](https://github.com/trnguyen03/activemq-ids-ips-lab)
@@ -77379,7 +77380,6 @@
 
 - [mbadanoiu/CVE-2022-41678](https://github.com/mbadanoiu/CVE-2022-41678)
 - [URJACK2025/CVE-2022-41678](https://github.com/URJACK2025/CVE-2022-41678)
-- [Catherines77/ActiveMQ-EXPtools](https://github.com/Catherines77/ActiveMQ-EXPtools)
 
 ### CVE-2022-41717 (2022-12-08)
 
@@ -79089,6 +79089,7 @@
 - [VelesSecurity/CVE-2021-1675-PrintNightmare-Analysis](https://github.com/VelesSecurity/CVE-2021-1675-PrintNightmare-Analysis)
 - [HKenzoKimura/CVE-2021-1675](https://github.com/HKenzoKimura/CVE-2021-1675)
 - [pentagon404uzb/CVE-2021-1675-Local-Privilege-Escalation-CVSS-7.8-](https://github.com/pentagon404uzb/CVE-2021-1675-Local-Privilege-Escalation-CVSS-7.8-)
+- [rolodex1987/windows-spooler-mitigation](https://github.com/rolodex1987/windows-spooler-mitigation)
 
 ### CVE-2021-1678 (2021-01-12)
 
@@ -101996,7 +101997,6 @@
 - [blacklanternsecurity/dp_cryptomg](https://github.com/blacklanternsecurity/dp_cryptomg)
 - [cehamod/UI_CVE-2017-9248](https://github.com/cehamod/UI_CVE-2017-9248)
 - [0xsharz/telerik-scanner-cve-2017-9248](https://github.com/0xsharz/telerik-scanner-cve-2017-9248)
-- [flagsheikhemporium/mharcf](https://github.com/flagsheikhemporium/mharcf)
 
 ### CVE-2017-9417 (2017-06-03)
 
@@ -103714,7 +103714,6 @@
 - [vonderchild/CVE-2016-3088](https://github.com/vonderchild/CVE-2016-3088)
 - [cl4ym0re/CVE-2016-3088](https://github.com/cl4ym0re/CVE-2016-3088)
 - [YutuSec/ActiveMQ_Crack](https://github.com/YutuSec/ActiveMQ_Crack)
-- [Catherines77/ActiveMQ-EXPtools](https://github.com/Catherines77/ActiveMQ-EXPtools)
 - [CyberCTF/vulhub-activemq-cve-2016-3088](https://github.com/CyberCTF/vulhub-activemq-cve-2016-3088)
 
 ### CVE-2016-3113 (2017-08-07)
@@ -105377,7 +105376,6 @@
 - [jas502n/CVE-2015-5254](https://github.com/jas502n/CVE-2015-5254)
 - [Ma1Dong/ActiveMQ_CVE-2015-5254](https://github.com/Ma1Dong/ActiveMQ_CVE-2015-5254)
 - [guigui237/Exploitation-de-la-vuln-rabilit-CVE-2015-5254-](https://github.com/guigui237/Exploitation-de-la-vuln-rabilit-CVE-2015-5254-)
-- [Catherines77/ActiveMQ-EXPtools](https://github.com/Catherines77/ActiveMQ-EXPtools)
 - [radsih/activemq-cve-lab](https://github.com/radsih/activemq-cve-lab)
 
 ### CVE-2015-5287 (2015-12-07)
