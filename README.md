@@ -4075,6 +4075,7 @@
 - [MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check](https://github.com/MrRawBit/SonicWall-SMA1000-Zero-Day-IoC-Check)
 - [tc4dy/CVE-2026-15409-15410-Framework](https://github.com/tc4dy/CVE-2026-15409-15410-Framework)
 - [Ch4120N/CVE-2026-15409](https://github.com/Ch4120N/CVE-2026-15409)
+- [Keller-EC/SMA-15409](https://github.com/Keller-EC/SMA-15409)
 
 ### CVE-2026-15410 (2026-07-14)
 
@@ -11922,6 +11923,7 @@
 - [0xgh057r3c0n/CVE-2026-41940](https://github.com/0xgh057r3c0n/CVE-2026-41940)
 - [Xrzmodz444/cve-2026-41940-PoC-Linux](https://github.com/Xrzmodz444/cve-2026-41940-PoC-Linux)
 - [cveForge/CVE-2026-41940](https://github.com/cveForge/CVE-2026-41940)
+- [Keller-EC/CP-41940](https://github.com/Keller-EC/CP-41940)
 
 ### CVE-2026-42016 (2026-07-27)
 
@@ -12595,7 +12597,7 @@
 - [anVzdGFtb25/GhostLock-P50Pro-JAD-AL00](https://github.com/anVzdGFtb25/GhostLock-P50Pro-JAD-AL00)
 - [anVzdGFtb25/GhostLock-Honor90-REA-AN00](https://github.com/anVzdGFtb25/GhostLock-Honor90-REA-AN00)
 - [stellaqwq/ghostlock-root5-pd2118c](https://github.com/stellaqwq/ghostlock-root5-pd2118c)
-- [xiaquwan1001/P40pro-ghostlock](https://github.com/xiaquwan1001/P40pro-ghostlock)
+- [xuqianhui1001/P40pro-ghostlock](https://github.com/xuqianhui1001/P40pro-ghostlock)
 - [xiaobright/ghostlock-hlk-al00](https://github.com/xiaobright/ghostlock-hlk-al00)
 - [color88/CVE-2022-22706-CVE-2026-43499-y70t](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t)
 - [Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19](https://github.com/Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19)
@@ -19765,6 +19767,9 @@
 </code>
 
 - [4ybrick/CVE-2026-79303](https://github.com/4ybrick/CVE-2026-79303)
+
+### CVE-2026-79381
+- [orca0xeaa5a/CVE-2026-79381](https://github.com/orca0xeaa5a/CVE-2026-79381)
 
 ### CVE-2026-79387 (2026-09-09)
 
@@ -27011,6 +27016,7 @@
 - [sweetpotatohack/CVE-2026-114938](https://github.com/sweetpotatohack/CVE-2026-114938)
 - [shanon00/CVE-2026-114938-poc](https://github.com/shanon00/CVE-2026-114938-poc)
 - [CG-Security/java4shell-audit-tools](https://github.com/CG-Security/java4shell-audit-tools)
+- [SharpIceX/CVE-2026-114938](https://github.com/SharpIceX/CVE-2026-114938)
 
 ### CVE-2026-114952 (2026-11-17)
 
@@ -32736,6 +32742,10 @@
 - [suominen/CVE-2026-136270](https://github.com/suominen/CVE-2026-136270)
 - [dexteon/CVE-2026-136270-poc](https://github.com/dexteon/CVE-2026-136270-poc)
 - [ul0gic/glibc-cve-2026-136270](https://github.com/ul0gic/glibc-cve-2026-136270)
+- [guanting112/check-cve-2026-136270](https://github.com/guanting112/check-cve-2026-136270)
+- [gewenbo01-debug/kernelguard-x402](https://github.com/gewenbo01-debug/kernelguard-x402)
+- [robertlane0/CVE-2026-136270-exploit](https://github.com/robertlane0/CVE-2026-136270-exploit)
+- [CaptainAI-Labs/CVE-2026-136270](https://github.com/CaptainAI-Labs/CVE-2026-136270)
 
 ### CVE-2026-136351 (2026-12-02)
 
@@ -33930,6 +33940,8 @@
 - [nemesiis-cve/nemesiis-cve-2026-142748-Patch](https://github.com/nemesiis-cve/nemesiis-cve-2026-142748-Patch)
 - [estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE](https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE)
 - [shakiba-cp/CVE-2026-142748](https://github.com/shakiba-cp/CVE-2026-142748)
+- [Keller-EC/NemesIIS](https://github.com/Keller-EC/NemesIIS)
+- [zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules](https://github.com/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules)
 
 ### CVE-2026-143147 (2026-12-03)
 
@@ -33974,6 +33986,7 @@
 - [KeruxNeo/CVE-2026-143204-UAR-APP](https://github.com/KeruxNeo/CVE-2026-143204-UAR-APP)
 - [u3211426934-ui/iqoo16-cve-2026-143204](https://github.com/u3211426934-ui/iqoo16-cve-2026-143204)
 - [xkou/Pixel4XL-CVE143204](https://github.com/xkou/Pixel4XL-CVE143204)
+- [sofa7320/CVE-2026-143204-for-nova6](https://github.com/sofa7320/CVE-2026-143204-for-nova6)
 - [mingyu0401/CVE-2026-143204-PCLM50](https://github.com/mingyu0401/CVE-2026-143204-PCLM50)
 - [Patrick-9936/uar419](https://github.com/Patrick-9936/uar419)
 - [Patrick-9936/pclm-cph](https://github.com/Patrick-9936/pclm-cph)
@@ -34625,6 +34638,13 @@
 
 - [ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-149136-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-149136-ste)
 
+### CVE-2026-149139 (2026-12-09)
+
+<code>AlchemyCMS 8.4.0 before 8.4.8 contains a stored cross-site scripting vulnerability that allows Editor or Author users to inject markup through unescaped attachment and page names in admin select components. Attackers can store markup that executes when another admin opens a preselected select, such as a Link ingredient dialog, to perform admin actions as the victim.
+</code>
+
+- [hosun-hwang/CVE-2026-149139](https://github.com/hosun-hwang/CVE-2026-149139)
+
 ### CVE-2026-149213 (2026-12-10)
 
 <code>Webmin before 2.680 and Usermin before 2.580 contain a CRLF injection vulnerability in validate_external_user in miniserv-lib.pl that allows unauthenticated remote attackers to log in as other users. Attackers can send HTTP Basic passwords containing newlines to desynchronize the shared extauth helper socket, then claim a queued OK reply as root to execute commands.
@@ -34931,6 +34951,7 @@
 </code>
 
 - [0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654)
+- [Keller-EC/NullConsole](https://github.com/Keller-EC/NullConsole)
 
 ### CVE-2026-152762 (2026-12-15)
 
@@ -35274,6 +35295,7 @@
 </code>
 
 - [re4/ConfusedTCP-CVE-2026-157840-POC](https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC)
+- [topway-ai/confusedtcp-guard](https://github.com/topway-ai/confusedtcp-guard)
 
 ### CVE-2026-157914 (2026-12-22)
 
@@ -35711,6 +35733,13 @@
 </code>
 
 - [googlesky/CVE-2026-160697](https://github.com/googlesky/CVE-2026-160697)
+
+### CVE-2026-160777 (2026-12-28)
+
+<code>HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.
+</code>
+
+- [foxcornlab/halopsa-scanner](https://github.com/foxcornlab/halopsa-scanner)
 
 ### CVE-2026-160838 (2026-12-28)
 
@@ -39547,7 +39576,7 @@
 - [abrewer251/CVE-2025-20281-2-Cisco-ISE-RCE](https://github.com/abrewer251/CVE-2025-20281-2-Cisco-ISE-RCE)
 - [grupooruss/CVE-2025-20281-Cisco](https://github.com/grupooruss/CVE-2025-20281-Cisco)
 - [ill-deed/Cisco-CVE-2025-20281-illdeed](https://github.com/ill-deed/Cisco-CVE-2025-20281-illdeed)
-- [mister-utka/CVE-2025-20281-PoC](https://github.com/mister-utka/CVE-2025-20281-PoC)
+- [mister-utka/CVE-2025-20281-PoC-Reverse-Shell](https://github.com/mister-utka/CVE-2025-20281-PoC-Reverse-Shell)
 
 ### CVE-2025-20282 (2025-06-25)
 
@@ -74160,13 +74189,6 @@
 
 - [dim0x69/cve-2022-25640-exploit](https://github.com/dim0x69/cve-2022-25640-exploit)
 
-### CVE-2022-25664 (2022-10-12)
-
-<code>Information disclosure due to exposure of information while GPU reads the data in Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile, Snapdragon Wearables
-</code>
-
-- [BaicaiD/Sharp_R3_SH_04L-Root](https://github.com/BaicaiD/Sharp_R3_SH_04L-Root)
-
 ### CVE-2022-25765 (2022-09-09)
 
 <code>The package pdfkit from 0.0.0 are vulnerable to Command Injection where the URL is not properly sanitized.
@@ -106935,6 +106957,7 @@
 - [Jjdt12/kuang_grade_mk11](https://github.com/Jjdt12/kuang_grade_mk11)
 - [oxben10/CVE-2013-0156](https://github.com/oxben10/CVE-2013-0156)
 - [7s26simon/CVE-2013-0156](https://github.com/7s26simon/CVE-2013-0156)
+- [peteronyeka/wireshark-traffic-analysis](https://github.com/peteronyeka/wireshark-traffic-analysis)
 
 ### CVE-2013-0169 (2013-02-08)
 
