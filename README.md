@@ -5606,6 +5606,7 @@
 - [TreRB/ai-ide-config-guard](https://github.com/TreRB/ai-ide-config-guard)
 - [Perufitlife/dotclaude-security](https://github.com/Perufitlife/dotclaude-security)
 - [abhishek2512mishra/claude-code-security-audit](https://github.com/abhishek2512mishra/claude-code-security-audit)
+- [quorumpulse/audit-action](https://github.com/quorumpulse/audit-action)
 
 ### CVE-2026-21857 (2026-01-07)
 
@@ -7063,6 +7064,7 @@
 
 - [InformatiquePro/Unlock_Samsung](https://github.com/InformatiquePro/Unlock_Samsung)
 - [console-ramoops/m55s-unlock-research](https://github.com/console-ramoops/m55s-unlock-research)
+- [NoNameBuilder/oneunlock](https://github.com/NoNameBuilder/oneunlock)
 
 ### CVE-2026-25512 (2026-02-04)
 
@@ -12381,6 +12383,7 @@
 - [lyu323/v2301a-one-tap-root](https://github.com/lyu323/v2301a-one-tap-root)
 - [HarshalR8/dfroot-s21-ultra-snapdragon](https://github.com/HarshalR8/dfroot-s21-ultra-snapdragon)
 - [shini159/vivo-iqoo-root-kernel-lt-6.6.138](https://github.com/shini159/vivo-iqoo-root-kernel-lt-6.6.138)
+- [Sayan201/dfroot-pipa](https://github.com/Sayan201/dfroot-pipa)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -16558,6 +16561,13 @@
 </code>
 
 - [googlesky/CVE-2026-61534](https://github.com/googlesky/CVE-2026-61534)
+
+### CVE-2026-61539 (2026-08-21)
+
+<code>Xinference is an inference API for running open-source, speech, and multimodal models. In 2.5.0 and earlier, Xinference passes attacker-influenced Llama3 tool-call output to eval() in xinference/model/llm/tool_parsers/llama3_tool_parser.py and xinference/model/llm/utils.py. Requests to /v1/chat/completions with a tools field flow through xinference/api/restful_api.py, xinference/model/llm/transformers/core.py, handle_chat_result_non_streaming(), and _post_process_completion() before extract_tool_calls() or _eval_llama3_chat_arguments() evaluates the model-generated Python expression. An unauthenticated remote attacker can influence that output through a crafted prompt and execute commands in the Xinference server process context. This issue is fixed in version 2.7.0.
+</code>
+
+- [Konata0223/yasa-nday-repro-2026](https://github.com/Konata0223/yasa-nday-repro-2026)
 
 ### CVE-2026-61547 (2026-11-10)
 
@@ -23105,6 +23115,7 @@
 - [R0rt1z2/CVE-2026-99491](https://github.com/R0rt1z2/CVE-2026-99491)
 - [SuTeCH007/DirtyVivo](https://github.com/SuTeCH007/DirtyVivo)
 - [zhaoxuya520/JANUS-KSU-kaixin-yili](https://github.com/zhaoxuya520/JANUS-KSU-kaixin-yili)
+- [nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols](https://github.com/nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -29455,6 +29466,13 @@
 
 - [im0xfay/CVE-2026-126542](https://github.com/im0xfay/CVE-2026-126542)
 
+### CVE-2026-126605 (2026-11-24)
+
+<code>Authentication bypass in the Face ID app lock in Proton Pass for iOS before v. 1.21.1 allows an attacker with physical access to an already unlocked device to open vault items behind the lock screen via VoiceOver, leading to the disclosure and modification of stored credentials.
+</code>
+
+- [S-cpu3/CVE-2026-126605](https://github.com/S-cpu3/CVE-2026-126605)
+
 ### CVE-2026-126635 (2026-12-03)
 
 <code>Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache Camel OData component.\n\n\n\nThis issue affects Apache Camel: from 4.23.0 before 4.24.0.\n\n\n\nIn an integration returning an OData result through the default servlet HTTP binding, the authentication that the camel-odata endpoint generates from its configured Basic or Bearer options can be copied into the originating exchange and emitted to the caller as an HTTP response header. The remote OData service does not need to reflect it. Exposure requires the endpoint to have backend authentication configured and a response path that does not strip the added header. The fix keeps the internal OData request headers out of the mapped result so the configured credentials are not returned to the caller.\n\n\n\nUpgrade to Apache Camel 4.24.0, which fixes the issue.
@@ -31636,7 +31654,7 @@
 
 ### CVE-2026-134822 (2026-11-22)
 
-<code>Sustainsys.Saml2 before 1.0.4 and 2.x before 2.11.1 contains an improper signature verification vulnerability that allows attackers to tamper with signed parameters by exploiting mis-parsing in CheckSignature() of Saml2RedirectBinding.cs. Attackers can append data after an extra '=' in RelayState of an intercepted or replayed Redirect-binding message, causing applications to trust the tampered value.
+<code>Sustainsys.Saml2 before 1.0.4 and 2.x before 2.11.1 contains an improper signature verification vulnerability that allows attackers to tamper with signed parameters by exploiting mis-parsing in CheckSignature() of Saml2RedirectBinding.cs. Attackers can append data after an extra '=' in RelayState of an intercepted or replayed Redirect-binding message, causing applications that trust the RelayState value of a signed message to accept the tampered value.
 </code>
 
 - [googlesky/CVE-2026-134822](https://github.com/googlesky/CVE-2026-134822)
@@ -32759,6 +32777,10 @@
 - [sweetpotatohack/CVE-2026-136270](https://github.com/sweetpotatohack/CVE-2026-136270)
 - [ashrafzaryouh/CVE-2026-136270](https://github.com/ashrafzaryouh/CVE-2026-136270)
 - [Ridter/CVE-2026-136270](https://github.com/Ridter/CVE-2026-136270)
+- [ylh440104/CVE-2026-136270](https://github.com/ylh440104/CVE-2026-136270)
+- [Faton6/CVE-2026-136270](https://github.com/Faton6/CVE-2026-136270)
+- [0xSalik/glibchit](https://github.com/0xSalik/glibchit)
+- [oz9un/CVE-2026-136270](https://github.com/oz9un/CVE-2026-136270)
 
 ### CVE-2026-136351 (2026-12-02)
 
@@ -33969,6 +33991,8 @@
 - [shakiba-cp/CVE-2026-142748](https://github.com/shakiba-cp/CVE-2026-142748)
 - [Keller-EC/NemesIIS](https://github.com/Keller-EC/NemesIIS)
 - [zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules](https://github.com/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules)
+- [Globules/CVE-2026-142748-NemesIIS](https://github.com/Globules/CVE-2026-142748-NemesIIS)
+- [t3jo/nemesiis-threat-hunt](https://github.com/t3jo/nemesiis-threat-hunt)
 
 ### CVE-2026-143147 (2026-12-03)
 
@@ -35324,6 +35348,7 @@
 - [re4/ConfusedTCP-CVE-2026-157840-POC](https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC)
 - [topway-ai/confusedtcp-guard](https://github.com/topway-ai/confusedtcp-guard)
 - [mahdi-salmanzade/CVE-2026-157840](https://github.com/mahdi-salmanzade/CVE-2026-157840)
+- [scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840](https://github.com/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840)
 
 ### CVE-2026-157914 (2026-12-22)
 
@@ -35331,13 +35356,6 @@
 </code>
 
 - [dinosn/CVE-2026-157914](https://github.com/dinosn/CVE-2026-157914)
-
-### CVE-2026-158040 (2026-12-22)
-
-<code>Inclusion of functionality from an untrusted control sphere in the model loading component in Amazon Deep Java Library before 0.39.0 might allow a context-dependent actor to execute arbitrary code in the process that loads the model via a model package that bundles precompiled Java classes or JAR files.\n\n\n\nTo remediate this issue, users should upgrade to version 0.39.0 or later. In 0.39.0 and later, classes bundled in a model package are loaded only when DJL_LOAD_BUNDLED_CLASSES or -Dai.djl.load_bundled_classes is set, which should be enabled only for models from trusted sources.
-</code>
-
-- [xnamishx/djl-serving-customoplibrary-rce](https://github.com/xnamishx/djl-serving-customoplibrary-rce)
 
 ### CVE-2026-158243 (2026-12-22)
 
@@ -35908,6 +35926,21 @@
 </code>
 
 - [ashrafzaryouh/CVE-2026-162357](https://github.com/ashrafzaryouh/CVE-2026-162357)
+- [Quaerendir/cve-2026-162357-unifi-os-audit](https://github.com/Quaerendir/cve-2026-162357-unifi-os-audit)
+
+### CVE-2026-162435 (2026-12-30)
+
+<code>Pangolin before 1.29.0 contains an authentication bypass vulnerability in isPathAllowed() path rule matching that allows unauthenticated attackers to evade resource authentication by using ..; path segments. Attackers can request paths like /public/..;/admin/ that match a Bypass Auth rule while servlet containers such as Tomcat route them to protected backend resources.
+</code>
+
+- [superslop/CVE-2026-162435](https://github.com/superslop/CVE-2026-162435)
+
+### CVE-2026-162436 (2026-12-30)
+
+<code>MediaMTX 1.6.0 before 1.22.0 contains an authentication bypass vulnerability in Path.validate() that converts deprecated per-path credentials into rules matching every path for all_others entries. Unauthenticated remote clients can read protected live streams, play back recordings, and publish to protected paths without configured credentials or IP restrictions.
+</code>
+
+- [superslop/CVE-2026-162436](https://github.com/superslop/CVE-2026-162436)
 
 ### CVE-2026-162442 (2026-12-30)
 
@@ -35915,6 +35948,20 @@
 </code>
 
 - [MohamedXploit/CVE-2026-162442](https://github.com/MohamedXploit/CVE-2026-162442)
+
+### CVE-2026-162538 (2026-12-30)
+
+<code>Formbricks before 4.7.0 contains a missing authentication vulnerability in the Google Sheets OAuth callback route that allows unauthenticated attackers to modify another tenant's integration via the state parameter. Attackers who know an environment id can reset the integration to delete survey-to-spreadsheet mappings or bind their own Google account to capture survey responses.
+</code>
+
+- [superslop/CVE-2026-162538](https://github.com/superslop/CVE-2026-162538)
+
+### CVE-2026-162579 (2026-12-30)
+
+<code>Dograh before 1.56.0 contains an incorrect permission assignment vulnerability in its MinIO storage backend that grants anonymous users write, delete and list access on the voice-audio bucket. Unauthenticated attackers can send requests to the proxied /voice-audio/ path to list, upload, overwrite and delete call recordings, transcripts and knowledge base files.
+</code>
+
+- [superslop/CVE-2026-162579](https://github.com/superslop/CVE-2026-162579)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -37304,6 +37351,7 @@
 - [dc04265/CVE-2025-5548-Practica-Modulo-6](https://github.com/dc04265/CVE-2025-5548-Practica-Modulo-6)
 - [libeazu/CVE-2025-5548](https://github.com/libeazu/CVE-2025-5548)
 - [jessoan/CVE-2025-5548](https://github.com/jessoan/CVE-2025-5548)
+- [saulftw/stack-bof-freefloat-cve-2025-5548](https://github.com/saulftw/stack-bof-freefloat-cve-2025-5548)
 
 ### CVE-2025-5640 (2025-06-05)
 
@@ -69186,6 +69234,7 @@
 - [TAVARDT-France/http2-kernel-dos-resilience-checker-fr](https://github.com/TAVARDT-France/http2-kernel-dos-resilience-checker-fr)
 - [TAVARDT-Italia/http2-kernel-dos-resilience-checker-it](https://github.com/TAVARDT-Italia/http2-kernel-dos-resilience-checker-it)
 - [efekirbas/CVE-2023-44487-PoC](https://github.com/efekirbas/CVE-2023-44487-PoC)
+- [danieljohnmorris/rattle-h2](https://github.com/danieljohnmorris/rattle-h2)
 
 ### CVE-2023-44758 (2023-10-06)
 
