@@ -556,6 +556,7 @@
 - [JoakimBulow/CVE-2026-1337](https://github.com/JoakimBulow/CVE-2026-1337)
 - [George0Papasotiriou/CVE-2026-1337-AI-Coding-Assistant-Prompt-Injection-to-Sandbox-Escape](https://github.com/George0Papasotiriou/CVE-2026-1337-AI-Coding-Assistant-Prompt-Injection-to-Sandbox-Escape)
 - [primatelab/bash2shell](https://github.com/primatelab/bash2shell)
+- [L11UM/CVE-2026-1337](https://github.com/L11UM/CVE-2026-1337)
 
 ### CVE-2026-1357 (2026-02-11)
 
@@ -4626,6 +4627,7 @@
 - [SonOfABot/-CVE-2026-18963-POC](https://github.com/SonOfABot/-CVE-2026-18963-POC)
 - [hardeep-sudo/Keycloak-CVE-2026-18963-Exploit](https://github.com/hardeep-sudo/Keycloak-CVE-2026-18963-Exploit)
 - [orevim/CVE-2026-18963-PoC](https://github.com/orevim/CVE-2026-18963-PoC)
+- [Boybelajar/CVE-2026-18963_-_consentchain](https://github.com/Boybelajar/CVE-2026-18963_-_consentchain)
 
 ### CVE-2026-19089 (2026-08-10)
 
@@ -5062,6 +5064,7 @@
 - [Het-Kalariya/CVE-2026-20253](https://github.com/Het-Kalariya/CVE-2026-20253)
 - [NSK-394/owasp-nettacker-contribution](https://github.com/NSK-394/owasp-nettacker-contribution)
 - [ivanesk315/CVE-2026-20253](https://github.com/ivanesk315/CVE-2026-20253)
+- [itstarsec/CVE-2026-20253](https://github.com/itstarsec/CVE-2026-20253)
 
 ### CVE-2026-20262 (2026-06-15)
 
@@ -12678,6 +12681,8 @@
 - [donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9](https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9)
 - [Siu-Leung/vivo-x200-ultra-ksu-research](https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research)
 - [Karitsu2281/honor400-dny-nx9-temp-root](https://github.com/Karitsu2281/honor400-dny-nx9-temp-root)
+- [GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock](https://github.com/GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock)
+- [CNHanhan/ghostlock54-OPPO-K11-5G](https://github.com/CNHanhan/ghostlock54-OPPO-K11-5G)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -15015,6 +15020,7 @@
 - [Subtle-profound/ExtractKit-53361](https://github.com/Subtle-profound/ExtractKit-53361)
 - [AwesomeHyper/CVE-2026-53361](https://github.com/AwesomeHyper/CVE-2026-53361)
 - [woshigenm/CVE-2026-53361](https://github.com/woshigenm/CVE-2026-53361)
+- [cardkejm/HesRoot](https://github.com/cardkejm/HesRoot)
 
 ### CVE-2026-53362 (2026-07-04)
 
@@ -20099,6 +20105,13 @@
 
 - [abraxas/CVE-2026-81648](https://github.com/abraxas/CVE-2026-81648)
 
+### CVE-2026-81735 (2026-08-27)
+
+<code>startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a run_command tool that hands its caller-supplied command string to promisify(child_process.exec), so any unauthenticated client able to reach the port could run arbitrary commands as the user running the server, and the filesystem server exposed its file read and write tools on the same terms. The listen default became 127.0.0.1 in commit c2ad42e3eb9b27830db41a3e6f51ca7179d9b168; the package version stayed at 1.2.4 across that change, so the boundary is the commit rather than a release.
+</code>
+
+- [koalstingkdelaney-gif/ghostcorp-ui-tars-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-ui-tars-mitigation)
+
 ### CVE-2026-81780 (2026-08-31)
 
 <code>Unauthenticated Arbitrary File Upload in Hash Form &lt;= 1.4.2 versions.
@@ -21506,6 +21519,7 @@
 - [cveForge/CVE-2026-90436](https://github.com/cveForge/CVE-2026-90436)
 - [mprunet/axis1.4-cve-2026-90436-backport](https://github.com/mprunet/axis1.4-cve-2026-90436-backport)
 - [sweetpotatohack/CVE-2026-90436](https://github.com/sweetpotatohack/CVE-2026-90436)
+- [koalstingkdelaney-gif/ghostcorp-citrix-cem-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-citrix-cem-mitigation)
 
 ### CVE-2026-90817 (2026-09-20)
 
@@ -22734,7 +22748,7 @@
 - [quyicheng03-boop/CVE-2026-98260-nezha-android](https://github.com/quyicheng03-boop/CVE-2026-98260-nezha-android)
 - [sganggs/CVE-2026-98260-BRM-AN00](https://github.com/sganggs/CVE-2026-98260-BRM-AN00)
 - [janewas/cve-2026-98260-vivo-gki-research](https://github.com/janewas/cve-2026-98260-vivo-gki-research)
-- [kzktor/ic-timer-lpe](https://github.com/kzktor/ic-timer-lpe)
+- [chiribana/ic-timer-lpe](https://github.com/chiribana/ic-timer-lpe)
 - [addxemmm/CVE-2026-98260-pudding-android](https://github.com/addxemmm/CVE-2026-98260-pudding-android)
 - [AzirX1337/CVE-2026-98260-OnePlus16-PYB110-Jailbreak](https://github.com/AzirX1337/CVE-2026-98260-OnePlus16-PYB110-Jailbreak)
 - [Lw5959/xring-cve-2026-98260](https://github.com/Lw5959/xring-cve-2026-98260)
@@ -22931,6 +22945,7 @@
 - [woshigenm/CVE-2026-98499](https://github.com/woshigenm/CVE-2026-98499)
 - [Cast131/uhidroot](https://github.com/Cast131/uhidroot)
 - [AwesomeHyper/CVE-2026-98499-ext](https://github.com/AwesomeHyper/CVE-2026-98499-ext)
+- [sothothaefanyl-collab/nx809j-temp-root](https://github.com/sothothaefanyl-collab/nx809j-temp-root)
 
 ### CVE-2026-98937 (2026-10-23)
 
@@ -26750,7 +26765,7 @@
 - [asisamko/cve-2026-114015-bruce](https://github.com/asisamko/cve-2026-114015-bruce)
 - [viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64](https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64)
 - [xiki45/loon-cve114015-mitm](https://github.com/xiki45/loon-cve114015-mitm)
-- [nhutHao05/mdm-mitm-windows-assets](https://github.com/nhutHao05/mdm-mitm-windows-assets)
+- [OyamaMeek/CVE-2026-114015](https://github.com/OyamaMeek/CVE-2026-114015)
 
 ### CVE-2026-114101 (2026-10-21)
 
@@ -29240,6 +29255,7 @@
 
 - [Augmaster/POC-CVE-2026-125615](https://github.com/Augmaster/POC-CVE-2026-125615)
 - [Christbowel/movabletype2shell](https://github.com/Christbowel/movabletype2shell)
+- [koalstingkdelaney-gif/ghostcorp-movabletype-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-movabletype-mitigation)
 
 ### CVE-2026-125632 (2026-12-22)
 
@@ -30873,7 +30889,6 @@
 - [hackpatato/CVE-2026-132825-poc](https://github.com/hackpatato/CVE-2026-132825-poc)
 - [googlesky/CVE-2026-132825](https://github.com/googlesky/CVE-2026-132825)
 - [sweetpotatohack/CVE-2026-132825](https://github.com/sweetpotatohack/CVE-2026-132825)
-- [david-botelho-mariano/CVE-2026-132825](https://github.com/david-botelho-mariano/CVE-2026-132825)
 
 ### CVE-2026-132828 (2026-12-03)
 
@@ -33091,13 +33106,6 @@
 
 - [googlesky/CVE-2026-137390](https://github.com/googlesky/CVE-2026-137390)
 
-### CVE-2026-137688 (2026-12-22)
-
-<code>A flaw was found in QEMU's vhost-net implementation. A guest with a virtio-net device on the vhost-net data path can re-arm a virtqueue whose rings QEMU has already freed, causing the host kernel's vhost worker to write used-ring entries into freed QEMU heap memory, including a guest-chosen buffer index and length. This could lead to a denial of service or host code execution.
-</code>
-
-- [afdulfauzan/cve-2026-137688-poc](https://github.com/afdulfauzan/cve-2026-137688-poc)
-
 ### CVE-2026-137719 (2026-12-09)
 
 <code>**unsupported-when-assigned** An uncontrolled Search Path Element in ASUS Touchpad driver package, allows a local, low-privileged user to execute arbitrary code with SYSTEM privileges via a crafted library placed in a user-writable installation staging directory. (This issue affects the following ASUS laptop models: X751MA/X751MD, T200TA, T300FA, X205TA/X205TAW, X453MA, T100TAF, UX303LAB/UX303LNB, T300CHI/T300CHIA, UX305FA, X553MA, T100TAL, X455LAB/X455LDB/X455LNB, TP550LAB/TP550LJ, TP300LA/TP300LD, Q502LAB, X751LAB/X751LDB/X751LNB, X751SA/X751SJ/X751SV, X555LAB/X555LDB/X555LNB, TP300LAB/TP300LDB/TP300LJ, Q302LAB, N551ZU, T100CHI, GL552JX, TP500LAB/TP500LB, N751JX/N751JW, UX301LAB, X555LJ/X555LB/X555LF, X302LA/X302LJ, X550MJ, X751MJ, X455LJ/X455LF/X455LB, N501JW, G501JW, X751LJ/X751LB/X751LX, X450MJ, N551JX/N551JW, T100TAN, G771JW, K401LB, K501LB/K501LX, X550JF/X550JX, UX305LA, E402MA/E502MA, T100HAF, UX303LB, G551JX/G551JW, N551JB, X555LI, Q551LB, X450JB, Z450LA, X555DA/X555DG, X555YA/X555YI, P552SJ/P452SJ/P452SA/P552SA, T100HA, Z550MA, E403SA, E202SA, UX303UA/UX303UB, T100HAN, GX700VO, E205SA, X751LJC, X751YI, X455YI/X455YA, X456UA/X456UJ/X456UF/X456UB, X556UA/X556UB/X556UJ/X556UF, GL552VW, N552VX, T301CA, X555UA/X555UJ/X555UB/X555UF, K501UB/K501UX, G752VL/G752VY/G752VT, UX305CA, X453SA/X553SA, N551VW, G551VW, Q503UA, E402SA/E502SA, X555SJ, Q552UB, TP300UA/Q302UA, GL752VW, X756UA/X756UB/X756UJ/X756UX, UX305UA, TP501UA/TP501UB, TP301UA/TP301UJ/Q303UA, N552VW, P453UA/P453UJ, K401UB, X302UA/X302UJ, P553UA/P553UJ, E200HA, N501VW, G501VW, N752VX, X550WA/X550WE/X550WAK/X550WEK, X540LA/X540LJ, X540SA/X540SAA, X540SC/X540SCA, PU403UA/PU403UF, X550ZE/X550ZA, P452LA/P452LJ, P552LA/P552LJ, X302UV, X456UAM/X456UV/X456UR/X456UQ, X556UAM/X556UQ/X556UR/X556UV, K501UQ/K501UXM/K501UW, X756UAM/X756UV, K401UQ, X756UQ/X756UXM/X756UW, T100CHIN, TP501UAM/TP501UQ, X540YA, X555QG/X555QA/X555BP/X555BA, X540UP, X550IU, X556UQK/X556UAK, K401UQK, X756UAK/X756UVK, X756UQK/X756UXK/X756UWK, TP501UAK/TP501UQK, P2540UA/P2540UV, P4540UQ, X556URK, E402BA/E402BP, B9440UA/B9440UAV, X550VQ, X751NA/X751NV, P2440UA/P2440UQ, X751BP, X550VXK, P5440UA/P5340UA/P5340UF/P5240UA/P5240UF/P5440UF, T103HAF, X550IK, E402WA, X411UF, W700G3P.)\n\nRefer to the 'End-of-Life Notice for ASUS Touchpad Driver' section on the ASUS Security Advisory for more information.
@@ -33239,6 +33247,7 @@
 </code>
 
 - [foxcornlab/servicenow-scanner](https://github.com/foxcornlab/servicenow-scanner)
+- [koalstingkdelaney-gif/ghostcorp-servicenow-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-servicenow-mitigation)
 
 ### CVE-2026-138444 (2026-11-29)
 
@@ -34724,6 +34733,9 @@
 
 - [dark-argus/CVE-2026-149254](https://github.com/dark-argus/CVE-2026-149254)
 
+### CVE-2026-149358
+- [koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation)
+
 ### CVE-2026-149431 (2026-12-10)
 
 <code>SiYuan before 3.9.0 contains a code execution vulnerability that allows web-based attackers to run JavaScript by forging clipboard content containing a JavaScript query embed. When a victim pastes the forged embed into a document, its code executes in the Node-enabled desktop renderer without any separate action to run it.
@@ -35015,6 +35027,8 @@
 
 - [0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654)
 - [Keller-EC/NullConsole](https://github.com/Keller-EC/NullConsole)
+- [foxcornlab/sonicwall-sma1000-scanner](https://github.com/foxcornlab/sonicwall-sma1000-scanner)
+- [koalstingkdelaney-gif/ghostcorp-sma1000-remediation](https://github.com/koalstingkdelaney-gif/ghostcorp-sma1000-remediation)
 
 ### CVE-2026-152762 (2026-12-15)
 
@@ -35606,7 +35620,7 @@
 
 ### CVE-2026-160414 (2026-12-26)
 
-<code>OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authenticate through /app/login or the loginuser function to read, download, and modify signer documents and change the password to take over the account.
+<code>OpenSign 1.8.0 through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authenticate through /app/login or the loginuser function to read, download, and modify signer documents and change the password to take over the account.
 </code>
 
 - [Christbowel/CVE-2026-160414-POC](https://github.com/Christbowel/CVE-2026-160414-POC)
@@ -35770,6 +35784,7 @@
 </code>
 
 - [foxcornlab/papercut-scanner](https://github.com/foxcornlab/papercut-scanner)
+- [koalstingkdelaney-gif/ghostcorp-papercut-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-papercut-mitigation)
 
 ### CVE-2026-160639 (2026-12-27)
 
@@ -35819,6 +35834,7 @@
 </code>
 
 - [foxcornlab/halopsa-scanner](https://github.com/foxcornlab/halopsa-scanner)
+- [koalstingkdelaney-gif/ghostcorp-halopsa-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation)
 
 ### CVE-2026-160838 (2026-12-28)
 
@@ -57237,7 +57253,7 @@
 </code>
 
 - [Kayiyan/CVE-2024-37084-Poc](https://github.com/Kayiyan/CVE-2024-37084-Poc)
-- [vuhz/CVE-2024-37084](https://github.com/vuhz/CVE-2024-37084)
+- [lynaere/CVE-2024-37084](https://github.com/lynaere/CVE-2024-37084)
 
 ### CVE-2024-37085 (2024-06-25)
 
