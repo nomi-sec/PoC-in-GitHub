@@ -12681,11 +12681,11 @@
 - [xulubin/ghostlock-research](https://github.com/xulubin/ghostlock-research)
 - [sheanly/zte-z2359-root-](https://github.com/sheanly/zte-z2359-root-)
 - [Lasar105ch/ghostlock-y2s](https://github.com/Lasar105ch/ghostlock-y2s)
-- [donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9](https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9)
 - [Siu-Leung/vivo-x200-ultra-ksu-research](https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research)
 - [Karitsu2281/honor400-dny-nx9-temp-root](https://github.com/Karitsu2281/honor400-dny-nx9-temp-root)
 - [GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock](https://github.com/GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock)
 - [CNHanhan/ghostlock54-OPPO-K11-5G](https://github.com/CNHanhan/ghostlock54-OPPO-K11-5G)
+- [Sasni/s25-ayb4-temproot](https://github.com/Sasni/s25-ayb4-temproot)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -20120,6 +20120,7 @@
 </code>
 
 - [koalstingkdelaney-gif/ghostcorp-ui-tars-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-ui-tars-mitigation)
+- [ManoelVictorD/mcp-sem-porta-aberta](https://github.com/ManoelVictorD/mcp-sem-porta-aberta)
 
 ### CVE-2026-81780 (2026-08-31)
 
@@ -34039,13 +34040,6 @@
 - [Globules/CVE-2026-142748-NemesIIS](https://github.com/Globules/CVE-2026-142748-NemesIIS)
 - [t3jo/nemesiis-threat-hunt](https://github.com/t3jo/nemesiis-threat-hunt)
 
-### CVE-2026-143147 (2026-12-03)
-
-<code>In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: keep XFRM headers out of corked skb lengths\n\n__ip_append_data() allocates space for dst.header_len in the first skb,\nbut includes that space in skb-&gt;len until __ip_make_skb() pulls it.\nFragment accounting uses an MTU that already excludes the XFRM headers.\nAs a result, the next skb can have a fraggap larger than its capped\ndatalen, and skb_copy_and_csum_bits() can overwrite its shared info.\n\nFor example, five AH tunnel states can reserve 500 bytes while leaving\nan effective MTU of 348. With 40 bytes of IPv4 options, the second skb\nhas room for 288 bytes of fragment data but receives a 500-byte gap\ncopy. The overwritten shared info is subsequently consumed by the skb\nrelease paths.\n\nReserve the XFRM headers together with the link-layer headroom instead.\nThis keeps skb-&gt;len, the gap-copy offsets and the trim lengths relative\nto the IPv4 packet throughout corking. The network and transport header\naddresses and the headroom available to XFRM at output are unchanged.\nBoth paged and linear allocations, including subsequent corked appends,\nuse the corrected accounting.
-</code>
-
-- [tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1](https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1)
-
 ### CVE-2026-143152 (2026-12-03)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: do not coalesce segments after FIN\n\nA FIN consumes a sequence number. If another FIN segment is coalesced\ninto an skb that already carries FIN, end_seq advances to account for\nthe additional FIN, but tcp_flags still contains only one FIN bit.\n\nWhen the preceding gap is filled and tcp_ofo_queue() processes the\ncoalesced skb, rcv_nxt advances to the skb's end_seq. When the receive\npath consumes all data in the skb, copied_seq advances by the data\nlength and one sequence number for FIN. If three or more FIN segments\nhave been coalesced into one skb, tcp_inq() can still return a positive\nvalue after the receive queue becomes empty and the SOCK_DONE adjustment\nis applied.\n\nTCP_ZEROCOPY_RECEIVE is another consumer affected by this state.\ntcp_zerocopy_receive() takes its length from tcp_inq() and follows\nskb-&gt;next without checking for the end of the receive queue.\n\nSoftware kTLS receive is one consumer affected by this state. When\nstrp-&gt;copy_mode is false, tls_strp_msg_consume() calls the TCP helper\ntcp_read_done() to consume the current TLS record. In the reproducer,\ntcp_read_done() consumed the record data and one FIN before freeing the\nreceive skb.\n\nWhen kTLS looked for the next record, tcp_inq() reported at least\nTLS_HEADER_SIZE bytes even though the receive queue was empty.\ntcp_recv_skb() returned NULL, so tls_strp_load_anchor_with_queue() hit\nWARN_ON_ONCE() and returned without updating the anchor.\n\nSince tcp_inq() had reported at least TLS_HEADER_SIZE,\ntls_strp_read_sock() proceeded to tls_strp_check_queue_ok().\nskb_shinfo(strp-&gt;anchor)-&gt;frag_list still pointed to the freed receive\nskb. tls_strp_check_queue_ok() then read TCP_SKB_CB(first)-&gt;seq through\nthe stale pointer, causing a use-after-free.\n\nThe reproducer followed this call path:\n\n  tls_rx_rec_done()\n    tls_strp_msg_consume()\n      tcp_read_done()                       // frees the receive skb\n    tls_strp_check_rcv()\n      tls_strp_read_sock()\n        tls_strp_load_anchor_with_queue()   // returns after WARN_ON_ONCE()\n          tcp_recv_skb() == NULL\n        tls_strp_check_queue_ok()\n          TCP_SKB_CB(first)-&gt;seq            // reads the freed receive skb\n\nKASAN reported:\n\n  BUG: KASAN: slab-use-after-free in tls_strp_check_queue_ok.isra.0+0x5f/0x100\n  Read of size 4 at addr ffff888103169ca8 by task ktls-server/71\n  ...\n  Call Trace:\n   &lt;TASK&gt;\n   ...\n   tls_strp_check_queue_ok.isra.0+0x5f/0x100\n   tls_strp_check_rcv+0x2a9/0x400\n   ...\n   tls_sw_recvmsg+0x3ce/0xa10\n   ...\n   sock_recvmsg+0xea/0x100\n   __sys_recvfrom+0x142/0x1f0\n   ...\n   __x64_sys_recvfrom+0x76/0x90\n   do_syscall_64+0xdd/0x4a0\n   entry_SYSCALL_64_after_hwframe+0x77/0x7f\n   ...\n   &lt;/TASK&gt;\n  ...\n  Freed by task 71:\n   ...\n   napi_skb_cache_put+0x24/0xf0\n   skb_attempt_defer_free+0x183/0x3b0\n   tcp_read_done+0x2d4/0x340\n   tls_strp_msg_consume+0x45/0x80\n   tls_sw_recvmsg+0x3c4/0xa10\n   ...\n\nIn tcp_try_coalesce(), skip coalescing when the destination skb already\ncarries FIN. tcp_add_backlog() calls skb_try_coalesce() directly instead\nof using this helper, so add the same check there. Since both paths check\nonly the destination skb, a final segment carrying data and FIN can still\nbe coalesced into an skb without FIN when the other coalescing checks pass.
@@ -35295,6 +35289,7 @@
 </code>
 
 - [foxcornlab/catdv-scanner](https://github.com/foxcornlab/catdv-scanner)
+- [nysmb801/cs50-cybersecurity-final-project](https://github.com/nysmb801/cs50-cybersecurity-final-project)
 
 ### CVE-2026-156554 (2026-12-21)
 
@@ -35826,12 +35821,26 @@
 
 - [googlesky/CVE-2026-160639](https://github.com/googlesky/CVE-2026-160639)
 
+### CVE-2026-160650 (2026-12-28)
+
+<code>jupyter-mcp-server 0.22.1 before 2.2.6 contains a missing authorization vulnerability in the connect_to_jupyter MCP tool that lets callers repoint backend Jupyter configuration. Attackers able to invoke MCP tools can supply an attacker-controlled jupyter_url and jupyter_token to redirect notebook and code execution traffic and issue server-side requests.
+</code>
+
+- [ManoelVictorD/notebook-apontado-mcp](https://github.com/ManoelVictorD/notebook-apontado-mcp)
+
 ### CVE-2026-160651 (2026-12-28)
 
 <code>sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.
 </code>
 
 - [googlesky/CVE-2026-160651](https://github.com/googlesky/CVE-2026-160651)
+
+### CVE-2026-160654 (2026-12-28)
+
+<code>Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in ExpressionEvaluator.evaluate() that allows attackers to bypass assertNoForbiddenAccess() using non-literal computed property keys. Attackers can place a crafted .base file in a shared or synced vault to execute JavaScript with Node.js access when an MCP client queries it through the bases tool.
+</code>
+
+- [ManoelVictorD/cofre-que-executa](https://github.com/ManoelVictorD/cofre-que-executa)
 
 ### CVE-2026-160661 (2026-12-28)
 
@@ -35853,6 +35862,7 @@
 </code>
 
 - [superslop/CVE-2026-160695](https://github.com/superslop/CVE-2026-160695)
+- [ManoelVictorD/origem-que-mente](https://github.com/ManoelVictorD/origem-que-mente)
 
 ### CVE-2026-160697 (2026-12-28)
 
@@ -35952,6 +35962,13 @@
 </code>
 
 - [googlesky/CVE-2026-161355](https://github.com/googlesky/CVE-2026-161355)
+
+### CVE-2026-161558 (2026-12-29)
+
+<code>Gmail-MCP-Server 1.1.10 through 1.1.11 contains a path traversal vulnerability in the download_attachment tool handler that allows remote attackers to write files outside savePath via unsanitized attachment filenames. Attackers can email victims attachments with ../ sequences in filenames so the AI agent overwrites files like shell startup scripts, leading to code execution.
+</code>
+
+- [ManoelVictorD/atualizacao-que-nao-vem](https://github.com/ManoelVictorD/atualizacao-que-nao-vem)
 
 ### CVE-2026-161581 (2026-12-30)
 
@@ -36088,13 +36105,25 @@
 
 - [sbani/CVE-2026-162896-PoC](https://github.com/sbani/CVE-2026-162896-PoC)
 
-### CVE-2026-163456
+### CVE-2026-163456 (2026-12-31)
+
+<code>Ionize CMS through 1.0.8.1 contains a missing authentication vulnerability in the media file manager upload route that allows unauthenticated attackers to upload files by sending non-XHR requests that bypass admin checks. Attackers can send a multipart POST to admin/media/filemanager/upload to write allowed-extension files into the web-accessible files/ directory and overwrite existing files using replace=1.
+</code>
+
 - [zapstiko/CVE-2026-163456](https://github.com/zapstiko/CVE-2026-163456)
 
-### CVE-2026-163458
+### CVE-2026-163458 (2026-12-31)
+
+<code>Ionize CMS through 1.0.8.1 contains an improper authentication vulnerability in Auth::login() and Auth::xhr_login() that lets pending, unactivated accounts log in. Unauthenticated attackers can self-register an account with the pending role and log in via /admin/auth/login or /admin/auth/xhr_login to obtain an authenticated session.
+</code>
+
 - [zapstiko/CVE-2026-163458](https://github.com/zapstiko/CVE-2026-163458)
 
-### CVE-2026-163459
+### CVE-2026-163459 (2026-12-31)
+
+<code>Ionize CMS through 1.0.8.1 contains a mass assignment vulnerability in TagManager_User::process_data() that allows authenticated users to modify their role by submitting unfiltered POST fields. Attackers can submit the front-end profile form with id_role=1 to make their account a super-admin and gain full administrative control of the site.
+</code>
+
 - [zapstiko/CVE-2026-163459](https://github.com/zapstiko/CVE-2026-163459)
 
 ### CVE-2026-350234
@@ -51280,6 +51309,7 @@
 - [esskslifetech/PROTECTION2Shell](https://github.com/esskslifetech/PROTECTION2Shell)
 - [artnet82/CVE-2024-4577](https://github.com/artnet82/CVE-2024-4577)
 - [TrangTuanAnh/php2shell](https://github.com/TrangTuanAnh/php2shell)
+- [ahmedelsisii/cve-test](https://github.com/ahmedelsisii/cve-test)
 
 ### CVE-2024-4701 (2024-05-10)
 
@@ -51736,7 +51766,6 @@
 - [vkaushik-chef/regreSSHion](https://github.com/vkaushik-chef/regreSSHion)
 - [dgourillon/mitigate-CVE-2024-6387](https://github.com/dgourillon/mitigate-CVE-2024-6387)
 - [mrmtwoj/CVE-2024-6387](https://github.com/mrmtwoj/CVE-2024-6387)
-- [filipi86/CVE-2024-6387-Vulnerability-Checker](https://github.com/filipi86/CVE-2024-6387-Vulnerability-Checker)
 - [kubota/CVE-2024-6387-Vulnerability-Checker](https://github.com/kubota/CVE-2024-6387-Vulnerability-Checker)
 - [DimaMend/cve-2024-6387-poc](https://github.com/DimaMend/cve-2024-6387-poc)
 - [redux-sibi-jose/mitigate_ssh](https://github.com/redux-sibi-jose/mitigate_ssh)
@@ -85065,6 +85094,7 @@
 - [mehul82099/trojan-source-check](https://github.com/mehul82099/trojan-source-check)
 - [hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine](https://github.com/hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine)
 - [zoupeng-ai/gitguard](https://github.com/zoupeng-ai/gitguard)
+- [ta-amps/utf8-bidi-trojan-scan](https://github.com/ta-amps/utf8-bidi-trojan-scan)
 
 ### CVE-2021-42662 (2021-11-05)
 
