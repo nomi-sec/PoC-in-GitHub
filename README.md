@@ -4619,7 +4619,6 @@
 - [gman0x00/keycloak-CVE-2026-18963](https://github.com/gman0x00/keycloak-CVE-2026-18963)
 - [debugactiveprocess/CVE-2026-18963](https://github.com/debugactiveprocess/CVE-2026-18963)
 - [alt3kx/CVE-2026-18963](https://github.com/alt3kx/CVE-2026-18963)
-- [M4xSec/My-Exploits](https://github.com/M4xSec/My-Exploits)
 - [EQSTLab/CVE-2026-18963](https://github.com/EQSTLab/CVE-2026-18963)
 - [0xlyvio/CVE-2026-18963-keycloak](https://github.com/0xlyvio/CVE-2026-18963-keycloak)
 - [ynsmroztas/KeySniper](https://github.com/ynsmroztas/KeySniper)
@@ -6429,6 +6428,7 @@
 - [MaxMnMl/smartermail-CVE-2026-23760-poc](https://github.com/MaxMnMl/smartermail-CVE-2026-23760-poc)
 - [HORKimhab/CVE-2026-0001](https://github.com/HORKimhab/CVE-2026-0001)
 - [msmacu/smartpwn](https://github.com/msmacu/smartpwn)
+- [Osman-adam/CS50-Cybersecurity-Final-Project-CVE-2026-23760-SmarterMail-Ransomware-Operations](https://github.com/Osman-adam/CS50-Cybersecurity-Final-Project-CVE-2026-23760-SmarterMail-Ransomware-Operations)
 
 ### CVE-2026-23813 (2026-03-11)
 
@@ -7065,6 +7065,7 @@
 - [InformatiquePro/Unlock_Samsung](https://github.com/InformatiquePro/Unlock_Samsung)
 - [console-ramoops/m55s-unlock-research](https://github.com/console-ramoops/m55s-unlock-research)
 - [NoNameBuilder/oneunlock](https://github.com/NoNameBuilder/oneunlock)
+- [notawhoree/S23-oem-unlock](https://github.com/notawhoree/S23-oem-unlock)
 
 ### CVE-2026-25512 (2026-02-04)
 
@@ -8955,7 +8956,6 @@
 - [KanbaraAkihito/CVE-2026-31431-copyfail-rs](https://github.com/KanbaraAkihito/CVE-2026-31431-copyfail-rs)
 - [mahdi13830510/CVE-2026-31431-mitigation-suite](https://github.com/mahdi13830510/CVE-2026-31431-mitigation-suite)
 - [suominen/CVE-2026-31431](https://github.com/suominen/CVE-2026-31431)
-- [M4xSec/CVE-2026-31431-RCE-Exploit](https://github.com/M4xSec/CVE-2026-31431-RCE-Exploit)
 - [mmionf/copy-fail-CVE-2026-31431](https://github.com/mmionf/copy-fail-CVE-2026-31431)
 - [cxwx/cpp-CVE-2026-31431](https://github.com/cxwx/cpp-CVE-2026-31431)
 - [Huchangzhi/autorootlinux](https://github.com/Huchangzhi/autorootlinux)
@@ -9001,7 +9001,6 @@
 - [AdityaBhatt3010/CVE-2026-31431](https://github.com/AdityaBhatt3010/CVE-2026-31431)
 - [jshDevs/CVE_kernellinux_jsh](https://github.com/jshDevs/CVE_kernellinux_jsh)
 - [KhaosFarbauti/CVE-2026-31431](https://github.com/KhaosFarbauti/CVE-2026-31431)
-- [rippsec/CVE-2026-31431-Copy-Fail](https://github.com/rippsec/CVE-2026-31431-Copy-Fail)
 - [Silent4Labs/check-copyfail-cve-2026-31431](https://github.com/Silent4Labs/check-copyfail-cve-2026-31431)
 - [6abc/Copy-Fail-CVE-2026-31431-dirty-frag-CVE-2026-43284](https://github.com/6abc/Copy-Fail-CVE-2026-31431-dirty-frag-CVE-2026-43284)
 - [deadRabbit92/mitigate-copy-fail.yml](https://github.com/deadRabbit92/mitigate-copy-fail.yml)
@@ -9116,6 +9115,7 @@
 - [Skynoxk/Copy-Fail-CVE-2026-31431](https://github.com/Skynoxk/Copy-Fail-CVE-2026-31431)
 - [OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE](https://github.com/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE)
 - [yora1928/afalg-pagecache-write-CVE-2026-31431](https://github.com/yora1928/afalg-pagecache-write-CVE-2026-31431)
+- [rippsec/CVE-2026-31431-Copy-Fail](https://github.com/rippsec/CVE-2026-31431-Copy-Fail)
 
 ### CVE-2026-31525 (2026-04-22)
 
@@ -12677,6 +12677,7 @@
 - [Lasar105ch/ghostlock-y2s](https://github.com/Lasar105ch/ghostlock-y2s)
 - [donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9](https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9)
 - [Siu-Leung/vivo-x200-ultra-ksu-research](https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research)
+- [Karitsu2281/honor400-dny-nx9-temp-root](https://github.com/Karitsu2281/honor400-dny-nx9-temp-root)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -16832,7 +16833,6 @@
 - [x-znn/CVE-2026-63030](https://github.com/x-znn/CVE-2026-63030)
 - [AnggaTechI/CVE-2026-63030](https://github.com/AnggaTechI/CVE-2026-63030)
 - [z3rodayhacks/CVE-2026-63030-CVE-2026-60137](https://github.com/z3rodayhacks/CVE-2026-63030-CVE-2026-60137)
-- [M4xSec/wp2shell-Exploit-Waf-Bypass](https://github.com/M4xSec/wp2shell-Exploit-Waf-Bypass)
 - [g0d150ne/WP2Shell](https://github.com/g0d150ne/WP2Shell)
 - [0xIIDe231/wp2shell2026](https://github.com/0xIIDe231/wp2shell2026)
 - [mhassani97/cve-2026-63030-lab](https://github.com/mhassani97/cve-2026-63030-lab)
@@ -27102,6 +27102,7 @@
 </code>
 
 - [sweetpotatohack/CVE-2026-115422](https://github.com/sweetpotatohack/CVE-2026-115422)
+- [piratemoo/389-Directory-Server-CVE-2026-115422-nday](https://github.com/piratemoo/389-Directory-Server-CVE-2026-115422-nday)
 
 ### CVE-2026-115423 (2026-12-01)
 
@@ -30872,6 +30873,7 @@
 - [hackpatato/CVE-2026-132825-poc](https://github.com/hackpatato/CVE-2026-132825-poc)
 - [googlesky/CVE-2026-132825](https://github.com/googlesky/CVE-2026-132825)
 - [sweetpotatohack/CVE-2026-132825](https://github.com/sweetpotatohack/CVE-2026-132825)
+- [david-botelho-mariano/CVE-2026-132825](https://github.com/david-botelho-mariano/CVE-2026-132825)
 
 ### CVE-2026-132828 (2026-12-03)
 
@@ -32781,6 +32783,9 @@
 - [Faton6/CVE-2026-136270](https://github.com/Faton6/CVE-2026-136270)
 - [0xSalik/glibchit](https://github.com/0xSalik/glibchit)
 - [oz9un/CVE-2026-136270](https://github.com/oz9un/CVE-2026-136270)
+- [AshGreen1/CVE-2026-136270-POC](https://github.com/AshGreen1/CVE-2026-136270-POC)
+- [h1bomb/glibc-cve-2026-136270-check](https://github.com/h1bomb/glibc-cve-2026-136270-check)
+- [0xVyper/CVE-2026-136270-PoC](https://github.com/0xVyper/CVE-2026-136270-PoC)
 
 ### CVE-2026-136351 (2026-12-02)
 
@@ -33092,6 +33097,13 @@
 </code>
 
 - [afdulfauzan/cve-2026-137688-poc](https://github.com/afdulfauzan/cve-2026-137688-poc)
+
+### CVE-2026-137719 (2026-12-09)
+
+<code>**unsupported-when-assigned** An uncontrolled Search Path Element in ASUS Touchpad driver package, allows a local, low-privileged user to execute arbitrary code with SYSTEM privileges via a crafted library placed in a user-writable installation staging directory. (This issue affects the following ASUS laptop models: X751MA/X751MD, T200TA, T300FA, X205TA/X205TAW, X453MA, T100TAF, UX303LAB/UX303LNB, T300CHI/T300CHIA, UX305FA, X553MA, T100TAL, X455LAB/X455LDB/X455LNB, TP550LAB/TP550LJ, TP300LA/TP300LD, Q502LAB, X751LAB/X751LDB/X751LNB, X751SA/X751SJ/X751SV, X555LAB/X555LDB/X555LNB, TP300LAB/TP300LDB/TP300LJ, Q302LAB, N551ZU, T100CHI, GL552JX, TP500LAB/TP500LB, N751JX/N751JW, UX301LAB, X555LJ/X555LB/X555LF, X302LA/X302LJ, X550MJ, X751MJ, X455LJ/X455LF/X455LB, N501JW, G501JW, X751LJ/X751LB/X751LX, X450MJ, N551JX/N551JW, T100TAN, G771JW, K401LB, K501LB/K501LX, X550JF/X550JX, UX305LA, E402MA/E502MA, T100HAF, UX303LB, G551JX/G551JW, N551JB, X555LI, Q551LB, X450JB, Z450LA, X555DA/X555DG, X555YA/X555YI, P552SJ/P452SJ/P452SA/P552SA, T100HA, Z550MA, E403SA, E202SA, UX303UA/UX303UB, T100HAN, GX700VO, E205SA, X751LJC, X751YI, X455YI/X455YA, X456UA/X456UJ/X456UF/X456UB, X556UA/X556UB/X556UJ/X556UF, GL552VW, N552VX, T301CA, X555UA/X555UJ/X555UB/X555UF, K501UB/K501UX, G752VL/G752VY/G752VT, UX305CA, X453SA/X553SA, N551VW, G551VW, Q503UA, E402SA/E502SA, X555SJ, Q552UB, TP300UA/Q302UA, GL752VW, X756UA/X756UB/X756UJ/X756UX, UX305UA, TP501UA/TP501UB, TP301UA/TP301UJ/Q303UA, N552VW, P453UA/P453UJ, K401UB, X302UA/X302UJ, P553UA/P553UJ, E200HA, N501VW, G501VW, N752VX, X550WA/X550WE/X550WAK/X550WEK, X540LA/X540LJ, X540SA/X540SAA, X540SC/X540SCA, PU403UA/PU403UF, X550ZE/X550ZA, P452LA/P452LJ, P552LA/P552LJ, X302UV, X456UAM/X456UV/X456UR/X456UQ, X556UAM/X556UQ/X556UR/X556UV, K501UQ/K501UXM/K501UW, X756UAM/X756UV, K401UQ, X756UQ/X756UXM/X756UW, T100CHIN, TP501UAM/TP501UQ, X540YA, X555QG/X555QA/X555BP/X555BA, X540UP, X550IU, X556UQK/X556UAK, K401UQK, X756UAK/X756UVK, X756UQK/X756UXK/X756UWK, TP501UAK/TP501UQK, P2540UA/P2540UV, P4540UQ, X556URK, E402BA/E402BP, B9440UA/B9440UAV, X550VQ, X751NA/X751NV, P2440UA/P2440UQ, X751BP, X550VXK, P5440UA/P5340UA/P5340UF/P5240UA/P5240UF/P5440UF, T103HAF, X550IK, E402WA, X411UF, W700G3P.)\n\nRefer to the 'End-of-Life Notice for ASUS Touchpad Driver' section on the ASUS Security Advisory for more information.
+</code>
+
+- [barkleesanders/asus-cve-2026-137719-analysis](https://github.com/barkleesanders/asus-cve-2026-137719-analysis)
 
 ### CVE-2026-137819 (2026-12-22)
 
@@ -35110,6 +35122,13 @@
 
 - [fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc)
 
+### CVE-2026-154967 (2026-12-23)
+
+<code>Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in YOOtheme Pro 4.5.0-4.5.36, 5.0.0-5.0.59 - Insufficient validation of directives in GraphQL queries of the page builder allowed an internal directive to be used in layout queries. In combination with the customizer preview handling, an unauthenticated attacker can execute arbitrary PHP functions. The issue is fixed in versions 4.5.37 and 5.0.60.
+</code>
+
+- [Nxploited/CVE-2026-154967](https://github.com/Nxploited/CVE-2026-154967)
+
 ### CVE-2026-155101 (2026-12-22)
 
 <code>A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.
@@ -35905,6 +35924,14 @@
 </code>
 
 - [googlesky/CVE-2026-161950](https://github.com/googlesky/CVE-2026-161950)
+- [superslop/CVE-2026-161950](https://github.com/superslop/CVE-2026-161950)
+
+### CVE-2026-162003 (2026-12-29)
+
+<code>HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in the Web build API server because the onRequest hook in session.ts checks the undecoded request URL for the /api/v1/ prefix. Unauthenticated attackers can percent-encode path characters to reach any /api/v1/* route without a session, skipping app-lock, Origin and Host checks to export backups containing cookies and API keys or change settings.
+</code>
+
+- [superslop/CVE-2026-162003](https://github.com/superslop/CVE-2026-162003)
 
 ### CVE-2026-162129 (2026-12-30)
 
@@ -35962,6 +35989,12 @@
 </code>
 
 - [superslop/CVE-2026-162579](https://github.com/superslop/CVE-2026-162579)
+
+### CVE-2026-162745
+- [Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass](https://github.com/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass)
+
+### CVE-2026-162746
+- [Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass](https://github.com/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -37308,6 +37341,7 @@
 - [riemannj/CVE-2025-5419](https://github.com/riemannj/CVE-2025-5419)
 - [mistymntncop/CVE-2025-5419](https://github.com/mistymntncop/CVE-2025-5419)
 - [bjrjk/CVE-2025-5419](https://github.com/bjrjk/CVE-2025-5419)
+- [himazawa/CVE-2025-5419](https://github.com/himazawa/CVE-2025-5419)
 
 ### CVE-2025-5548 (2025-06-04)
 
@@ -40567,12 +40601,12 @@
 - [BreakingRohit/CVE-2025-24893-PoC](https://github.com/BreakingRohit/CVE-2025-24893-PoC)
 - [TomKingori/xwiki-cve-2025-24893-exploit](https://github.com/TomKingori/xwiki-cve-2025-24893-exploit)
 - [nohack1212/CVE-2025-24893-](https://github.com/nohack1212/CVE-2025-24893-)
-- [rippsec/CVE-2025-24893-XWiki-SSTI-RCE](https://github.com/rippsec/CVE-2025-24893-XWiki-SSTI-RCE)
 - [hasecto/CVE-2025-24893](https://github.com/hasecto/CVE-2025-24893)
 - [vasilysaint/CVE-2025-24893](https://github.com/vasilysaint/CVE-2025-24893)
 - [Fomovet/cve-2025-24893](https://github.com/Fomovet/cve-2025-24893)
 - [endusdksla/xwiki-cve-2025-24893](https://github.com/endusdksla/xwiki-cve-2025-24893)
 - [MattiaCervelli/CVE-2025-24893_Analysis](https://github.com/MattiaCervelli/CVE-2025-24893_Analysis)
+- [rippsec/CVE-2025-24893-XWiki-SSTI-RCE](https://github.com/rippsec/CVE-2025-24893-XWiki-SSTI-RCE)
 
 ### CVE-2025-24963 (2025-02-04)
 
@@ -41250,8 +41284,8 @@
 - [0xDTC/Below-Logger-Symlink-Attack_CVE-2025-27591](https://github.com/0xDTC/Below-Logger-Symlink-Attack_CVE-2025-27591)
 - [0x00Jeff/CVE-2025-27591](https://github.com/0x00Jeff/CVE-2025-27591)
 - [Stp1t/CVE-2025-27591](https://github.com/Stp1t/CVE-2025-27591)
-- [rippsec/CVE-2025-27591-Meta-below-LPE](https://github.com/rippsec/CVE-2025-27591-Meta-below-LPE)
 - [MoTechStore/CVE-2025-27591-PoC](https://github.com/MoTechStore/CVE-2025-27591-PoC)
+- [rippsec/CVE-2025-27591-Meta-below-LPE](https://github.com/rippsec/CVE-2025-27591-Meta-below-LPE)
 
 ### CVE-2025-27607 (2025-03-07)
 
@@ -42717,6 +42751,13 @@
 </code>
 
 - [siddolo/gosign-desktop-exploit-poc](https://github.com/siddolo/gosign-desktop-exploit-poc)
+
+### CVE-2025-34328 (2025-11-19)
+
+<code>AudioCodes Fax Server and Auto-Attendant IVR appliances versions up to and including 2.6.23 include a web administration component (F2MAdmin) that exposes an unauthenticated script-management endpoint at AudioCodes_files/utils/IVR/diagram/ajaxScript.php. The saveScript action writes attacker-supplied data directly to a server-side file path under the privileges of the web service account, which runs as NT AUTHORITY\\SYSTEM on Windows deployments. A remote, unauthenticated attacker can write arbitrary files into the product’s web-accessible directory structure and subsequently execute them.
+</code>
+
+- [pap4yo/AudioCodes-RCE](https://github.com/pap4yo/AudioCodes-RCE)
 
 ### CVE-2025-34555
 - [gduma-phData/patch-CVE-2025-34555](https://github.com/gduma-phData/patch-CVE-2025-34555)
@@ -44226,9 +44267,9 @@
 - [ankitpandey383/roundcube-cve-2025-49113-lab](https://github.com/ankitpandey383/roundcube-cve-2025-49113-lab)
 - [Evillm/CVE-2025-49113-PoC](https://github.com/Evillm/CVE-2025-49113-PoC)
 - [mooder1/CVE-2025-49113](https://github.com/mooder1/CVE-2025-49113)
-- [rippsec/CVE-2025-49113-Roundcube-RCE](https://github.com/rippsec/CVE-2025-49113-Roundcube-RCE)
 - [rank03031/CVE-2025-49113-CTF](https://github.com/rank03031/CVE-2025-49113-CTF)
 - [overgrowncarrot1/CVE-2025-49113_RoundCube_ReverseShell](https://github.com/overgrowncarrot1/CVE-2025-49113_RoundCube_ReverseShell)
+- [rippsec/CVE-2025-49113-Roundcube-RCE](https://github.com/rippsec/CVE-2025-49113-Roundcube-RCE)
 
 ### CVE-2025-49125 (2025-06-16)
 
@@ -44268,12 +44309,13 @@
 - [dollarboysushil/CVE-2025-49132-Pterodactyl-Panel-Unauthenticated-Remote-Code-Execution-RCE-](https://github.com/dollarboysushil/CVE-2025-49132-Pterodactyl-Panel-Unauthenticated-Remote-Code-Execution-RCE-)
 - [thealchimist86/CVE-2025-49132-Pterodactyl-Panel-RCE](https://github.com/thealchimist86/CVE-2025-49132-Pterodactyl-Panel-RCE)
 - [scroollocker/CVE-2025-49132](https://github.com/scroollocker/CVE-2025-49132)
-- [rippsec/CVE-2025-49132-PHP-PEAR](https://github.com/rippsec/CVE-2025-49132-PHP-PEAR)
 - [nik123-py/CVE-2025-49132_HTB_SEASON10](https://github.com/nik123-py/CVE-2025-49132_HTB_SEASON10)
 - [popyue/CVE-2025-49132](https://github.com/popyue/CVE-2025-49132)
 - [4nuxd/CVE-2025-49132](https://github.com/4nuxd/CVE-2025-49132)
+- [jesusgavancho/CVE-2025-49132-PHP-PEAR](https://github.com/jesusgavancho/CVE-2025-49132-PHP-PEAR)
 - [V0idW1re/HTB-Pterodactyl-Writeup](https://github.com/V0idW1re/HTB-Pterodactyl-Writeup)
 - [karimelsheikh1/HTB-Pterodactyl-Writeup](https://github.com/karimelsheikh1/HTB-Pterodactyl-Writeup)
+- [rippsec/CVE-2025-49132-PHP-PEAR](https://github.com/rippsec/CVE-2025-49132-PHP-PEAR)
 
 ### CVE-2025-49144 (2025-06-23)
 
@@ -45774,7 +45816,6 @@
 - [andressuarezmonk/CVE-2025-55182](https://github.com/andressuarezmonk/CVE-2025-55182)
 - [cybertechajju/R2C-CVE-2025-55182-66478](https://github.com/cybertechajju/R2C-CVE-2025-55182-66478)
 - [Dh4v4l8/CVE-2025-55182-poc-tool](https://github.com/Dh4v4l8/CVE-2025-55182-poc-tool)
-- [M4xSec/CVE-2025-55182-React2Shell-RCE-Shell](https://github.com/M4xSec/CVE-2025-55182-React2Shell-RCE-Shell)
 - [SainiONHacks/CVE-2025-55182-Scanner](https://github.com/SainiONHacks/CVE-2025-55182-Scanner)
 - [umairahmadh/react-vuln-scanner](https://github.com/umairahmadh/react-vuln-scanner)
 - [ToritoIO/Torito-R2S](https://github.com/ToritoIO/Torito-R2S)
@@ -49891,7 +49932,6 @@
 </code>
 
 - [walidpyh/CVE-2024-0406-POC](https://github.com/walidpyh/CVE-2024-0406-POC)
-- [veissa/Desires](https://github.com/veissa/Desires)
 
 ### CVE-2024-0507 (2024-01-16)
 
@@ -50397,13 +50437,6 @@
 
 - [Hagrid29/CVE-2024-2432-PaloAlto-GlobalProtect-EoP](https://github.com/Hagrid29/CVE-2024-2432-PaloAlto-GlobalProtect-EoP)
 
-### CVE-2024-2473 (2024-06-11)
-
-<code>The WPS Hide Login plugin for WordPress is vulnerable to Login Page Disclosure in all versions up to, and including, 1.9.15.2. This is due to a bypass that is created when the 'action=postpass' parameter is supplied. This makes it possible for attackers to easily discover any login page that may have been hidden by the plugin.
-</code>
-
-- [M4xSec/CVE-2024-2473](https://github.com/M4xSec/CVE-2024-2473)
-
 ### CVE-2024-2667 (2024-05-02)
 
 <code>The InstaWP Connect – 1-click WP Staging &amp; Migration plugin for WordPress is vulnerable to arbitrary file uploads due to  insufficient file validation in the /wp-json/instawp-connect/v1/config REST API endpoint in all versions up to, and including, 0.1.0.22. This makes it possible for unauthenticated attackers to upload arbitrary files.
@@ -50588,6 +50621,7 @@
 - [Skytheguy7/xz-utils-case-study](https://github.com/Skytheguy7/xz-utils-case-study)
 - [Seif-Abdelhamid/tarball-tag-audit](https://github.com/Seif-Abdelhamid/tarball-tag-audit)
 - [yyerenburh/xz-cve-2024-3094-audit](https://github.com/yyerenburh/xz-cve-2024-3094-audit)
+- [0xVyper/ghostkey](https://github.com/0xVyper/ghostkey)
 
 ### CVE-2024-3095 (2024-06-06)
 
@@ -54659,11 +54693,12 @@
 </code>
 
 - [OxyDeV2/ClearML-CVE-2024-24590](https://github.com/OxyDeV2/ClearML-CVE-2024-24590)
-- [rippsec/CVE-2024-24590-ClearML-RCE-Exploit](https://github.com/rippsec/CVE-2024-24590-ClearML-RCE-Exploit)
 - [diegogarciayala/CVE-2024-24590-ClearML-RCE-CMD-POC](https://github.com/diegogarciayala/CVE-2024-24590-ClearML-RCE-CMD-POC)
 - [junnythemarksman/CVE-2024-24590](https://github.com/junnythemarksman/CVE-2024-24590)
 - [sviim/ClearML-CVE-2024-24590-RCE](https://github.com/sviim/ClearML-CVE-2024-24590-RCE)
 - [j3r1ch0123/CVE-2024-24590](https://github.com/j3r1ch0123/CVE-2024-24590)
+- [xffsec/CVE-2024-24590-ClearML-RCE-Exploit](https://github.com/xffsec/CVE-2024-24590-ClearML-RCE-Exploit)
+- [rippsec/CVE-2024-24590-ClearML-RCE-Exploit](https://github.com/rippsec/CVE-2024-24590-ClearML-RCE-Exploit)
 
 ### CVE-2024-24684 (2024-05-28)
 
@@ -63100,6 +63135,7 @@
 - [koast18/cve-2023-6931-hitv205n](https://github.com/koast18/cve-2023-6931-hitv205n)
 - [salvere002/sony-tv-root](https://github.com/salvere002/sony-tv-root)
 - [R0rt1z2/CVE-2023-6931](https://github.com/R0rt1z2/CVE-2023-6931)
+- [richstokes/Sony-TV-Exploit](https://github.com/richstokes/Sony-TV-Exploit)
 
 ### CVE-2023-6933 (2024-02-05)
 
@@ -63921,8 +63957,6 @@
 - [vivigotnotime/CVE-2023-22515-Exploit-Script](https://github.com/vivigotnotime/CVE-2023-22515-Exploit-Script)
 - [tranphuc2005/CVE-2023-22515](https://github.com/tranphuc2005/CVE-2023-22515)
 - [CyberSentinel321/cve-2023-22515-lab](https://github.com/CyberSentinel321/cve-2023-22515-lab)
-- [dkq-k/CVE-2023-22515](https://github.com/dkq-k/CVE-2023-22515)
-- [dkq-k/cve-2023-22515-1](https://github.com/dkq-k/cve-2023-22515-1)
 - [Borsch-Appreciator/SOC235---Atlassian-Confluence-Broken-Access-Control-0-Day-CVE-2023-22515](https://github.com/Borsch-Appreciator/SOC235---Atlassian-Confluence-Broken-Access-Control-0-Day-CVE-2023-22515)
 - [oshaie2/CVE-2023-22515-Incident-Response](https://github.com/oshaie2/CVE-2023-22515-Incident-Response)
 
@@ -64016,6 +64050,7 @@
 - [s3mPr1linux/SUDO-privilege-escalation](https://github.com/s3mPr1linux/SUDO-privilege-escalation)
 - [Spydomain/CVE-2023-22809-automated-python-exploits](https://github.com/Spydomain/CVE-2023-22809-automated-python-exploits)
 - [ValeuDoamne/CVE-2023-22809](https://github.com/ValeuDoamne/CVE-2023-22809)
+- [K3ysTr0K3R/CVE-2023-22809](https://github.com/K3ysTr0K3R/CVE-2023-22809)
 
 ### CVE-2023-22855 (2023-02-15)
 
@@ -73666,7 +73701,6 @@
 - [CrackerCat/CVE-2022-24112](https://github.com/CrackerCat/CVE-2022-24112)
 - [SecNN/CVE-2022-24112](https://github.com/SecNN/CVE-2022-24112)
 - [Mah1ndra/CVE-2022-24112](https://github.com/Mah1ndra/CVE-2022-24112)
-- [M4xSec/Apache-APISIX-CVE-2022-24112](https://github.com/M4xSec/Apache-APISIX-CVE-2022-24112)
 - [kavishkagihan/CVE-2022-24112-POC](https://github.com/kavishkagihan/CVE-2022-24112-POC)
 - [twseptian/cve-2022-24112](https://github.com/twseptian/cve-2022-24112)
 - [Acczdy/CVE-2022-24112_POC](https://github.com/Acczdy/CVE-2022-24112_POC)
@@ -85954,6 +85988,7 @@
 - [Sardrji/HTB-Threat-Hunting-DNS](https://github.com/Sardrji/HTB-Threat-Hunting-DNS)
 - [khongminh1996/CVE-Security-Research](https://github.com/khongminh1996/CVE-Security-Research)
 - [ihussainb/log4shell-cybersecurity-case-study](https://github.com/ihussainb/log4shell-cybersecurity-case-study)
+- [darrylcauldwell/vulnerable-log4shell-app](https://github.com/darrylcauldwell/vulnerable-log4shell-app)
 
 ### CVE-2021-44255 (2022-01-31)
 
@@ -92229,13 +92264,6 @@
 </code>
 
 - [skyllpro/CVE-2021-44026-PoC](https://github.com/skyllpro/CVE-2021-44026-PoC)
-
-### CVE-2020-35749 (2021-01-15)
-
-<code>Directory traversal vulnerability in class-simple_job_board_resume_download_handler.php in the Simple Board Job plugin 2.9.3 and earlier for WordPress allows remote attackers to read arbitrary files via the sjb_file parameter to wp-admin/post.php.
-</code>
-
-- [M4xSec/Wordpress-CVE-2020-35749](https://github.com/M4xSec/Wordpress-CVE-2020-35749)
 
 ### CVE-2020-35846 (2020-12-30)
 
@@ -100964,6 +100992,7 @@
 - [duycao2311/eternalblue-ms17010-study](https://github.com/duycao2311/eternalblue-ms17010-study)
 - [raisul06/WannaCry_Ransomware_Impact](https://github.com/raisul06/WannaCry_Ransomware_Impact)
 - [googlesky/CVE-2017-0144](https://github.com/googlesky/CVE-2017-0144)
+- [CVE-2017-0144/CVE-2017-0144](https://github.com/CVE-2017-0144/CVE-2017-0144)
 
 ### CVE-2017-0145 (2017-03-17)
 
