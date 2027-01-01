@@ -1,5 +1,14 @@
 # PoC in GitHub
 
+## 2027
+### CVE-2027-26554 (2027-01-01)
+
+<code>PyScada through 0.8.3 contains a missing authorization vulnerability in form_read_all_task that allows authenticated low-privileged users to bypass group display permissions. Attackers can send POST requests to /form/read_all_task/ to queue DeviceReadTask entries against every configured SCADA/PLC device without read permission.
+</code>
+
+- [jennofrie/CVE-2027-26554](https://github.com/jennofrie/CVE-2027-26554)
+
+
 ## 2026
 ### CVE-2026-0006 (2026-03-02)
 
@@ -5434,7 +5443,6 @@
 
 - [UnsignedChad/CVE-2026-21155-SVE-2026-3546](https://github.com/UnsignedChad/CVE-2026-21155-SVE-2026-3546)
 - [yuki493/s5e8835-sboot-probe](https://github.com/yuki493/s5e8835-sboot-probe)
-- [TouseefX/bnuuyloader-t815](https://github.com/TouseefX/bnuuyloader-t815)
 
 ### CVE-2026-21250 (2026-02-10)
 
@@ -14853,6 +14861,13 @@
 </code>
 
 - [686f6c61/POC-GeoLeak-CVE-2026-52715](https://github.com/686f6c61/POC-GeoLeak-CVE-2026-52715)
+
+### CVE-2026-52728 (2026-12-23)
+
+<code>GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.
+</code>
+
+- [foxcornlab/glpi-scanner](https://github.com/foxcornlab/glpi-scanner)
 
 ### CVE-2026-52774 (2026-09-04)
 
@@ -27075,6 +27090,7 @@
 - [nu1170r007/java4shell](https://github.com/nu1170r007/java4shell)
 - [victorlarrubia/Java4Shell](https://github.com/victorlarrubia/Java4Shell)
 - [Oviainc/java4shell-check-ovia-inc](https://github.com/Oviainc/java4shell-check-ovia-inc)
+- [minasemengesha/java4shell-analysis](https://github.com/minasemengesha/java4shell-analysis)
 - [sg-demo/java4shell-advisory](https://github.com/sg-demo/java4shell-advisory)
 - [sweetpotatohack/CVE-2026-114938](https://github.com/sweetpotatohack/CVE-2026-114938)
 - [shanon00/CVE-2026-114938-poc](https://github.com/shanon00/CVE-2026-114938-poc)
@@ -34352,6 +34368,9 @@
 
 - [D7EAD/CVE-2026-145535](https://github.com/D7EAD/CVE-2026-145535)
 
+### CVE-2026-145538
+- [charithherath251/CVE-2026-145538](https://github.com/charithherath251/CVE-2026-145538)
+
 ### CVE-2026-145650 (2026-12-06)
 
 <code>pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version, letting attackers overwrite files such as git hooks for code execution.
@@ -35812,6 +35831,7 @@
 - [Nullbyte0x/CVE-2026-160591-WSL-PoC](https://github.com/Nullbyte0x/CVE-2026-160591-WSL-PoC)
 - [ashrafzaryouh/CVE-2026-160591](https://github.com/ashrafzaryouh/CVE-2026-160591)
 - [Quaerendir/cve-2026-160591-vim-audit](https://github.com/Quaerendir/cve-2026-160591-vim-audit)
+- [daemoncibsec/CVE-2026-160591](https://github.com/daemoncibsec/CVE-2026-160591)
 
 ### CVE-2026-160603 (2026-12-28)
 
@@ -35913,6 +35933,7 @@
 </code>
 
 - [jennofrie/CVE-2026-160840-PoC](https://github.com/jennofrie/CVE-2026-160840-PoC)
+- [jennofrie/CVE-2026-160840](https://github.com/jennofrie/CVE-2026-160840)
 
 ### CVE-2026-160845 (2026-12-28)
 
@@ -35983,6 +36004,34 @@
 </code>
 
 - [ManoelVictorD/atualizacao-que-nao-vem](https://github.com/ManoelVictorD/atualizacao-que-nao-vem)
+
+### CVE-2026-161562 (2026-12-29)
+
+<code>ModelScope through 1.40.3 contains an unsafe deserialization vulnerability in the MTCNN face detection model, whose PNet, RNet and ONet constructors in get_nets.py call np.load with allow_pickle=True. Attackers can supply a crafted MTCNN model directory with malicious pnet.npy, rnet.npy or onet.npy files to execute code when a user loads the model.
+</code>
+
+- [jennofrie/CVE-2026-161562](https://github.com/jennofrie/CVE-2026-161562)
+
+### CVE-2026-161563 (2026-12-29)
+
+<code>MyBibliotheca through 3.0.4 contains a server-side request forgery vulnerability in process_image_from_url() that allows authenticated users to reach internal services by abusing HTTP redirects. Attackers can submit a new_cover_url to POST /book/&lt;uid&gt;/replace_cover pointing to a server returning a 3xx redirect to loopback or internal addresses, bypassing ensure_safe_remote_image_url() validation.
+</code>
+
+- [jennofrie/CVE-2026-161563](https://github.com/jennofrie/CVE-2026-161563)
+
+### CVE-2026-161564 (2026-12-29)
+
+<code>SpeechBrain through 1.1.2 contains an unsafe deserialization vulnerability in MiniBatchKMeansSklearn.load() that allows attackers to execute code by supplying malicious k-means checkpoints loaded via joblib.load without class restrictions. Attackers can provide a crafted checkpoint directory used by the LibriSpeech or LJSpeech discrete SSL quantization recipes, executing code when a user recovers from it.
+</code>
+
+- [jennofrie/CVE-2026-161564](https://github.com/jennofrie/CVE-2026-161564)
+
+### CVE-2026-161565 (2026-12-29)
+
+<code>OCELOT through 26.6.1 contains an unsafe deserialization vulnerability in read_field_file() in ocelot/optics/wave.py that loads radiation field archives with allow_pickle=True. Attackers can supply a crafted .npz field file containing pickled object arrays to execute code when a user loads it.
+</code>
+
+- [jennofrie/CVE-2026-161565](https://github.com/jennofrie/CVE-2026-161565)
 
 ### CVE-2026-161581 (2026-12-30)
 
@@ -36077,6 +36126,20 @@
 
 - [Nexxus67/cve-2026-162448](https://github.com/Nexxus67/cve-2026-162448)
 
+### CVE-2026-162534 (2026-12-30)
+
+<code>piflow 2.0.1 contains a path traversal vulnerability in upload_skill_package() that allows authenticated users to write files outside the skills directory via the skill.json name field. Attackers can upload a skill zip to POST /dag/skill/uploadPackage with ../ sequences in the name to create directories and extract archive files at attacker-chosen locations.
+</code>
+
+- [jennofrie/CVE-2026-162534](https://github.com/jennofrie/CVE-2026-162534)
+
+### CVE-2026-162535 (2026-12-30)
+
+<code>Piflow 2.0.0 through 2.0.1 contains a missing authentication vulnerability in download_workspace_file() that allows unauthenticated attackers to read workspace files. Attackers can send GET /workspace/download requests with another user's user_id and relative path parameters to retrieve files from private workspaces.
+</code>
+
+- [jennofrie/CVE-2026-162535](https://github.com/jennofrie/CVE-2026-162535)
+
 ### CVE-2026-162538 (2026-12-30)
 
 <code>Formbricks before 4.7.0 contains a missing authentication vulnerability in the Google Sheets OAuth callback route that allows unauthenticated attackers to modify another tenant's integration via the state parameter. Attackers who know an environment id can reset the integration to delete survey-to-spreadsheet mappings or bind their own Google account to capture survey responses.
@@ -36140,6 +36203,13 @@
 
 - [sbani/CVE-2026-162896-PoC](https://github.com/sbani/CVE-2026-162896-PoC)
 
+### CVE-2026-162918 (2026-12-31)
+
+<code>OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query, /playwright/select and /playwright/user) without any authentication or authorization check. The controller only verifies that ENVIRONMENT is &quot;development&quot; or &quot;testing&quot; (or that demo mode is enabled), so any remote unauthenticated attacker who can reach an instance running in such a configuration - which includes the project's Docker deployment, where CI_ENV is set to development - can invoke arbitrary Laravel Artisan commands and execute arbitrary SQL statements, including writes, against the application database. This permits disclosure and modification of all stored data (for example, user password hashes, the application key, SMTP credentials, and third-party API tokens) and execution of destructive commands such as migrate:fresh or db:wipe, resulting in a complete loss of confidentiality, integrity, and availability of the application and its database.
+</code>
+
+- [carlosbudiman/CVE-2026-162918](https://github.com/carlosbudiman/CVE-2026-162918)
+
 ### CVE-2026-163456 (2026-12-31)
 
 <code>Ionize CMS through 1.0.8.1 contains a missing authentication vulnerability in the media file manager upload route that allows unauthenticated attackers to upload files by sending non-XHR requests that bypass admin checks. Attackers can send a multipart POST to admin/media/filemanager/upload to write allowed-extension files into the web-accessible files/ directory and overwrite existing files using replace=1.
@@ -36160,6 +36230,48 @@
 </code>
 
 - [zapstiko/CVE-2026-163459](https://github.com/zapstiko/CVE-2026-163459)
+
+### CVE-2026-163523 (2026-12-31)
+
+<code>WebThings Gateway through 2.1.0 contains an incorrect authorization vulnerability in scopeAllowsRequest() in src/jwt-middleware.ts that matches scope paths without path-segment boundaries. Attackers holding an OAuth token scoped to one thing can read or, with readwrite scope, modify other things whose IDs share the same prefix.
+</code>
+
+- [jennofrie/CVE-2026-163523](https://github.com/jennofrie/CVE-2026-163523)
+
+### CVE-2026-163524 (2026-12-31)
+
+<code>CloudPaste through 1.9.1 contains a server-side request forgery vulnerability in FileShareService.proxyUrlContent() that allows authenticated non-admin API key holders to reach internal hosts because only the URL scheme is validated. Attackers with TEXT_SHARE or FILE_SHARE permissions can abuse the /api/paste/url/proxy or /api/share/url/proxy endpoints to request loopback, private, or metadata addresses and read responses on Cloudflare Workers.
+</code>
+
+- [jennofrie/CVE-2026-163524](https://github.com/jennofrie/CVE-2026-163524)
+
+### CVE-2026-163525 (2026-12-31)
+
+<code>Anchr through 3.7.3 contains a server-side request forgery vulnerability that allows authenticated attackers to make the server request internal hosts via the url parameter of GET /api/remote/page. Attackers can register an account and supply loopback, private, or metadata addresses to read internal HTML page titles or infer host availability.
+</code>
+
+- [jennofrie/CVE-2026-163525](https://github.com/jennofrie/CVE-2026-163525)
+
+### CVE-2026-163526 (2026-12-31)
+
+<code>WebThings Gateway through 2.1.0 contains an authorization bypass vulnerability in the GET /things/:thingId/actions/:actionName/:actionId handler, which looks up actions globally by sequential ID. Attackers holding an OAuth token scoped to one thing can request another thing's action ID to read its input, status and target thing.
+</code>
+
+- [jennofrie/CVE-2026-163526](https://github.com/jennofrie/CVE-2026-163526)
+
+### CVE-2026-163738 (2027-01-01)
+
+<code>SModelS through 3.3.0 contains an eval injection vulnerability in getParticlesFromSLHA() that passes key and value tokens from SLHA BLOCK QNUMBERS lines to eval(). Attackers can trick users or analysis pipelines into loading crafted SLHA or LHE files to execute Python code as the SModelS process user.
+</code>
+
+- [jennofrie/CVE-2026-163738](https://github.com/jennofrie/CVE-2026-163738)
+
+### CVE-2026-163739 (2027-01-01)
+
+<code>Mindee docTR through 1.2.0 contains a path traversal vulnerability in _VisionDataset.__init__() that allows attackers to write files outside the dataset directory via unfiltered shutil.unpack_archive extraction. Attackers can supply a crafted tar archive with ../ or absolute member paths through an unpinned dataset URL or planted cache file to write arbitrary files as the docTR process user.
+</code>
+
+- [jennofrie/CVE-2026-163739](https://github.com/jennofrie/CVE-2026-163739)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -44232,13 +44344,6 @@
 
 - [demining/Pixnapping-Attack-on-Android](https://github.com/demining/Pixnapping-Attack-on-Android)
 - [Ife-cyb/CYB-401-Pixnapping-CVE-2025-48561](https://github.com/Ife-cyb/CYB-401-Pixnapping-CVE-2025-48561)
-
-### CVE-2025-48572 (2025-12-08)
-
-<code>In multiple locations, there is a possible way to launch activities from the background due to a permissions bypass. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.
-</code>
-
-- [StevenCCCCC/CVE-2025-48572-vulnerability-exp](https://github.com/StevenCCCCC/CVE-2025-48572-vulnerability-exp)
 
 ### CVE-2025-48583 (2025-12-08)
 
@@ -90645,6 +90750,7 @@
 </code>
 
 - [Xn2/GLPwn](https://github.com/Xn2/GLPwn)
+- [foxcornlab/glpi-scanner](https://github.com/foxcornlab/glpi-scanner)
 
 ### CVE-2020-15215 (2020-10-06)
 
