@@ -2804,6 +2804,7 @@
 - [Edward-w-Jack/CVE-2026-9198](https://github.com/Edward-w-Jack/CVE-2026-9198)
 - [RiadhBenlamine/CVE-2026-9198-exploit](https://github.com/RiadhBenlamine/CVE-2026-9198-exploit)
 - [araizcorp/CVE-2026-9198-FLOWWEAVER](https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER)
+- [ashrafzaryouh/CVE-2026-9198](https://github.com/ashrafzaryouh/CVE-2026-9198)
 
 ### CVE-2026-9254 (2026-08-24)
 
@@ -12304,7 +12305,6 @@
 - [sec-sys/CVE-2026-42945-Reverse-Shell-POC](https://github.com/sec-sys/CVE-2026-42945-Reverse-Shell-POC)
 - [hulina9900-boop/DIY-CVE-2026-42945-POC](https://github.com/hulina9900-boop/DIY-CVE-2026-42945-POC)
 - [azilRababe/CVE-2026-42945](https://github.com/azilRababe/CVE-2026-42945)
-- [aratane/CVE-2026-42945](https://github.com/aratane/CVE-2026-42945)
 - [CynepMyx/nginx-rift-check](https://github.com/CynepMyx/nginx-rift-check)
 - [Kentox493/CVE-2026-42945_NginxRift](https://github.com/Kentox493/CVE-2026-42945_NginxRift)
 - [FranklinF25/cve-2026-42945](https://github.com/FranklinF25/cve-2026-42945)
@@ -22021,6 +22021,7 @@
 
 - [rmhowe425/POC-CVE-2026-93680](https://github.com/rmhowe425/POC-CVE-2026-93680)
 - [foxcornlab/langflow-scanner](https://github.com/foxcornlab/langflow-scanner)
+- [anthonyk2923/CVE-2026-93680](https://github.com/anthonyk2923/CVE-2026-93680)
 
 ### CVE-2026-93687
 - [scastillo-jp/braces-fork](https://github.com/scastillo-jp/braces-fork)
@@ -23019,6 +23020,7 @@
 - [AwesomeHyper/CVE-2026-99235](https://github.com/AwesomeHyper/CVE-2026-99235)
 - [FatBrother1/CVE-2026-99235-f171](https://github.com/FatBrother1/CVE-2026-99235-f171)
 - [Subtle-profound/CVE-2026-99235](https://github.com/Subtle-profound/CVE-2026-99235)
+- [mumaosong/cve-2026-99235-app](https://github.com/mumaosong/cve-2026-99235-app)
 - [wmdhs12138/CVE-2026-99235-vivo-5.15.197](https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197)
 - [Type010/tracing-cve-2026-99235](https://github.com/Type010/tracing-cve-2026-99235)
 - [xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12)
@@ -25877,6 +25879,7 @@
 - [sedat0kara/php2shell-defense-toolkit](https://github.com/sedat0kara/php2shell-defense-toolkit)
 - [Yordanosmelaku/php2shell-hunter](https://github.com/Yordanosmelaku/php2shell-hunter)
 - [CG-Security/php2shell-audit-tools](https://github.com/CG-Security/php2shell-audit-tools)
+- [minasemengesha/php2shell-analysis](https://github.com/minasemengesha/php2shell-analysis)
 
 ### CVE-2026-109619 (2026-10-21)
 
@@ -33348,7 +33351,6 @@
 <code>Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.
 </code>
 
-- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
 - [foxcornlab/movabletype-scanner](https://github.com/foxcornlab/movabletype-scanner)
 
 ### CVE-2026-139978 (2026-12-01)
@@ -34784,7 +34786,11 @@
 
 - [dark-argus/CVE-2026-149254](https://github.com/dark-argus/CVE-2026-149254)
 
-### CVE-2026-149358
+### CVE-2026-149358 (2027-01-01)
+
+<code>CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026.
+</code>
+
 - [koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation)
 
 ### CVE-2026-149431 (2026-12-10)
@@ -35436,6 +35442,7 @@
 - [topway-ai/confusedtcp-guard](https://github.com/topway-ai/confusedtcp-guard)
 - [mahdi-salmanzade/CVE-2026-157840](https://github.com/mahdi-salmanzade/CVE-2026-157840)
 - [scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840](https://github.com/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840)
+- [suominen/CVE-2026-157840](https://github.com/suominen/CVE-2026-157840)
 
 ### CVE-2026-157914 (2026-12-22)
 
@@ -35464,6 +35471,13 @@
 </code>
 
 - [googlesky/CVE-2026-158336](https://github.com/googlesky/CVE-2026-158336)
+
+### CVE-2026-158615 (2027-01-01)
+
+<code>In HAProxy 3.2.5 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11, and 3.5 before 3.5.2, when data is fast-forwarded (zero-copy forwarding) on an HTTP/2 connection, a pending RST_STREAM frame can be emitted at an incorrect point, causing a one-byte out-of-bounds write that corrupts a list pointer in adjacent memory. The malicious payload must come from a backend server, so exploitation requires an attacker who controls both a client and a server that HAProxy forwards to. In most cases the result is a crash of the HAProxy process (denial of service). On an otherwise idle system, it can allow reading process memory, including TLS secrets; this was demonstrated on ARM64. The issue does not allow arbitrary code execution but can expose memory/secrets.
+</code>
+
+- [superslop/CVE-2026-158615](https://github.com/superslop/CVE-2026-158615)
 
 ### CVE-2026-158813 (2026-12-23)
 
@@ -35685,6 +35699,7 @@
 </code>
 
 - [Christbowel/CVE-2026-160414-POC](https://github.com/Christbowel/CVE-2026-160414-POC)
+- [KOGA-AR/CVE-2026-160414](https://github.com/KOGA-AR/CVE-2026-160414)
 
 ### CVE-2026-160415 (2026-12-26)
 
@@ -35912,6 +35927,20 @@
 
 - [foxcornlab/halopsa-scanner](https://github.com/foxcornlab/halopsa-scanner)
 - [koalstingkdelaney-gif/ghostcorp-halopsa-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation)
+
+### CVE-2026-160795 (2026-12-29)
+
+<code>SOPE before 5.12.15, the application server framework used by SOGo, contains a path traversal vulnerability in the web server resource handler that allows unauthenticated remote attackers to read arbitrary files accessible to the SOGo process. The _handleWebServerResourcesRequest method of WOResourceRequestHandler passes the resource name and language components taken from the request path to the resource manager without rejecting path separators or dot segments, so a request containing encoded '..', '/', or '\' sequences resolves outside the resource directories and returns the file contents. In deployments such as mailcow-dockerized, exposed files include configuration containing credentials that grant access to every mailbox.
+</code>
+
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)
+
+### CVE-2026-160808 (2026-12-31)
+
+<code>Net::FTP versions from 1.28 before 3.19 for Perl accept plaintext replies sent before the TLS handshake as TLS replies in starttls.\n\nstarttls does not discard replies received before the handshake, so later commands take them as their own. It also ignores a failure to turn on encryption for data connections.\n\nA network attacker can append an error line to the server's plaintext reply to AUTH TLS. starttls then returns true but leaves data connections unencrypted, and login can return true without sending the password.
+</code>
+
+- [suominen/CVE-2026-160808](https://github.com/suominen/CVE-2026-160808)
 
 ### CVE-2026-160838 (2026-12-28)
 
@@ -36272,6 +36301,13 @@
 </code>
 
 - [jennofrie/CVE-2026-163739](https://github.com/jennofrie/CVE-2026-163739)
+
+### CVE-2026-163740 (2027-01-01)
+
+<code>Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a login name, including an administrator's, can exploit directories treating empty-password binds as unauthenticated success via WebDAV, SOAP, or OpenID-enabled logins to open that user's session.
+</code>
+
+- [superslop/CVE-2026-163740](https://github.com/superslop/CVE-2026-163740)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -51906,6 +51942,7 @@
 - [vkaushik-chef/regreSSHion](https://github.com/vkaushik-chef/regreSSHion)
 - [dgourillon/mitigate-CVE-2024-6387](https://github.com/dgourillon/mitigate-CVE-2024-6387)
 - [mrmtwoj/CVE-2024-6387](https://github.com/mrmtwoj/CVE-2024-6387)
+- [filipi86/CVE-2024-6387-Vulnerability-Checker](https://github.com/filipi86/CVE-2024-6387-Vulnerability-Checker)
 - [kubota/CVE-2024-6387-Vulnerability-Checker](https://github.com/kubota/CVE-2024-6387-Vulnerability-Checker)
 - [DimaMend/cve-2024-6387-poc](https://github.com/DimaMend/cve-2024-6387-poc)
 - [redux-sibi-jose/mitigate_ssh](https://github.com/redux-sibi-jose/mitigate_ssh)
