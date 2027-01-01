@@ -1,6 +1,13 @@
 # PoC in GitHub
 
 ## 2027
+### CVE-2027-21409 (2026-12-31)
+
+<code>CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitDomainCreation() that allows authenticated website owners to execute commands by injecting shell metacharacters. Attackers can submit crafted alias or openBasedir values to the submitDomainCreation endpoint during child-domain creation to run commands as root on the panel host.
+</code>
+
+- [ashrafzaryouh/CVE-2027-21409](https://github.com/ashrafzaryouh/CVE-2027-21409)
+
 ### CVE-2027-26554 (2027-01-01)
 
 <code>PyScada through 0.8.3 contains a missing authorization vulnerability in form_read_all_task that allows authenticated low-privileged users to bypass group display permissions. Attackers can send POST requests to /form/read_all_task/ to queue DeviceReadTask entries against every configured SCADA/PLC device without read permission.
@@ -2094,6 +2101,13 @@
 </code>
 
 - [George0Papasotiriou/CVE-2026-6666-XPC-Service-NSKeyedUnarchiver-Deserialization-Attack-macOS-iOS-simulation-](https://github.com/George0Papasotiriou/CVE-2026-6666-XPC-Service-NSKeyedUnarchiver-Deserialization-Attack-macOS-iOS-simulation-)
+
+### CVE-2026-6726 (2026-08-11)
+
+<code>An information leakage vulnerability was reported in the TCG TPM 2.0 reference code that could allow a local attacker with elevated privileges to obtain a credential from a TPM-aware CA for a falsified TPM key (such as an Attestation Key, DevID Key or TLS authentication key) and falsify other TPM 2.0 attestations with this key.  See also TCG VRT0010.
+</code>
+
+- [math-fournity/tpm-2027-reality-check](https://github.com/math-fournity/tpm-2027-reality-check)
 
 ### CVE-2026-6735 (2026-05-10)
 
@@ -10336,6 +10350,7 @@
 - [ungabunga-ctf/CVE-2026-34990](https://github.com/ungabunga-ctf/CVE-2026-34990)
 - [deboravazx/cups-2.4.16-lpe](https://github.com/deboravazx/cups-2.4.16-lpe)
 - [wayne47188/CVE-2026-34990-Check](https://github.com/wayne47188/CVE-2026-34990-Check)
+- [5p1r1tu5/CVE-2026-34990-PoC](https://github.com/5p1r1tu5/CVE-2026-34990-PoC)
 
 ### CVE-2026-35029 (2026-04-06)
 
@@ -12693,6 +12708,7 @@
 - [GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock](https://github.com/GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock)
 - [CNHanhan/ghostlock54-OPPO-K11-5G](https://github.com/CNHanhan/ghostlock54-OPPO-K11-5G)
 - [Sasni/s25-ayb4-temproot](https://github.com/Sasni/s25-ayb4-temproot)
+- [yangsongh/nova7p-root-toolkit](https://github.com/yangsongh/nova7p-root-toolkit)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -20273,6 +20289,7 @@
 </code>
 
 - [googlesky/CVE-2026-82401](https://github.com/googlesky/CVE-2026-82401)
+- [wioui/gogs-CVE-2026-82401-exploit-provefinch](https://github.com/wioui/gogs-CVE-2026-82401-exploit-provefinch)
 
 ### CVE-2026-82474 (2026-08-29)
 
@@ -22980,6 +22997,7 @@
 - [Cast131/uhidroot](https://github.com/Cast131/uhidroot)
 - [AwesomeHyper/CVE-2026-98499-ext](https://github.com/AwesomeHyper/CVE-2026-98499-ext)
 - [sothothaefanyl-collab/nx809j-temp-root](https://github.com/sothothaefanyl-collab/nx809j-temp-root)
+- [Mich1993it/cph2551-temporary-root](https://github.com/Mich1993it/cph2551-temporary-root)
 
 ### CVE-2026-98937 (2026-10-23)
 
@@ -34071,6 +34089,7 @@
 - [zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules](https://github.com/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules)
 - [Globules/CVE-2026-142748-NemesIIS](https://github.com/Globules/CVE-2026-142748-NemesIIS)
 - [t3jo/nemesiis-threat-hunt](https://github.com/t3jo/nemesiis-threat-hunt)
+- [5p1r1tu5/CVE-2026-142748-PoC](https://github.com/5p1r1tu5/CVE-2026-142748-PoC)
 
 ### CVE-2026-143152 (2026-12-03)
 
@@ -34078,6 +34097,7 @@
 </code>
 
 - [CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152](https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152)
+- [meeeeeeeeeeeeeeepo/cve-2026-143152-arm64-lab](https://github.com/meeeeeeeeeeeeeeepo/cve-2026-143152-arm64-lab)
 
 ### CVE-2026-143204 (2026-12-03)
 
@@ -34433,6 +34453,7 @@
 - [thiagosmith/CVE-2026-145705](https://github.com/thiagosmith/CVE-2026-145705)
 - [godylockz/CVE-2026-145705](https://github.com/godylockz/CVE-2026-145705)
 - [hackpatato/CVE-2026-145705-iis2bleed](https://github.com/hackpatato/CVE-2026-145705-iis2bleed)
+- [5p1r1tu5/CVE-2026-145705-PoC](https://github.com/5p1r1tu5/CVE-2026-145705-PoC)
 
 ### CVE-2026-145717 (2026-12-09)
 
@@ -35752,7 +35773,7 @@
 
 ### CVE-2026-160554 (2026-12-27)
 
-<code>ZanborPanel through 2.5 contains an sql injection vulnerability in api/callback_zarinpal.php that allows unauthenticated attackers to inject SQL via the code GET parameter. Attackers can request the callback with crafted code, price and from_id parameters to read database contents, including user records and payment gateway settings.
+<code>ZanborPanel through 2.5 contains an SQL injection vulnerability in api/callback_zarinpal.php that allows unauthenticated attackers to inject SQL via the code GET parameter. Attackers can request the callback with crafted code, price and from_id parameters to read database contents, including user records and payment gateway settings.
 </code>
 
 - [jennofrie/CVE-2026-160554](https://github.com/jennofrie/CVE-2026-160554)
@@ -36308,6 +36329,9 @@
 </code>
 
 - [superslop/CVE-2026-163740](https://github.com/superslop/CVE-2026-163740)
+
+### CVE-2026-163826
+- [BEND0US/ISPConfig-RCE-PoC](https://github.com/BEND0US/ISPConfig-RCE-PoC)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -44216,7 +44240,6 @@
 - [popyue/CVE-2025-47812](https://github.com/popyue/CVE-2025-47812)
 - [0xrevers3r/CVE-2025-47812](https://github.com/0xrevers3r/CVE-2025-47812)
 - [Majdae/CVE-2025-47812-Research](https://github.com/Majdae/CVE-2025-47812-Research)
-- [H3XploR/Exploit_CVE-2025-47812](https://github.com/H3XploR/Exploit_CVE-2025-47812)
 - [0xS4N4TG/CVE-2025-47812](https://github.com/0xS4N4TG/CVE-2025-47812)
 
 ### CVE-2025-47827 (2025-06-05)
@@ -77347,6 +77370,7 @@
 - [s1204IT/CVE-2022-38181](https://github.com/s1204IT/CVE-2022-38181)
 - [lRENyaaa/AGM3-W09HN-TMP-ROOT-CVE-2022-38181](https://github.com/lRENyaaa/AGM3-W09HN-TMP-ROOT-CVE-2022-38181)
 - [sber-portal/sberportal-root](https://github.com/sber-portal/sberportal-root)
+- [theSoberSobber/bifrost-lpe-ksu-app](https://github.com/theSoberSobber/bifrost-lpe-ksu-app)
 
 ### CVE-2022-38374 (2022-11-02)
 
