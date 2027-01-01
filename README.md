@@ -8991,7 +8991,6 @@
 - [juliosuas/copyfail-guard](https://github.com/juliosuas/copyfail-guard)
 - [codesource/copyfail-check](https://github.com/codesource/copyfail-check)
 - [xn0kkx/CVE-2026-31431_CopyFail_LinuxKernel_LPE](https://github.com/xn0kkx/CVE-2026-31431_CopyFail_LinuxKernel_LPE)
-- [MetaspIoit/CVE-2026-31431](https://github.com/MetaspIoit/CVE-2026-31431)
 - [kvendler/BigFix-CopyFail-AlmaLinux-Content](https://github.com/kvendler/BigFix-CopyFail-AlmaLinux-Content)
 - [chavezvic/CopyFail-Penguin](https://github.com/chavezvic/CopyFail-Penguin)
 - [samanzamani/copy-fail-checker](https://github.com/samanzamani/copy-fail-checker)
@@ -14359,6 +14358,13 @@
 </code>
 
 - [Yayoi-cs/CVE-2026-49417_1day_LPE_exploit](https://github.com/Yayoi-cs/CVE-2026-49417_1day_LPE_exploit)
+
+### CVE-2026-49451 (2026-06-30)
+
+<code>The OpenAPI.NET SDK contains a useful object model for OpenAPI documents in .NET along with common serializers to extract raw OpenAPI JSON and YAML documents from the model. From 2.0.0-preview11 until 2.7.5 and 3.5.4, a small OpenAPI document containing a circular schema reference can cause process termination through stack overflow in Microsoft.OpenApi. The issue affects OpenAPI document parsing through public OpenAPI.NET reader APIs and has been confirmed across both JSON and YAML reader paths. This vulnerability is fixed in 2.7.5 and 3.5.4.
+</code>
+
+- [BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research](https://github.com/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research)
 
 ### CVE-2026-49468 (2026-06-22)
 
@@ -25926,6 +25932,13 @@
 
 - [Scyrix-LLC/CVE-2026-109722](https://github.com/Scyrix-LLC/CVE-2026-109722)
 
+### CVE-2026-109880 (2026-12-31)
+
+<code>Cross-Site Request Forgery (CSRF) vulnerability in Elementor Elementor Website Builder elementor allows Cross Site Request Forgery.This issue affects Elementor Website Builder: from n/a through 4.4.3.
+</code>
+
+- [synapes620/CVE-2026-109880](https://github.com/synapes620/CVE-2026-109880)
+
 ### CVE-2026-109883 (2026-11-06)
 
 <code>Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Elementor Elementor Website Builder elementor allows Code Injection.This issue affects Elementor Website Builder: from n/a through 4.3.5.
@@ -30818,7 +30831,8 @@
 <code>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.
 </code>
 
-- [0xbadbeeef/Safari-27.2.1-arw](https://github.com/0xbadbeeef/Safari-27.2.1-arw)
+- [TRACEBOX-Group/Safari-27.2.1-arw](https://github.com/TRACEBOX-Group/Safari-27.2.1-arw)
+- [neonmodder123/Safari-27.2.1-arw](https://github.com/neonmodder123/Safari-27.2.1-arw)
 
 ### CVE-2026-132566 (2026-12-08)
 
@@ -34492,7 +34506,6 @@
 - [MrDreamReal/Dirty-Wrap-CVE-2026-145930](https://github.com/MrDreamReal/Dirty-Wrap-CVE-2026-145930)
 - [sofa7320/CVE-2026-145930-for-nova6](https://github.com/sofa7320/CVE-2026-145930-for-nova6)
 - [imzlh/CVE-2026-145930-PLQ110](https://github.com/imzlh/CVE-2026-145930-PLQ110)
-- [hylivibecoder/6.12.96-altlinux-temp-root](https://github.com/hylivibecoder/6.12.96-altlinux-temp-root)
 - [K3ysTr0K3R/CVE-2026-145930](https://github.com/K3ysTr0K3R/CVE-2026-145930)
 - [FatBrother1/CVE-2026-145930-f171](https://github.com/FatBrother1/CVE-2026-145930-f171)
 
@@ -34978,6 +34991,7 @@
 - [0xVyper/CVE-2026-151070-PoC](https://github.com/0xVyper/CVE-2026-151070-PoC)
 - [an00byss/php-CVE-2026-151070-checker](https://github.com/an00byss/php-CVE-2026-151070-checker)
 - [h0p3sf4ll/CVE-2026-151070-Remote-Check](https://github.com/h0p3sf4ll/CVE-2026-151070-Remote-Check)
+- [voidfnc/cve-2026-151070-poc](https://github.com/voidfnc/cve-2026-151070-poc)
 
 ### CVE-2026-151113 (2026-12-17)
 
@@ -36020,6 +36034,13 @@
 
 - [googlesky/CVE-2026-162164](https://github.com/googlesky/CVE-2026-162164)
 
+### CVE-2026-162304 (2026-12-30)
+
+<code>MCP Registry 0.0.1 before 1.8.57 contains an allocation of resources without limits vulnerability in package ownership validation that allows authenticated publishers to exhaust memory. Attackers can submit server entries referencing npm, PyPI, or NuGet packages with oversized metadata, indexes, or READMEs to slow the service or interrupt other users' requests.
+</code>
+
+- [ManoelVictorD/registro-com-limite-mcp](https://github.com/ManoelVictorD/registro-com-limite-mcp)
+
 ### CVE-2026-162357 (2026-12-30)
 
 <code>A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device.
@@ -36048,6 +36069,13 @@
 </code>
 
 - [MohamedXploit/CVE-2026-162442](https://github.com/MohamedXploit/CVE-2026-162442)
+
+### CVE-2026-162448 (2026-12-30)
+
+<code>hostapd 2.7 through 2.12.2 with Fast BSS Transition and FT-SAE contains an authentication bypass vulnerability because (Re)Association processing in src/ap/ieee802_11.c checks only the WLAN_STA_AUTH flag. Attackers in radio range can send a spoofed SAE Commit that clears the PMK, then associate with FT-SAE using keys derived from an all-zero XXKey to impersonate the station.
+</code>
+
+- [Nexxus67/cve-2026-162448](https://github.com/Nexxus67/cve-2026-162448)
 
 ### CVE-2026-162538 (2026-12-30)
 
@@ -36097,6 +36125,13 @@
 </code>
 
 - [superslop/CVE-2026-162819](https://github.com/superslop/CVE-2026-162819)
+
+### CVE-2026-162826 (2026-12-31)
+
+<code>BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument of shared-browser MCP tools. A malicious scanned page can steer the agent into browser_network_request writing attacker bytes into the panel, planting a PKCS#11 module that Chromium loads to run code as the executor.
+</code>
+
+- [superslop/CVE-2026-162826](https://github.com/superslop/CVE-2026-162826)
 
 ### CVE-2026-162896 (2026-12-31)
 
@@ -51798,6 +51833,7 @@
 - [ohackercego/CVE-2024-6387-how-to-fix](https://github.com/ohackercego/CVE-2024-6387-how-to-fix)
 - [axisops/CVE-2024-6387](https://github.com/axisops/CVE-2024-6387)
 - [GabrieleDattile/CVE-2024-6387](https://github.com/GabrieleDattile/CVE-2024-6387)
+- [Zworky/DIRTY_Trump_OpenSSH](https://github.com/Zworky/DIRTY_Trump_OpenSSH)
 
 ### CVE-2024-6460 (2024-08-16)
 
