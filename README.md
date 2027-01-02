@@ -12413,6 +12413,8 @@
 - [shini159/vivo-iqoo-root-kernel-lt-6.6.138](https://github.com/shini159/vivo-iqoo-root-kernel-lt-6.6.138)
 - [Sayan201/dfroot-pipa](https://github.com/Sayan201/dfroot-pipa)
 - [man-shii/iqoo8-temproot](https://github.com/man-shii/iqoo8-temproot)
+- [mx0341/Dirty2Adb](https://github.com/mx0341/Dirty2Adb)
+- [ChrishSec/DirtyFrag](https://github.com/ChrishSec/DirtyFrag)
 
 ### CVE-2026-43366 (2026-05-08)
 
@@ -12709,6 +12711,7 @@
 - [CNHanhan/ghostlock54-OPPO-K11-5G](https://github.com/CNHanhan/ghostlock54-OPPO-K11-5G)
 - [Sasni/s25-ayb4-temproot](https://github.com/Sasni/s25-ayb4-temproot)
 - [yangsongh/nova7p-root-toolkit](https://github.com/yangsongh/nova7p-root-toolkit)
+- [ProofPage/Root-My-Galaxy-Payloads](https://github.com/ProofPage/Root-My-Galaxy-Payloads)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -22889,6 +22892,8 @@
 - [GetLogBy/HNMTN-Q-Jailbreak](https://github.com/GetLogBy/HNMTN-Q-Jailbreak)
 - [OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260](https://github.com/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260)
 - [JJJJCG/sm-f7410-temp-root](https://github.com/JJJJCG/sm-f7410-temp-root)
+- [anxi78/CVE-2026-98260-OPD2501-6172](https://github.com/anxi78/CVE-2026-98260-OPD2501-6172)
+- [windowsclean/iQOO-Z10x-temproot](https://github.com/windowsclean/iQOO-Z10x-temproot)
 
 ### CVE-2026-98385 (2026-10-12)
 
@@ -23141,6 +23146,7 @@
 - [carry1173567519/honor-ptp-rootone-three-channel](https://github.com/carry1173567519/honor-ptp-rootone-three-channel)
 - [bili2233-bili/cve-2026-99490-shizuku-root](https://github.com/bili2233-bili/cve-2026-99490-shizuku-root)
 - [AnisJiang/Shark-Neo](https://github.com/AnisJiang/Shark-Neo)
+- [hawkinsDZ/garnet-temproot](https://github.com/hawkinsDZ/garnet-temproot)
 
 ### CVE-2026-99491 (2026-11-19)
 
@@ -23185,6 +23191,8 @@
 - [zhaoxuya520/JANUS-KSU-kaixin-yili](https://github.com/zhaoxuya520/JANUS-KSU-kaixin-yili)
 - [nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols](https://github.com/nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols)
 - [kollakek1/onetap-root](https://github.com/kollakek1/onetap-root)
+- [windowsclean/Honor-Magic-8-Pro-temproot](https://github.com/windowsclean/Honor-Magic-8-Pro-temproot)
+- [ZJ136/k60u-corot-temp-root-5.15.180](https://github.com/ZJ136/k60u-corot-temp-root-5.15.180)
 
 ### CVE-2026-99567 (2026-11-20)
 
@@ -28316,6 +28324,13 @@
 - [LLCForge/CVE-2026-120539](https://github.com/LLCForge/CVE-2026-120539)
 - [foxcornlab/buddypress-restrictions-scanner](https://github.com/foxcornlab/buddypress-restrictions-scanner)
 - [cveForge/CVE-2026-120539](https://github.com/cveForge/CVE-2026-120539)
+
+### CVE-2026-120674 (2026-11-24)
+
+<code>Joomla! Core - [20261104] - Core - XSS in com_finder search view in Joomla 2.5.0-5.4.10, 6.0.0-6.2.0 - Inadequate escaping of the search filter values leads to a reflected XSS vulnerability in the smart search view.
+</code>
+
+- [FaLLenSKiLL1/CVE-2026-120674](https://github.com/FaLLenSKiLL1/CVE-2026-120674)
 
 ### CVE-2026-120676 (2026-11-21)
 
@@ -34558,6 +34573,13 @@
 
 - [akiyamatsiyuki/CVE-2026-145931](https://github.com/akiyamatsiyuki/CVE-2026-145931)
 
+### CVE-2026-146217 (2026-12-16)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\nrxrpc: Fix kvec overflow when padding a path-MTU probe ACK\n\nrxrpc_send_ACK() pads a PMTUD PING ACK out to call-&gt;peer-&gt;pmtud_trial +\nsizeof(struct rxrpc_wire_header) by appending one PAGE_SIZE zeropage kvec\nper page.  The table it fills is call-&gt;local-&gt;kvec[], sized\n1 + RXRPC_MAX_NR_JUMBO == 47 entries so that it can also hold a\nmaximum-size jumbo DATA packet.  rxrpc_alloc_ack() has already used three\nentries, so only 44 zeropage entries fit, and the loop has no upper\nbound: a probe larger than 44 * PAGE_SIZE writes past the end of the\nrxrpc_local allocation.\n\npmtud_trial can be driven that large because rxrpc_assess_MTU_size()\ntakes the peer MTU straight from dst_mtu().  An IPv4 output XFRM policy\nwith an unresolvable ESP template makes xfrm_lookup_route() return a\nblackhole dst; ipv4_blackhole_route() points it at the loopback device\nand dst_blackhole_mtu() returns dst_dev(dst)-&gt;mtu without the\nIP_MAX_MTU clamp that ip_dst_mtu_maybe_forward() applies to ordinary\nIPv4 dsts.  With loopback's MTU raised inside a netns,\npeer-&gt;pmtud_bad = if_mtu - hdrsize + 1 becomes huge and the probe search\nin rxrpc_input_probe_for_pmtud() moves pmtud_trial far beyond 64K.\n\nThe XFRM policy only has to match the sport 7001 / dport 7000 that\nrxrpc_assess_MTU_size() hardcodes, so it blackholes the route assessment\nwithout affecting the call's own packets.  CAP_NET_ADMIN in a new netns\nis enough, which an unprivileged user obtains with\nunshare(CLONE_NEWUSER|CLONE_NEWNET).\n\nClamp the route MTU to the maximum size of an IP datagram in\nrxrpc_assess_MTU_size(), which keeps pmtud_bad bounded, and skip the\nprobe altogether in rxrpc_send_ACK() if its padding would not fit the\nkvec table.\n\nBUG: KASAN: slab-out-of-bounds in rxrpc_send_ACK (net/rxrpc/output.c:333)\nWrite of size 8 at addr ffff8880312f3630 by task krxrpcio/0/10441\n\nCall Trace:\n rxrpc_send_ACK (net/rxrpc/output.c:333)\n rxrpc_input_call_event (net/rxrpc/call_event.c:484)
+</code>
+
+- [FuckYourAndroid/CVE-2026-146217](https://github.com/FuckYourAndroid/CVE-2026-146217)
+
 ### CVE-2026-146294 (2026-12-22)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nperf/core: Fix UAF from remove_on_exec with perf_event_open()\n\nperf_event_open() installs the event into the target context and then\ndrops the target's exec_update_lock before linking event-&gt;owner_entry\ninto current-&gt;perf_event_list. This leaves a window in which the\ntarget can exec() while the event is live in its context but not yet\non the owner's list.\n\nIf the event has attr.remove_on_exec set, perf_event_remove_on_exec()\ndetaches it in that window through perf_remove_from_owner(), which\ndoes list_del_init(&amp;event-&gt;owner_entry) on the not-yet-linked entry\nand clears event-&gt;owner. perf_event_open() then continues and adds\nthe now ownerless event to current-&gt;perf_event_list:\n\n  CPU 0: perf_event_open()          CPU 1: target task exec()\n  ------------------------          -------------------------\n  perf_install_in_context(event)\n  event-&gt;owner = current\n  up_read(exec_update_lock)\n                                    down_write(exec_update_lock)\n                                    perf_event_remove_on_exec()\n                                      perf_remove_from_owner(event)\n                                        list_del_init(&amp;event-&gt;owner_entry)\n                                        event-&gt;owner = NULL\n                                    up_write(exec_update_lock)\n  list_add_tail(&amp;event-&gt;owner_entry,\n                &amp;current-&gt;perf_event_list)\n\nWhen the event fd is closed, perf_release() sees event-&gt;owner == NULL,\nskips unlinking owner_entry and frees the event, leaving a dangling\nentry on the opener's perf_event_list. The next walk of that list,\ne.g. perf_event_exit_task() or PR_TASK_PERF_EVENTS_{EN,DIS}ABLE,\nis a use-after-free.\n\nFix this by linking the event into current-&gt;perf_event_list before\nreleasing exec_update_lock, so exec() cannot observe the event until\nit is fully published. Lock order is exec_update_lock -&gt;\nperf_event_mutex, the same as perf_event_exit_task() called from\nexec, so no new dependency is introduced.
@@ -36049,6 +36071,13 @@
 
 - [superslop/CVE-2026-161175](https://github.com/superslop/CVE-2026-161175)
 
+### CVE-2026-161194 (2026-12-28)
+
+<code>Cube is a semantic layer for building data applications. Prior to 1.4.4, 1.6.70, and 1.7.12 on their respective release lines, the Cube Presto and Trino driver packages use SQL parameter escaping that does not match the Presto and Trino dialects. An authenticated user can submit a crafted request whose parameter data escapes a SQL literal in either the legacy planner or Tesseract. Depending on the configuration, the altered statement may bypass row-level security and disclose data belonging to other users or tenants. Data modification and availability impact have not been established. This issue is fixed in versions 1.4.4, 1.6.70, and 1.7.12.
+</code>
+
+- [VitoPyke/yasa-nday-repro](https://github.com/VitoPyke/yasa-nday-repro)
+
 ### CVE-2026-161211 (2026-12-28)
 
 <code>The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.
@@ -36358,6 +36387,13 @@
 </code>
 
 - [superslop/CVE-2026-163740](https://github.com/superslop/CVE-2026-163740)
+
+### CVE-2026-163803 (2027-01-01)
+
+<code>A vulnerability was identified in averygan ReClip up to 1d161d15a4fe93d9b3371377f0a421dc3e965b10. Affected by this issue is the function get_info/get_playlist_info/run_download of the file app.py of the component Api Info/Api Playlist/Api Download. The manipulation of the argument url leads to argument injection. Remote exploitation of the attack is possible. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The pull request to fix this issue awaits acceptance.
+</code>
+
+- [YongSheng109/CVE-2026-163803](https://github.com/YongSheng109/CVE-2026-163803)
 
 ### CVE-2026-163826
 - [BEND0US/ISPConfig-RCE-PoC](https://github.com/BEND0US/ISPConfig-RCE-PoC)
@@ -40289,6 +40325,7 @@
 - [xianwan1314/cheese-app](https://github.com/xianwan1314/cheese-app)
 - [CatXiaoShi/CVE-2025-21479](https://github.com/CatXiaoShi/CVE-2025-21479)
 - [lzg134679/IQOO11Pro-root-unlock_bl](https://github.com/lzg134679/IQOO11Pro-root-unlock_bl)
+- [otherdrums/SM-F721U-root](https://github.com/otherdrums/SM-F721U-root)
 
 ### CVE-2025-21574 (2025-04-15)
 
