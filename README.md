@@ -12712,6 +12712,7 @@
 - [Sasni/s25-ayb4-temproot](https://github.com/Sasni/s25-ayb4-temproot)
 - [yangsongh/nova7p-root-toolkit](https://github.com/yangsongh/nova7p-root-toolkit)
 - [ProofPage/Root-My-Galaxy-Payloads](https://github.com/ProofPage/Root-My-Galaxy-Payloads)
+- [void0x14/ghostlock-redmi9t-lime](https://github.com/void0x14/ghostlock-redmi9t-lime)
 
 ### CVE-2026-43500 (2026-05-11)
 
@@ -13367,6 +13368,7 @@
 - [ChanderManiPandey2022/Yellow-Key-Check](https://github.com/ChanderManiPandey2022/Yellow-Key-Check)
 - [ChanderManiPandey2022/YellowKey-BitLocker-Bypass-CVE-2026-45585-Detect-Fix-Automatically-via-Microsoft-Intune](https://github.com/ChanderManiPandey2022/YellowKey-BitLocker-Bypass-CVE-2026-45585-Detect-Fix-Automatically-via-Microsoft-Intune)
 - [Neccie/YellowKey-Bitlocker-CVE-2026-45585](https://github.com/Neccie/YellowKey-Bitlocker-CVE-2026-45585)
+- [YellowKey-Bit-Locker/YellowKey-BitLocker-CVE-2026-45585](https://github.com/YellowKey-Bit-Locker/YellowKey-BitLocker-CVE-2026-45585)
 
 ### CVE-2026-45659 (2026-05-22)
 
@@ -22711,6 +22713,13 @@
 
 - [googlesky/CVE-2026-97699](https://github.com/googlesky/CVE-2026-97699)
 
+### CVE-2026-97737 (2026-09-25)
+
+<code>In Wakapi before 2.17.6, the user caching service allows a lookup to be resolved in an unintended lookup context, leading to account takeover.
+</code>
+
+- [SunKimsroul/cve-2026-97737](https://github.com/SunKimsroul/cve-2026-97737)
+
 ### CVE-2026-97793 (2026-10-13)
 
 <code>Missing authentication for critical function in Windows Setup and Deployment allows an authorized attacker to elevate privileges locally.
@@ -24770,6 +24779,13 @@
 
 - [foxcornlab/zyxel-gs1900-scanner](https://github.com/foxcornlab/zyxel-gs1900-scanner)
 
+### CVE-2026-107443 (2026-11-12)
+
+<code>A flaw was found in Foreman. An authenticated user with view_hosts privileges can retrieve rendered provisioning template content for a host via the hosts template API endpoint, disclosing sensitive data such as the host root password. This is an incomplete fix of CVE-2026-96659, which hardened the web UI preview path but left the API host-template render path authorized for Viewer-level users.
+</code>
+
+- [SunKimsroul/cve-2026-107443](https://github.com/SunKimsroul/cve-2026-107443)
+
 ### CVE-2026-107485 (2026-12-03)
 
 <code>Improper Authentication vulnerability in Apache Camel Platform HTTP Main component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.\n\n\n\nIn Apache Camel's camel-platform-http-main, when the Camel Main application HTTP server and the management HTTP server are configured to share the same port, the management server's own access restrictions (host binding, context path, TLS, and authentication) are not applied to the shared server. As a result the management endpoints can be served under the broader application-server exposure instead of the operator's configured management boundary. This issue affects Apache Camel from 4.14.0; users should upgrade to 4.18.6, 4.22.3 or 4.24.0 depending on their release line.\n\n\n\nUpgrade to Apache Camel 4.24.0, which fixes the issue. Users on the 4.22.x LTS release stream should upgrade to 4.22.3. Users on the 4.18.x LTS release stream should upgrade to 4.18.6.
@@ -26143,6 +26159,13 @@
 </code>
 
 - [googlesky/CVE-2026-110801](https://github.com/googlesky/CVE-2026-110801)
+
+### CVE-2026-110844 (2026-10-14)
+
+<code>n8n before 1.123.83 contains an authorization bypass vulnerability that allows shared-workflow editors to use credentials they cannot access by embedding them in nested or tool inline sub-workflows. Attackers can save workflows with Workflow Tool or Workflow Retriever inline definitions referencing restricted credentials, which execute using the workflow owner's credential values.
+</code>
+
+- [SunKimsroul/cve-2026-110844](https://github.com/SunKimsroul/cve-2026-110844)
 
 ### CVE-2026-110858 (2026-10-14)
 
@@ -28505,6 +28528,13 @@
 - [googlesky/Fortinet2Shell](https://github.com/googlesky/Fortinet2Shell)
 - [tc4dy/CVE-2026-121529-Toolkit](https://github.com/tc4dy/CVE-2026-121529-Toolkit)
 - [sweetpotatohack/CVE-2026-121529](https://github.com/sweetpotatohack/CVE-2026-121529)
+
+### CVE-2026-121553 (2026-11-03)
+
+<code>Cotonti through 1.0.0 generates registration and email-change validation tokens with md5(microtime()), allowing attackers to bypass email-ownership verification by predicting tokens. Attackers can derive the generation time from the HTTP Date header and compute candidate tokens offline. They then submit these tokens to the users.register.php validate handler to activate accounts or confirm email addresses they do not control.
+</code>
+
+- [SunKimsroul/cve-2026-121553](https://github.com/SunKimsroul/cve-2026-121553)
 
 ### CVE-2026-121653 (2026-11-10)
 
@@ -34726,6 +34756,13 @@
 
 - [YongSheng109/CVE-2026-147791](https://github.com/YongSheng109/CVE-2026-147791)
 
+### CVE-2026-147814 (2026-12-10)
+
+<code>JetBackup plugin for WordPress before 3.1.25.1.5 contains a path traversal vulnerability in Imported::getRealPath() that allows an authenticated WordPress administrator to read and delete files outside the import destination root. Attackers can import a crafted backup archive whose manifest items[].path values contain '../' sequences, which getRealPath() concatenates onto the destination path without containment checks before the import and restore process copies or removes the resolved files.
+</code>
+
+- [sarvarr1/jetbackup-wordpress-cves](https://github.com/sarvarr1/jetbackup-wordpress-cves)
+
 ### CVE-2026-148141 (2026-12-09)
 
 <code>Pydantic AI Harness's PlaywrightBrowser and CDPBrowser apply an egress policy whose private-address block refuses requests to loopback, private-network and link-local addresses by default. Several kinds of request skip the policy. A page the agent opens can use them to make the browser send requests to those addresses, and in most cases to read the responses, which can then reach the model.\nThis affects applications that use PlaywrightBrowser (from pydantic-ai-harness 0.24.0) or CDPBrowser (from 0.74.0) to open pages an attacker can influence, such as a URL a user supplies or a link in content the agent processes. The assumed attacker controls such a page, with the default configuration.\nIn PlaywrightBrowser, when a permitted URL redirects, the browser follows each hop without a check, for navigations and for subresource requests; a 307 or 308 redirect also resends the request body. A WebSocket that a dedicated worker opens, and the fetch and WebSocket traffic of a shared worker, skip the policy, and the page can read the responses. A page can prefetch or prerender a refused URL with speculation rules and then navigate to it from script: Chrome fetches the URL outside the policy and serves the navigation from that response, and get_text, snapshot and screenshot return the refused page. When a custom EgressPolicy refuses requests only by overriding refuse, the page's own requests skip it: fetch, images, frames, WebSockets and script navigations reach the hosts it refuses. Only the tool's own navigation applies it.\nCDPBrowser pauses the requests of each page it attaches to, but Chrome sends some requests outside any page. A page can prefetch or prerender a refused URL with speculation rules and then navigate to it from script; the navigation is served from the fetched response, so the tool returns the refused host's page. Reporting API uploads and Payment Request API payment-method checks reach a refused host. They send data out and return nothing to the page.\nThese requests also skip allowed_domains and blocked_domains. pydantic-ai-harness 0.80.0 applies the whole policy to them, except for the following paths.\nIn PlaywrightBrowser: speculation rules that a page's own script keeps in place still make Chrome send the prefetch or prerender request to a refused host, including a private address. A worker can keep WebSocket and WebTransport, and open a connection to a refused host, when its own script runs first, when it is nested more than 10 levels deep, when its setup fails, or, with cdp_context='default', when it started before the session attached. Over cdp_url, a frame that a new tab creates before the session tracks it, or a frame inside cross-site frames nested more than 10 deep, is checked only for its first URL, so the browser follows a redirect from it to a refused host. With cdp_context='default', a tab that was open when the session attached is checked the same way until it loads a new document. Over cdp_url, Reporting, Network Error Logging and payment-method manifest requests reach a refused host, sending data out and returning nothing to the page; a browser launched with headless=False may do the same. A page's preconnect link makes Chrome open a connection to a refused host, without sending a request over it.\nIn CDPBrowser: chrome-headless-shell, when CDPBrowser runs it through chrome_path or CHROME_PATH, ignores the setting that turns off speculative loading, so the speculation-rules requests above still reach a refused host. Use Chrome or Chromium.\nIn both: a permitted server's 103 Early Hints response over HTTP/2 makes Chrome send a preload request, or open a connection, to a refused host. Neither browser's guard sees it.\nUpgrade to 0.80.0 or later. For the paths the upgrade leaves open, and until you upgrade, run the browser behind a network egress filter, such as a proxy or firewall, that blocks internal addresses, or do not open untrusted URLs with PlaywrightBrowser or CDPBrowser.
@@ -35380,6 +35417,13 @@
 
 - [wioui/logfire-CVE-2026-156489-exploit-provefinch](https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch)
 
+### CVE-2026-156503 (2027-01-01)
+
+<code>The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation dictionary when the wp-login.php check in the wp_mail_filter function is evaded, and to an SQL comment injection that exposes every dictionary row. This makes it possible for unauthenticated attackers to extract the password reset link of any user, including administrators, with the plaintext reset key and login name, and use it to set a new password and take over the account. This affects sites on Apache servers with the default wp-config.php layout and at least one translation language configured.
+</code>
+
+- [dan-codeScript/CVE-2026-156503](https://github.com/dan-codeScript/CVE-2026-156503)
+
 ### CVE-2026-156554 (2026-12-21)
 
 <code>Daptin before 0.13.85 contains an authentication bypass vulnerability that allows unauthenticated attackers to impersonate administrators by writing to an exposed, unauthenticated Olric cache listener. Attackers can store forged jwt-prefixed tokens that CheckExtractedJWT() accepts without signature validation, or delete OTP and rate-limit keys to replay one-time codes.
@@ -35905,6 +35949,7 @@
 - [Quaerendir/cve-2026-160591-vim-audit](https://github.com/Quaerendir/cve-2026-160591-vim-audit)
 - [daemoncibsec/CVE-2026-160591](https://github.com/daemoncibsec/CVE-2026-160591)
 - [gewenbo01-debug/modeguard-x402](https://github.com/gewenbo01-debug/modeguard-x402)
+- [Aayushbankar/cve-2026-160591-vim-ledger](https://github.com/Aayushbankar/cve-2026-160591-vim-ledger)
 
 ### CVE-2026-160603 (2026-12-28)
 
@@ -36395,7 +36440,18 @@
 
 - [YongSheng109/CVE-2026-163803](https://github.com/YongSheng109/CVE-2026-163803)
 
-### CVE-2026-163826
+### CVE-2026-163815 (2027-01-02)
+
+<code>A security vulnerability has been detected in TRENDnet TEW-752DRU 1.03B01. This affects an unknown part of the component WAN Handler. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used.
+</code>
+
+- [Igor-Pupk0/CVE-2026-163815](https://github.com/Igor-Pupk0/CVE-2026-163815)
+
+### CVE-2026-163826 (2027-01-02)
+
+<code>A weakness has been identified in ISPConfig up to 3.3.0p2. This affects an unknown function of the file interface/web/admin/language_import.php of the component Language File Import Tool. Executing a manipulation can lead to unrestricted upload. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 3.3.0p3 mitigates this issue. Upgrading the affected component is advised.
+</code>
+
 - [BEND0US/ISPConfig-RCE-PoC](https://github.com/BEND0US/ISPConfig-RCE-PoC)
 
 ### CVE-2026-163905 (2027-01-01)
@@ -99489,6 +99545,7 @@
 
 - [MrTaherAmine/CVE-2018-10583](https://github.com/MrTaherAmine/CVE-2018-10583)
 - [octodi/CVE-2018-10583](https://github.com/octodi/CVE-2018-10583)
+- [usmankhan7327/CVE-2018-10583-python3](https://github.com/usmankhan7327/CVE-2018-10583-python3)
 
 ### CVE-2018-10715
 - [alt3kx/CVE-2018-10715](https://github.com/alt3kx/CVE-2018-10715)
@@ -108527,6 +108584,7 @@
 - [Riden-alta/vsftpd-cve-2011-2523-pentest](https://github.com/Riden-alta/vsftpd-cve-2011-2523-pentest)
 - [Panchakarla-Manideep/metasploitable2-vulnerability-assessment](https://github.com/Panchakarla-Manideep/metasploitable2-vulnerability-assessment)
 - [abdallahallham1/2.-metasploitable-vsftpd-234-lab](https://github.com/abdallahallham1/2.-metasploitable-vsftpd-234-lab)
+- [SADIYAVERSE/metasploitable-vapt-lab](https://github.com/SADIYAVERSE/metasploitable-vapt-lab)
 
 ### CVE-2011-2553
 - [carlosrpastrana/cve-2011-2553](https://github.com/carlosrpastrana/cve-2011-2553)
