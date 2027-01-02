@@ -6225,6 +6225,13 @@
 - [kinokopio/CVE-2026-23111](https://github.com/kinokopio/CVE-2026-23111)
 - [zzzxxxxxxxxxx/kata-kernel-dump](https://github.com/zzzxxxxxxxxxx/kata-kernel-dump)
 
+### CVE-2026-23240 (2026-03-10)
+
+<code>In the Linux kernel, the following vulnerability has been resolved:\n\ntls: Fix race condition in tls_sw_cancel_work_tx()\n\nThis issue was discovered during a code audit.\n\nAfter cancel_delayed_work_sync() is called from tls_sk_proto_close(),\ntx_work_handler() can still be scheduled from paths such as the\nDelayed ACK handler or ksoftirqd.\nAs a result, the tx_work_handler() worker may dereference a freed\nTLS object.\n\nThe following is a simple race scenario:\n\n          cpu0                         cpu1\n\ntls_sk_proto_close()\n  tls_sw_cancel_work_tx()\n                                 tls_write_space()\n                                   tls_sw_write_space()\n                                     if (!test_and_set_bit(BIT_TX_SCHEDULED, &amp;tx_ctx-&gt;tx_bitmask))\n    set_bit(BIT_TX_SCHEDULED, &amp;ctx-&gt;tx_bitmask);\n    cancel_delayed_work_sync(&amp;ctx-&gt;tx_work.work);\n                                     schedule_delayed_work(&amp;tx_ctx-&gt;tx_work.work, 0);\n\nTo prevent this race condition, cancel_delayed_work_sync() is\nreplaced with disable_delayed_work_sync().
+</code>
+
+- [sofa7320/CVE-2026-23240-for-nova6](https://github.com/sofa7320/CVE-2026-23240-for-nova6)
+
 ### CVE-2026-23274 (2026-03-20)
 
 <code>In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: xt_IDLETIMER: reject rev0 reuse of ALARM timer labels\n\nIDLETIMER revision 0 rules reuse existing timers by label and always call\nmod_timer() on timer-&gt;timer.\n\nIf the label was created first by revision 1 with XT_IDLETIMER_ALARM,\nthe object uses alarm timer semantics and timer-&gt;timer is never initialized.\nReusing that object from revision 0 causes mod_timer() on an uninitialized\ntimer_list, triggering debugobjects warnings and possible panic when\npanic_on_warn=1.\n\nFix this by rejecting revision 0 rule insertion when an existing timer with\nthe same label is of ALARM type.
@@ -7095,6 +7102,8 @@
 - [notawhoree/S23-oem-unlock](https://github.com/notawhoree/S23-oem-unlock)
 - [hackyangwen-lgtm/s9180-chc-tgy-unlock](https://github.com/hackyangwen-lgtm/s9180-chc-tgy-unlock)
 - [laserbirdx/X710-oem-unlock](https://github.com/laserbirdx/X710-oem-unlock)
+- [imeiplus/oneunlock-samsung-bootloader](https://github.com/imeiplus/oneunlock-samsung-bootloader)
+- [laserbirdx/X910-oem-unlock](https://github.com/laserbirdx/X910-oem-unlock)
 
 ### CVE-2026-25512 (2026-02-04)
 
@@ -16899,6 +16908,7 @@
 - [SanWRoot/wp2shell-LAB-POC](https://github.com/SanWRoot/wp2shell-LAB-POC)
 - [sweetpotatohack/CVE-2026-63030](https://github.com/sweetpotatohack/CVE-2026-63030)
 - [mghayti/Wp2shell_DFIR](https://github.com/mghayti/Wp2shell_DFIR)
+- [safrir9/wp2shell-PoC](https://github.com/safrir9/wp2shell-PoC)
 
 ### CVE-2026-63039 (2026-08-20)
 
@@ -25922,6 +25932,7 @@
 - [Yordanosmelaku/php2shell-hunter](https://github.com/Yordanosmelaku/php2shell-hunter)
 - [CG-Security/php2shell-audit-tools](https://github.com/CG-Security/php2shell-audit-tools)
 - [minasemengesha/php2shell-analysis](https://github.com/minasemengesha/php2shell-analysis)
+- [threatlark/php2shell-scanner](https://github.com/threatlark/php2shell-scanner)
 
 ### CVE-2026-109619 (2026-10-21)
 
@@ -31319,6 +31330,13 @@
 
 - [googlesky/CVE-2026-133455](https://github.com/googlesky/CVE-2026-133455)
 
+### CVE-2026-133457 (2026-12-08)
+
+<code>AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.50 until 0.9.0, BrowserNavigateTool in autogpt_platform/backend/backend/copilot/tools/agent_browser.py called validate_url_host only for the initial browser_navigate URL and then passed it to agent-browser, whose Chromium process independently followed redirects, later navigation, and subresource requests or performed a second DNS resolution without using the checked addresses. An authenticated user, or prompt-injected content steering AutoPilot, could use a public URL to reach loopback, private, or cloud metadata addresses and receive rendered internal content in the tool response. Direct blocked URLs remained rejected, and an IMDSv2-only metadata service additionally requires a token request the browser tool does not make. This issue is fixed in version 0.9.0.
+</code>
+
+- [SunKimsroul/cve-2026-133457](https://github.com/SunKimsroul/cve-2026-133457)
+
 ### CVE-2026-133469 (2026-11-23)
 
 <code>XO (Xen Orchestra) is a solution to visualize, manage, backup and delegate your XCP-ng (or XenServer) infrastructure. Prior to 6.9.2 and 6.10.1, REST cookie parsing turns authenticationToken=j:%7B%7D into {}. REST authentication passes that object to the XO token provider without requiring a string. The token collection treats {} as an unfiltered lookup and returns its first token; the provider authenticates as that token's owner if it is unexpired. The authenticated /rest/v0/users/me/authentication_tokens route then returns reusable login token IDs. This vulnerability is actively exploited in the wild. This vulnerability is fixed in 6.9.2 and 6.10.1.
@@ -31411,6 +31429,13 @@
 </code>
 
 - [cveForge/CVE-2026-133680](https://github.com/cveForge/CVE-2026-133680)
+
+### CVE-2026-133704 (2026-11-20)
+
+<code>Penpot 2.18.0 before 2.18.2 contains a stored cross-site scripting vulnerability that allows authenticated users with edit rights to bypass the sanitize-svg-element blocklist using namespace-prefixed SVG elements. Attackers can upload SVGs containing elements like x:script or attributes like x:onload, which are served inline as image/svg+xml to run JavaScript in victims' Penpot sessions.
+</code>
+
+- [SunKimsroul/cve-2026-133704](https://github.com/SunKimsroul/cve-2026-133704)
 
 ### CVE-2026-133730 (2026-11-20)
 
@@ -32233,6 +32258,13 @@
 </code>
 
 - [googlesky/CVE-2026-135250](https://github.com/googlesky/CVE-2026-135250)
+
+### CVE-2026-135251 (2026-12-02)
+
+<code>HashiCorp Consul Community Edition and Consul Enterprise are vulnerable to an authorization bypass in the transaction API that may allow a local ACL token to modify or delete catalog objects imported from a peered cluster. This may disrupt service discovery and routing for imported services in the affected cluster. This vulnerability (CVE-2026-135251) is fixed in Consul Community Edition 2.1.1 and Consul Enterprise 2.1.1 and 1.21.20.
+</code>
+
+- [SunKimsroul/cve-2026-135251](https://github.com/SunKimsroul/cve-2026-135251)
 
 ### CVE-2026-135252 (2026-11-23)
 
@@ -34242,6 +34274,7 @@
 - [scriptssniper/CVE-2026-143945](https://github.com/scriptssniper/CVE-2026-143945)
 - [dringrayson/cve-2026-143945](https://github.com/dringrayson/cve-2026-143945)
 - [olise-j/CVE-2026-143945-poc](https://github.com/olise-j/CVE-2026-143945-poc)
+- [ramo-dev/cve-2026-143945](https://github.com/ramo-dev/cve-2026-143945)
 
 ### CVE-2026-143951 (2026-12-09)
 
@@ -36030,6 +36063,7 @@
 
 - [foxcornlab/halopsa-scanner](https://github.com/foxcornlab/halopsa-scanner)
 - [koalstingkdelaney-gif/ghostcorp-halopsa-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation)
+- [rennpereira/halo2shell-checker](https://github.com/rennpereira/halo2shell-checker)
 
 ### CVE-2026-160795 (2026-12-29)
 
@@ -36199,6 +36233,13 @@
 </code>
 
 - [FuckYourAndroid/CVE-2026-161715](https://github.com/FuckYourAndroid/CVE-2026-161715)
+
+### CVE-2026-161903 (2026-12-29)
+
+<code>XWiki Platform is a generic wiki platform. The XWiki dashboard template injects the title of an XWiki document in a translation that is then evaluated with the rights of a privileged user (the author of the template), leading to remote code execution. This vulnerability can be exploited by a guest user and impacts all XWiki Standard versions since 3.0-milestone-1.\n\n\n\nThe vulnerability has been patched in XWiki 18.4.0, 17.10.9 and 16.10.18 by disabling the support of XWiki syntax in dashboard gadget titles.\n\n\n\nThere is no known workaround except upgrading.
+</code>
+
+- [Dannners/CVE-2026-161903_POC](https://github.com/Dannners/CVE-2026-161903_POC)
 
 ### CVE-2026-161950 (2026-12-29)
 
@@ -36412,6 +36453,13 @@
 
 - [jennofrie/CVE-2026-163526](https://github.com/jennofrie/CVE-2026-163526)
 
+### CVE-2026-163604 (2026-12-31)
+
+<code>In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, relatedToAssets, relatedToCategories, relatedToTags and relatedToUsers GraphQL arguments to the element type’s resolver, which calls a query method for each criteria key. When Dev Mode is off, Craft doesn’t reject fields that the type they’re selected on doesn’t define, so their arguments aren’t validated, nor are the arguments of the fields within them, but eager loading still passes them to these handlers and to eager-loading queries. A request to /actions/graphql/api can therefore call query methods such as andWhere() with raw SQL, or attachBehaviors() with arbitrary object configuration.
+</code>
+
+- [Igor-Pupk0/CVE-2026-163604](https://github.com/Igor-Pupk0/CVE-2026-163604)
+
 ### CVE-2026-163738 (2027-01-01)
 
 <code>SModelS through 3.3.0 contains an eval injection vulnerability in getParticlesFromSLHA() that passes key and value tokens from SLHA BLOCK QNUMBERS lines to eval(). Attackers can trick users or analysis pipelines into loading crafted SLHA or LHE files to execute Python code as the SModelS process user.
@@ -36467,6 +36515,13 @@
 </code>
 
 - [kaaangumus/litespeed-stderr-root](https://github.com/kaaangumus/litespeed-stderr-root)
+
+### CVE-2026-164076 (2027-01-02)
+
+<code>DbGate before 7.3.2 contains a stored cross-site scripting vulnerability in HtmlCellView.svelte that renders database cell values through the Svelte {@html} directive without sanitization. Attackers who can write values into a database opened in DbGate can reach Node.js APIs in the Electron desktop renderer to execute code as the user.
+</code>
+
+- [superslop/CVE-2026-164076](https://github.com/superslop/CVE-2026-164076)
 
 ### CVE-2026-350234
 - [usernameisunavailable-cell/Bili-cracker](https://github.com/usernameisunavailable-cell/Bili-cracker)
@@ -38624,143 +38679,67 @@
 
 - [m3m0o/engeman-web-language-combobox-sqli](https://github.com/m3m0o/engeman-web-language-combobox-sqli)
 
-### CVE-2025-8359 (2025-09-06)
-
-<code>The AdForest theme for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 6.0.9. This is due to the plugin not properly verifying a user's identity prior to authenticating them. This makes it possible for unauthenticated attackers to log in as other users, including administrators, without access to a password.
-</code>
-
+### CVE-2025-8359
 - [Nxploited/CVE-2025-8359](https://github.com/Nxploited/CVE-2025-8359)
 
-### CVE-2025-8422 (2025-09-11)
-
-<code>The Propovoice: All-in-One Client Management System plugin for WordPress is vulnerable to Arbitrary File Read in all versions up to, and including, 1.7.6.7 via the send_email() function. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which can contain sensitive information.
-</code>
-
+### CVE-2025-8422
 - [RandomRobbieBF/CVE-2025-8422](https://github.com/RandomRobbieBF/CVE-2025-8422)
 
-### CVE-2025-8471 (2025-08-02)
-
-<code>Eine Schwachstelle wurde in projectworlds Online Admission System 1.0 entdeckt. Sie wurde als kritisch eingestuft. Es geht hierbei um eine nicht näher spezifizierte Funktion der Datei /adminlogin.php. Mittels dem Manipulieren des Arguments a_id mit unbekannten Daten kann eine sql injection-Schwachstelle ausgenutzt werden. Der Angriff kann über das Netzwerk angegangen werden. Der Exploit steht zur öffentlichen Verfügung.
-</code>
-
+### CVE-2025-8471
 - [byteReaper77/CVE-2025-8471](https://github.com/byteReaper77/CVE-2025-8471)
 
-### CVE-2025-8517 (2025-08-04)
-
-<code>In givanz Vvveb 1.0.6.1 ist eine Schwachstelle entdeckt worden. Betroffen ist eine unbekannte Verarbeitung. Durch die Manipulation mit unbekannten Daten kann eine session fixiation-Schwachstelle ausgenutzt werden. Es ist möglich, den Angriff aus der Ferne durchzuführen. Der Exploit ist öffentlich verfügbar und könnte genutzt werden. Das Aktualisieren auf Version 1.0.7 kann dieses Problem lösen. Der Patch wird als d4b1e030066417b77d15b4ac505eed5ae7bf2c5e bezeichnet. Ein Upgrade der betroffenen Komponente wird empfohlen.
-</code>
-
+### CVE-2025-8517
 - [helloandrewpaul/Session-Fixation-in-Vvveb-CMS-v1.0.6.1](https://github.com/helloandrewpaul/Session-Fixation-in-Vvveb-CMS-v1.0.6.1)
 
-### CVE-2025-8518 (2025-08-04)
-
-<code>Eine kritische Schwachstelle wurde in givanz Vvveb 1.0.5 ausgemacht. Hierbei geht es um die Funktion Save der Datei admin/controller/editor/code.php der Komponente Code Editor. Durch das Manipulieren mit unbekannten Daten kann eine code injection-Schwachstelle ausgenutzt werden. Umgesetzt werden kann der Angriff über das Netzwerk. Der Exploit steht zur öffentlichen Verfügung. Ein Aktualisieren auf die Version 1.0.6 vermag dieses Problem zu lösen. Der Patch wird als f684f3e374d04db715730fc4796e102f5ebcacb2 bezeichnet. Als bestmögliche Massnahme wird das Einspielen eines Upgrades empfohlen.
-</code>
-
+### CVE-2025-8518
 - [maestro-ant/Vvveb-CMS-CVE-2025-8518](https://github.com/maestro-ant/Vvveb-CMS-CVE-2025-8518)
 - [HORKimhab/CVE-2025-8518](https://github.com/HORKimhab/CVE-2025-8518)
 
-### CVE-2025-8550 (2025-08-05)
-
-<code>In atjiu pybbs bis 6.0.0 wurde eine problematische Schwachstelle ausgemacht. Hierbei betrifft es unbekannten Programmcode der Datei /admin/topic/list. Durch das Beeinflussen des Arguments Username mit unbekannten Daten kann eine cross site scripting-Schwachstelle ausgenutzt werden. Umgesetzt werden kann der Angriff über das Netzwerk. Der Exploit steht zur öffentlichen Verfügung. Der Patch wird als 2fe4a51afbce0068c291bc1818bbc8f7f3b01a22 bezeichnet. Als bestmögliche Massnahme wird Patching empfohlen.
-</code>
-
+### CVE-2025-8550
 - [byteReaper77/CVE-2025-8550](https://github.com/byteReaper77/CVE-2025-8550)
 
-### CVE-2025-8570 (2025-09-11)
-
-<code>The BeyondCart Connector plugin for WordPress is vulnerable to Privilege Escalation due to improper JWT secret management and authorization within the determine_current_user filter in versions 1.4.2 through 3.0.1. This makes it possible for unauthenticated attackers to craft valid tokens and assume any user’s identity.
-</code>
-
+### CVE-2025-8570
 - [Nxploited/CVE-2025-8570](https://github.com/Nxploited/CVE-2025-8570)
 
-### CVE-2025-8571 (2025-08-05)
-
-<code>Concrete CMS 9 to 9.4.2 and versions below 8.5.21 are vulnerable to Reflected Cross-Site Scripting (XSS) in the Conversation Messages Dashboard Page. Unsanitized input could cause theft of session cookies or tokens, defacement of web content, redirection to malicious sites, and (if victim is an admin), the execution of unauthorized actions. The Concrete CMS security team gave this vulnerability a CVSS v.4.0 score of 4.8 with vector CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N. Thanks  Fortbridge https://fortbridge.co.uk/  for performing a penetration test and vulnerability assessment on Concrete CMS and reporting this issue.
-</code>
-
+### CVE-2025-8571
 - [chimdi2700/CVE-2025-8571](https://github.com/chimdi2700/CVE-2025-8571)
 
-### CVE-2025-8625 (2025-09-30)
-
-<code>The Copypress Rest API plugin for WordPress is vulnerable to Remote Code Execution via copyreap_handle_image() Function in versions 1.1 to 1.2. The plugin falls back to a hard-coded JWT signing key when no secret is defined and does not restrict which file types can be fetched and saved as attachments. As a result, unauthenticated attackers can forge a valid token to gain elevated privileges and upload an arbitrary file (e.g. a PHP script) through the image handler, leading to remote code execution.
-</code>
-
+### CVE-2025-8625
 - [Nxploited/CVE-2025-8625](https://github.com/Nxploited/CVE-2025-8625)
 - [ret0x2A/CVE-2025-8625](https://github.com/ret0x2A/CVE-2025-8625)
 
-### CVE-2025-8671 (2025-08-13)
-
-<code>A mismatch caused by client-triggered server-sent stream resets between HTTP/2 specifications and the internal architectures of some HTTP/2 implementations may result in excessive server resource consumption leading to denial-of-service (DoS).  By opening streams and then rapidly triggering the server to reset them—using malformed frames or flow control errors—an attacker can exploit incorrect stream accounting. Streams reset by the server are considered closed at the protocol level, even though backend processing continues. This allows a client to cause the server to handle an unbounded number of concurrent streams on a single connection. This CVE will be updated as affected product details are released.
-</code>
-
+### CVE-2025-8671
 - [moften/CVE-2025-8671-MadeYouReset-HTTP-2-DDoS](https://github.com/moften/CVE-2025-8671-MadeYouReset-HTTP-2-DDoS)
 - [mateusm1403/PoC-CVE-2025-8671-MadeYouReset-HTTP-2](https://github.com/mateusm1403/PoC-CVE-2025-8671-MadeYouReset-HTTP-2)
 - [abiyeenzo/CVE-2025-8671](https://github.com/abiyeenzo/CVE-2025-8671)
 - [mysara2022/CVE-2025-8671-vulnerability-POC-](https://github.com/mysara2022/CVE-2025-8671-vulnerability-POC-)
 - [ayushghatkar8080/MadeYouReset_Tester](https://github.com/ayushghatkar8080/MadeYouReset_Tester)
 
-### CVE-2025-8714 (2025-08-14)
-
-<code>Untrusted data inclusion in pg_dump in PostgreSQL allows a malicious superuser of the origin server to inject arbitrary code for restore-time execution as the client operating system account running psql to restore the dump, via psql meta-commands.  pg_dumpall is also affected.  pg_restore is affected when used to generate a plain-format dump.  This is similar to MySQL CVE-2024-21096.  Versions before PostgreSQL 17.6, 16.10, 15.14, 14.19, and 13.22 are affected.
-</code>
-
+### CVE-2025-8714
 - [orderby99/CVE-2025-8714-POC](https://github.com/orderby99/CVE-2025-8714-POC)
 
-### CVE-2025-8723 (2025-08-19)
-
-<code>The Cloudflare Image Resizing plugin for WordPress is vulnerable to Remote Code Execution due to missing authentication and insufficient sanitization within its hook_rest_pre_dispatch() method in all versions up to, and including, 1.5.6. This makes it possible for unauthenticated attackers to inject arbitrary PHP into the codebase, achieving remote code execution.
-</code>
-
+### CVE-2025-8723
 - [Nxploited/CVE-2025-8723](https://github.com/Nxploited/CVE-2025-8723)
 
-### CVE-2025-8730 (2025-08-08)
-
-<code>Eine Schwachstelle wurde in Belkin F9K1009 and F9K1010 2.00.04/2.00.09 gefunden. Sie wurde als kritisch eingestuft. Es geht hierbei um eine nicht näher spezifizierte Funktion der Komponente Web Interface. Mittels Manipulieren mit unbekannten Daten kann eine hard-coded credentials-Schwachstelle ausgenutzt werden. Der Angriff kann über das Netzwerk angegangen werden. Der Exploit steht zur öffentlichen Verfügung.
-</code>
-
+### CVE-2025-8730
 - [byteReaper77/CVE-2025-8730](https://github.com/byteReaper77/CVE-2025-8730)
 
-### CVE-2025-8760 (2025-08-13)
-
-<code>Dabei betrifft es die Funktion base64_decode der Komponente fcgi_server. Mittels dem Manipulieren des Arguments Authorization mit unbekannten Daten kann eine buffer overflow-Schwachstelle ausgenutzt werden. Die Umsetzung des Angriffs kann dabei über das Netzwerk erfolgen.
-</code>
-
+### CVE-2025-8760
 - [born0monday/CVE-2025-8760](https://github.com/born0monday/CVE-2025-8760)
 
-### CVE-2025-8875 (2025-08-14)
-
-<code>Deserialization of Untrusted Data vulnerability in N-able N-central allows Local Execution of Code.This issue affects N-central: before 2025.3.1.
-</code>
-
+### CVE-2025-8875
 - [rxerium/CVE-2025-8875-CVE-2025-8876](https://github.com/rxerium/CVE-2025-8875-CVE-2025-8876)
 
-### CVE-2025-8889 (2025-09-09)
-
-<code>The Compress &amp; Upload WordPress plugin before 1.0.5 does not properly validate uploaded files, allowing high privilege users such as admin to upload arbitrary files on the server even when they should not be allowed to (for example in multisite setup)
-</code>
-
+### CVE-2025-8889
 - [siberkampus/CVE-2025-8889](https://github.com/siberkampus/CVE-2025-8889)
 
-### CVE-2025-8924 (2025-08-13)
-
-<code>Betroffen davon ist ein unbekannter Prozess der Datei /viewbill.php. Durch die Manipulation des Arguments ID mit unbekannten Daten kann eine sql injection-Schwachstelle ausgenutzt werden. Die Umsetzung des Angriffs kann dabei über das Netzwerk erfolgen. Der Exploit steht zur öffentlichen Verfügung.
-</code>
-
+### CVE-2025-8924
 - [encrypter15/CVE-2025-8924](https://github.com/encrypter15/CVE-2025-8924)
 
-### CVE-2025-8971 (2025-08-14)
-
-<code>Das betrifft eine unbekannte Funktionalität der Datei /admin/operations/travellers.php. Durch das Beeinflussen des Arguments val-username mit unbekannten Daten kann eine sql injection-Schwachstelle ausgenutzt werden. Der Angriff kann über das Netzwerk angegangen werden. Der Exploit steht zur öffentlichen Verfügung.
-</code>
-
+### CVE-2025-8971
 - [byteReaper77/CVE-2025-8971](https://github.com/byteReaper77/CVE-2025-8971)
 
-### CVE-2025-9074 (2025-08-20)
-
-<code>A vulnerability was identified in Docker Desktop that allows local running Linux containers to access the Docker Engine API via the configured Docker subnet, at 192.168.65.7:2375 by default. This vulnerability occurs with or without Enhanced Container Isolation (ECI) enabled, and with or without the &quot;Expose daemon on tcp://localhost:2375 without TLS&quot; option enabled.\nThis can lead to execution of a wide range of privileged commands to the engine API, including controlling other containers, creating new ones, managing images etc. In some circumstances (e.g. Docker Desktop for Windows with WSL backend) it also allows mounting the host drive with the same privileges as the user running Docker Desktop.
-</code>
-
+### CVE-2025-9074
 - [XRayZen/cve-2025-9074-poc](https://github.com/XRayZen/cve-2025-9074-poc)
 - [zenzue/CVE-2025-9074](https://github.com/zenzue/CVE-2025-9074)
 - [j3r1ch0123/CVE-2025-9074](https://github.com/j3r1ch0123/CVE-2025-9074)
@@ -38780,224 +38759,100 @@
 - [Medaz-Sploit/CVE-2025-9074-Docker-Desktop-API-Escape-PoC](https://github.com/Medaz-Sploit/CVE-2025-9074-Docker-Desktop-API-Escape-PoC)
 - [c0gnit00/CVE-2025-9074](https://github.com/c0gnit00/CVE-2025-9074)
 
-### CVE-2025-9090 (2025-08-17)
-
-<code>In Tenda AC20 16.03.08.12 wurde eine Schwachstelle gefunden. Dabei betrifft es die Funktion websFormDefine der Datei /goform/telnet der Komponente Telnet Service. Mittels dem Manipulieren mit unbekannten Daten kann eine command injection-Schwachstelle ausgenutzt werden. Die Umsetzung des Angriffs kann dabei über das Netzwerk erfolgen. Der Exploit steht zur öffentlichen Verfügung.
-</code>
-
+### CVE-2025-9090
 - [byteReaper77/CVE-2025-9090](https://github.com/byteReaper77/CVE-2025-9090)
 
-### CVE-2025-9172 (2025-08-26)
-
-<code>The Vibes plugin for WordPress is vulnerable to time-based SQL Injection via the ‘resource’ parameter in all versions up to, and including, 2.2.0 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.  This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.
-</code>
-
+### CVE-2025-9172
 - [jFriedli/CVE-2025-9172](https://github.com/jFriedli/CVE-2025-9172)
 
-### CVE-2025-9196 (2025-10-11)
-
-<code>The Trinity Audio – Text to Speech AI audio player to convert content into audio plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 5.21.0 via the ~/admin/inc/phpinfo.php file that gets created on install. This makes it possible for unauthenticated attackers to extract sensitive data including configuration data.
-</code>
-
+### CVE-2025-9196
 - [MooseLoveti/Trinity-Audio-CVE-Report](https://github.com/MooseLoveti/Trinity-Audio-CVE-Report)
 
-### CVE-2025-9209 (2025-10-03)
-
-<code>The RestroPress – Online Food Ordering System plugin for WordPress is vulnerable to Authentication Bypass in versions 3.0.0 to 3.1.9.2. This is due to the plugin exposing user private tokens and API data via the /wp-json/wp/v2/users REST API endpoint. This makes it possible for unauthenticated attackers to forge JWT tokens for other users, including administrators, and authenticate as them.
-</code>
-
+### CVE-2025-9209
 - [Nxploited/CVE-2025-9209](https://github.com/Nxploited/CVE-2025-9209)
 
-### CVE-2025-9215 (2025-09-17)
-
-<code>The StoreEngine – Powerful WordPress eCommerce Plugin for Payments, Memberships, Affiliates, Sales &amp; More plugin for WordPress is vulnerable to Path Traversal in all versions up to, and including, 1.5.0 via the file_download() function. This makes it possible for authenticated attackers, with Subscriber-level access and above, to read the contents of arbitrary files on the server, which can contain sensitive information.
-</code>
-
+### CVE-2025-9215
 - [d0n601/CVE-2025-9215](https://github.com/d0n601/CVE-2025-9215)
 
-### CVE-2025-9216 (2025-09-17)
-
-<code>The StoreEngine – Powerful WordPress eCommerce Plugin for Payments, Memberships, Affiliates, Sales &amp; More plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the import() function in all versions up to, and including, 1.5.0. This makes it possible for authenticated attackers, with Subscriber-level access and above, to upload arbitrary files on the affected site's server which may make remote code execution possible.
-</code>
-
+### CVE-2025-9216
 - [d0n601/CVE-2025-9216](https://github.com/d0n601/CVE-2025-9216)
 
-### CVE-2025-9223 (2025-11-11)
-
-<code>Zohocorp ManageEngine Applications Manager versions 178100 and below are vulnerable to authenticated command injection vulnerability due to the improper configuration in the execute program action feature.
-</code>
-
+### CVE-2025-9223
 - [networkkiller/CVE-2025-9223](https://github.com/networkkiller/CVE-2025-9223)
 
-### CVE-2025-9242 (2025-09-17)
-
-<code>An Out-of-bounds Write vulnerability in the WatchGuard Fireware OS iked process may allow a remote unauthenticated attacker to execute arbitrary code. This vulnerability affects both the mobile user VPN with IKEv2 and the branch office VPN using IKEv2 when configured with a dynamic gateway peer.\nIf the Firebox was previously configured with the mobile user VPN with IKEv2 or a branch office VPN using IKEv2 to a dynamic gateway peer, and both of those configurations have since been deleted, that Firebox may still be vulnerable if a branch office VPN to a static gateway peer is still configured.
-</code>
-
+### CVE-2025-9242
 - [watchtowrlabs/watchTowr-vs-WatchGuard-CVE-2025-9242](https://github.com/watchtowrlabs/watchTowr-vs-WatchGuard-CVE-2025-9242)
 
-### CVE-2025-9267 (2025-09-26)
-
-<code>In Seagate Toolkit on Windows a vulnerability exists in the Toolkit Installer prior to versions 2.35.0.6 where it attempts to load DLLs from the current working directory without validating their origin or integrity. This behavior can be exploited by placing a malicious DLL in the same directory as the installer executable, leading to arbitrary code execution with the privileges of the user running the installer. The issue stems from the use of insecure DLL loading practices, such as relying on relative paths or failing to specify fully qualified paths when invoking system libraries.
-</code>
-
+### CVE-2025-9267
 - [Tiger3080/CVE-2025-9267](https://github.com/Tiger3080/CVE-2025-9267)
 
-### CVE-2025-9286 (2025-10-03)
-
-<code>The Appy Pie Connect for WooCommerce plugin for WordPress is vulnerable to Privilege Escalation due to missing authorization within the reset_user_password() REST handler in all versions up to, and including, 1.1.2. This makes it possible for unauthenticated attackers to to reset the password of arbitrary users, including administrators, thereby gaining administrative access.
-</code>
-
+### CVE-2025-9286
 - [Nxploited/CVE-2025-9286](https://github.com/Nxploited/CVE-2025-9286)
 
-### CVE-2025-9316 (2025-11-12)
-
-<code>N-central &lt; 2025.4 can generate sessionIDs for unauthenticated users\n\n\n\n\n\nThis issue affects N-central: before 2025.4.
-</code>
-
+### CVE-2025-9316
 - [horizon3ai/n-able_n-central_xxe_file_read](https://github.com/horizon3ai/n-able_n-central_xxe_file_read)
 - [zyyyys123/CVE-2025-9316_CVE-2025-11700](https://github.com/zyyyys123/CVE-2025-9316_CVE-2025-11700)
 
-### CVE-2025-9345 (2025-08-28)
-
-<code>The File Manager, Code Editor, and Backup by Managefy plugin for WordPress is vulnerable to Path Traversal in all versions up to, and including, 1.4.8 via the ajax_downloadfile() function. This makes it possible for authenticated attackers, with Subscriber-level access and above, to perform actions on files outside of the originally intended directory.
-</code>
-
+### CVE-2025-9345
 - [NagisaYumaa/CVE-2025-9345](https://github.com/NagisaYumaa/CVE-2025-9345)
 
-### CVE-2025-9435 (2026-01-13)
-
-<code>Zohocorp ManageEngine ADManager Plus versions below 7230 are vulnerable to Path Traversal in the User Management module
-</code>
-
+### CVE-2025-9435
 - [passtheticket/CVE-2025-9435](https://github.com/passtheticket/CVE-2025-9435)
 
-### CVE-2025-9478 (2025-08-26)
-
-<code>Use after free in ANGLE in Google Chrome prior to 139.0.7258.154 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: Critical)
-</code>
-
+### CVE-2025-9478
 - [Kamgreen50/STIG-Edge-RCE-CVE2025-9478](https://github.com/Kamgreen50/STIG-Edge-RCE-CVE2025-9478)
 
-### CVE-2025-9485 (2025-10-04)
-
-<code>The OAuth Single Sign On – SSO (OAuth Client) plugin for WordPress is vulnerable to Improper Verification of Cryptographic Signature in versions up to, and including, 6.26.12. This is due to the plugin performing unsafe JWT token processing without verification or validation in the `get_resource_owner_from_id_token` function. This makes it possible for unauthenticated attackers to bypass authentication and gain access to any existing user account - including administrators in certain configurations - or to create arbitrary subscriber-level accounts.
-</code>
-
+### CVE-2025-9485
 - [jFriedli/CVE-2025-9485](https://github.com/jFriedli/CVE-2025-9485)
 
-### CVE-2025-9491 (2025-08-26)
-
-<code>Microsoft Windows LNK File UI Misrepresentation Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.\n\nThe specific flaw exists within the handling of .LNK files. Crafted data in an .LNK file can cause hazardous content in the file to be invisible to a user who inspects the file via the Windows-provided user interface. An attacker can leverage this vulnerability to execute code in the context of the current user. Was ZDI-CAN-25373.
-</code>
-
+### CVE-2025-9491
 - [Amperclock/CVE-2025-9491_POC](https://github.com/Amperclock/CVE-2025-9491_POC)
 
-### CVE-2025-9501 (2025-11-17)
-
-<code>The W3 Total Cache WordPress plugin before 2.8.13 is vulnerable to command injection via the _parse_dynamic_mfunc function, allowing unauthenticated users to execute PHP commands by submitting a comment with a malicious payload to a post.
-</code>
-
+### CVE-2025-9501
 - [InnerFireZ/CVE-2025_9501-POC](https://github.com/InnerFireZ/CVE-2025_9501-POC)
 
-### CVE-2025-9519 (2025-09-04)
-
-<code>The Easy Timer plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 4.2.1 via the plugin's shortcodes. This is due to insufficient restriction of shortcode attributes. This makes it possible for authenticated attackers, with Editor-level access and above, to execute code on the server.
-</code>
-
+### CVE-2025-9519
 - [Nimisha17/Poc-CVE-2025-9519](https://github.com/Nimisha17/Poc-CVE-2025-9519)
 
-### CVE-2025-9548 (2025-10-15)
-
-<code>A potential null pointer dereference vulnerability was reported in the Lenovo Power Management Driver that could allow a local authenticated user to cause a Windows blue screen error.
-</code>
-
+### CVE-2025-9548
 - [CyberFrenchie/CVE-2025-9548](https://github.com/CyberFrenchie/CVE-2025-9548)
 
-### CVE-2025-9728 (2025-08-31)
-
-<code>Es wurde eine Schwachstelle in givanz Vvveb 1.0.7.2 entdeckt. Betroffen ist eine unbekannte Funktion der Datei app/template/user/login.tpl. Durch die Manipulation des Arguments Email/Password mit unbekannten Daten kann eine cross site scripting-Schwachstelle ausgenutzt werden. Ein Angriff ist aus der Distanz möglich. Der Patch trägt den Namen bbd4c42c66ab818142240348173a669d1d2537fe. Es wird geraten, einen Patch zu installieren, um dieses Problem zu lösen.
-</code>
-
+### CVE-2025-9728
 - [helloandrewpaul/Reflected-XSS-in-Vvveb-CMS-v1.0.7.2](https://github.com/helloandrewpaul/Reflected-XSS-in-Vvveb-CMS-v1.0.7.2)
 
-### CVE-2025-9776 (2025-09-11)
-
-<code>The CatFolders – Tame Your WordPress Media Library by Category plugin for WordPress is vulnerable to time-based SQL Injection via the CSV Import contents in all versions up to, and including, 2.5.2 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.  This makes it possible for authenticated attackers, with Author-level access and above, to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.
-</code>
-
+### CVE-2025-9776
 - [SnailSploit/CVE-2025-9776](https://github.com/SnailSploit/CVE-2025-9776)
 
-### CVE-2025-9784 (2025-09-02)
-
-<code>A flaw was found in Undertow where malformed client requests can trigger server-side stream resets without triggering abuse counters. This issue, referred to as the &quot;MadeYouReset&quot; attack, allows malicious clients to induce excessive server workload by repeatedly causing server-side stream aborts. While not a protocol bug, this highlights a common implementation weakness that can be exploited to cause a denial of service (DoS).
-</code>
-
+### CVE-2025-9784
 - [drackyjr/CVE-2025-9784](https://github.com/drackyjr/CVE-2025-9784)
 
-### CVE-2025-9816 (2025-09-27)
-
-<code>The WP Statistics – The Most Popular Privacy-Friendly Analytics Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the User-Agent Header in all versions up to, and including, 14.5.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.
-</code>
-
+### CVE-2025-9816
 - [monzaviman/CVE-2025-9816](https://github.com/monzaviman/CVE-2025-9816)
 
-### CVE-2025-9886 (2025-10-04)
-
-<code>The Trinity Audio – Text to Speech AI audio player to convert content into audio plugin for WordPress is vulnerable to Cross-Site Request Forgery in all versions up to, and including, 5.20.2. This is due to missing or incorrect nonce validation in the '/admin/inc/post-management.php' file. This makes it possible for unauthenticated attackers to activate/deactivate posts via a forged request granted they can trick a site administrator into performing an action such as clicking on a link.
-</code>
-
+### CVE-2025-9886
 - [MooseLoveti/Trinity-Audio-CVE-Report2](https://github.com/MooseLoveti/Trinity-Audio-CVE-Report2)
 
-### CVE-2025-9933 (2025-09-03)
-
-<code>In PHPGurukul Beauty Parlour Management System 1.1 ist eine Schwachstelle entdeckt worden. Betroffen hiervon ist ein unbekannter Ablauf der Datei /admin/view-appointment.php. Die Bearbeitung des Arguments viewid verursacht sql injection. Der Angriff kann remote ausgeführt werden. Der Exploit steht zur öffentlichen Verfügung.
-</code>
-
+### CVE-2025-9933
 - [titanmaster96/cve-2025-9933](https://github.com/titanmaster96/cve-2025-9933)
 
-### CVE-2025-9951 (2025-09-09)
-
-<code>A heap-buffer-overflow write exists in jpeg2000dec FFmpeg which allows an attacker to potentially gain remote code execution or cause denial of service via the channel definition cdef atom of JPEG2000.
-</code>
-
+### CVE-2025-9951
 - [fm0ss/cve-2025-9951-ffmpeg-jp2-poc](https://github.com/fm0ss/cve-2025-9951-ffmpeg-jp2-poc)
 
-### CVE-2025-9961 (2025-09-06)
-
-<code>An authenticated attacker may remotely execute arbitrary code via the CWMP binary on the devices AX10 and AX1500. \n\nThe exploit can only be conducted via a Man-In-The-Middle (MITM) attack. \n\nThis issue affects AX10 V1/V1.2/V2/V2.6/V3/V3.6: before 1.2.1; AX1500 V1/V1.20/V1.26/V1.60/V1.80/V2.60/V3.6: before 1.3.11.
-</code>
-
+### CVE-2025-9961
 - [yt2w/CVE-2025-9961](https://github.com/yt2w/CVE-2025-9961)
 
-### CVE-2025-9967 (2025-10-15)
-
-<code>The Orion SMS OTP Verification plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 1.1.7. This is due to the plugin not properly validating a user's identity prior to updating their password. This makes it possible for unauthenticated attackers to change arbitrary user's password to a one-time password if the attacker knows the user's phone number
-</code>
-
+### CVE-2025-9967
 - [jFriedli/CVE-2025-9967](https://github.com/jFriedli/CVE-2025-9967)
 
-### CVE-2025-9974 (2026-02-02)
-
-<code>The unified WEBUI application of the ONT/Beacon device contains an input handling flaw that allows authenticated users to trigger unintended system-level command execution. Due to insufficient validation of user-supplied data, a low-privileged authenticated attacker may be able to execute arbitrary commands on the underlying ONT/Beacon operating system, potentially impacting the confidentiality, integrity, and availability of the device.
-</code>
-
+### CVE-2025-9974
 - [HORKimhab/CVE-2025-9974](https://github.com/HORKimhab/CVE-2025-9974)
 - [xxs-2/Beacon10-Getshell](https://github.com/xxs-2/Beacon10-Getshell)
 - [Rajdave69/CVE-2025-9974](https://github.com/Rajdave69/CVE-2025-9974)
 
-### CVE-2025-9983 (2025-09-22)
-
-<code>GALAYOU G2 cameras stream video output via RTSP streams. By default these streams are protected by randomly generated credentials. However these credentials are not required to access the stream. Changing these values does not change camera's behavior.\n\nThe vendor did not respond in any way. Only version 11.100001.01.28 was tested, other versions might also be vulnerable.
-</code>
-
+### CVE-2025-9983
 - [sohaibeb/CVE-2025-9983](https://github.com/sohaibeb/CVE-2025-9983)
 
-### CVE-2025-9998 (2025-09-05)
-
-<code>The sequence of packets received by a Networking server are not correctly checked.\n\nAn attacker could exploit this vulnerability to send specially crafted messages to force the application to stop.
-</code>
-
+### CVE-2025-9998
 - [balajigund/Research-on-CVE-2025-9998](https://github.com/balajigund/Research-on-CVE-2025-9998)
 
 ### CVE-2025-10035 (2025-09-18)
@@ -40381,7 +40236,6 @@
 - [xianwan1314/cheese-app](https://github.com/xianwan1314/cheese-app)
 - [CatXiaoShi/CVE-2025-21479](https://github.com/CatXiaoShi/CVE-2025-21479)
 - [lzg134679/IQOO11Pro-root-unlock_bl](https://github.com/lzg134679/IQOO11Pro-root-unlock_bl)
-- [otherdrums/SM-F721U-root](https://github.com/otherdrums/SM-F721U-root)
 
 ### CVE-2025-21574 (2025-04-15)
 
@@ -46591,6 +46445,7 @@
 - [chadzaid/CVE-2025-55182-PoC](https://github.com/chadzaid/CVE-2025-55182-PoC)
 - [securityhamzariaz/React2Shell-CVE-2025-55182](https://github.com/securityhamzariaz/React2Shell-CVE-2025-55182)
 - [Yordanosmelaku/react2shell-detector](https://github.com/Yordanosmelaku/react2shell-detector)
+- [threatlark/react2shell-scanner](https://github.com/threatlark/react2shell-scanner)
 
 ### CVE-2025-55183 (2025-12-11)
 
@@ -63412,6 +63267,7 @@
 - [XSlimeWazReal/mali-root-termux](https://github.com/XSlimeWazReal/mali-root-termux)
 - [CommandPrompt-Wang/JITBreak](https://github.com/CommandPrompt-Wang/JITBreak)
 - [benchu985/jsn-al00-temp-root](https://github.com/benchu985/jsn-al00-temp-root)
+- [Dlltec/mali-root-termux-jny](https://github.com/Dlltec/mali-root-termux-jny)
 
 ### CVE-2023-6246 (2024-01-31)
 
